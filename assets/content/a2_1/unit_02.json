@@ -1,0 +1,788 @@
+{
+  "schemaVersion": 1,
+  "id": "a2_1.u02",
+  "stageId": "a2_1",
+  "order": 1,
+  "topic_ar": "الأسرة",
+  "goals_ar": [
+    "أتحدث عن أسرتي وعلاقاتي بها",
+    "أصف ما يفعله أفرادها الآن وعادةً",
+    "أقارن بين أفراد الأسرة"
+  ],
+  "patterns": [
+    {
+      "id": "a2_1.u02.p1",
+      "name_ar": "المضارع المستمر مقابل البسيط",
+      "formula": "usually + present simple  ·  now / at the moment + am/is/are + verb-ing",
+      "explanation_ar": "البسيط للعادات، والمستمر لما يحدث الآن أو هذه الفترة.",
+      "examples": [
+        "My father usually works in Gaza, but this month he's working in Rafah.",
+        "She's studying at university now.",
+        "We usually eat together on Fridays."
+      ]
+    },
+    {
+      "id": "a2_1.u02.p2",
+      "name_ar": "المقارنة بين الأشخاص",
+      "formula": "older/younger than  ·  the oldest  ·  as tall as",
+      "explanation_ar": "er + than لمقارنة اثنين، و the + est للأعلى بين الجميع.",
+      "examples": [
+        "My brother is two years older than me.",
+        "I'm the youngest in my family.",
+        "She's as tall as her mother."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a2_1.u02.c01",
+      "text_en": "I come from a big family.",
+      "meaning_ar": "أنا من عائلة كبيرة.",
+      "function": "introducing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c01.opus",
+      "image": null,
+      "examples": [
+        "I come from a big family: we're nine."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c02",
+      "text_en": "I'm the oldest.",
+      "meaning_ar": "أنا الأكبر.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c02.opus",
+      "image": null,
+      "examples": [
+        "I have four brothers. I'm the oldest."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c03",
+      "text_en": "I'm the youngest.",
+      "meaning_ar": "أنا الأصغر.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c03.opus",
+      "image": null,
+      "examples": [
+        "I'm the youngest, so everyone helps me."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c04",
+      "text_en": "He's two years older than me.",
+      "meaning_ar": "هو أكبر مني بسنتين.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c04.opus",
+      "image": null,
+      "examples": [
+        "My brother is two years older than me."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c05",
+      "text_en": "We get on well.",
+      "meaning_ar": "نتفاهم جيداً.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c05.opus",
+      "image": null,
+      "examples": [
+        "My sister and I get on well."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c06",
+      "text_en": "We don't see each other often.",
+      "meaning_ar": "لا نرى بعضنا كثيراً.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c06.opus",
+      "image": null,
+      "examples": [
+        "He lives abroad, so we don't see each other often."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c07",
+      "text_en": "I'm close to ...",
+      "meaning_ar": "أنا مقرّب من ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u02/c07.opus",
+      "image": null,
+      "examples": [
+        "I'm very close to my mother."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c08",
+      "text_en": "She takes after her father.",
+      "meaning_ar": "تشبه أباها.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u02/c08.opus",
+      "image": null,
+      "examples": [
+        "My daughter takes after her father: she's very calm."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c09",
+      "text_en": "He looks like ...",
+      "meaning_ar": "يشبه في الشكل ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c09.opus",
+      "image": null,
+      "examples": [
+        "My son looks like my brother."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c10",
+      "text_en": "At the moment, ...",
+      "meaning_ar": "في الوقت الحالي، ...",
+      "function": "linking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c10.opus",
+      "image": null,
+      "examples": [
+        "At the moment, my brother is working in Qatar."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c11",
+      "text_en": "She's studying ...",
+      "meaning_ar": "هي تدرس ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c11.opus",
+      "image": null,
+      "examples": [
+        "My sister is studying medicine."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c12",
+      "text_en": "He's looking for a job.",
+      "meaning_ar": "يبحث عن عمل.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c12.opus",
+      "image": null,
+      "examples": [
+        "My cousin is looking for a job."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c13",
+      "text_en": "We usually get together on ...",
+      "meaning_ar": "عادة نجتمع في ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c13.opus",
+      "image": null,
+      "examples": [
+        "We usually get together on Fridays."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c14",
+      "text_en": "relatives",
+      "meaning_ar": "أقارب",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c14.opus",
+      "image": null,
+      "examples": [
+        "We have many relatives in Khan Younis."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c15",
+      "text_en": "my cousin",
+      "meaning_ar": "ابن/ابنة عمي أو خالي",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u02/c15.opus",
+      "image": null,
+      "examples": [
+        "My cousin is getting married next month."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c16",
+      "text_en": "my uncle",
+      "meaning_ar": "عمي/خالي",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u02/c16.opus",
+      "image": null,
+      "examples": [
+        "My uncle has a shop in the market."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c17",
+      "text_en": "my parents",
+      "meaning_ar": "والداي",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u02/c17.opus",
+      "image": null,
+      "examples": [
+        "My parents live with us."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c18",
+      "text_en": "He's getting married.",
+      "meaning_ar": "سيتزوج قريباً.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c18.opus",
+      "image": null,
+      "examples": [
+        "My brother is getting married in June."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c19",
+      "text_en": "They have three kids.",
+      "meaning_ar": "عندهم ثلاثة أطفال.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c19.opus",
+      "image": null,
+      "examples": [
+        "My sister and her husband have three kids."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c20",
+      "text_en": "Family is very important to me.",
+      "meaning_ar": "العائلة مهمة جداً لي.",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c20.opus",
+      "image": null,
+      "examples": [
+        "Family is very important to me."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c21",
+      "text_en": "What about your family?",
+      "meaning_ar": "وماذا عن عائلتك؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u02/c21.opus",
+      "image": null,
+      "examples": [
+        "That's my family. What about your family?"
+      ]
+    },
+    {
+      "id": "a2_1.u02.c22",
+      "text_en": "Are you the oldest?",
+      "meaning_ar": "هل أنت الأكبر؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c22.opus",
+      "image": null,
+      "examples": [
+        "You have three sisters. Are you the oldest?"
+      ]
+    },
+    {
+      "id": "a2_1.u02.c23",
+      "text_en": "Do you look like your mother?",
+      "meaning_ar": "هل تشبه أمك؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c23.opus",
+      "image": null,
+      "examples": [
+        "Do you look like your mother or your father?"
+      ]
+    },
+    {
+      "id": "a2_1.u02.c24",
+      "text_en": "That must be nice.",
+      "meaning_ar": "لا بد أن ذلك لطيف.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u02/c24.opus",
+      "image": null,
+      "examples": [
+        "You all live together? That must be nice."
+      ]
+    },
+    {
+      "id": "a2_1.u02.c25",
+      "text_en": "It's a bit noisy sometimes!",
+      "meaning_ar": "إنه صاخب قليلاً أحياناً!",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u02/c25.opus",
+      "image": null,
+      "examples": [
+        "A big family is great, but it's a bit noisy sometimes!"
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a2_1.u02.t1",
+      "title_ar": "عائلة كبيرة",
+      "audio": "audio/a2_1/u02/t1.opus",
+      "durationSec": 80,
+      "transcript": "Lina: Do you have brothers and sisters, Sami?\nSami: Yes, I come from a big family. I have three brothers and two sisters. I'm the oldest.\nLina: Wow! Do you all get on well?\nSami: Mostly, yes. I'm very close to my youngest sister, Huda. She's studying medicine at the moment.\nLina: And your brothers?\nSami: Karim is two years younger than me. He's working in Qatar now, so we don't see each other often. And Ali is looking for a job.\nLina: Do you look like your father?\nSami: Everyone says I take after my father, but I look like my mother.\nLina: That must be nice, a big family.\nSami: It is, but it's a bit noisy sometimes!",
+      "targetChunkIds": [
+        "a2_1.u02.c01",
+        "a2_1.u02.c02",
+        "a2_1.u02.c06",
+        "a2_1.u02.c10",
+        "a2_1.u02.c11",
+        "a2_1.u02.c24",
+        "a2_1.u02.c25"
+      ]
+    },
+    {
+      "id": "a2_1.u02.t2",
+      "title_ar": "يوم الجمعة",
+      "audio": "audio/a2_1/u02/t2.opus",
+      "durationSec": 75,
+      "transcript": "Rana: What do you usually do on Fridays?\nOmar: We usually get together at my parents' house. My uncles and cousins come too. Family is very important to me.\nRana: How many people?\nOmar: About twenty! My cousin Mona has three kids now, so it's noisy.\nRana: And this Friday?\nOmar: This Friday is special. My cousin Adam is getting married next month, so we're planning the wedding.\nRana: That sounds exciting!\nOmar: What about your family? Are you the youngest?\nRana: No, I'm the oldest. But my family is small. We don't get together very often.",
+      "targetChunkIds": [
+        "a2_1.u02.c02",
+        "a2_1.u02.c15",
+        "a2_1.u02.c20",
+        "a2_1.u02.c21"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a2_1.u02.s1",
+      "persona": "Lina, a colleague who comes from a small family and is curious about big families",
+      "setting_ar": "زميلتك تسألك عن عائلتك.",
+      "learnerGoal_ar": "صف عائلتك: كم عددكم، وترتيبك، ومن تشبه، ومع من أنت مقرّب، وماذا يفعل كل فرد الآن.",
+      "targetChunkIds": [
+        "a2_1.u02.c01",
+        "a2_1.u02.c02",
+        "a2_1.u02.c04",
+        "a2_1.u02.c07",
+        "a2_1.u02.c09",
+        "a2_1.u02.c10",
+        "a2_1.u02.c11"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "a2_1.u02.s2",
+      "persona": "Omar, a friend who talks about his family's Friday gatherings",
+      "setting_ar": "صديقك يحكي عن اجتماعات عائلته الأسبوعية.",
+      "learnerGoal_ar": "قارن بين عادات عائلتك وعائلته، واسأله عن أقاربه، وعلّق على كلامه.",
+      "targetChunkIds": [
+        "a2_1.u02.c13",
+        "a2_1.u02.c14",
+        "a2_1.u02.c17",
+        "a2_1.u02.c21",
+        "a2_1.u02.c24",
+        "a2_1.u02.c25"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "a2_1.u02.s3",
+      "persona": "Rana, a neighbour who just moved in and asks about your relatives",
+      "setting_ar": "جارتك الجديدة تسأل عن أقاربك في الحي.",
+      "learnerGoal_ar": "حدّثها عن أقاربك وأخبارهم الحالية: من يدرس، ومن يعمل، ومن سيتزوج.",
+      "targetChunkIds": [
+        "a2_1.u02.c15",
+        "a2_1.u02.c16",
+        "a2_1.u02.c18",
+        "a2_1.u02.c19",
+        "a2_1.u02.c12",
+        "a2_1.u02.c22",
+        "a2_1.u02.c23"
+      ],
+      "maxTurns": 12
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2_1.u02.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u02.c01",
+            "a2_1.u02.c02",
+            "a2_1.u02.c06",
+            "a2_1.u02.c10",
+            "a2_1.u02.c11"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about your family.",
+            "Are you the oldest or the youngest?",
+            "Who do you look like?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u02.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u02.c24",
+            "a2_1.u02.c25",
+            "a2_1.u02.c15",
+            "a2_1.u02.c20",
+            "a2_1.u02.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Who are you closest to in your family?",
+            "Do you get on well with your brothers and sisters?",
+            "What is your brother or sister doing at the moment?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u02.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u02.c03",
+            "a2_1.u02.c04",
+            "a2_1.u02.c05",
+            "a2_1.u02.c07",
+            "a2_1.u02.c08"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you usually do with your family on Fridays?",
+            "How many relatives do you have?",
+            "Do you see your cousins often?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u02.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u02.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u02.c09",
+            "a2_1.u02.c12",
+            "a2_1.u02.c13",
+            "a2_1.u02.c14",
+            "a2_1.u02.c16"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is anyone in your family getting married soon?",
+            "Who takes after who in your family?",
+            "Is a big family better than a small one?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u02.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Talk about your family: who they are, how you get on, what they are doing these days, and how often you get together."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Compare yourself with a brother or sister.",
+            "What is your family like at the moment?",
+            "Why is family important to you?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u02.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u02.c17",
+            "a2_1.u02.c18",
+            "a2_1.u02.c19",
+            "a2_1.u02.c22",
+            "a2_1.u02.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a family gathering you remember.",
+            "Who is the funniest person in your family?",
+            "What about your family? Is it noisy?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a2_1.u02.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a2_1.u02.task",
+    "type": "final",
+    "prompt_ar": "زميل جديد يريد أن يعرف عن عائلتك. تحدث دقيقتين: من هم، وترتيبك بينهم، ومن تشبه، وماذا يفعلون هذه الأيام، ومتى تجتمعون.",
+    "prompt_en": "A new colleague wants to know about your family. Talk for two minutes: who they are, your place among them, who you look like, what they are doing these days, and when you get together.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a2_1.u02.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر عدد أفراد الأسرة فقط.",
+            "2": "وصف بعض الأفراد بلا ترتيب أو أخبار حالية.",
+            "3": "وصف الأسرة وترتيبه وبعض أخبارهم.",
+            "4": "وصف الأسرة كاملة بالمقارنة والأخبار الحالية والعادات، بكلام متصل."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة بعد كل كلمة تقريباً.",
+            "2": "جمل قصيرة مع توقفات متكررة.",
+            "3": "كلام متصل في معظمه مع توقفات قليلة.",
+            "4": "كلام متصل بإيقاع مريح للسامع."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء كثيرة تمنع الفهم.",
+            "2": "أخطاء متكررة لكن المعنى مفهوم غالباً.",
+            "3": "أخطاء قليلة لا تعيق الفهم.",
+            "4": "أخطاء نادرة في المضارع البسيط والأسئلة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لم يستخدم أي عبارة من الوحدة.",
+            "2": "استخدم عبارة أو اثنتين.",
+            "3": "استخدم من 3 إلى 5 عبارات.",
+            "4": "استخدم أكثر من 5 عبارات بشكل طبيعي."
+          }
+        }
+      ]
+    }
+  }
+}

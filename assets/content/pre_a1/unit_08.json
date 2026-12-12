@@ -1,0 +1,803 @@
+{
+  "schemaVersion": 1,
+  "id": "pre_a1.u08",
+  "stageId": "pre_a1",
+  "order": 1,
+  "topic_ar": "في المتجر",
+  "goals_ar": [
+    "أسأل عن شيء أريد شراءه",
+    "أسأل عن السعر وأفهمه",
+    "أدفع وأشكر وأودّع"
+  ],
+  "patterns": [
+    {
+      "id": "pre_a1.u08.p1",
+      "name_ar": "كم السعر؟",
+      "formula": "How much is + مفرد?  ·  How much are + جمع?",
+      "explanation_ar": "is للشيء الواحد، و are للأشياء الكثيرة.",
+      "examples": [
+        "How much is this shirt?",
+        "How much are the apples?",
+        "It's twenty shekels."
+      ]
+    },
+    {
+      "id": "pre_a1.u08.p2",
+      "name_ar": "هل عندكم؟",
+      "formula": "Do you have + شيء?  ·  I'm looking for + شيء",
+      "explanation_ar": "سؤالان شائعان عندما نبحث عن شيء في المتجر.",
+      "examples": [
+        "Do you have milk?",
+        "I'm looking for a bag.",
+        "Do you have a bigger one?"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "pre_a1.u08.c01",
+      "text_en": "Can I help you?",
+      "meaning_ar": "هل أستطيع مساعدتك؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c01.opus",
+      "image": null,
+      "examples": [
+        "Good morning. Can I help you?"
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c02",
+      "text_en": "I'm looking for ...",
+      "meaning_ar": "أبحث عن ...",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c02.opus",
+      "image": null,
+      "examples": [
+        "I'm looking for a black bag."
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c03",
+      "text_en": "Do you have ...?",
+      "meaning_ar": "هل عندكم ...؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c03.opus",
+      "image": null,
+      "examples": [
+        "Do you have milk?"
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c04",
+      "text_en": "How much is it?",
+      "meaning_ar": "كم سعره؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c04.opus",
+      "image": null,
+      "examples": [
+        "This shirt? How much is it?"
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c05",
+      "text_en": "How much are they?",
+      "meaning_ar": "كم سعرها؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c05.opus",
+      "image": null,
+      "examples": [
+        "The apples? How much are they?"
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c06",
+      "text_en": "It's ... shekels.",
+      "meaning_ar": "سعره ... شيكل.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c06.opus",
+      "image": null,
+      "examples": [
+        "It's ten shekels."
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c07",
+      "text_en": "That's expensive.",
+      "meaning_ar": "هذا غالٍ.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c07.opus",
+      "image": null,
+      "examples": [
+        "Fifty shekels? That's expensive."
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c08",
+      "text_en": "That's cheap.",
+      "meaning_ar": "هذا رخيص.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c08.opus",
+      "image": null,
+      "examples": [
+        "Five shekels? That's cheap!"
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c09",
+      "text_en": "I'll take it.",
+      "meaning_ar": "سآخذه.",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c09.opus",
+      "image": null,
+      "examples": [
+        "It's nice. I'll take it."
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c10",
+      "text_en": "a kilo of ...",
+      "meaning_ar": "كيلو من ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c10.opus",
+      "image": null,
+      "examples": [
+        "A kilo of tomatoes, please."
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c11",
+      "text_en": "a bottle of ...",
+      "meaning_ar": "زجاجة ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c11.opus",
+      "image": null,
+      "examples": [
+        "A bottle of water, please."
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c12",
+      "text_en": "this one",
+      "meaning_ar": "هذا (الواحد)",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c12.opus",
+      "image": null,
+      "examples": [
+        "I like this one."
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c13",
+      "text_en": "a bigger one",
+      "meaning_ar": "واحد أكبر",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/pre_a1/u08/c13.opus",
+      "image": null,
+      "examples": [
+        "Do you have a bigger one?"
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c14",
+      "text_en": "Here you are.",
+      "meaning_ar": "تفضّل.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c14.opus",
+      "image": null,
+      "examples": [
+        "Your change. Here you are."
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c15",
+      "text_en": "Can I pay by card?",
+      "meaning_ar": "هل يمكنني الدفع بالبطاقة؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/pre_a1/u08/c15.opus",
+      "image": null,
+      "examples": [
+        "Can I pay by card?"
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c16",
+      "text_en": "Cash, please.",
+      "meaning_ar": "نقداً من فضلك.",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/pre_a1/u08/c16.opus",
+      "image": null,
+      "examples": [
+        "Sorry, cash, please."
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c17",
+      "text_en": "Your change.",
+      "meaning_ar": "الباقي.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/pre_a1/u08/c17.opus",
+      "image": null,
+      "examples": [
+        "Your change: five shekels."
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c18",
+      "text_en": "Anything else?",
+      "meaning_ar": "شيء آخر؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c18.opus",
+      "image": null,
+      "examples": [
+        "Bread and milk. Anything else?"
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c19",
+      "text_en": "That's all.",
+      "meaning_ar": "هذا كل شيء.",
+      "function": "closing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c19.opus",
+      "image": null,
+      "examples": [
+        "No, that's all, thank you."
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c20",
+      "text_en": "Sorry, we don't have ...",
+      "meaning_ar": "آسف، ليس عندنا ...",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c20.opus",
+      "image": null,
+      "examples": [
+        "Sorry, we don't have eggs today."
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c21",
+      "text_en": "Thank you very much.",
+      "meaning_ar": "شكراً جزيلاً.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c21.opus",
+      "image": null,
+      "examples": [
+        "Thank you very much. Goodbye!"
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c22",
+      "text_en": "Have a nice day!",
+      "meaning_ar": "يوماً سعيداً!",
+      "function": "closing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c22.opus",
+      "image": null,
+      "examples": [
+        "Thank you. Have a nice day!"
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c23",
+      "text_en": "Where is the ...?",
+      "meaning_ar": "أين ...؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c23.opus",
+      "image": null,
+      "examples": [
+        "Excuse me, where is the bread?"
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c24",
+      "text_en": "over there",
+      "meaning_ar": "هناك",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c24.opus",
+      "image": null,
+      "examples": [
+        "The milk is over there."
+      ]
+    },
+    {
+      "id": "pre_a1.u08.c25",
+      "text_en": "Can I see it?",
+      "meaning_ar": "هل يمكنني رؤيته؟",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u08/c25.opus",
+      "image": null,
+      "examples": [
+        "That bag? Can I see it?"
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "pre_a1.u08.t1",
+      "title_ar": "في السوق",
+      "audio": "audio/pre_a1/u08/t1.opus",
+      "durationSec": 45,
+      "transcript": "Shopkeeper: Good morning. Can I help you?\nRana: Yes, please. Do you have tomatoes?\nShopkeeper: Yes, they're over there.\nRana: How much are they?\nShopkeeper: Five shekels a kilo.\nRana: That's cheap! A kilo of tomatoes, please, and a bottle of water.\nShopkeeper: Here you are. Anything else?\nRana: No, that's all. How much is it?\nShopkeeper: Seven shekels.\nRana: Here you are. Thank you very much.\nShopkeeper: Have a nice day!",
+      "targetChunkIds": [
+        "pre_a1.u08.c01",
+        "pre_a1.u08.c03",
+        "pre_a1.u08.c04",
+        "pre_a1.u08.c05",
+        "pre_a1.u08.c08",
+        "pre_a1.u08.c10",
+        "pre_a1.u08.c11",
+        "pre_a1.u08.c14",
+        "pre_a1.u08.c18",
+        "pre_a1.u08.c19",
+        "pre_a1.u08.c21",
+        "pre_a1.u08.c22",
+        "pre_a1.u08.c24"
+      ]
+    },
+    {
+      "id": "pre_a1.u08.t2",
+      "title_ar": "حقيبة جديدة",
+      "audio": "audio/pre_a1/u08/t2.opus",
+      "durationSec": 50,
+      "transcript": "Shopkeeper: Hello! Can I help you?\nOmar: I'm looking for a bag for my son.\nShopkeeper: What about this one? It's blue.\nOmar: Can I see it? ... It's small. Do you have a bigger one?\nShopkeeper: Sorry, we don't have a bigger blue one. There's this black one.\nOmar: How much is it?\nShopkeeper: It's sixty shekels.\nOmar: That's expensive. Hmm ... OK, I'll take it. Can I pay by card?\nShopkeeper: Sorry, cash, please.\nOmar: OK. Here you are.\nShopkeeper: Thank you. Your change.",
+      "targetChunkIds": [
+        "pre_a1.u08.c01",
+        "pre_a1.u08.c02",
+        "pre_a1.u08.c03",
+        "pre_a1.u08.c04",
+        "pre_a1.u08.c06",
+        "pre_a1.u08.c07",
+        "pre_a1.u08.c09",
+        "pre_a1.u08.c12",
+        "pre_a1.u08.c13",
+        "pre_a1.u08.c14",
+        "pre_a1.u08.c15",
+        "pre_a1.u08.c16",
+        "pre_a1.u08.c17",
+        "pre_a1.u08.c20",
+        "pre_a1.u08.c25"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "pre_a1.u08.s1",
+      "persona": "A friendly shopkeeper at a vegetable stall in the market",
+      "setting_ar": "أنت في السوق تشتري خضاراً.",
+      "learnerGoal_ar": "اسأل عن ثلاثة أشياء وأسعارها، واشترِ بعضها، وادفع وودّع.",
+      "targetChunkIds": [
+        "pre_a1.u08.c03",
+        "pre_a1.u08.c05",
+        "pre_a1.u08.c10",
+        "pre_a1.u08.c18",
+        "pre_a1.u08.c19",
+        "pre_a1.u08.c21"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "id": "pre_a1.u08.s2",
+      "persona": "A shopkeeper in a clothes shop who wants to sell you something expensive",
+      "setting_ar": "تبحث عن قميص في متجر ملابس.",
+      "learnerGoal_ar": "قل ما تبحث عنه، واسأل عن السعر والمقاس، وقرر: تشتري أم لا.",
+      "targetChunkIds": [
+        "pre_a1.u08.c02",
+        "pre_a1.u08.c04",
+        "pre_a1.u08.c07",
+        "pre_a1.u08.c13",
+        "pre_a1.u08.c25",
+        "pre_a1.u08.c09"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "id": "pre_a1.u08.s3",
+      "persona": "A busy cashier in a supermarket",
+      "setting_ar": "أنت عند صندوق الدفع في السوبرماركت.",
+      "learnerGoal_ar": "ادفع، واسأل هل يمكنك الدفع بالبطاقة، وخذ الباقي واشكر.",
+      "targetChunkIds": [
+        "pre_a1.u08.c15",
+        "pre_a1.u08.c16",
+        "pre_a1.u08.c17",
+        "pre_a1.u08.c14",
+        "pre_a1.u08.c21",
+        "pre_a1.u08.c22"
+      ],
+      "maxTurns": 6
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pre_a1.u08.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u08.c01",
+            "pre_a1.u08.c03",
+            "pre_a1.u08.c04",
+            "pre_a1.u08.c05",
+            "pre_a1.u08.c08"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Can I help you?",
+            "How much are the apples?",
+            "Anything else?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u08.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u08.c10",
+            "pre_a1.u08.c11",
+            "pre_a1.u08.c14",
+            "pre_a1.u08.c18",
+            "pre_a1.u08.c19"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are you looking for?",
+            "Do you want a kilo or two?",
+            "Can you pay by card?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u08.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u08.c21",
+            "pre_a1.u08.c22",
+            "pre_a1.u08.c24",
+            "pre_a1.u08.c02",
+            "pre_a1.u08.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "This shirt is eighty shekels.",
+            "Do you like this one?",
+            "Do you want a bigger one?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u08.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u08.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u08.c07",
+            "pre_a1.u08.c09",
+            "pre_a1.u08.c12",
+            "pre_a1.u08.c13",
+            "pre_a1.u08.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is this expensive or cheap?",
+            "Where is the milk?",
+            "Is that all?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u08.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Tell me about shopping: what you buy, where you buy it, and how much things cost."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me what you buy at the market every week.",
+            "How much is bread in your city?",
+            "Do you like shopping?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u08.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u08.c16",
+            "pre_a1.u08.c17",
+            "pre_a1.u08.c20",
+            "pre_a1.u08.c25",
+            "pre_a1.u08.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Buy a bottle of water from me.",
+            "Here's your change.",
+            "Have a nice day!"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "pre_a1.u08.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "pre_a1.u08.task",
+    "type": "final",
+    "prompt_ar": "أنت في متجر. اطلب ثلاثة أشياء، واسأل عن سعر كل منها، وعلّق على السعر، ثم ادفع وودّع البائع.",
+    "prompt_en": "You are in a shop. Ask for three things, ask the price of each, comment on the price, then pay and say goodbye.",
+    "timeLimitSec": 150,
+    "rubric": {
+      "id": "pre_a1.u08.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "طلب شيئاً واحداً.",
+            "2": "طلب أشياء دون أسعار.",
+            "3": "طلب وسأل عن الأسعار ودفع.",
+            "4": "طلب ثلاثة أشياء وسأل عن أسعارها وعلّق عليها ودفع وودّع."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "لا يتكلم إلا بعد صمت طويل.",
+            "2": "كلمات منفردة مع توقفات طويلة.",
+            "3": "جمل من كلمتين أو ثلاث مع توقفات.",
+            "4": "جمل قصيرة متصلة بإيقاع مقبول."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "لا تُفهم الكلمات.",
+            "2": "كلمات مفهومة لكن الجمل ناقصة.",
+            "3": "جمل بسيطة صحيحة غالباً مثل My name is.",
+            "4": "جمل بسيطة صحيحة مع I am و It is والأرقام."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على الأسئلة.",
+            "2": "يرد بنعم أو لا فقط.",
+            "3": "يرد بكلمة صحيحة ويطلب الإعادة أحياناً.",
+            "4": "يرد بجملة قصيرة ويسأل سؤالاً بسيطاً."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,790 @@
+{
+  "schemaVersion": 1,
+  "id": "a2_1.u05",
+  "stageId": "a2_1",
+  "order": 1,
+  "topic_ar": "الطعام",
+  "goals_ar": [
+    "أصف أطباقاً وأذواقاً وأشرح طريقة تحضير بسيطة",
+    "أعبر عما أحبه وأفضّله في الطعام",
+    "أطلب وأقترح في مطعم أو عند الضيافة"
+  ],
+  "patterns": [
+    {
+      "id": "a2_1.u05.p1",
+      "name_ar": "المعدودات وغير المعدودات",
+      "formula": "some / any · How much ...? (غير معدود) · How many ...? (معدود) · a lot of / a few / a little",
+      "explanation_ar": "much و a little لغير المعدود، و many و a few للمعدود.",
+      "examples": [
+        "How much rice do we need?",
+        "How many eggs are there?",
+        "Add a little salt and a few tomatoes."
+      ]
+    },
+    {
+      "id": "a2_1.u05.p2",
+      "name_ar": "التفضيل",
+      "formula": "I'd rather + verb  ·  I prefer A to B  ·  Would you like ...?",
+      "explanation_ar": "I'd rather للاختيار الآن، و prefer للتفضيل العام.",
+      "examples": [
+        "I prefer tea to coffee.",
+        "I'd rather have fish tonight.",
+        "Would you like some more?"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a2_1.u05.c01",
+      "text_en": "It tastes delicious.",
+      "meaning_ar": "طعمه لذيذ.",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u05/c01.opus",
+      "image": null,
+      "examples": [
+        "Try this maqluba. It tastes delicious."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c02",
+      "text_en": "It's a bit too spicy.",
+      "meaning_ar": "إنه حار قليلاً أكثر من اللازم.",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c02.opus",
+      "image": null,
+      "examples": [
+        "I like it, but it's a bit too spicy."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c03",
+      "text_en": "It's made with ...",
+      "meaning_ar": "مصنوع من ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c03.opus",
+      "image": null,
+      "examples": [
+        "It's made with rice, chicken and vegetables."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c04",
+      "text_en": "You need ...",
+      "meaning_ar": "تحتاج إلى ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c04.opus",
+      "image": null,
+      "examples": [
+        "You need two cups of rice."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c05",
+      "text_en": "Add a little salt.",
+      "meaning_ar": "أضف قليلاً من الملح.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c05.opus",
+      "image": null,
+      "examples": [
+        "Add a little salt and some pepper."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c06",
+      "text_en": "Cook it for ... minutes.",
+      "meaning_ar": "اطبخه ... دقيقة.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c06.opus",
+      "image": null,
+      "examples": [
+        "Cook it for twenty minutes."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c07",
+      "text_en": "How much ... do we need?",
+      "meaning_ar": "كم نحتاج من ...؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c07.opus",
+      "image": null,
+      "examples": [
+        "How much oil do we need?"
+      ]
+    },
+    {
+      "id": "a2_1.u05.c08",
+      "text_en": "How many ... are there?",
+      "meaning_ar": "كم ... يوجد؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c08.opus",
+      "image": null,
+      "examples": [
+        "How many potatoes are there?"
+      ]
+    },
+    {
+      "id": "a2_1.u05.c09",
+      "text_en": "a few",
+      "meaning_ar": "بعض (معدود)",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c09.opus",
+      "image": null,
+      "examples": [
+        "We need a few onions."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c10",
+      "text_en": "a little",
+      "meaning_ar": "قليل (غير معدود)",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c10.opus",
+      "image": null,
+      "examples": [
+        "Just a little sugar, please."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c11",
+      "text_en": "I prefer ... to ...",
+      "meaning_ar": "أفضّل ... على ...",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c11.opus",
+      "image": null,
+      "examples": [
+        "I prefer home cooking to fast food."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c12",
+      "text_en": "I'd rather have ...",
+      "meaning_ar": "أفضّل أن آخذ ...",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u05/c12.opus",
+      "image": null,
+      "examples": [
+        "I'd rather have fish tonight."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c13",
+      "text_en": "My favourite dish is ...",
+      "meaning_ar": "طبقي المفضل ...",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u05/c13.opus",
+      "image": null,
+      "examples": [
+        "My favourite dish is musakhan."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c14",
+      "text_en": "I'm not a big fan of ...",
+      "meaning_ar": "لست من محبي ...",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u05/c14.opus",
+      "image": null,
+      "examples": [
+        "I'm not a big fan of sweets."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c15",
+      "text_en": "Would you like some more?",
+      "meaning_ar": "هل تريد المزيد؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u05/c15.opus",
+      "image": null,
+      "examples": [
+        "Would you like some more rice?"
+      ]
+    },
+    {
+      "id": "a2_1.u05.c16",
+      "text_en": "I'm full, thank you.",
+      "meaning_ar": "شبعت، شكراً.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c16.opus",
+      "image": null,
+      "examples": [
+        "No more, I'm full, thank you."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c17",
+      "text_en": "Help yourself.",
+      "meaning_ar": "تفضّل خذ بنفسك.",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c17.opus",
+      "image": null,
+      "examples": [
+        "The food is on the table. Help yourself."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c18",
+      "text_en": "What do you recommend?",
+      "meaning_ar": "بماذا تنصح؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c18.opus",
+      "image": null,
+      "examples": [
+        "Everything looks good. What do you recommend?"
+      ]
+    },
+    {
+      "id": "a2_1.u05.c19",
+      "text_en": "I'll have the ...",
+      "meaning_ar": "سآخذ ...",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u05/c19.opus",
+      "image": null,
+      "examples": [
+        "I'll have the grilled chicken, please."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c20",
+      "text_en": "Could we have the bill, please?",
+      "meaning_ar": "هل يمكن أن نأخذ الحساب؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c20.opus",
+      "image": null,
+      "examples": [
+        "That was great. Could we have the bill, please?"
+      ]
+    },
+    {
+      "id": "a2_1.u05.c21",
+      "text_en": "It smells amazing!",
+      "meaning_ar": "رائحته رائعة!",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c21.opus",
+      "image": null,
+      "examples": [
+        "What are you cooking? It smells amazing!"
+      ]
+    },
+    {
+      "id": "a2_1.u05.c22",
+      "text_en": "Who taught you to cook?",
+      "meaning_ar": "من علّمك الطبخ؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c22.opus",
+      "image": null,
+      "examples": [
+        "This is very good. Who taught you to cook?"
+      ]
+    },
+    {
+      "id": "a2_1.u05.c23",
+      "text_en": "traditional food",
+      "meaning_ar": "أكل تقليدي",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c23.opus",
+      "image": null,
+      "examples": [
+        "I love traditional food from Gaza."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c24",
+      "text_en": "home-made",
+      "meaning_ar": "صنع البيت",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u05/c24.opus",
+      "image": null,
+      "examples": [
+        "This bread is home-made."
+      ]
+    },
+    {
+      "id": "a2_1.u05.c25",
+      "text_en": "I'm trying to eat less ...",
+      "meaning_ar": "أحاول أن آكل ... أقل.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u05/c25.opus",
+      "image": null,
+      "examples": [
+        "I'm trying to eat less sugar."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a2_1.u05.t1",
+      "title_ar": "وصفة المقلوبة",
+      "audio": "audio/a2_1/u05/t1.opus",
+      "durationSec": 80,
+      "transcript": "Sara: This maqluba tastes delicious! Who taught you to cook?\nMona: My mother. It's a traditional dish. It's made with rice, chicken and vegetables.\nSara: Is it difficult?\nMona: Not really. You need two cups of rice, a few potatoes and some eggplant. First, fry the vegetables. Then put the chicken, the vegetables and the rice in a big pot.\nSara: How much water do you add?\nMona: About four cups, and a little salt. Cook it for forty minutes. Finally, turn the pot upside down!\nSara: That's the best part. Can I have some more?\nMona: Of course, help yourself.",
+      "targetChunkIds": [
+        "a2_1.u05.c03",
+        "a2_1.u05.c04",
+        "a2_1.u05.c06",
+        "a2_1.u05.c07",
+        "a2_1.u05.c09",
+        "a2_1.u05.c10",
+        "a2_1.u05.c17",
+        "a2_1.u05.c22"
+      ]
+    },
+    {
+      "id": "a2_1.u05.t2",
+      "title_ar": "في المطعم",
+      "audio": "audio/a2_1/u05/t2.opus",
+      "durationSec": 75,
+      "transcript": "Waiter: Good evening. Are you ready to order?\nOmar: Not yet. What do you recommend?\nWaiter: The fish is very fresh today. And the mixed grill is popular.\nOmar: I'm not a big fan of fish. I'll have the mixed grill, please.\nRana: I'd rather have something light. I'll have the lentil soup and a salad.\nWaiter: Would you like something to drink?\nRana: Just water, please. I'm trying to drink less juice.\n(Later)\nWaiter: Would you like some dessert?\nOmar: No, thank you. I'm full. Could we have the bill, please?",
+      "targetChunkIds": [
+        "a2_1.u05.c12",
+        "a2_1.u05.c14",
+        "a2_1.u05.c18",
+        "a2_1.u05.c19",
+        "a2_1.u05.c20"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a2_1.u05.s1",
+      "persona": "Sara, a foreign friend who wants to cook a Palestinian dish",
+      "setting_ar": "صديقة أجنبية تريد أن تطبخ أكلة فلسطينية.",
+      "learnerGoal_ar": "اشرح لها طبقاً تقليدياً: مكوناته وكمياته وخطوات تحضيره.",
+      "targetChunkIds": [
+        "a2_1.u05.c03",
+        "a2_1.u05.c04",
+        "a2_1.u05.c05",
+        "a2_1.u05.c06",
+        "a2_1.u05.c09",
+        "a2_1.u05.c10",
+        "a2_1.u05.c23"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "a2_1.u05.s2",
+      "persona": "A friendly waiter at a busy restaurant",
+      "setting_ar": "أنت في مطعم مع صديق.",
+      "learnerGoal_ar": "اسأل عن التوصيات، واطلب لك ولصديقك مع ذكر ما تفضله وما لا تحبه، ثم اطلب الحساب.",
+      "targetChunkIds": [
+        "a2_1.u05.c18",
+        "a2_1.u05.c19",
+        "a2_1.u05.c12",
+        "a2_1.u05.c14",
+        "a2_1.u05.c20",
+        "a2_1.u05.c16"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "a2_1.u05.s3",
+      "persona": "Mona, a neighbour you invited for dinner",
+      "setting_ar": "دعوت جارتك للعشاء.",
+      "learnerGoal_ar": "رحّب بها، واعرض عليها الطعام، وصف ما طبخته، واسألها عن أطباقها المفضلة.",
+      "targetChunkIds": [
+        "a2_1.u05.c15",
+        "a2_1.u05.c17",
+        "a2_1.u05.c01",
+        "a2_1.u05.c03",
+        "a2_1.u05.c24",
+        "a2_1.u05.c13",
+        "a2_1.u05.c21"
+      ],
+      "maxTurns": 12
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2_1.u05.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u05.c03",
+            "a2_1.u05.c04",
+            "a2_1.u05.c06",
+            "a2_1.u05.c07",
+            "a2_1.u05.c09"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's your favourite dish?",
+            "What is it made with?",
+            "Who usually cooks in your house?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u05.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u05.c10",
+            "a2_1.u05.c17",
+            "a2_1.u05.c22",
+            "a2_1.u05.c12",
+            "a2_1.u05.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Explain how to make a simple dish.",
+            "How much rice do you need?",
+            "How long do you cook it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u05.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u05.c18",
+            "a2_1.u05.c19",
+            "a2_1.u05.c20",
+            "a2_1.u05.c01",
+            "a2_1.u05.c02"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Do you prefer home cooking or restaurants?",
+            "What food are you not a big fan of?",
+            "Do you like spicy food?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u05.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u05.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u05.c05",
+            "a2_1.u05.c08",
+            "a2_1.u05.c11",
+            "a2_1.u05.c13",
+            "a2_1.u05.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you usually order in a restaurant?",
+            "What do you recommend in your town?",
+            "When did you last eat out?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u05.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe a traditional dish you love: what it is made with, how to make it, and when your family eats it."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you say when a guest arrives for dinner?",
+            "What do you say when you're full?",
+            "Is traditional food important to you?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u05.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u05.c16",
+            "a2_1.u05.c21",
+            "a2_1.u05.c23",
+            "a2_1.u05.c24",
+            "a2_1.u05.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Are you trying to eat less of anything?",
+            "What did you eat yesterday?",
+            "Describe a meal you will never forget."
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a2_1.u05.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a2_1.u05.task",
+    "type": "final",
+    "prompt_ar": "علّم صديقاً أجنبياً طريقة تحضير طبق تقليدي تحبه: المكونات والكميات والخطوات بالترتيب، ثم قل لماذا تفضّله.",
+    "prompt_en": "Teach a foreign friend how to make a traditional dish you love: ingredients, quantities and steps in order, then say why you prefer it.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a2_1.u05.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر اسم الطبق فقط.",
+            "2": "ذكر بعض المكونات بلا خطوات.",
+            "3": "شرح المكونات والخطوات بترتيب مقبول.",
+            "4": "شرح الطبق كاملاً بالكميات والخطوات المرتبة وسبب التفضيل."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة بعد كل كلمة تقريباً.",
+            "2": "جمل قصيرة مع توقفات متكررة.",
+            "3": "كلام متصل في معظمه مع توقفات قليلة.",
+            "4": "كلام متصل بإيقاع مريح للسامع."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء كثيرة تمنع الفهم.",
+            "2": "أخطاء متكررة لكن المعنى مفهوم غالباً.",
+            "3": "أخطاء قليلة لا تعيق الفهم.",
+            "4": "أخطاء نادرة في المضارع البسيط والأسئلة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لم يستخدم أي عبارة من الوحدة.",
+            "2": "استخدم عبارة أو اثنتين.",
+            "3": "استخدم من 3 إلى 5 عبارات.",
+            "4": "استخدم أكثر من 5 عبارات بشكل طبيعي."
+          }
+        }
+      ]
+    }
+  }
+}

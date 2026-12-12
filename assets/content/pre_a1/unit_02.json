@@ -1,0 +1,810 @@
+{
+  "schemaVersion": 1,
+  "id": "pre_a1.u02",
+  "stageId": "pre_a1",
+  "order": 1,
+  "topic_ar": "الأرقام والعمر",
+  "goals_ar": [
+    "أعدّ من 1 إلى 100",
+    "أقول عمري وأسأل عن العمر",
+    "أقول رقم هاتفي وأفهمه"
+  ],
+  "patterns": [
+    {
+      "id": "pre_a1.u02.p1",
+      "name_ar": "كم عمرك؟",
+      "formula": "How old are you?  ·  I'm + رقم + (years old).",
+      "explanation_ar": "نسأل عن العمر بـ How old ونجيب بـ I'm ثم الرقم. كلمة years old اختيارية.",
+      "examples": [
+        "How old are you?",
+        "I'm twenty.",
+        "She's six years old."
+      ]
+    },
+    {
+      "id": "pre_a1.u02.p2",
+      "name_ar": "الأرقام المركبة",
+      "formula": "twenty + one = twenty-one  ·  thirty-five  ·  a hundred",
+      "explanation_ar": "العشرات ثم الآحاد بشرطة بينهما. ننطق الرقم كاملاً بإيقاع واحد.",
+      "examples": [
+        "twenty-one",
+        "forty-five",
+        "ninety-nine"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "pre_a1.u02.c01",
+      "text_en": "How old are you?",
+      "meaning_ar": "كم عمرك؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c01.opus",
+      "image": null,
+      "examples": [
+        "How old are you, Sami?"
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c02",
+      "text_en": "I'm ... years old.",
+      "meaning_ar": "عمري ... سنة.",
+      "function": "introducing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c02.opus",
+      "image": null,
+      "examples": [
+        "I'm thirty years old."
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c03",
+      "text_en": "How old is he?",
+      "meaning_ar": "كم عمره؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c03.opus",
+      "image": null,
+      "examples": [
+        "Your son is tall. How old is he?"
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c04",
+      "text_en": "He's ...",
+      "meaning_ar": "هو ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c04.opus",
+      "image": null,
+      "examples": [
+        "He's ten."
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c05",
+      "text_en": "She's ...",
+      "meaning_ar": "هي ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c05.opus",
+      "image": null,
+      "examples": [
+        "She's seven."
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c06",
+      "text_en": "What's your phone number?",
+      "meaning_ar": "ما رقم هاتفك؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c06.opus",
+      "image": null,
+      "examples": [
+        "What's your phone number, please?"
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c07",
+      "text_en": "My number is ...",
+      "meaning_ar": "رقمي ...",
+      "function": "introducing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c07.opus",
+      "image": null,
+      "examples": [
+        "My number is 059 123 4567."
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c08",
+      "text_en": "Can you repeat that?",
+      "meaning_ar": "هل يمكنك تكرار ذلك؟",
+      "function": "repair",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c08.opus",
+      "image": null,
+      "examples": [
+        "Sorry, can you repeat that?"
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c09",
+      "text_en": "Slowly, please.",
+      "meaning_ar": "ببطء من فضلك.",
+      "function": "repair",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c09.opus",
+      "image": null,
+      "examples": [
+        "Slowly, please. I'm learning."
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c10",
+      "text_en": "Is that right?",
+      "meaning_ar": "هل هذا صحيح؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c10.opus",
+      "image": null,
+      "examples": [
+        "Five, nine, two. Is that right?"
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c11",
+      "text_en": "That's right.",
+      "meaning_ar": "هذا صحيح.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c11.opus",
+      "image": null,
+      "examples": [
+        "Yes, that's right."
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c12",
+      "text_en": "one, two, three",
+      "meaning_ar": "واحد، اثنان، ثلاثة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c12.opus",
+      "image": null,
+      "examples": [
+        "One, two, three, go!"
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c13",
+      "text_en": "ten",
+      "meaning_ar": "عشرة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c13.opus",
+      "image": null,
+      "examples": [
+        "I have ten books."
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c14",
+      "text_en": "twenty",
+      "meaning_ar": "عشرون",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c14.opus",
+      "image": null,
+      "examples": [
+        "She's twenty."
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c15",
+      "text_en": "a hundred",
+      "meaning_ar": "مئة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c15.opus",
+      "image": null,
+      "examples": [
+        "It's a hundred shekels."
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c16",
+      "text_en": "How many?",
+      "meaning_ar": "كم عدد؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c16.opus",
+      "image": null,
+      "examples": [
+        "How many children do you have?"
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c17",
+      "text_en": "I have ...",
+      "meaning_ar": "عندي ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c17.opus",
+      "image": null,
+      "examples": [
+        "I have two brothers."
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c18",
+      "text_en": "brothers and sisters",
+      "meaning_ar": "إخوة وأخوات",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c18.opus",
+      "image": null,
+      "examples": [
+        "I have three brothers and sisters."
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c19",
+      "text_en": "children",
+      "meaning_ar": "أطفال",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c19.opus",
+      "image": null,
+      "examples": [
+        "They have four children."
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c20",
+      "text_en": "When is your birthday?",
+      "meaning_ar": "متى عيد ميلادك؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/pre_a1/u02/c20.opus",
+      "image": null,
+      "examples": [
+        "When is your birthday?"
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c21",
+      "text_en": "It's in ...",
+      "meaning_ar": "إنه في (شهر) ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/pre_a1/u02/c21.opus",
+      "image": null,
+      "examples": [
+        "It's in May."
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c22",
+      "text_en": "Happy birthday!",
+      "meaning_ar": "عيد ميلاد سعيد!",
+      "function": "greeting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c22.opus",
+      "image": null,
+      "examples": [
+        "Happy birthday, Lina!"
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c23",
+      "text_en": "You're young!",
+      "meaning_ar": "أنت صغير!",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/pre_a1/u02/c23.opus",
+      "image": null,
+      "examples": [
+        "Twenty? You're young!"
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c24",
+      "text_en": "Me too.",
+      "meaning_ar": "وأنا كذلك.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c24.opus",
+      "image": null,
+      "examples": [
+        "I'm thirty. Me too!"
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c25",
+      "text_en": "Wow!",
+      "meaning_ar": "واو!",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u02/c25.opus",
+      "image": null,
+      "examples": [
+        "Ten children? Wow!"
+      ]
+    },
+    {
+      "id": "pre_a1.u02.c26",
+      "text_en": "Let me count.",
+      "meaning_ar": "دعني أعد.",
+      "function": "time_gaining",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/pre_a1/u02/c26.opus",
+      "image": null,
+      "examples": [
+        "How many? Let me count."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "pre_a1.u02.t1",
+      "title_ar": "رقم الهاتف",
+      "audio": "audio/pre_a1/u02/t1.opus",
+      "durationSec": 40,
+      "transcript": "Sara: Hi Omar. What's your phone number?\nOmar: My number is 059 248 7316.\nSara: Slowly, please. 059 ...\nOmar: 059, 248, 7316.\nSara: 059 248 7316. Is that right?\nOmar: Yes, that's right.\nSara: Thank you. And how old are you, Omar?\nOmar: I'm thirty-four years old. And you?\nSara: I'm twenty-nine.\nOmar: You're young!",
+      "targetChunkIds": [
+        "pre_a1.u02.c01",
+        "pre_a1.u02.c02",
+        "pre_a1.u02.c06",
+        "pre_a1.u02.c07",
+        "pre_a1.u02.c09",
+        "pre_a1.u02.c10",
+        "pre_a1.u02.c11",
+        "pre_a1.u02.c14",
+        "pre_a1.u02.c23"
+      ]
+    },
+    {
+      "id": "pre_a1.u02.t2",
+      "title_ar": "العائلة والأعمار",
+      "audio": "audio/pre_a1/u02/t2.opus",
+      "durationSec": 42,
+      "transcript": "Lina: How many brothers and sisters do you have, Ali?\nAli: Let me count. I have two brothers and three sisters.\nLina: Wow! How old is your brother Sami?\nAli: He's twelve. And my sister Mona is twenty.\nLina: When is your birthday?\nAli: It's in March. I'm eighteen in March.\nLina: Happy birthday, then!\nAli: Thank you! How old are you?\nLina: I'm eighteen too.\nAli: Me too? Wow!",
+      "targetChunkIds": [
+        "pre_a1.u02.c01",
+        "pre_a1.u02.c02",
+        "pre_a1.u02.c04",
+        "pre_a1.u02.c14",
+        "pre_a1.u02.c16",
+        "pre_a1.u02.c17",
+        "pre_a1.u02.c18",
+        "pre_a1.u02.c20",
+        "pre_a1.u02.c21",
+        "pre_a1.u02.c22",
+        "pre_a1.u02.c24",
+        "pre_a1.u02.c25",
+        "pre_a1.u02.c26"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "pre_a1.u02.s1",
+      "persona": "Sara, a receptionist at a language centre filling in a form",
+      "setting_ar": "تسجّل في مركز لغات، والموظفة تسألك عن عمرك ورقم هاتفك.",
+      "learnerGoal_ar": "قل عمرك ورقم هاتفك ببطء، وتأكد أنها كتبته صحيحاً.",
+      "targetChunkIds": [
+        "pre_a1.u02.c01",
+        "pre_a1.u02.c02",
+        "pre_a1.u02.c06",
+        "pre_a1.u02.c07",
+        "pre_a1.u02.c09",
+        "pre_a1.u02.c10"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "id": "pre_a1.u02.s2",
+      "persona": "Ali, a new friend who asks about your family",
+      "setting_ar": "صديق جديد يسألك عن عائلتك.",
+      "learnerGoal_ar": "قل كم أخاً وأختاً عندك وكم أعمارهم.",
+      "targetChunkIds": [
+        "pre_a1.u02.c16",
+        "pre_a1.u02.c17",
+        "pre_a1.u02.c18",
+        "pre_a1.u02.c03",
+        "pre_a1.u02.c04",
+        "pre_a1.u02.c05"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "id": "pre_a1.u02.s3",
+      "persona": "Lina, a cheerful classmate whose birthday is today",
+      "setting_ar": "زميلتك في الصف تحتفل بعيد ميلادها.",
+      "learnerGoal_ar": "هنّئها، واسألها كم عمرها، وقل لها متى عيد ميلادك.",
+      "targetChunkIds": [
+        "pre_a1.u02.c22",
+        "pre_a1.u02.c01",
+        "pre_a1.u02.c20",
+        "pre_a1.u02.c21",
+        "pre_a1.u02.c23",
+        "pre_a1.u02.c25"
+      ],
+      "maxTurns": 6
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pre_a1.u02.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u02.c01",
+            "pre_a1.u02.c02",
+            "pre_a1.u02.c06",
+            "pre_a1.u02.c07",
+            "pre_a1.u02.c09"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How old are you?",
+            "What's your phone number?",
+            "Can you count from one to ten?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u02.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u02.c10",
+            "pre_a1.u02.c11",
+            "pre_a1.u02.c14",
+            "pre_a1.u02.c23",
+            "pre_a1.u02.c04"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How many brothers and sisters do you have?",
+            "How old is your father?",
+            "Is your number 059 111 2222?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u02.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u02.c16",
+            "pre_a1.u02.c17",
+            "pre_a1.u02.c18",
+            "pre_a1.u02.c20",
+            "pre_a1.u02.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "When is your birthday?",
+            "How many children are in your family?",
+            "How old is your best friend?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u02.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u02.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u02.c22",
+            "pre_a1.u02.c24",
+            "pre_a1.u02.c25",
+            "pre_a1.u02.c26",
+            "pre_a1.u02.c03"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Can you count from ten to twenty?",
+            "What's twenty plus thirty?",
+            "How old is your mother?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u02.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Say your age, your phone number and the ages of the people in your family."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about the people in your family and their ages.",
+            "How many people live in your house?",
+            "Say your phone number slowly."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u02.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u02.c05",
+            "pre_a1.u02.c08",
+            "pre_a1.u02.c12",
+            "pre_a1.u02.c13",
+            "pre_a1.u02.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How old are you?",
+            "When is your birthday?",
+            "How many friends do you have?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "pre_a1.u02.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "pre_a1.u02.task",
+    "type": "final",
+    "prompt_ar": "تسجّل في نادٍ. قل اسمك وعمرك ورقم هاتفك ببطء، وكم أخاً وأختاً عندك وأعمارهم.",
+    "prompt_en": "You are joining a club. Say your name, age and phone number slowly, and how many brothers and sisters you have and their ages.",
+    "timeLimitSec": 120,
+    "rubric": {
+      "id": "pre_a1.u02.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "قال اسمه فقط.",
+            "2": "قال اسمه وعمره.",
+            "3": "قال الاسم والعمر والهاتف دون العائلة.",
+            "4": "قال كل المعلومات بأرقام صحيحة وواضحة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "لا يتكلم إلا بعد صمت طويل.",
+            "2": "كلمات منفردة مع توقفات طويلة.",
+            "3": "جمل من كلمتين أو ثلاث مع توقفات.",
+            "4": "جمل قصيرة متصلة بإيقاع مقبول."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "لا تُفهم الكلمات.",
+            "2": "كلمات مفهومة لكن الجمل ناقصة.",
+            "3": "جمل بسيطة صحيحة غالباً مثل My name is.",
+            "4": "جمل بسيطة صحيحة مع I am و It is والأرقام."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على الأسئلة.",
+            "2": "يرد بنعم أو لا فقط.",
+            "3": "يرد بكلمة صحيحة ويطلب الإعادة أحياناً.",
+            "4": "يرد بجملة قصيرة ويسأل سؤالاً بسيطاً."
+          }
+        }
+      ]
+    }
+  }
+}

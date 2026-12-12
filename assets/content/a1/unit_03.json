@@ -1,0 +1,799 @@
+{
+  "schemaVersion": 1,
+  "id": "a1.u03",
+  "stageId": "a1",
+  "order": 1,
+  "topic_ar": "الطعام والمطعم",
+  "goals_ar": [
+    "أحجز طاولة وأطلب وجبة كاملة",
+    "أسأل عن الطبق وأطلب تعديلاً",
+    "أطلب الحساب وأشكر"
+  ],
+  "patterns": [
+    {
+      "id": "a1.u03.p1",
+      "name_ar": "الطلب المهذب",
+      "formula": "I'd like + اسم  ·  Could I have + اسم?  ·  For me, ...",
+      "explanation_ar": "would like و could أكثر أدباً من want في المطعم.",
+      "examples": [
+        "I'd like the chicken, please.",
+        "Could I have some water?",
+        "For me, the soup."
+      ]
+    },
+    {
+      "id": "a1.u03.p2",
+      "name_ar": "some و any",
+      "formula": "some في الإثبات والطلب  ·  any في النفي والسؤال",
+      "explanation_ar": "نقول some bread، لكن Is there any sugar? و There isn't any milk.",
+      "examples": [
+        "Could I have some bread?",
+        "Is there any salad?",
+        "We don't have any fish today."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a1.u03.c01",
+      "text_en": "A table for two, please.",
+      "meaning_ar": "طاولة لشخصين، من فضلك.",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u03/c01.opus",
+      "image": null,
+      "examples": [
+        "Good evening. A table for two, please."
+      ]
+    },
+    {
+      "id": "a1.u03.c02",
+      "text_en": "Can I see the menu?",
+      "meaning_ar": "هل يمكنني رؤية قائمة الطعام؟",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u03/c02.opus",
+      "image": null,
+      "examples": [
+        "Excuse me, can I see the menu?"
+      ]
+    },
+    {
+      "id": "a1.u03.c03",
+      "text_en": "Are you ready to order?",
+      "meaning_ar": "هل أنت مستعد للطلب؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u03/c03.opus",
+      "image": null,
+      "examples": [
+        "Good evening. Are you ready to order?"
+      ]
+    },
+    {
+      "id": "a1.u03.c04",
+      "text_en": "I'd like ...",
+      "meaning_ar": "أريد ...",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u03/c04.opus",
+      "image": null,
+      "examples": [
+        "I'd like the grilled chicken."
+      ]
+    },
+    {
+      "id": "a1.u03.c05",
+      "text_en": "Could I have ...?",
+      "meaning_ar": "هل يمكنني الحصول على ...؟",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u03/c05.opus",
+      "image": null,
+      "examples": [
+        "Could I have some bread?"
+      ]
+    },
+    {
+      "id": "a1.u03.c06",
+      "text_en": "For me, ...",
+      "meaning_ar": "بالنسبة لي، ...",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u03/c06.opus",
+      "image": null,
+      "examples": [
+        "For me, the fish, please."
+      ]
+    },
+    {
+      "id": "a1.u03.c07",
+      "text_en": "What do you recommend?",
+      "meaning_ar": "ماذا تنصح؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u03/c07.opus",
+      "image": null,
+      "examples": [
+        "It all looks good. What do you recommend?"
+      ]
+    },
+    {
+      "id": "a1.u03.c08",
+      "text_en": "What's in it?",
+      "meaning_ar": "ما مكوناته؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u03/c08.opus",
+      "image": null,
+      "examples": [
+        "The house salad? What's in it?"
+      ]
+    },
+    {
+      "id": "a1.u03.c09",
+      "text_en": "Is it spicy?",
+      "meaning_ar": "هل هو حار؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u03/c09.opus",
+      "image": null,
+      "examples": [
+        "The soup looks nice. Is it spicy?"
+      ]
+    },
+    {
+      "id": "a1.u03.c10",
+      "text_en": "without onions",
+      "meaning_ar": "بدون بصل",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u03/c10.opus",
+      "image": null,
+      "examples": [
+        "A sandwich without onions, please."
+      ]
+    },
+    {
+      "id": "a1.u03.c11",
+      "text_en": "some water",
+      "meaning_ar": "بعض الماء",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u03/c11.opus",
+      "image": null,
+      "examples": [
+        "Could I have some water?"
+      ]
+    },
+    {
+      "id": "a1.u03.c12",
+      "text_en": "a glass of juice",
+      "meaning_ar": "كأس عصير",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u03/c12.opus",
+      "image": null,
+      "examples": [
+        "And a glass of orange juice."
+      ]
+    },
+    {
+      "id": "a1.u03.c13",
+      "text_en": "the soup of the day",
+      "meaning_ar": "حساء اليوم",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u03/c13.opus",
+      "image": null,
+      "examples": [
+        "I'd like the soup of the day."
+      ]
+    },
+    {
+      "id": "a1.u03.c14",
+      "text_en": "Anything to drink?",
+      "meaning_ar": "هل تريد أن تشرب شيئاً؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u03/c14.opus",
+      "image": null,
+      "examples": [
+        "Your food is coming. Anything to drink?"
+      ]
+    },
+    {
+      "id": "a1.u03.c15",
+      "text_en": "It smells good.",
+      "meaning_ar": "رائحته طيبة.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u03/c15.opus",
+      "image": null,
+      "examples": [
+        "Wow, it smells good!"
+      ]
+    },
+    {
+      "id": "a1.u03.c16",
+      "text_en": "Enjoy your meal!",
+      "meaning_ar": "بالهناء والشفاء!",
+      "function": "closing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u03/c16.opus",
+      "image": null,
+      "examples": [
+        "Here you are. Enjoy your meal!"
+      ]
+    },
+    {
+      "id": "a1.u03.c17",
+      "text_en": "Excuse me!",
+      "meaning_ar": "لو سمحت!",
+      "function": "repair",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u03/c17.opus",
+      "image": null,
+      "examples": [
+        "Excuse me! More bread, please."
+      ]
+    },
+    {
+      "id": "a1.u03.c18",
+      "text_en": "Could we have the bill, please?",
+      "meaning_ar": "هل يمكننا الحصول على الحساب؟",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u03/c18.opus",
+      "image": null,
+      "examples": [
+        "Excuse me, could we have the bill, please?"
+      ]
+    },
+    {
+      "id": "a1.u03.c19",
+      "text_en": "Is service included?",
+      "meaning_ar": "هل الخدمة محسوبة؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 3,
+      "audio": "audio/a1/u03/c19.opus",
+      "image": null,
+      "examples": [
+        "Is service included in the bill?"
+      ]
+    },
+    {
+      "id": "a1.u03.c20",
+      "text_en": "Keep the change.",
+      "meaning_ar": "احتفظ بالباقي.",
+      "function": "closing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u03/c20.opus",
+      "image": null,
+      "examples": [
+        "Here you are. Keep the change."
+      ]
+    },
+    {
+      "id": "a1.u03.c21",
+      "text_en": "It was delicious.",
+      "meaning_ar": "كان لذيذاً.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u03/c21.opus",
+      "image": null,
+      "examples": [
+        "Thank you. It was delicious."
+      ]
+    },
+    {
+      "id": "a1.u03.c22",
+      "text_en": "I'm full.",
+      "meaning_ar": "شبعت.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u03/c22.opus",
+      "image": null,
+      "examples": [
+        "No dessert, thanks. I'm full."
+      ]
+    },
+    {
+      "id": "a1.u03.c23",
+      "text_en": "Something for dessert?",
+      "meaning_ar": "شيء للحلوى؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u03/c23.opus",
+      "image": null,
+      "examples": [
+        "Something for dessert? We have kunafa."
+      ]
+    },
+    {
+      "id": "a1.u03.c24",
+      "text_en": "I'll have the same.",
+      "meaning_ar": "سآخذ مثله.",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u03/c24.opus",
+      "image": null,
+      "examples": [
+        "Chicken for her? I'll have the same."
+      ]
+    },
+    {
+      "id": "a1.u03.c25",
+      "text_en": "We don't have any ... today.",
+      "meaning_ar": "ليس عندنا ... اليوم.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u03/c25.opus",
+      "image": null,
+      "examples": [
+        "Sorry, we don't have any fish today."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a1.u03.t1",
+      "title_ar": "في المطعم",
+      "audio": "audio/a1/u03/t1.opus",
+      "durationSec": 70,
+      "transcript": "Waiter: Good evening. A table for two?\nNour: Yes, a table for two, please.\nWaiter: Here you are. Are you ready to order?\nNour: Not yet. Can I see the menu? ... What do you recommend?\nWaiter: The soup of the day is very good, and the grilled chicken.\nNour: Is the soup spicy?\nWaiter: A little.\nNour: OK, I'd like the soup and the chicken, without onions, please.\nAdam: I'll have the same. And could I have some water?\nWaiter: Of course. Anything to drink for you?\nNour: A glass of orange juice, please.\nWaiter: Enjoy your meal!",
+      "targetChunkIds": [
+        "a1.u03.c01",
+        "a1.u03.c02",
+        "a1.u03.c03",
+        "a1.u03.c04",
+        "a1.u03.c05",
+        "a1.u03.c07",
+        "a1.u03.c10",
+        "a1.u03.c11",
+        "a1.u03.c13",
+        "a1.u03.c14",
+        "a1.u03.c16",
+        "a1.u03.c24"
+      ]
+    },
+    {
+      "id": "a1.u03.t2",
+      "title_ar": "الحساب",
+      "audio": "audio/a1/u03/t2.opus",
+      "durationSec": 72,
+      "transcript": "Adam: Mmm, it smells good! And it was delicious.\nWaiter: Something for dessert? We have kunafa today.\nNour: No, thank you. I'm full.\nAdam: Kunafa? Yes, please! For me, one kunafa.\nWaiter: Sorry, we don't have any kunafa now. We have fruit salad.\nAdam: OK, fruit salad. What's in it?\nWaiter: Apples, oranges and bananas.\nAdam: Great.\nNour: Excuse me! Could we have the bill, please?\nWaiter: Here you are. Ninety shekels.\nAdam: Is service included?\nWaiter: Yes, it is.\nAdam: Here's a hundred. Keep the change.",
+      "targetChunkIds": [
+        "a1.u03.c06",
+        "a1.u03.c08",
+        "a1.u03.c15",
+        "a1.u03.c17",
+        "a1.u03.c18",
+        "a1.u03.c19",
+        "a1.u03.c20",
+        "a1.u03.c21",
+        "a1.u03.c22",
+        "a1.u03.c23",
+        "a1.u03.c25"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a1.u03.s1",
+      "persona": "A polite waiter at a busy family restaurant",
+      "setting_ar": "تدخل مطعماً مع صديق في المساء.",
+      "learnerGoal_ar": "اطلب طاولة، واسأل عن النصيحة، واطلب طبقاً رئيسياً ومشروباً مع تعديل واحد.",
+      "targetChunkIds": [
+        "a1.u03.c01",
+        "a1.u03.c02",
+        "a1.u03.c03",
+        "a1.u03.c04",
+        "a1.u03.c07",
+        "a1.u03.c10",
+        "a1.u03.c12"
+      ],
+      "maxTurns": 10
+    },
+    {
+      "id": "a1.u03.s2",
+      "persona": "A waiter who keeps offering more food and dessert",
+      "setting_ar": "انتهيت من الطعام والنادل يعرض عليك المزيد.",
+      "learnerGoal_ar": "اعتذر عن الحلوى بأدب، واطلب الحساب، واسأل عن الخدمة.",
+      "targetChunkIds": [
+        "a1.u03.c21",
+        "a1.u03.c22",
+        "a1.u03.c23",
+        "a1.u03.c18",
+        "a1.u03.c19",
+        "a1.u03.c20"
+      ],
+      "maxTurns": 10
+    },
+    {
+      "id": "a1.u03.s3",
+      "persona": "Adam, a friend who cannot decide what to order",
+      "setting_ar": "صديقك محتار ماذا يطلب.",
+      "learnerGoal_ar": "اسأل النادل عن مكونات طبقين وهل هما حاران، وساعد صديقك على الاختيار.",
+      "targetChunkIds": [
+        "a1.u03.c08",
+        "a1.u03.c09",
+        "a1.u03.c06",
+        "a1.u03.c24",
+        "a1.u03.c25",
+        "a1.u03.c17"
+      ],
+      "maxTurns": 10
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1.u03.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u03.c01",
+            "a1.u03.c02",
+            "a1.u03.c03",
+            "a1.u03.c04",
+            "a1.u03.c05"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Good evening. How many people?",
+            "Are you ready to order?",
+            "Anything to drink?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u03.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u03.c07",
+            "a1.u03.c10",
+            "a1.u03.c11",
+            "a1.u03.c13",
+            "a1.u03.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you usually order in a restaurant?",
+            "Do you like spicy food?",
+            "What do you recommend in your city?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u03.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u03.c16",
+            "a1.u03.c24",
+            "a1.u03.c06",
+            "a1.u03.c08",
+            "a1.u03.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Order a meal from me. I'm the waiter.",
+            "Something for dessert?",
+            "How was the food?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u03.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u03.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u03.c17",
+            "a1.u03.c18",
+            "a1.u03.c19",
+            "a1.u03.c20",
+            "a1.u03.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's your favourite restaurant?",
+            "What's in your favourite dish?",
+            "Do you eat out often?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u03.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe a visit to a restaurant: what you ordered, what it was like, and how you paid."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a nice meal you had in a restaurant.",
+            "Who do you go to restaurants with?",
+            "Do you prefer home food or restaurant food?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u03.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u03.c22",
+            "a1.u03.c23",
+            "a1.u03.c25",
+            "a1.u03.c09",
+            "a1.u03.c12"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Ask me for the bill.",
+            "Is service included in your country?",
+            "What do you say to the waiter when you leave?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a1.u03.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a1.u03.task",
+    "type": "final",
+    "prompt_ar": "مثّل زيارة مطعم كاملة مع النادل: اطلب طاولة، واسأل عن طبق، واطلب وجبتك ومشروبك مع تعديل، ثم اطلب الحساب وادفع.",
+    "prompt_en": "Role-play a full restaurant visit with the waiter: ask for a table, ask about a dish, order your meal and drink with one change, then ask for the bill and pay.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a1.u03.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "طلب طعاماً بكلمة.",
+            "2": "طلب الوجبة دون أسئلة أو حساب.",
+            "3": "طلب وسأل عن طبق وطلب الحساب.",
+            "4": "أدى كل المراحل بأدب: الطاولة، السؤال، الطلب مع التعديل، الحساب والدفع."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقف بعد كل كلمة تقريباً.",
+            "2": "جمل قصيرة جداً مع توقفات طويلة.",
+            "3": "جمل بسيطة متتابعة مع توقفات قليلة.",
+            "4": "كلام متصل بإيقاع مريح لجمل بسيطة."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع الفهم.",
+            "2": "أخطاء متكررة في الفعل مع he وshe لكن المعنى مفهوم.",
+            "3": "أخطاء قليلة في المضارع البسيط والأوقات.",
+            "4": "المضارع البسيط و at + الوقت وأسئلة do صحيحة غالباً."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد إلا بعد تكرار السؤال.",
+            "2": "يرد بكلمة أو كلمتين.",
+            "3": "يرد بجملة ويطلب الإعادة أو الإبطاء عند الحاجة.",
+            "4": "يرد بجملة أو أكثر ويسأل محاوره سؤالاً بسيطاً."
+          }
+        }
+      ]
+    }
+  }
+}

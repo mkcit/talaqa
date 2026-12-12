@@ -1,0 +1,793 @@
+{
+  "schemaVersion": 1,
+  "id": "a1.u04",
+  "stageId": "a1",
+  "order": 1,
+  "topic_ar": "التسوق والأسعار",
+  "goals_ar": [
+    "أصف ما أريد شراءه بالمقاس واللون",
+    "أقارن بين شيئين بالسعر والجودة",
+    "أفاصل بأدب وأقرر"
+  ],
+  "patterns": [
+    {
+      "id": "a1.u04.p1",
+      "name_ar": "المقارنة",
+      "formula": "cheaper / bigger / nicer than  ·  more expensive than",
+      "explanation_ar": "الصفة القصيرة + er، والطويلة more قبلها، ثم than.",
+      "examples": [
+        "This one is cheaper than that one.",
+        "The blue shirt is nicer.",
+        "It's more expensive than the other shop."
+      ]
+    },
+    {
+      "id": "a1.u04.p2",
+      "name_ar": "أسماء الإشارة: this و that و these و those",
+      "formula": "this/these للقريب  ·  that/those للبعيد",
+      "explanation_ar": "المفرد this و that، والجمع these و those.",
+      "examples": [
+        "How much is this?",
+        "I like those shoes.",
+        "These are too small."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a1.u04.c01",
+      "text_en": "I'm looking for ...",
+      "meaning_ar": "أبحث عن ...",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u04/c01.opus",
+      "image": null,
+      "examples": [
+        "I'm looking for a winter jacket."
+      ]
+    },
+    {
+      "id": "a1.u04.c02",
+      "text_en": "What size are you?",
+      "meaning_ar": "ما مقاسك؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c02.opus",
+      "image": null,
+      "examples": [
+        "These shoes? What size are you?"
+      ]
+    },
+    {
+      "id": "a1.u04.c03",
+      "text_en": "medium",
+      "meaning_ar": "متوسط",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c03.opus",
+      "image": null,
+      "examples": [
+        "I need a medium, please."
+      ]
+    },
+    {
+      "id": "a1.u04.c04",
+      "text_en": "Can I try it on?",
+      "meaning_ar": "هل يمكنني تجربته؟",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c04.opus",
+      "image": null,
+      "examples": [
+        "I like this shirt. Can I try it on?"
+      ]
+    },
+    {
+      "id": "a1.u04.c05",
+      "text_en": "It's too small.",
+      "meaning_ar": "إنه صغير جداً.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u04/c05.opus",
+      "image": null,
+      "examples": [
+        "Sorry, it's too small."
+      ]
+    },
+    {
+      "id": "a1.u04.c06",
+      "text_en": "It's too big.",
+      "meaning_ar": "إنه كبير جداً.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u04/c06.opus",
+      "image": null,
+      "examples": [
+        "The jacket is too big."
+      ]
+    },
+    {
+      "id": "a1.u04.c07",
+      "text_en": "Do you have it in blue?",
+      "meaning_ar": "هل عندكم منه بالأزرق؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c07.opus",
+      "image": null,
+      "examples": [
+        "Nice! Do you have it in blue?"
+      ]
+    },
+    {
+      "id": "a1.u04.c08",
+      "text_en": "How much is this?",
+      "meaning_ar": "كم سعر هذا؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u04/c08.opus",
+      "image": null,
+      "examples": [
+        "Excuse me, how much is this?"
+      ]
+    },
+    {
+      "id": "a1.u04.c09",
+      "text_en": "How much are these?",
+      "meaning_ar": "كم سعر هذه؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u04/c09.opus",
+      "image": null,
+      "examples": [
+        "How much are these shoes?"
+      ]
+    },
+    {
+      "id": "a1.u04.c10",
+      "text_en": "It's cheaper than ...",
+      "meaning_ar": "إنه أرخص من ...",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c10.opus",
+      "image": null,
+      "examples": [
+        "This one is cheaper than that one."
+      ]
+    },
+    {
+      "id": "a1.u04.c11",
+      "text_en": "It's more expensive.",
+      "meaning_ar": "إنه أغلى.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c11.opus",
+      "image": null,
+      "examples": [
+        "The leather bag is more expensive."
+      ]
+    },
+    {
+      "id": "a1.u04.c12",
+      "text_en": "It's good quality.",
+      "meaning_ar": "جودته جيدة.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c12.opus",
+      "image": null,
+      "examples": [
+        "It's not cheap, but it's good quality."
+      ]
+    },
+    {
+      "id": "a1.u04.c13",
+      "text_en": "Is there a discount?",
+      "meaning_ar": "هل يوجد خصم؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c13.opus",
+      "image": null,
+      "examples": [
+        "Is there a discount on this?"
+      ]
+    },
+    {
+      "id": "a1.u04.c14",
+      "text_en": "Can you make it cheaper?",
+      "meaning_ar": "هل يمكنك أن تخفّض السعر؟",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c14.opus",
+      "image": null,
+      "examples": [
+        "Eighty? Can you make it cheaper?"
+      ]
+    },
+    {
+      "id": "a1.u04.c15",
+      "text_en": "What about seventy?",
+      "meaning_ar": "ما رأيك بسبعين؟",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c15.opus",
+      "image": null,
+      "examples": [
+        "Eighty is too much. What about seventy?"
+      ]
+    },
+    {
+      "id": "a1.u04.c16",
+      "text_en": "That's my last price.",
+      "meaning_ar": "هذا آخر سعر.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 3,
+      "audio": "audio/a1/u04/c16.opus",
+      "image": null,
+      "examples": [
+        "Seventy-five. That's my last price."
+      ]
+    },
+    {
+      "id": "a1.u04.c17",
+      "text_en": "OK, deal.",
+      "meaning_ar": "حسناً، اتفقنا.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c17.opus",
+      "image": null,
+      "examples": [
+        "Seventy-five? OK, deal."
+      ]
+    },
+    {
+      "id": "a1.u04.c18",
+      "text_en": "I'll take it.",
+      "meaning_ar": "سآخذه.",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u04/c18.opus",
+      "image": null,
+      "examples": [
+        "It fits well. I'll take it."
+      ]
+    },
+    {
+      "id": "a1.u04.c19",
+      "text_en": "I'll think about it.",
+      "meaning_ar": "سأفكر في الأمر.",
+      "function": "closing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c19.opus",
+      "image": null,
+      "examples": [
+        "Thank you. I'll think about it."
+      ]
+    },
+    {
+      "id": "a1.u04.c20",
+      "text_en": "It fits well.",
+      "meaning_ar": "مقاسه مناسب.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c20.opus",
+      "image": null,
+      "examples": [
+        "Good, it fits well."
+      ]
+    },
+    {
+      "id": "a1.u04.c21",
+      "text_en": "Where can I pay?",
+      "meaning_ar": "أين يمكنني الدفع؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u04/c21.opus",
+      "image": null,
+      "examples": [
+        "OK, where can I pay?"
+      ]
+    },
+    {
+      "id": "a1.u04.c22",
+      "text_en": "by card or cash",
+      "meaning_ar": "بالبطاقة أو نقداً",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c22.opus",
+      "image": null,
+      "examples": [
+        "You can pay by card or cash."
+      ]
+    },
+    {
+      "id": "a1.u04.c23",
+      "text_en": "Can I change it?",
+      "meaning_ar": "هل يمكنني تبديله؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c23.opus",
+      "image": null,
+      "examples": [
+        "If it's too small, can I change it?"
+      ]
+    },
+    {
+      "id": "a1.u04.c24",
+      "text_en": "with the receipt",
+      "meaning_ar": "مع الإيصال",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 3,
+      "audio": "audio/a1/u04/c24.opus",
+      "image": null,
+      "examples": [
+        "Yes, within a week, with the receipt."
+      ]
+    },
+    {
+      "id": "a1.u04.c25",
+      "text_en": "I prefer this one.",
+      "meaning_ar": "أفضّل هذا.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u04/c25.opus",
+      "image": null,
+      "examples": [
+        "Both are nice, but I prefer this one."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a1.u04.t1",
+      "title_ar": "سترة الشتاء",
+      "audio": "audio/a1/u04/t1.opus",
+      "durationSec": 75,
+      "transcript": "Seller: Hello. Can I help you?\nHassan: Yes, I'm looking for a winter jacket.\nSeller: What size are you?\nHassan: Medium, I think. Can I try this one on?\nSeller: Of course.\nHassan: Hmm, it's too big. Do you have it in medium? And do you have it in blue?\nSeller: Here's a medium in blue.\nHassan: Yes, it fits well. How much is it?\nSeller: It's a hundred and twenty shekels.\nHassan: That's more expensive than the black one.\nSeller: Yes, but it's good quality.\nHassan: OK, I'll take it. Where can I pay?\nSeller: Over there. You can pay by card or cash.",
+      "targetChunkIds": [
+        "a1.u04.c01",
+        "a1.u04.c02",
+        "a1.u04.c03",
+        "a1.u04.c06",
+        "a1.u04.c07",
+        "a1.u04.c12",
+        "a1.u04.c18",
+        "a1.u04.c20",
+        "a1.u04.c21",
+        "a1.u04.c22"
+      ]
+    },
+    {
+      "id": "a1.u04.t2",
+      "title_ar": "في السوق",
+      "audio": "audio/a1/u04/t2.opus",
+      "durationSec": 70,
+      "transcript": "Rana: How much are these sandals?\nSeller: Eighty shekels.\nRana: Eighty? That's a lot. Is there a discount?\nSeller: They're very good quality.\nRana: Can you make it cheaper? What about sixty?\nSeller: Sixty is too low. Seventy-five. That's my last price.\nRana: Hmm. These ones are cheaper than those, but I prefer these.\nSeller: Seventy, for you.\nRana: OK, deal. Can I change them if they're too small?\nSeller: Yes, within a week, with the receipt.\nRana: Great. Thank you!",
+      "targetChunkIds": [
+        "a1.u04.c09",
+        "a1.u04.c13",
+        "a1.u04.c14",
+        "a1.u04.c16",
+        "a1.u04.c17",
+        "a1.u04.c24"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a1.u04.s1",
+      "persona": "A helpful shop assistant in a clothes shop",
+      "setting_ar": "تشتري قطعة ملابس لنفسك.",
+      "learnerGoal_ar": "قل ما تبحث عنه ومقاسك ولونك، وجرّبه، وقرّر بعد السؤال عن السعر.",
+      "targetChunkIds": [
+        "a1.u04.c01",
+        "a1.u04.c02",
+        "a1.u04.c04",
+        "a1.u04.c05",
+        "a1.u04.c07",
+        "a1.u04.c08",
+        "a1.u04.c18"
+      ],
+      "maxTurns": 10
+    },
+    {
+      "id": "a1.u04.s2",
+      "persona": "A market seller who starts with a high price",
+      "setting_ar": "تشتري حذاءً من السوق والبائع يطلب سعراً مرتفعاً.",
+      "learnerGoal_ar": "فاوض بأدب مرتين على الأقل، ثم اقبل أو قل إنك ستفكر.",
+      "targetChunkIds": [
+        "a1.u04.c09",
+        "a1.u04.c13",
+        "a1.u04.c14",
+        "a1.u04.c15",
+        "a1.u04.c16",
+        "a1.u04.c17",
+        "a1.u04.c19"
+      ],
+      "maxTurns": 10
+    },
+    {
+      "id": "a1.u04.s3",
+      "persona": "A friend helping you choose between two phones",
+      "setting_ar": "صديقك يساعدك في الاختيار بين هاتفين.",
+      "learnerGoal_ar": "قارن بين الهاتفين بالسعر والجودة والحجم، وقل أيهما تفضّل ولماذا.",
+      "targetChunkIds": [
+        "a1.u04.c10",
+        "a1.u04.c11",
+        "a1.u04.c12",
+        "a1.u04.c25",
+        "a1.u04.c18",
+        "a1.u04.c21"
+      ],
+      "maxTurns": 10
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1.u04.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u04.c01",
+            "a1.u04.c02",
+            "a1.u04.c03",
+            "a1.u04.c06",
+            "a1.u04.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are you looking for today?",
+            "What size are you?",
+            "What colour do you want?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u04.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u04.c12",
+            "a1.u04.c18",
+            "a1.u04.c20",
+            "a1.u04.c21",
+            "a1.u04.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Where do you usually buy clothes?",
+            "Do you like shopping in markets or shops?",
+            "Do you try clothes on before you buy?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u04.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u04.c09",
+            "a1.u04.c13",
+            "a1.u04.c14",
+            "a1.u04.c16",
+            "a1.u04.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "This shirt is ninety shekels.",
+            "Do you want a discount?",
+            "Which one do you prefer?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u04.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u04.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u04.c24",
+            "a1.u04.c04",
+            "a1.u04.c05",
+            "a1.u04.c08",
+            "a1.u04.c10"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Compare two shops in your city.",
+            "Is it OK to bargain in your country?",
+            "What's more important: price or quality?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u04.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Talk about shopping: where you buy things, how you choose, and the last thing you bought."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about the last thing you bought.",
+            "Was it expensive or cheap?",
+            "Did you bargain?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u04.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u04.c11",
+            "a1.u04.c15",
+            "a1.u04.c19",
+            "a1.u04.c23",
+            "a1.u04.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Can you change things without a receipt?",
+            "Do you pay by card or cash?",
+            "What do you never buy online?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a1.u04.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a1.u04.task",
+    "type": "final",
+    "prompt_ar": "تشتري هدية لصديق في السوق. صف ما تريد، وقارن بين شيئين، وفاوض على السعر، ثم قرر واسأل عن التبديل.",
+    "prompt_en": "You are buying a present for a friend at the market. Describe what you want, compare two items, bargain on the price, then decide and ask about changing it.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a1.u04.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "سأل عن السعر فقط.",
+            "2": "وصف ما يريد دون مقارنة أو مفاوضة.",
+            "3": "وصف وقارن وفاوض مرة.",
+            "4": "وصف وقارن بوضوح وفاوض بأدب واتخذ قراراً وسأل عن التبديل."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقف بعد كل كلمة تقريباً.",
+            "2": "جمل قصيرة جداً مع توقفات طويلة.",
+            "3": "جمل بسيطة متتابعة مع توقفات قليلة.",
+            "4": "كلام متصل بإيقاع مريح لجمل بسيطة."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع الفهم.",
+            "2": "أخطاء متكررة في الفعل مع he وshe لكن المعنى مفهوم.",
+            "3": "أخطاء قليلة في المضارع البسيط والأوقات.",
+            "4": "المضارع البسيط و at + الوقت وأسئلة do صحيحة غالباً."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد إلا بعد تكرار السؤال.",
+            "2": "يرد بكلمة أو كلمتين.",
+            "3": "يرد بجملة ويطلب الإعادة أو الإبطاء عند الحاجة.",
+            "4": "يرد بجملة أو أكثر ويسأل محاوره سؤالاً بسيطاً."
+          }
+        }
+      ]
+    }
+  }
+}

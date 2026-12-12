@@ -1,0 +1,801 @@
+{
+  "schemaVersion": 1,
+  "id": "a2_1.u04",
+  "stageId": "a2_1",
+  "order": 1,
+  "topic_ar": "الروتين اليومي",
+  "goals_ar": [
+    "أصف يومي بالترتيب وبتعابير التكرار",
+    "أقارن يوم العمل بيوم العطلة",
+    "أسأل غيري عن عاداته وكم مرة يفعلها"
+  ],
+  "patterns": [
+    {
+      "id": "a2_1.u04.p1",
+      "name_ar": "ظروف التكرار",
+      "formula": "always / usually / often / sometimes / hardly ever / never + verb  ·  How often ...?",
+      "explanation_ar": "الظرف يأتي قبل الفعل، وبعد am/is/are.",
+      "examples": [
+        "I usually get up at six.",
+        "I hardly ever eat breakfast.",
+        "How often do you go to the gym?"
+      ]
+    },
+    {
+      "id": "a2_1.u04.p2",
+      "name_ar": "ترتيب الأحداث",
+      "formula": "First, ... Then ... After that, ... Finally, ...  ·  before/after + verb-ing",
+      "explanation_ar": "كلمات الربط تجعل الوصف متصلاً، و before/after يتبعهما فعل بـ ing.",
+      "examples": [
+        "First, I pray. Then I have breakfast.",
+        "After that, I take the children to school.",
+        "I check my email before going to bed."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a2_1.u04.c01",
+      "text_en": "I usually get up at ...",
+      "meaning_ar": "عادة أستيقظ الساعة ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u04/c01.opus",
+      "image": null,
+      "examples": [
+        "I usually get up at half past five."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c02",
+      "text_en": "The first thing I do is ...",
+      "meaning_ar": "أول شيء أفعله هو ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u04/c02.opus",
+      "image": null,
+      "examples": [
+        "The first thing I do is make tea."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c03",
+      "text_en": "First, ...",
+      "meaning_ar": "أولاً، ...",
+      "function": "linking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u04/c03.opus",
+      "image": null,
+      "examples": [
+        "First, I have a shower."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c04",
+      "text_en": "Then ...",
+      "meaning_ar": "ثم ...",
+      "function": "linking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u04/c04.opus",
+      "image": null,
+      "examples": [
+        "Then I get dressed."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c05",
+      "text_en": "After that, ...",
+      "meaning_ar": "بعد ذلك، ...",
+      "function": "linking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c05.opus",
+      "image": null,
+      "examples": [
+        "After that, I walk to work."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c06",
+      "text_en": "Finally, ...",
+      "meaning_ar": "أخيراً، ...",
+      "function": "linking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c06.opus",
+      "image": null,
+      "examples": [
+        "Finally, I go to bed at eleven."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c07",
+      "text_en": "before going to bed",
+      "meaning_ar": "قبل النوم",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c07.opus",
+      "image": null,
+      "examples": [
+        "I read a little before going to bed."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c08",
+      "text_en": "after having breakfast",
+      "meaning_ar": "بعد الفطور",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u04/c08.opus",
+      "image": null,
+      "examples": [
+        "I leave the house after having breakfast."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c09",
+      "text_en": "I hardly ever ...",
+      "meaning_ar": "نادراً جداً ما ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c09.opus",
+      "image": null,
+      "examples": [
+        "I hardly ever watch TV."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c10",
+      "text_en": "once a week",
+      "meaning_ar": "مرة في الأسبوع",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c10.opus",
+      "image": null,
+      "examples": [
+        "I visit my parents once a week."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c11",
+      "text_en": "twice a day",
+      "meaning_ar": "مرتين في اليوم",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c11.opus",
+      "image": null,
+      "examples": [
+        "I check my phone twice a day. Just joking!"
+      ]
+    },
+    {
+      "id": "a2_1.u04.c12",
+      "text_en": "every other day",
+      "meaning_ar": "يوماً بعد يوم",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u04/c12.opus",
+      "image": null,
+      "examples": [
+        "I go running every other day."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c13",
+      "text_en": "How often do you ...?",
+      "meaning_ar": "كم مرة ...؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c13.opus",
+      "image": null,
+      "examples": [
+        "How often do you go shopping?"
+      ]
+    },
+    {
+      "id": "a2_1.u04.c14",
+      "text_en": "on weekdays",
+      "meaning_ar": "في أيام الدوام",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c14.opus",
+      "image": null,
+      "examples": [
+        "On weekdays I'm very busy."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c15",
+      "text_en": "at the weekend",
+      "meaning_ar": "في عطلة الأسبوع",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c15.opus",
+      "image": null,
+      "examples": [
+        "At the weekend I relax with my family."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c16",
+      "text_en": "I'm always in a hurry.",
+      "meaning_ar": "أنا دائماً مستعجل.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c16.opus",
+      "image": null,
+      "examples": [
+        "In the morning I'm always in a hurry."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c17",
+      "text_en": "It takes me about ... minutes.",
+      "meaning_ar": "يستغرق معي حوالي ... دقيقة.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c17.opus",
+      "image": null,
+      "examples": [
+        "It takes me about twenty minutes to get to work."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c18",
+      "text_en": "I get home at ...",
+      "meaning_ar": "أصل البيت الساعة ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u04/c18.opus",
+      "image": null,
+      "examples": [
+        "I get home at three."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c19",
+      "text_en": "I have a nap.",
+      "meaning_ar": "آخذ قيلولة.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c19.opus",
+      "image": null,
+      "examples": [
+        "After lunch I have a nap."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c20",
+      "text_en": "I spend time with ...",
+      "meaning_ar": "أقضي وقتاً مع ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c20.opus",
+      "image": null,
+      "examples": [
+        "In the evening I spend time with my kids."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c21",
+      "text_en": "It depends.",
+      "meaning_ar": "يعتمد على الظروف.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c21.opus",
+      "image": null,
+      "examples": [
+        "When do I sleep? It depends."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c22",
+      "text_en": "I'm a morning person.",
+      "meaning_ar": "أنا شخص صباحي.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u04/c22.opus",
+      "image": null,
+      "examples": [
+        "I'm a morning person. I work best at six."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c23",
+      "text_en": "I stay up late.",
+      "meaning_ar": "أسهر حتى وقت متأخر.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c23.opus",
+      "image": null,
+      "examples": [
+        "I hardly ever stay up late."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c24",
+      "text_en": "My day starts early.",
+      "meaning_ar": "يومي يبدأ مبكراً.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u04/c24.opus",
+      "image": null,
+      "examples": [
+        "My day starts early, at five."
+      ]
+    },
+    {
+      "id": "a2_1.u04.c25",
+      "text_en": "What about you?",
+      "meaning_ar": "وأنت؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u04/c25.opus",
+      "image": null,
+      "examples": [
+        "I get up at six. What about you?"
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a2_1.u04.t1",
+      "title_ar": "يوم ممرضة",
+      "audio": "audio/a2_1/u04/t1.opus",
+      "durationSec": 80,
+      "transcript": "Nour: My day starts early. I usually get up at five. The first thing I do is pray. Then I make coffee for everyone.\nAdam: Wow, five! I hardly ever get up before seven.\nNour: I'm a morning person. After having breakfast, I drive to the hospital. It takes me about twenty minutes.\nAdam: And when do you finish?\nNour: It depends. On weekdays I usually get home at four. After that, I have a nap.\nAdam: How often do you work at night?\nNour: Once a week. It's hard, but I'm used to it. What about you?\nAdam: I stay up late and I'm always in a hurry in the morning!",
+      "targetChunkIds": [
+        "a2_1.u04.c01",
+        "a2_1.u04.c02",
+        "a2_1.u04.c03",
+        "a2_1.u04.c04",
+        "a2_1.u04.c05",
+        "a2_1.u04.c08",
+        "a2_1.u04.c09",
+        "a2_1.u04.c10",
+        "a2_1.u04.c13",
+        "a2_1.u04.c14",
+        "a2_1.u04.c16",
+        "a2_1.u04.c17",
+        "a2_1.u04.c19",
+        "a2_1.u04.c21",
+        "a2_1.u04.c22",
+        "a2_1.u04.c23",
+        "a2_1.u04.c24",
+        "a2_1.u04.c25"
+      ]
+    },
+    {
+      "id": "a2_1.u04.t2",
+      "title_ar": "يوم العطلة",
+      "audio": "audio/a2_1/u04/t2.opus",
+      "durationSec": 75,
+      "transcript": "Sara: What do you do at the weekend, Karim?\nKarim: At the weekend everything is different. I never get up early! I have a big breakfast with my family.\nSara: Do you go out?\nKarim: Sometimes. Every other week we visit my grandparents. And I go to the gym twice a week, on Saturday and Tuesday.\nSara: What do you do in the evening?\nKarim: I spend time with my kids. We play games or watch a film. Finally, I read a little before going to bed.\nSara: That sounds relaxing.\nKarim: It is. On weekdays I'm always in a hurry, so I love Fridays.",
+      "targetChunkIds": [
+        "a2_1.u04.c06",
+        "a2_1.u04.c07",
+        "a2_1.u04.c14",
+        "a2_1.u04.c15",
+        "a2_1.u04.c16",
+        "a2_1.u04.c20"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a2_1.u04.s1",
+      "persona": "Adam, a doctor writing a short report about people's daily habits",
+      "setting_ar": "طبيب يسألك عن روتينك ليقدّم لك نصيحة صحية.",
+      "learnerGoal_ar": "صف يومك بالترتيب من الاستيقاظ إلى النوم، مع ذكر كم مرة تفعل بعض الأشياء.",
+      "targetChunkIds": [
+        "a2_1.u04.c01",
+        "a2_1.u04.c02",
+        "a2_1.u04.c03",
+        "a2_1.u04.c04",
+        "a2_1.u04.c05",
+        "a2_1.u04.c06",
+        "a2_1.u04.c17"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "a2_1.u04.s2",
+      "persona": "Sara, a colleague comparing weekdays and weekends",
+      "setting_ar": "زميلتك تقارن بين يوم العمل ويوم العطلة.",
+      "learnerGoal_ar": "قارن يوم عملك بيوم عطلتك، واسألها عن عاداتها.",
+      "targetChunkIds": [
+        "a2_1.u04.c14",
+        "a2_1.u04.c15",
+        "a2_1.u04.c09",
+        "a2_1.u04.c10",
+        "a2_1.u04.c13",
+        "a2_1.u04.c20",
+        "a2_1.u04.c25"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "a2_1.u04.s3",
+      "persona": "Karim, a friend who is never on time",
+      "setting_ar": "صديقك يتأخر دائماً ويسألك كيف تنظم صباحك.",
+      "learnerGoal_ar": "اشرح له روتين صباحك بالتفصيل وأعطه نصيحتين.",
+      "targetChunkIds": [
+        "a2_1.u04.c16",
+        "a2_1.u04.c22",
+        "a2_1.u04.c07",
+        "a2_1.u04.c08",
+        "a2_1.u04.c24",
+        "a2_1.u04.c23"
+      ],
+      "maxTurns": 12
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2_1.u04.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u04.c01",
+            "a2_1.u04.c02",
+            "a2_1.u04.c03",
+            "a2_1.u04.c04",
+            "a2_1.u04.c05"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What time do you usually get up?",
+            "What's the first thing you do?",
+            "Are you a morning person?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u04.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u04.c08",
+            "a2_1.u04.c09",
+            "a2_1.u04.c10",
+            "a2_1.u04.c13",
+            "a2_1.u04.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe your morning, step by step.",
+            "How long does it take you to get to work?",
+            "Are you always in a hurry?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u04.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u04.c16",
+            "a2_1.u04.c17",
+            "a2_1.u04.c19",
+            "a2_1.u04.c21",
+            "a2_1.u04.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you do after work?",
+            "Do you have a nap?",
+            "Who do you spend time with in the evening?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u04.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u04.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u04.c23",
+            "a2_1.u04.c24",
+            "a2_1.u04.c25",
+            "a2_1.u04.c06",
+            "a2_1.u04.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How often do you exercise?",
+            "How often do you visit your relatives?",
+            "What do you hardly ever do?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u04.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe a typical day from morning to night, in order, and say how your weekend is different."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How is your weekend different from your weekdays?",
+            "Do you stay up late at the weekend?",
+            "What's your favourite day of the week?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u04.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u04.c15",
+            "a2_1.u04.c20",
+            "a2_1.u04.c11",
+            "a2_1.u04.c12",
+            "a2_1.u04.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you do before going to bed?",
+            "Would you like to change your routine?",
+            "What about your family's routine?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a2_1.u04.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a2_1.u04.task",
+    "type": "final",
+    "prompt_ar": "صف يوماً عادياً لك من الاستيقاظ حتى النوم بالترتيب، مستخدماً كلمات الربط وظروف التكرار، ثم قل كيف تختلف عطلة الأسبوع.",
+    "prompt_en": "Describe a normal day from getting up to going to bed, in order, using linking words and frequency adverbs, then say how the weekend is different.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a2_1.u04.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر نشاطاً أو اثنين بلا ترتيب.",
+            "2": "وصف بعض اليوم بترتيب ضعيف.",
+            "3": "وصف اليوم مرتباً مع بعض ظروف التكرار.",
+            "4": "وصف اليوم كاملاً مرتباً بكلمات الربط والتكرار، مع مقارنة بالعطلة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة بعد كل كلمة تقريباً.",
+            "2": "جمل قصيرة مع توقفات متكررة.",
+            "3": "كلام متصل في معظمه مع توقفات قليلة.",
+            "4": "كلام متصل بإيقاع مريح للسامع."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء كثيرة تمنع الفهم.",
+            "2": "أخطاء متكررة لكن المعنى مفهوم غالباً.",
+            "3": "أخطاء قليلة لا تعيق الفهم.",
+            "4": "أخطاء نادرة في المضارع البسيط والأسئلة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لم يستخدم أي عبارة من الوحدة.",
+            "2": "استخدم عبارة أو اثنتين.",
+            "3": "استخدم من 3 إلى 5 عبارات.",
+            "4": "استخدم أكثر من 5 عبارات بشكل طبيعي."
+          }
+        }
+      ]
+    }
+  }
+}

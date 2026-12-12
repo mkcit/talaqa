@@ -1,0 +1,810 @@
+{
+  "schemaVersion": 1,
+  "id": "a1.u02",
+  "stageId": "a1",
+  "order": 1,
+  "topic_ar": "العائلة والأصدقاء",
+  "goals_ar": [
+    "أصف شكل شخص وطباعه",
+    "أتحدث عن صديق مقرّب",
+    "أسأل عن الآخرين وأجيب بتفصيل"
+  ],
+  "patterns": [
+    {
+      "id": "a1.u02.p1",
+      "name_ar": "الوصف بـ has got و is",
+      "formula": "He/She is + صفة  ·  He/She has got + صفة + اسم",
+      "explanation_ar": "نستعمل is للطول والطباع، و has got للشعر والعيون.",
+      "examples": [
+        "She is tall and kind.",
+        "He has got short black hair.",
+        "My brother is funny."
+      ]
+    },
+    {
+      "id": "a1.u02.p2",
+      "name_ar": "ماذا يحب؟",
+      "formula": "He/She likes + verb-ing  ·  He/She doesn't like ...",
+      "explanation_ar": "مع he و she نضيف s لـ like، والنشاط بعدها بـ ing.",
+      "examples": [
+        "She likes reading.",
+        "He doesn't like football.",
+        "Does your friend like cooking?"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a1.u02.c01",
+      "text_en": "My best friend is ...",
+      "meaning_ar": "أعز أصدقائي هو ...",
+      "function": "introducing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c01.opus",
+      "image": null,
+      "examples": [
+        "My best friend is Karim."
+      ]
+    },
+    {
+      "id": "a1.u02.c02",
+      "text_en": "We met at ...",
+      "meaning_ar": "تعارفنا في ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u02/c02.opus",
+      "image": null,
+      "examples": [
+        "We met at school."
+      ]
+    },
+    {
+      "id": "a1.u02.c03",
+      "text_en": "He's tall.",
+      "meaning_ar": "هو طويل.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c03.opus",
+      "image": null,
+      "examples": [
+        "My brother? He's tall."
+      ]
+    },
+    {
+      "id": "a1.u02.c04",
+      "text_en": "She's short.",
+      "meaning_ar": "هي قصيرة.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c04.opus",
+      "image": null,
+      "examples": [
+        "My sister is short."
+      ]
+    },
+    {
+      "id": "a1.u02.c05",
+      "text_en": "He has got short black hair.",
+      "meaning_ar": "شعره أسود قصير.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u02/c05.opus",
+      "image": null,
+      "examples": [
+        "My father has got short black hair."
+      ]
+    },
+    {
+      "id": "a1.u02.c06",
+      "text_en": "She has got brown eyes.",
+      "meaning_ar": "عيناها بنيّتان.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u02/c06.opus",
+      "image": null,
+      "examples": [
+        "My daughter has got brown eyes."
+      ]
+    },
+    {
+      "id": "a1.u02.c07",
+      "text_en": "He's very kind.",
+      "meaning_ar": "هو لطيف جداً.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c07.opus",
+      "image": null,
+      "examples": [
+        "Our teacher is very kind."
+      ]
+    },
+    {
+      "id": "a1.u02.c08",
+      "text_en": "She's funny.",
+      "meaning_ar": "هي مرحة.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c08.opus",
+      "image": null,
+      "examples": [
+        "Mona is funny. She tells jokes."
+      ]
+    },
+    {
+      "id": "a1.u02.c09",
+      "text_en": "He's a bit quiet.",
+      "meaning_ar": "هو هادئ قليلاً.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u02/c09.opus",
+      "image": null,
+      "examples": [
+        "My son is a bit quiet."
+      ]
+    },
+    {
+      "id": "a1.u02.c10",
+      "text_en": "What's he like?",
+      "meaning_ar": "كيف هو (طباعه)؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u02/c10.opus",
+      "image": null,
+      "examples": [
+        "Your new boss? What's he like?"
+      ]
+    },
+    {
+      "id": "a1.u02.c11",
+      "text_en": "What does she look like?",
+      "meaning_ar": "كيف شكلها؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u02/c11.opus",
+      "image": null,
+      "examples": [
+        "Your sister? What does she look like?"
+      ]
+    },
+    {
+      "id": "a1.u02.c12",
+      "text_en": "She likes ...",
+      "meaning_ar": "هي تحب ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c12.opus",
+      "image": null,
+      "examples": [
+        "She likes reading."
+      ]
+    },
+    {
+      "id": "a1.u02.c13",
+      "text_en": "He doesn't like ...",
+      "meaning_ar": "هو لا يحب ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c13.opus",
+      "image": null,
+      "examples": [
+        "He doesn't like coffee."
+      ]
+    },
+    {
+      "id": "a1.u02.c14",
+      "text_en": "We often ...",
+      "meaning_ar": "غالباً ما ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c14.opus",
+      "image": null,
+      "examples": [
+        "We often play football together."
+      ]
+    },
+    {
+      "id": "a1.u02.c15",
+      "text_en": "together",
+      "meaning_ar": "معاً",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c15.opus",
+      "image": null,
+      "examples": [
+        "We study together."
+      ]
+    },
+    {
+      "id": "a1.u02.c16",
+      "text_en": "He lives near me.",
+      "meaning_ar": "يسكن قربي.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c16.opus",
+      "image": null,
+      "examples": [
+        "My friend lives near me."
+      ]
+    },
+    {
+      "id": "a1.u02.c17",
+      "text_en": "We talk every day.",
+      "meaning_ar": "نتحدث كل يوم.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c17.opus",
+      "image": null,
+      "examples": [
+        "We talk every day on the phone."
+      ]
+    },
+    {
+      "id": "a1.u02.c18",
+      "text_en": "for ten years",
+      "meaning_ar": "منذ عشر سنوات",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u02/c18.opus",
+      "image": null,
+      "examples": [
+        "We are friends for ten years."
+      ]
+    },
+    {
+      "id": "a1.u02.c19",
+      "text_en": "I trust him.",
+      "meaning_ar": "أثق به.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u02/c19.opus",
+      "image": null,
+      "examples": [
+        "He's my best friend. I trust him."
+      ]
+    },
+    {
+      "id": "a1.u02.c20",
+      "text_en": "She always helps me.",
+      "meaning_ar": "هي تساعدني دائماً.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c20.opus",
+      "image": null,
+      "examples": [
+        "My mother always helps me."
+      ]
+    },
+    {
+      "id": "a1.u02.c21",
+      "text_en": "Is he married?",
+      "meaning_ar": "هل هو متزوج؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c21.opus",
+      "image": null,
+      "examples": [
+        "Your friend? Is he married?"
+      ]
+    },
+    {
+      "id": "a1.u02.c22",
+      "text_en": "What does he do?",
+      "meaning_ar": "ماذا يعمل؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c22.opus",
+      "image": null,
+      "examples": [
+        "Your brother? What does he do?"
+      ]
+    },
+    {
+      "id": "a1.u02.c23",
+      "text_en": "He works as a ...",
+      "meaning_ar": "يعمل ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c23.opus",
+      "image": null,
+      "examples": [
+        "He works as a nurse."
+      ]
+    },
+    {
+      "id": "a1.u02.c24",
+      "text_en": "That's nice.",
+      "meaning_ar": "هذا جميل.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c24.opus",
+      "image": null,
+      "examples": [
+        "You talk every day? That's nice."
+      ]
+    },
+    {
+      "id": "a1.u02.c25",
+      "text_en": "Tell me about ...",
+      "meaning_ar": "حدّثني عن ...",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u02/c25.opus",
+      "image": null,
+      "examples": [
+        "Tell me about your best friend."
+      ]
+    },
+    {
+      "id": "a1.u02.c26",
+      "text_en": "I miss her.",
+      "meaning_ar": "أشتاق إليها.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u02/c26.opus",
+      "image": null,
+      "examples": [
+        "My sister lives in Egypt. I miss her."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a1.u02.t1",
+      "title_ar": "أعز صديق",
+      "audio": "audio/a1/u02/t1.opus",
+      "durationSec": 70,
+      "transcript": "Rana: Tell me about your best friend.\nAdam: My best friend is Karim. We met at school, so we are friends for twenty years.\nRana: What does he look like?\nAdam: He's tall, and he has got short black hair. He has got brown eyes, like me.\nRana: What's he like?\nAdam: He's very kind and funny. He always helps people.\nRana: What does he do?\nAdam: He works as a nurse. He lives near me, so we often drink tea together.\nRana: That's nice. Do you talk every day?\nAdam: Yes, we talk every day. I trust him.",
+      "targetChunkIds": [
+        "a1.u02.c01",
+        "a1.u02.c02",
+        "a1.u02.c03",
+        "a1.u02.c05",
+        "a1.u02.c07",
+        "a1.u02.c10",
+        "a1.u02.c14",
+        "a1.u02.c15",
+        "a1.u02.c16",
+        "a1.u02.c17",
+        "a1.u02.c19",
+        "a1.u02.c22",
+        "a1.u02.c23",
+        "a1.u02.c24",
+        "a1.u02.c25"
+      ]
+    },
+    {
+      "id": "a1.u02.t2",
+      "title_ar": "أختي",
+      "audio": "audio/a1/u02/t2.opus",
+      "durationSec": 68,
+      "transcript": "Sami: Do you have a sister, Lina?\nLina: Yes, her name is Huda. She lives in Cairo now. I miss her.\nSami: What does she look like?\nLina: She's short, and she has got long brown hair.\nSami: What's she like?\nLina: She's a bit quiet, but she's very kind. She always helps me.\nSami: What does she like?\nLina: She likes reading and cooking. She doesn't like television.\nSami: Is she married?\nLina: Yes, and she has got two children. We talk every day on the phone.",
+      "targetChunkIds": [
+        "a1.u02.c04",
+        "a1.u02.c11",
+        "a1.u02.c12",
+        "a1.u02.c17",
+        "a1.u02.c20",
+        "a1.u02.c26"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a1.u02.s1",
+      "persona": "Rana, a colleague who wants to know about your best friend",
+      "setting_ar": "زميلتك تسألك عن أعز أصدقائك.",
+      "learnerGoal_ar": "صف صديقك: شكله وطباعه وعمله، وماذا تفعلان معاً.",
+      "targetChunkIds": [
+        "a1.u02.c01",
+        "a1.u02.c02",
+        "a1.u02.c03",
+        "a1.u02.c05",
+        "a1.u02.c07",
+        "a1.u02.c14",
+        "a1.u02.c15"
+      ],
+      "maxTurns": 10
+    },
+    {
+      "id": "a1.u02.s2",
+      "persona": "Sami, a curious neighbour who asks about your family members",
+      "setting_ar": "جارك يسألك عن أحد أفراد عائلتك.",
+      "learnerGoal_ar": "صف فرداً من عائلتك شكلاً وطباعاً، وقل ماذا يحب وماذا لا يحب.",
+      "targetChunkIds": [
+        "a1.u02.c11",
+        "a1.u02.c10",
+        "a1.u02.c12",
+        "a1.u02.c13",
+        "a1.u02.c06",
+        "a1.u02.c09"
+      ],
+      "maxTurns": 10
+    },
+    {
+      "id": "a1.u02.s3",
+      "persona": "Lina, a friend who wants to introduce you to someone",
+      "setting_ar": "صديقتك تريد أن تعرّفك بشخص لا تعرفه.",
+      "learnerGoal_ar": "اسألها عن الشخص: شكله، وطباعه، وعمله، وهل هو متزوج.",
+      "targetChunkIds": [
+        "a1.u02.c10",
+        "a1.u02.c11",
+        "a1.u02.c21",
+        "a1.u02.c22",
+        "a1.u02.c23",
+        "a1.u02.c24"
+      ],
+      "maxTurns": 10
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1.u02.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u02.c01",
+            "a1.u02.c02",
+            "a1.u02.c03",
+            "a1.u02.c05",
+            "a1.u02.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Who is your best friend?",
+            "Where did you meet?",
+            "What does your friend look like?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u02.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u02.c10",
+            "a1.u02.c14",
+            "a1.u02.c15",
+            "a1.u02.c16",
+            "a1.u02.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's your mother like?",
+            "What does your father do?",
+            "What do you do together with your friends?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u02.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u02.c19",
+            "a1.u02.c22",
+            "a1.u02.c23",
+            "a1.u02.c24",
+            "a1.u02.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe someone in your family.",
+            "What does he or she like?",
+            "Do you miss anyone?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u02.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u02.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u02.c04",
+            "a1.u02.c11",
+            "a1.u02.c12",
+            "a1.u02.c20",
+            "a1.u02.c26"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Who always helps you?",
+            "Is your best friend funny or quiet?",
+            "How often do you talk to your friends?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u02.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe your best friend or a family member: what they look like, what they are like, and what you do together."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about your best friend: looks, personality and work.",
+            "Why do you trust your friend?",
+            "What don't you like in people?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u02.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u02.c06",
+            "a1.u02.c08",
+            "a1.u02.c09",
+            "a1.u02.c13",
+            "a1.u02.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe your brother or sister.",
+            "What do you do with your family at the weekend?",
+            "Who is the funniest person you know?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a1.u02.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a1.u02.task",
+    "type": "final",
+    "prompt_ar": "صف شخصاً مهماً في حياتك دقيقتين: شكله، وطباعه، وعمله، وماذا يحب، ولماذا هو مهم لك.",
+    "prompt_en": "Describe an important person in your life for two minutes: looks, personality, job, what they like, and why they are important to you.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a1.u02.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر اسم الشخص وصفة واحدة.",
+            "2": "وصف الشكل أو الطباع فقط.",
+            "3": "وصف الشكل والطباع والعمل.",
+            "4": "وصفاً كاملاً بالشكل والطباع والعمل والاهتمامات وسبب أهميته."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقف بعد كل كلمة تقريباً.",
+            "2": "جمل قصيرة جداً مع توقفات طويلة.",
+            "3": "جمل بسيطة متتابعة مع توقفات قليلة.",
+            "4": "كلام متصل بإيقاع مريح لجمل بسيطة."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع الفهم.",
+            "2": "أخطاء متكررة في الفعل مع he وshe لكن المعنى مفهوم.",
+            "3": "أخطاء قليلة في المضارع البسيط والأوقات.",
+            "4": "المضارع البسيط و at + الوقت وأسئلة do صحيحة غالباً."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد إلا بعد تكرار السؤال.",
+            "2": "يرد بكلمة أو كلمتين.",
+            "3": "يرد بجملة ويطلب الإعادة أو الإبطاء عند الحاجة.",
+            "4": "يرد بجملة أو أكثر ويسأل محاوره سؤالاً بسيطاً."
+          }
+        }
+      ]
+    }
+  }
+}

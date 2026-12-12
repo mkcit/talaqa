@@ -1,0 +1,795 @@
+{
+  "schemaVersion": 1,
+  "id": "a2_1.u07",
+  "stageId": "a2_1",
+  "order": 1,
+  "topic_ar": "البيت",
+  "goals_ar": [
+    "أصف بيتي وغرفه وما فيه وأين تقع الأشياء",
+    "أتحدث عن أعمال البيت ومن يقوم بها",
+    "أقول ما أحبه في بيتي وما أريد تغييره"
+  ],
+  "patterns": [
+    {
+      "id": "a2_1.u07.p1",
+      "name_ar": "الوصف بـ there is / there are والأماكن",
+      "formula": "There's a ... / There are some ... + next to / opposite / between / in the corner",
+      "explanation_ar": "there is للمفرد، و there are للجمع، ثم حرف المكان.",
+      "examples": [
+        "There's a big window in the living room.",
+        "There are two bedrooms upstairs.",
+        "The sofa is opposite the TV."
+      ]
+    },
+    {
+      "id": "a2_1.u07.p2",
+      "name_ar": "الأعمال المنزلية والمسؤولية",
+      "formula": "do the dishes / make the bed / take out the rubbish  ·  It's my turn to ...",
+      "explanation_ar": "مع أعمال البيت نستعمل do أو make بحسب التعبير، ونحفظها قطعاً.",
+      "examples": [
+        "I usually do the dishes.",
+        "My son makes his bed every morning.",
+        "It's your turn to take out the rubbish."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a2_1.u07.c01",
+      "text_en": "I live in a flat.",
+      "meaning_ar": "أسكن في شقة.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u07/c01.opus",
+      "image": null,
+      "examples": [
+        "I live in a flat on the third floor."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c02",
+      "text_en": "on the ground floor",
+      "meaning_ar": "في الطابق الأرضي",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c02.opus",
+      "image": null,
+      "examples": [
+        "My parents live on the ground floor."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c03",
+      "text_en": "There's a ...",
+      "meaning_ar": "يوجد ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u07/c03.opus",
+      "image": null,
+      "examples": [
+        "There's a small garden behind the house."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c04",
+      "text_en": "There are ...",
+      "meaning_ar": "توجد ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u07/c04.opus",
+      "image": null,
+      "examples": [
+        "There are three bedrooms."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c05",
+      "text_en": "next to",
+      "meaning_ar": "بجانب",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u07/c05.opus",
+      "image": null,
+      "examples": [
+        "The kitchen is next to the living room."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c06",
+      "text_en": "opposite",
+      "meaning_ar": "مقابل",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c06.opus",
+      "image": null,
+      "examples": [
+        "The bathroom is opposite my bedroom."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c07",
+      "text_en": "between",
+      "meaning_ar": "بين",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c07.opus",
+      "image": null,
+      "examples": [
+        "The table is between the two windows."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c08",
+      "text_en": "in the corner",
+      "meaning_ar": "في الزاوية",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c08.opus",
+      "image": null,
+      "examples": [
+        "There's a lamp in the corner."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c09",
+      "text_en": "upstairs",
+      "meaning_ar": "في الطابق العلوي",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c09.opus",
+      "image": null,
+      "examples": [
+        "The bedrooms are upstairs."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c10",
+      "text_en": "It's quite small, but cosy.",
+      "meaning_ar": "صغير نوعاً ما لكنه دافئ ومريح.",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u07/c10.opus",
+      "image": null,
+      "examples": [
+        "Our flat is quite small, but cosy."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c11",
+      "text_en": "It gets a lot of light.",
+      "meaning_ar": "تدخله إضاءة كثيرة.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u07/c11.opus",
+      "image": null,
+      "examples": [
+        "I love this room. It gets a lot of light."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c12",
+      "text_en": "My favourite room is ...",
+      "meaning_ar": "غرفتي المفضلة ...",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u07/c12.opus",
+      "image": null,
+      "examples": [
+        "My favourite room is the balcony."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c13",
+      "text_en": "We share a room.",
+      "meaning_ar": "نتشارك غرفة.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c13.opus",
+      "image": null,
+      "examples": [
+        "My two sons share a room."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c14",
+      "text_en": "do the dishes",
+      "meaning_ar": "يغسل الصحون",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c14.opus",
+      "image": null,
+      "examples": [
+        "I do the dishes after dinner."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c15",
+      "text_en": "do the laundry",
+      "meaning_ar": "يغسل الملابس",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c15.opus",
+      "image": null,
+      "examples": [
+        "We do the laundry twice a week."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c16",
+      "text_en": "make the bed",
+      "meaning_ar": "يرتّب السرير",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c16.opus",
+      "image": null,
+      "examples": [
+        "Please make your bed before school."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c17",
+      "text_en": "take out the rubbish",
+      "meaning_ar": "يُخرج القمامة",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c17.opus",
+      "image": null,
+      "examples": [
+        "Can you take out the rubbish?"
+      ]
+    },
+    {
+      "id": "a2_1.u07.c18",
+      "text_en": "tidy up",
+      "meaning_ar": "يرتّب",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c18.opus",
+      "image": null,
+      "examples": [
+        "Let's tidy up before the guests come."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c19",
+      "text_en": "It's your turn.",
+      "meaning_ar": "إنه دورك.",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c19.opus",
+      "image": null,
+      "examples": [
+        "I did it yesterday. It's your turn."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c20",
+      "text_en": "Who does the cooking?",
+      "meaning_ar": "من يطبخ؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c20.opus",
+      "image": null,
+      "examples": [
+        "In your house, who does the cooking?"
+      ]
+    },
+    {
+      "id": "a2_1.u07.c21",
+      "text_en": "I can't stand ...",
+      "meaning_ar": "لا أطيق ...",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u07/c21.opus",
+      "image": null,
+      "examples": [
+        "I can't stand ironing."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c22",
+      "text_en": "I don't mind ...",
+      "meaning_ar": "لا أمانع ...",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u07/c22.opus",
+      "image": null,
+      "examples": [
+        "I don't mind washing the dishes."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c23",
+      "text_en": "I'd like to paint ...",
+      "meaning_ar": "أود أن أدهن ...",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c23.opus",
+      "image": null,
+      "examples": [
+        "I'd like to paint the kitchen white."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c24",
+      "text_en": "It needs fixing.",
+      "meaning_ar": "يحتاج إلى إصلاح.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u07/c24.opus",
+      "image": null,
+      "examples": [
+        "The door is old. It needs fixing."
+      ]
+    },
+    {
+      "id": "a2_1.u07.c25",
+      "text_en": "Make yourself at home.",
+      "meaning_ar": "خذ راحتك، البيت بيتك.",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u07/c25.opus",
+      "image": null,
+      "examples": [
+        "Come in! Make yourself at home."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a2_1.u07.t1",
+      "title_ar": "جولة في البيت",
+      "audio": "audio/a2_1/u07/t1.opus",
+      "durationSec": 78,
+      "transcript": "Rami: Come in! Make yourself at home.\nNour: Thanks. What a nice flat!\nRami: It's quite small, but cosy. This is the living room. The sofa is opposite the TV, and there's a lamp in the corner.\nNour: It gets a lot of light.\nRami: Yes, it's my favourite room. The kitchen is next to it. There are two bedrooms: my room and the kids' room. My two sons share a room.\nNour: Is there a balcony?\nRami: Yes, between the two bedrooms. But the door is old. It needs fixing.\nNour: What would you like to change?\nRami: I'd like to paint the kitchen white. It's too dark.",
+      "targetChunkIds": [
+        "a2_1.u07.c03",
+        "a2_1.u07.c04",
+        "a2_1.u07.c05",
+        "a2_1.u07.c06",
+        "a2_1.u07.c07",
+        "a2_1.u07.c08",
+        "a2_1.u07.c10",
+        "a2_1.u07.c11",
+        "a2_1.u07.c23",
+        "a2_1.u07.c24",
+        "a2_1.u07.c25"
+      ]
+    },
+    {
+      "id": "a2_1.u07.t2",
+      "title_ar": "أعمال البيت",
+      "audio": "audio/a2_1/u07/t2.opus",
+      "durationSec": 72,
+      "transcript": "Maya: Who does the housework in your family, Ali?\nAli: We all help. My wife does the cooking, and I do the dishes. I don't mind washing the dishes.\nMaya: And the children?\nAli: They make their beds every morning and tidy up their room. And they take out the rubbish, but they always argue: \"It's your turn!\" \"No, it's YOUR turn!\"\nMaya: Ha! And the laundry?\nAli: We do the laundry twice a week. The worst job is ironing. I can't stand ironing!\nMaya: Me too. I iron only on Thursday.",
+      "targetChunkIds": [
+        "a2_1.u07.c14",
+        "a2_1.u07.c15",
+        "a2_1.u07.c17",
+        "a2_1.u07.c18",
+        "a2_1.u07.c19",
+        "a2_1.u07.c21",
+        "a2_1.u07.c22"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a2_1.u07.s1",
+      "persona": "Nour, a new friend visiting your home for the first time",
+      "setting_ar": "صديق جديد يزورك أول مرة.",
+      "learnerGoal_ar": "رحّب به، وصف له البيت وغرفه وأين تقع الأشياء، وقل ما غرفتك المفضلة ولماذا.",
+      "targetChunkIds": [
+        "a2_1.u07.c25",
+        "a2_1.u07.c03",
+        "a2_1.u07.c04",
+        "a2_1.u07.c05",
+        "a2_1.u07.c06",
+        "a2_1.u07.c08",
+        "a2_1.u07.c12"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "a2_1.u07.s2",
+      "persona": "Maya, a colleague complaining about housework",
+      "setting_ar": "زميلتك تشتكي من أعمال البيت.",
+      "learnerGoal_ar": "تحدث عن توزيع الأعمال في بيتكم، وما تحبه وما لا تطيقه.",
+      "targetChunkIds": [
+        "a2_1.u07.c14",
+        "a2_1.u07.c15",
+        "a2_1.u07.c16",
+        "a2_1.u07.c17",
+        "a2_1.u07.c20",
+        "a2_1.u07.c21",
+        "a2_1.u07.c22"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "a2_1.u07.s3",
+      "persona": "Ali, a landlord showing you a flat to rent",
+      "setting_ar": "تزور شقة للإيجار.",
+      "learnerGoal_ar": "اسأل عن الغرف والطابق والضوء، وقل ما يعجبك وما يحتاج إلى إصلاح.",
+      "targetChunkIds": [
+        "a2_1.u07.c01",
+        "a2_1.u07.c02",
+        "a2_1.u07.c09",
+        "a2_1.u07.c11",
+        "a2_1.u07.c24",
+        "a2_1.u07.c10"
+      ],
+      "maxTurns": 12
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2_1.u07.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u07.c03",
+            "a2_1.u07.c04",
+            "a2_1.u07.c05",
+            "a2_1.u07.c06",
+            "a2_1.u07.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe your home.",
+            "How many rooms are there?",
+            "Do you live in a flat or a house?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u07.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u07.c08",
+            "a2_1.u07.c10",
+            "a2_1.u07.c11",
+            "a2_1.u07.c23",
+            "a2_1.u07.c24"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's your favourite room?",
+            "What's in it?",
+            "Where is it in the house?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u07.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u07.c25",
+            "a2_1.u07.c14",
+            "a2_1.u07.c15",
+            "a2_1.u07.c17",
+            "a2_1.u07.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Who does the housework in your home?",
+            "What jobs don't you mind doing?",
+            "What can't you stand doing?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u07.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u07.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u07.c19",
+            "a2_1.u07.c21",
+            "a2_1.u07.c22",
+            "a2_1.u07.c01",
+            "a2_1.u07.c02"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What would you like to change in your home?",
+            "Does anything need fixing?",
+            "Does your home get a lot of light?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u07.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Give a short tour of your home: the rooms, what is in them, who does what at home, and what you would like to change."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe your bedroom: what's next to what?",
+            "Do you share a room?",
+            "Is your room tidy?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u07.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u07.c09",
+            "a2_1.u07.c12",
+            "a2_1.u07.c13",
+            "a2_1.u07.c16",
+            "a2_1.u07.c20"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you say when a guest arrives?",
+            "Describe your dream home.",
+            "Where did you live as a child?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a2_1.u07.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a2_1.u07.task",
+    "type": "final",
+    "prompt_ar": "قدّم جولة صوتية في بيتك لصديق لم يزره: صف الغرف وأماكن الأشياء، وقل كيف تتوزع أعمال البيت، وما تريد تغييره.",
+    "prompt_en": "Give a friend who has never visited a spoken tour of your home: describe the rooms and where things are, how the housework is shared, and what you'd like to change.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a2_1.u07.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر نوع البيت فقط.",
+            "2": "عدّد الغرف دون أماكن أو تفاصيل.",
+            "3": "وصف الغرف وأماكن الأشياء وبعض أعمال البيت.",
+            "4": "جولة متصلة كاملة: الغرف والأماكن وأعمال البيت والتغيير المرغوب."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة بعد كل كلمة تقريباً.",
+            "2": "جمل قصيرة مع توقفات متكررة.",
+            "3": "كلام متصل في معظمه مع توقفات قليلة.",
+            "4": "كلام متصل بإيقاع مريح للسامع."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء كثيرة تمنع الفهم.",
+            "2": "أخطاء متكررة لكن المعنى مفهوم غالباً.",
+            "3": "أخطاء قليلة لا تعيق الفهم.",
+            "4": "أخطاء نادرة في المضارع البسيط والأسئلة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لم يستخدم أي عبارة من الوحدة.",
+            "2": "استخدم عبارة أو اثنتين.",
+            "3": "استخدم من 3 إلى 5 عبارات.",
+            "4": "استخدم أكثر من 5 عبارات بشكل طبيعي."
+          }
+        }
+      ]
+    }
+  }
+}

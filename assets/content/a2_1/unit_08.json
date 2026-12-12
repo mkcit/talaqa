@@ -1,0 +1,796 @@
+{
+  "schemaVersion": 1,
+  "id": "a2_1.u08",
+  "stageId": "a2_1",
+  "order": 1,
+  "topic_ar": "الأوقات والمواعيد",
+  "goals_ar": [
+    "أرتب موعداً وأقترح وقتاً وأرفض بأدب",
+    "أتحدث عن خططي بـ going to والمضارع المستمر",
+    "أؤجل موعداً أو أعتذر عن التأخر"
+  ],
+  "patterns": [
+    {
+      "id": "a2_1.u08.p1",
+      "name_ar": "الخطط والترتيبات",
+      "formula": "I'm + verb-ing (موعد مرتب)  ·  I'm going to + verb (نية)",
+      "explanation_ar": "المضارع المستمر لموعد محدد، و going to لنية أو خطة.",
+      "examples": [
+        "I'm meeting Sami on Tuesday at ten.",
+        "I'm going to visit my uncle next week.",
+        "What are you doing on Friday?"
+      ]
+    },
+    {
+      "id": "a2_1.u08.p2",
+      "name_ar": "الاقتراح والرد",
+      "formula": "How about + verb-ing?  ·  Shall we ...?  ·  Let's ...  ·  I'm afraid I can't.",
+      "explanation_ar": "How about يتبعها ing، و Shall we يتبعها الفعل المجرد.",
+      "examples": [
+        "How about meeting on Thursday?",
+        "Shall we say four o'clock?",
+        "I'm afraid I can't. I'm busy."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a2_1.u08.c01",
+      "text_en": "Are you free on ...?",
+      "meaning_ar": "هل أنت متفرغ يوم ...؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u08/c01.opus",
+      "image": null,
+      "examples": [
+        "Are you free on Saturday afternoon?"
+      ]
+    },
+    {
+      "id": "a2_1.u08.c02",
+      "text_en": "What are you doing on ...?",
+      "meaning_ar": "ماذا ستفعل يوم ...؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u08/c02.opus",
+      "image": null,
+      "examples": [
+        "What are you doing on Friday evening?"
+      ]
+    },
+    {
+      "id": "a2_1.u08.c03",
+      "text_en": "I'm meeting ...",
+      "meaning_ar": "سألتقي بـ ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u08/c03.opus",
+      "image": null,
+      "examples": [
+        "I'm meeting my brother at five."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c04",
+      "text_en": "I'm going to ...",
+      "meaning_ar": "سوف ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u08/c04.opus",
+      "image": null,
+      "examples": [
+        "I'm going to call the doctor tomorrow."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c05",
+      "text_en": "How about ...?",
+      "meaning_ar": "ما رأيك في ...؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u08/c05.opus",
+      "image": null,
+      "examples": [
+        "How about meeting at the café?"
+      ]
+    },
+    {
+      "id": "a2_1.u08.c06",
+      "text_en": "Shall we say ...?",
+      "meaning_ar": "هل نقول ...؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u08/c06.opus",
+      "image": null,
+      "examples": [
+        "Shall we say ten o'clock?"
+      ]
+    },
+    {
+      "id": "a2_1.u08.c07",
+      "text_en": "Let's meet at ...",
+      "meaning_ar": "لنلتقِ عند ...",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u08/c07.opus",
+      "image": null,
+      "examples": [
+        "Let's meet at the school gate."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c08",
+      "text_en": "That suits me.",
+      "meaning_ar": "هذا يناسبني.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u08/c08.opus",
+      "image": null,
+      "examples": [
+        "Thursday at four? That suits me."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c09",
+      "text_en": "That works for me.",
+      "meaning_ar": "هذا مناسب لي.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u08/c09.opus",
+      "image": null,
+      "examples": [
+        "Ten o'clock works for me."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c10",
+      "text_en": "I'm afraid I can't.",
+      "meaning_ar": "أخشى أنني لا أستطيع.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u08/c10.opus",
+      "image": null,
+      "examples": [
+        "Sunday? I'm afraid I can't."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c11",
+      "text_en": "I'm busy then.",
+      "meaning_ar": "أنا مشغول وقتها.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u08/c11.opus",
+      "image": null,
+      "examples": [
+        "Monday morning? I'm busy then."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c12",
+      "text_en": "Can we make it another day?",
+      "meaning_ar": "هل يمكن أن نجعلها يوماً آخر؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u08/c12.opus",
+      "image": null,
+      "examples": [
+        "Sorry, can we make it another day?"
+      ]
+    },
+    {
+      "id": "a2_1.u08.c13",
+      "text_en": "I'd like to make an appointment.",
+      "meaning_ar": "أود حجز موعد.",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u08/c13.opus",
+      "image": null,
+      "examples": [
+        "Hello. I'd like to make an appointment."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c14",
+      "text_en": "Is ... OK for you?",
+      "meaning_ar": "هل ... مناسب لك؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u08/c14.opus",
+      "image": null,
+      "examples": [
+        "Is half past three OK for you?"
+      ]
+    },
+    {
+      "id": "a2_1.u08.c15",
+      "text_en": "in the morning / afternoon",
+      "meaning_ar": "في الصباح / بعد الظهر",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u08/c15.opus",
+      "image": null,
+      "examples": [
+        "I'm free in the afternoon."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c16",
+      "text_en": "the day after tomorrow",
+      "meaning_ar": "بعد غد",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u08/c16.opus",
+      "image": null,
+      "examples": [
+        "Let's meet the day after tomorrow."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c17",
+      "text_en": "next week",
+      "meaning_ar": "الأسبوع القادم",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u08/c17.opus",
+      "image": null,
+      "examples": [
+        "I'm going to travel next week."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c18",
+      "text_en": "I need to cancel.",
+      "meaning_ar": "أحتاج إلى الإلغاء.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u08/c18.opus",
+      "image": null,
+      "examples": [
+        "Something happened. I need to cancel."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c19",
+      "text_en": "Can we put it off until ...?",
+      "meaning_ar": "هل يمكن تأجيله إلى ...؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u08/c19.opus",
+      "image": null,
+      "examples": [
+        "Can we put it off until next Monday?"
+      ]
+    },
+    {
+      "id": "a2_1.u08.c20",
+      "text_en": "Sorry I'm late.",
+      "meaning_ar": "آسف على التأخر.",
+      "function": "repair",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u08/c20.opus",
+      "image": null,
+      "examples": [
+        "Sorry I'm late. The traffic was terrible."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c21",
+      "text_en": "I'm running late.",
+      "meaning_ar": "سأتأخر قليلاً.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u08/c21.opus",
+      "image": null,
+      "examples": [
+        "I'm running late. I'll be there in ten minutes."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c22",
+      "text_en": "I'll be there in ... minutes.",
+      "meaning_ar": "سأكون هناك خلال ... دقيقة.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u08/c22.opus",
+      "image": null,
+      "examples": [
+        "Don't worry, I'll be there in five minutes."
+      ]
+    },
+    {
+      "id": "a2_1.u08.c23",
+      "text_en": "See you then!",
+      "meaning_ar": "أراك حينها!",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u08/c23.opus",
+      "image": null,
+      "examples": [
+        "OK, Thursday at four. See you then!"
+      ]
+    },
+    {
+      "id": "a2_1.u08.c24",
+      "text_en": "Don't forget!",
+      "meaning_ar": "لا تنسَ!",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u08/c24.opus",
+      "image": null,
+      "examples": [
+        "The meeting is at nine. Don't forget!"
+      ]
+    },
+    {
+      "id": "a2_1.u08.c25",
+      "text_en": "on time",
+      "meaning_ar": "في الموعد",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u08/c25.opus",
+      "image": null,
+      "examples": [
+        "Please be on time tomorrow."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a2_1.u08.t1",
+      "title_ar": "ترتيب لقاء",
+      "audio": "audio/a2_1/u08/t1.opus",
+      "durationSec": 75,
+      "transcript": "Sami: Hi Lina. Are you free on Thursday? I'd like to talk about the project.\nLina: Thursday? I'm afraid I can't. I'm meeting my manager in the morning, and in the afternoon I'm going to visit my mother.\nSami: How about Friday, then?\nLina: Friday is fine. Shall we say ten o'clock?\nSami: Ten is a bit early for me. Is eleven OK for you?\nLina: That works for me. Where?\nSami: Let's meet at the café next to the school.\nLina: Great. See you then!\nSami: And Lina, please be on time. I'm going to leave at twelve.",
+      "targetChunkIds": [
+        "a2_1.u08.c01",
+        "a2_1.u08.c03",
+        "a2_1.u08.c04",
+        "a2_1.u08.c05",
+        "a2_1.u08.c06",
+        "a2_1.u08.c07",
+        "a2_1.u08.c09",
+        "a2_1.u08.c10",
+        "a2_1.u08.c14",
+        "a2_1.u08.c23",
+        "a2_1.u08.c25"
+      ]
+    },
+    {
+      "id": "a2_1.u08.t2",
+      "title_ar": "تأجيل واعتذار",
+      "audio": "audio/a2_1/u08/t2.opus",
+      "durationSec": 78,
+      "transcript": "Receptionist: Good morning, Al-Amal Clinic.\nOmar: Hello. I have an appointment with Dr Hassan tomorrow at nine. I'm afraid I need to cancel.\nReceptionist: No problem. Would you like another day?\nOmar: Yes. Can we put it off until next week?\nReceptionist: Is Monday at four OK for you?\nOmar: I'm busy then. How about Tuesday morning?\nReceptionist: Tuesday at ten.\nOmar: That suits me. Thank you.\n(Tuesday, 10:15)\nOmar: Sorry I'm late! The traffic was terrible.\nReceptionist: Don't worry. The doctor is running late too.",
+      "targetChunkIds": [
+        "a2_1.u08.c05",
+        "a2_1.u08.c08",
+        "a2_1.u08.c11",
+        "a2_1.u08.c14",
+        "a2_1.u08.c17",
+        "a2_1.u08.c18",
+        "a2_1.u08.c19",
+        "a2_1.u08.c20"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a2_1.u08.s1",
+      "persona": "Lina, a busy colleague you need to meet this week",
+      "setting_ar": "تريد ترتيب لقاء عمل مع زميلة مشغولة.",
+      "learnerGoal_ar": "اقترح أوقاتاً، وتعامل مع رفضها، واتفقا على يوم وساعة ومكان.",
+      "targetChunkIds": [
+        "a2_1.u08.c01",
+        "a2_1.u08.c05",
+        "a2_1.u08.c06",
+        "a2_1.u08.c07",
+        "a2_1.u08.c08",
+        "a2_1.u08.c09",
+        "a2_1.u08.c23"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "a2_1.u08.s2",
+      "persona": "A receptionist at a dental clinic",
+      "setting_ar": "عندك موعد عند طبيب الأسنان ولا تستطيع حضوره.",
+      "learnerGoal_ar": "ألغِ الموعد بأدب واطلب تأجيله، وتفاوض على موعد جديد.",
+      "targetChunkIds": [
+        "a2_1.u08.c13",
+        "a2_1.u08.c18",
+        "a2_1.u08.c19",
+        "a2_1.u08.c14",
+        "a2_1.u08.c10",
+        "a2_1.u08.c11",
+        "a2_1.u08.c16"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "a2_1.u08.s3",
+      "persona": "Sami, a friend asking about your plans for next week",
+      "setting_ar": "صديقك يسألك عن خططك للأسبوع القادم.",
+      "learnerGoal_ar": "صف خططك ومواعيدك المرتبة، واقترح وقتاً لتلتقيا.",
+      "targetChunkIds": [
+        "a2_1.u08.c02",
+        "a2_1.u08.c03",
+        "a2_1.u08.c04",
+        "a2_1.u08.c17",
+        "a2_1.u08.c12",
+        "a2_1.u08.c22"
+      ],
+      "maxTurns": 12
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2_1.u08.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u08.c01",
+            "a2_1.u08.c03",
+            "a2_1.u08.c04",
+            "a2_1.u08.c05",
+            "a2_1.u08.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are you doing this weekend?",
+            "Who are you meeting?",
+            "Are you free on Friday?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u08.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u08.c07",
+            "a2_1.u08.c09",
+            "a2_1.u08.c10",
+            "a2_1.u08.c14",
+            "a2_1.u08.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are you going to do next week?",
+            "Do you have any appointments?",
+            "What are you going to do the day after tomorrow?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u08.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u08.c25",
+            "a2_1.u08.c08",
+            "a2_1.u08.c11",
+            "a2_1.u08.c17",
+            "a2_1.u08.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Suggest a time to meet for coffee.",
+            "What do you say if the time doesn't suit you?",
+            "Where shall we meet?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u08.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u08.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u08.c19",
+            "a2_1.u08.c20",
+            "a2_1.u08.c02",
+            "a2_1.u08.c12",
+            "a2_1.u08.c13"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Are you usually on time?",
+            "What do you say when you're running late?",
+            "When were you late last?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u08.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Talk about your plans and appointments for next week: what you are doing, who you are meeting, and what you are going to do."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Have you ever cancelled an appointment?",
+            "What did you say?",
+            "How do you put off a meeting politely?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u08.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u08.c15",
+            "a2_1.u08.c16",
+            "a2_1.u08.c21",
+            "a2_1.u08.c22",
+            "a2_1.u08.c24"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do you remember your appointments?",
+            "Do you prefer mornings or afternoons for meetings?",
+            "Make a plan with me for next week."
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a2_1.u08.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a2_1.u08.task",
+    "type": "final",
+    "prompt_ar": "في مكالمة مع صديق مشغول، رتّبا لقاءً الأسبوع القادم: اقترح أوقاتاً، وارفض أحدها بأدب مع السبب، واتفقا على اليوم والساعة والمكان، ثم أكّد الموعد.",
+    "prompt_en": "On a call with a busy friend, arrange a meeting next week: suggest times, politely refuse one with a reason, agree on day, time and place, then confirm.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a2_1.u08.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر يوماً فقط.",
+            "2": "اقترح وقتاً دون تفاوض أو تأكيد.",
+            "3": "اقترح ورفض واتفق على موعد.",
+            "4": "رتّب الموعد كاملاً: اقتراحات ورفض مهذب بسبب واتفاق على اليوم والساعة والمكان وتأكيد."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة بعد كل كلمة تقريباً.",
+            "2": "جمل قصيرة مع توقفات متكررة.",
+            "3": "كلام متصل في معظمه مع توقفات قليلة.",
+            "4": "كلام متصل بإيقاع مريح للسامع."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء كثيرة تمنع الفهم.",
+            "2": "أخطاء متكررة لكن المعنى مفهوم غالباً.",
+            "3": "أخطاء قليلة لا تعيق الفهم.",
+            "4": "أخطاء نادرة في المضارع البسيط والأسئلة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لم يستخدم أي عبارة من الوحدة.",
+            "2": "استخدم عبارة أو اثنتين.",
+            "3": "استخدم من 3 إلى 5 عبارات.",
+            "4": "استخدم أكثر من 5 عبارات بشكل طبيعي."
+          }
+        }
+      ]
+    }
+  }
+}

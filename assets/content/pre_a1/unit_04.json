@@ -1,0 +1,802 @@
+{
+  "schemaVersion": 1,
+  "id": "pre_a1.u04",
+  "stageId": "pre_a1",
+  "order": 1,
+  "topic_ar": "الألوان والأشياء",
+  "goals_ar": [
+    "أسمّي أشياء حولي",
+    "أصف لون الشيء وحجمه",
+    "أسأل: ما هذا؟ وأين هو؟"
+  ],
+  "patterns": [
+    {
+      "id": "pre_a1.u04.p1",
+      "name_ar": "ما هذا؟",
+      "formula": "What's this?  ·  It's a/an + شيء",
+      "explanation_ar": "نستعمل a قبل الكلمة التي تبدأ بحرف ساكن، و an قبل حرف علة.",
+      "examples": [
+        "What's this? It's a pen.",
+        "It's an apple.",
+        "What's that? It's a bag."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.p2",
+      "name_ar": "الصفة قبل الاسم",
+      "formula": "a + لون + شيء  ·  The + شيء + is + لون",
+      "explanation_ar": "في الإنجليزية الصفة (مثل اللون) قبل الاسم، عكس العربية.",
+      "examples": [
+        "a red car",
+        "The door is blue.",
+        "I have a black phone."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "pre_a1.u04.c01",
+      "text_en": "What's this?",
+      "meaning_ar": "ما هذا؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c01.opus",
+      "image": null,
+      "examples": [
+        "What's this? Is it a pen?"
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c02",
+      "text_en": "It's a ...",
+      "meaning_ar": "إنه ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c02.opus",
+      "image": null,
+      "examples": [
+        "It's a book."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c03",
+      "text_en": "It's an ...",
+      "meaning_ar": "إنها ... (قبل حرف علة)",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c03.opus",
+      "image": null,
+      "examples": [
+        "It's an orange."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c04",
+      "text_en": "What colour is it?",
+      "meaning_ar": "ما لونه؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c04.opus",
+      "image": null,
+      "examples": [
+        "Nice bag! What colour is it?"
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c05",
+      "text_en": "It's red.",
+      "meaning_ar": "إنه أحمر.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c05.opus",
+      "image": null,
+      "examples": [
+        "My car? It's red."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c06",
+      "text_en": "blue",
+      "meaning_ar": "أزرق",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c06.opus",
+      "image": null,
+      "examples": [
+        "The sky is blue."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c07",
+      "text_en": "green",
+      "meaning_ar": "أخضر",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c07.opus",
+      "image": null,
+      "examples": [
+        "I like green."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c08",
+      "text_en": "black and white",
+      "meaning_ar": "أسود وأبيض",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c08.opus",
+      "image": null,
+      "examples": [
+        "My cat is black and white."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c09",
+      "text_en": "my phone",
+      "meaning_ar": "هاتفي",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c09.opus",
+      "image": null,
+      "examples": [
+        "Where is my phone?"
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c10",
+      "text_en": "my keys",
+      "meaning_ar": "مفاتيحي",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c10.opus",
+      "image": null,
+      "examples": [
+        "I can't find my keys."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c11",
+      "text_en": "a bag",
+      "meaning_ar": "حقيبة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c11.opus",
+      "image": null,
+      "examples": [
+        "This is a big bag."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c12",
+      "text_en": "a pen",
+      "meaning_ar": "قلم",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c12.opus",
+      "image": null,
+      "examples": [
+        "Can I have a pen?"
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c13",
+      "text_en": "Where is ...?",
+      "meaning_ar": "أين ...؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c13.opus",
+      "image": null,
+      "examples": [
+        "Where is the book?"
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c14",
+      "text_en": "It's on the table.",
+      "meaning_ar": "إنه على الطاولة.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c14.opus",
+      "image": null,
+      "examples": [
+        "Your phone? It's on the table."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c15",
+      "text_en": "in the bag",
+      "meaning_ar": "في الحقيبة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c15.opus",
+      "image": null,
+      "examples": [
+        "The pen is in the bag."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c16",
+      "text_en": "under the book",
+      "meaning_ar": "تحت الكتاب",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c16.opus",
+      "image": null,
+      "examples": [
+        "Your keys are under the book."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c17",
+      "text_en": "Is this yours?",
+      "meaning_ar": "هل هذا لك؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c17.opus",
+      "image": null,
+      "examples": [
+        "Is this yours? It's a blue pen."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c18",
+      "text_en": "It's mine!",
+      "meaning_ar": "إنه لي!",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c18.opus",
+      "image": null,
+      "examples": [
+        "My pen! It's mine! Thank you!"
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c19",
+      "text_en": "Here you are.",
+      "meaning_ar": "تفضّل.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c19.opus",
+      "image": null,
+      "examples": [
+        "Your keys? Here you are."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c20",
+      "text_en": "It's a big bag!",
+      "meaning_ar": "إنها حقيبة كبيرة!",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c20.opus",
+      "image": null,
+      "examples": [
+        "Wow, it's a big bag!"
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c21",
+      "text_en": "small",
+      "meaning_ar": "صغير",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c21.opus",
+      "image": null,
+      "examples": [
+        "It's a small phone."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c22",
+      "text_en": "Is that a new ...?",
+      "meaning_ar": "هل هذا ... جديد؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c22.opus",
+      "image": null,
+      "examples": [
+        "Is that a new car?"
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c23",
+      "text_en": "old",
+      "meaning_ar": "قديم",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c23.opus",
+      "image": null,
+      "examples": [
+        "My car is old."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c24",
+      "text_en": "I like it.",
+      "meaning_ar": "يعجبني.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c24.opus",
+      "image": null,
+      "examples": [
+        "Your shirt is nice. I like it."
+      ]
+    },
+    {
+      "id": "pre_a1.u04.c25",
+      "text_en": "What's that in English?",
+      "meaning_ar": "ما هذا بالإنجليزية؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u04/c25.opus",
+      "image": null,
+      "examples": [
+        "What's that in English?"
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "pre_a1.u04.t1",
+      "title_ar": "أين مفاتيحي؟",
+      "audio": "audio/pre_a1/u04/t1.opus",
+      "durationSec": 38,
+      "transcript": "Omar: Where is my phone?\nSara: Your phone? It's on the table.\nOmar: Thank you. And where are my keys?\nSara: Let me see ... They're in the bag. Here you are.\nOmar: Thanks! What's this?\nSara: It's a pen. Is this yours?\nOmar: No. My pen is blue. This pen is red.\nSara: Oh, it's mine!",
+      "targetChunkIds": [
+        "pre_a1.u04.c01",
+        "pre_a1.u04.c02",
+        "pre_a1.u04.c06",
+        "pre_a1.u04.c09",
+        "pre_a1.u04.c10",
+        "pre_a1.u04.c12",
+        "pre_a1.u04.c13",
+        "pre_a1.u04.c14",
+        "pre_a1.u04.c15",
+        "pre_a1.u04.c17",
+        "pre_a1.u04.c18",
+        "pre_a1.u04.c19"
+      ]
+    },
+    {
+      "id": "pre_a1.u04.t2",
+      "title_ar": "حقيبة جديدة",
+      "audio": "audio/pre_a1/u04/t2.opus",
+      "durationSec": 40,
+      "transcript": "Lina: Is that a new bag?\nNour: Yes, it's new. Do you like it?\nLina: Yes, I like it. What colour is it? Black?\nNour: No, it's green. A dark green.\nLina: It's a big bag!\nNour: Yes. My old bag is small. Look: my phone, my keys and a book!\nLina: What's that in English?\nNour: It's an umbrella. It's under the book.",
+      "targetChunkIds": [
+        "pre_a1.u04.c02",
+        "pre_a1.u04.c03",
+        "pre_a1.u04.c04",
+        "pre_a1.u04.c07",
+        "pre_a1.u04.c09",
+        "pre_a1.u04.c10",
+        "pre_a1.u04.c16",
+        "pre_a1.u04.c20",
+        "pre_a1.u04.c21",
+        "pre_a1.u04.c22",
+        "pre_a1.u04.c23",
+        "pre_a1.u04.c24",
+        "pre_a1.u04.c25"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "pre_a1.u04.s1",
+      "persona": "Omar, a forgetful friend who always loses his things",
+      "setting_ar": "صديقك يبحث عن أشيائه في الغرفة.",
+      "learnerGoal_ar": "ساعده: قل له أين هاتفه ومفاتيحه وقلمه.",
+      "targetChunkIds": [
+        "pre_a1.u04.c13",
+        "pre_a1.u04.c14",
+        "pre_a1.u04.c15",
+        "pre_a1.u04.c16",
+        "pre_a1.u04.c09",
+        "pre_a1.u04.c10",
+        "pre_a1.u04.c19"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "id": "pre_a1.u04.s2",
+      "persona": "Lina, a classmate who likes colours and asks about your things",
+      "setting_ar": "زميلتك تسألك عن أشيائك وألوانها.",
+      "learnerGoal_ar": "صف ثلاثة أشياء معك: ما هي، ولونها، وكبيرة أم صغيرة.",
+      "targetChunkIds": [
+        "pre_a1.u04.c01",
+        "pre_a1.u04.c02",
+        "pre_a1.u04.c04",
+        "pre_a1.u04.c05",
+        "pre_a1.u04.c20",
+        "pre_a1.u04.c21",
+        "pre_a1.u04.c24"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "id": "pre_a1.u04.s3",
+      "persona": "Nour, a teacher holding up objects in class",
+      "setting_ar": "المعلمة ترفع أشياء وتسألك عنها.",
+      "learnerGoal_ar": "سمِّ الأشياء بالإنجليزية، وإن لم تعرف شيئاً فاسأل: What's that in English?",
+      "targetChunkIds": [
+        "pre_a1.u04.c01",
+        "pre_a1.u04.c02",
+        "pre_a1.u04.c03",
+        "pre_a1.u04.c25",
+        "pre_a1.u04.c17",
+        "pre_a1.u04.c18"
+      ],
+      "maxTurns": 6
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pre_a1.u04.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u04.c01",
+            "pre_a1.u04.c02",
+            "pre_a1.u04.c06",
+            "pre_a1.u04.c09",
+            "pre_a1.u04.c10"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's this? It's on my desk.",
+            "What colour is your phone?",
+            "Where are your keys?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u04.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u04.c12",
+            "pre_a1.u04.c13",
+            "pre_a1.u04.c14",
+            "pre_a1.u04.c15",
+            "pre_a1.u04.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What colour is your bag?",
+            "Is your phone big or small?",
+            "What's in your bag?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u04.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u04.c18",
+            "pre_a1.u04.c19",
+            "pre_a1.u04.c03",
+            "pre_a1.u04.c04",
+            "pre_a1.u04.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's your favourite colour?",
+            "Is your car old or new?",
+            "Where is your phone now?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u04.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u04.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u04.c16",
+            "pre_a1.u04.c20",
+            "pre_a1.u04.c21",
+            "pre_a1.u04.c22",
+            "pre_a1.u04.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe something red in your house.",
+            "What's under your chair?",
+            "Is this pen yours?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u04.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Name things in your room. Say what they are, their colour and where they are."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Name five things in your room and their colours.",
+            "What do you have in your pocket?",
+            "Do you like my bag?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u04.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u04.c24",
+            "pre_a1.u04.c25",
+            "pre_a1.u04.c05",
+            "pre_a1.u04.c08",
+            "pre_a1.u04.c11"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's on your table?",
+            "What colour is your door?",
+            "What's that in English?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "pre_a1.u04.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "pre_a1.u04.task",
+    "type": "final",
+    "prompt_ar": "صف غرفتك أو مكتبك لصديق: خمسة أشياء على الأقل، لون كل منها، وأين هو.",
+    "prompt_en": "Describe your room or desk to a friend: at least five things, their colours and where they are.",
+    "timeLimitSec": 120,
+    "rubric": {
+      "id": "pre_a1.u04.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "سمّى شيئاً واحداً.",
+            "2": "سمّى أشياء بلا ألوان أو أماكن.",
+            "3": "وصف ثلاثة أو أربعة أشياء بلونها أو مكانها.",
+            "4": "وصف خمسة أشياء أو أكثر بلونها ومكانها."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "لا يتكلم إلا بعد صمت طويل.",
+            "2": "كلمات منفردة مع توقفات طويلة.",
+            "3": "جمل من كلمتين أو ثلاث مع توقفات.",
+            "4": "جمل قصيرة متصلة بإيقاع مقبول."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "لا تُفهم الكلمات.",
+            "2": "كلمات مفهومة لكن الجمل ناقصة.",
+            "3": "جمل بسيطة صحيحة غالباً مثل My name is.",
+            "4": "جمل بسيطة صحيحة مع I am و It is والأرقام."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على الأسئلة.",
+            "2": "يرد بنعم أو لا فقط.",
+            "3": "يرد بكلمة صحيحة ويطلب الإعادة أحياناً.",
+            "4": "يرد بجملة قصيرة ويسأل سؤالاً بسيطاً."
+          }
+        }
+      ]
+    }
+  }
+}

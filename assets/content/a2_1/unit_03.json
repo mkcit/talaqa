@@ -1,0 +1,799 @@
+{
+  "schemaVersion": 1,
+  "id": "a2_1.u03",
+  "stageId": "a2_1",
+  "order": 1,
+  "topic_ar": "العمل",
+  "goals_ar": [
+    "أصف عملي ومهامي اليومية",
+    "أتحدث عما أحبه وما لا أحبه في عملي",
+    "أسأل غيري عن عمله"
+  ],
+  "patterns": [
+    {
+      "id": "a2_1.u03.p1",
+      "name_ar": "وصف المهام",
+      "formula": "I'm responsible for + verb-ing/اسم  ·  I have to + verb  ·  I don't have to ...",
+      "explanation_ar": "have to لما هو مطلوب منك، و responsible for للمسؤوليات.",
+      "examples": [
+        "I'm responsible for the computer lab.",
+        "I have to start at seven.",
+        "I don't have to work on Fridays."
+      ]
+    },
+    {
+      "id": "a2_1.u03.p2",
+      "name_ar": "المدة بـ for و since",
+      "formula": "I've worked here for + مدة / since + بداية",
+      "explanation_ar": "for للمدة، و since لنقطة البداية.",
+      "examples": [
+        "I've worked here for fifteen years.",
+        "I've been a teacher since 2011.",
+        "How long have you worked there?"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a2_1.u03.c01",
+      "text_en": "What do you do?",
+      "meaning_ar": "ما عملك؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u03/c01.opus",
+      "image": null,
+      "examples": [
+        "So, what do you do?"
+      ]
+    },
+    {
+      "id": "a2_1.u03.c02",
+      "text_en": "I work as a ...",
+      "meaning_ar": "أعمل ...",
+      "function": "introducing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u03/c02.opus",
+      "image": null,
+      "examples": [
+        "I work as a computer teacher."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c03",
+      "text_en": "I work for ...",
+      "meaning_ar": "أعمل لدى ...",
+      "function": "introducing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c03.opus",
+      "image": null,
+      "examples": [
+        "I work for a big company."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c04",
+      "text_en": "I've worked there for ... years.",
+      "meaning_ar": "أعمل هناك منذ ... سنة.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c04.opus",
+      "image": null,
+      "examples": [
+        "I've worked there for twelve years."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c05",
+      "text_en": "since ...",
+      "meaning_ar": "منذ ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c05.opus",
+      "image": null,
+      "examples": [
+        "I've been a nurse since 2015."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c06",
+      "text_en": "I'm responsible for ...",
+      "meaning_ar": "أنا مسؤول عن ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u03/c06.opus",
+      "image": null,
+      "examples": [
+        "I'm responsible for the new students."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c07",
+      "text_en": "I have to ...",
+      "meaning_ar": "يجب أن ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c07.opus",
+      "image": null,
+      "examples": [
+        "I have to get up early."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c08",
+      "text_en": "I don't have to ...",
+      "meaning_ar": "لست مضطراً لأن ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c08.opus",
+      "image": null,
+      "examples": [
+        "I don't have to wear a uniform."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c09",
+      "text_en": "My job involves ...",
+      "meaning_ar": "يتضمن عملي ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u03/c09.opus",
+      "image": null,
+      "examples": [
+        "My job involves a lot of travelling."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c10",
+      "text_en": "I deal with customers.",
+      "meaning_ar": "أتعامل مع العملاء.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u03/c10.opus",
+      "image": null,
+      "examples": [
+        "In the bank I deal with customers all day."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c11",
+      "text_en": "I work long hours.",
+      "meaning_ar": "أعمل ساعات طويلة.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c11.opus",
+      "image": null,
+      "examples": [
+        "Doctors work long hours."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c12",
+      "text_en": "full-time",
+      "meaning_ar": "دوام كامل",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c12.opus",
+      "image": null,
+      "examples": [
+        "I work full-time, from eight to four."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c13",
+      "text_en": "part-time",
+      "meaning_ar": "دوام جزئي",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c13.opus",
+      "image": null,
+      "examples": [
+        "My wife works part-time."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c14",
+      "text_en": "The best part is ...",
+      "meaning_ar": "أفضل ما فيه ...",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c14.opus",
+      "image": null,
+      "examples": [
+        "The best part is working with children."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c15",
+      "text_en": "The worst part is ...",
+      "meaning_ar": "أسوأ ما فيه ...",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c15.opus",
+      "image": null,
+      "examples": [
+        "The worst part is the long road."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c16",
+      "text_en": "It's quite stressful.",
+      "meaning_ar": "إنه مرهق إلى حد ما.",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c16.opus",
+      "image": null,
+      "examples": [
+        "I like my job, but it's quite stressful."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c17",
+      "text_en": "I really enjoy it.",
+      "meaning_ar": "أستمتع به حقاً.",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c17.opus",
+      "image": null,
+      "examples": [
+        "Teaching is hard, but I really enjoy it."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c18",
+      "text_en": "my colleagues",
+      "meaning_ar": "زملائي",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c18.opus",
+      "image": null,
+      "examples": [
+        "My colleagues are very helpful."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c19",
+      "text_en": "my boss",
+      "meaning_ar": "مديري",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c19.opus",
+      "image": null,
+      "examples": [
+        "My boss is strict but fair."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c20",
+      "text_en": "a meeting",
+      "meaning_ar": "اجتماع",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u03/c20.opus",
+      "image": null,
+      "examples": [
+        "I have a meeting at ten."
+      ]
+    },
+    {
+      "id": "a2_1.u03.c21",
+      "text_en": "I'm on holiday next week.",
+      "meaning_ar": "أنا في إجازة الأسبوع القادم.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c21.opus",
+      "image": null,
+      "examples": [
+        "I'm on holiday next week, finally!"
+      ]
+    },
+    {
+      "id": "a2_1.u03.c22",
+      "text_en": "How long have you worked there?",
+      "meaning_ar": "منذ متى تعمل هناك؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c22.opus",
+      "image": null,
+      "examples": [
+        "You're a nurse? How long have you worked there?"
+      ]
+    },
+    {
+      "id": "a2_1.u03.c23",
+      "text_en": "Do you like your job?",
+      "meaning_ar": "هل تحب عملك؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u03/c23.opus",
+      "image": null,
+      "examples": [
+        "Do you like your job?"
+      ]
+    },
+    {
+      "id": "a2_1.u03.c24",
+      "text_en": "What does a typical day look like?",
+      "meaning_ar": "كيف يبدو يومك المعتاد؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 3,
+      "audio": "audio/a2_1/u03/c24.opus",
+      "image": null,
+      "examples": [
+        "As a nurse, what does a typical day look like?"
+      ]
+    },
+    {
+      "id": "a2_1.u03.c25",
+      "text_en": "I'd like to change jobs.",
+      "meaning_ar": "أود تغيير عملي.",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u03/c25.opus",
+      "image": null,
+      "examples": [
+        "It's boring. I'd like to change jobs."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a2_1.u03.t1",
+      "title_ar": "معلم حاسوب",
+      "audio": "audio/a2_1/u03/t1.opus",
+      "durationSec": 78,
+      "transcript": "Nour: What do you do, Hassan?\nHassan: I work as a computer teacher in a school. I've worked there for twelve years.\nNour: Do you like your job?\nHassan: Yes, I really enjoy it. The best part is working with the students. I'm responsible for the computer lab too.\nNour: What does a typical day look like?\nHassan: I have to be at school at seven. I teach five lessons, and then I have a meeting with my colleagues. I don't have to work on Fridays.\nNour: Is it stressful?\nHassan: Sometimes. The worst part is when the power goes off in the middle of a lesson!",
+      "targetChunkIds": [
+        "a2_1.u03.c01",
+        "a2_1.u03.c02",
+        "a2_1.u03.c04",
+        "a2_1.u03.c06",
+        "a2_1.u03.c07",
+        "a2_1.u03.c08",
+        "a2_1.u03.c14",
+        "a2_1.u03.c15",
+        "a2_1.u03.c17",
+        "a2_1.u03.c18",
+        "a2_1.u03.c20",
+        "a2_1.u03.c23",
+        "a2_1.u03.c24"
+      ]
+    },
+    {
+      "id": "a2_1.u03.t2",
+      "title_ar": "في البنك",
+      "audio": "audio/a2_1/u03/t2.opus",
+      "durationSec": 76,
+      "transcript": "Sami: How long have you worked at the bank, Mona?\nMona: Since 2019. I work full-time, from eight to four.\nSami: What does your job involve?\nMona: I deal with customers all day. I open accounts and answer questions.\nSami: Do you like it?\nMona: It's quite stressful, and I work long hours at the end of the month. But my colleagues are great, and my boss is fair.\nSami: Would you like to change jobs?\nMona: Maybe one day. I'd like to work part-time when my children are older. Anyway, I'm on holiday next week, finally!\nSami: Lucky you!",
+      "targetChunkIds": [
+        "a2_1.u03.c05",
+        "a2_1.u03.c10",
+        "a2_1.u03.c11",
+        "a2_1.u03.c12",
+        "a2_1.u03.c13",
+        "a2_1.u03.c16",
+        "a2_1.u03.c18",
+        "a2_1.u03.c19",
+        "a2_1.u03.c21"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a2_1.u03.s1",
+      "persona": "Nour, a careers advisor helping you write a CV",
+      "setting_ar": "مستشارة توظيف تسألك عن عملك الحالي.",
+      "learnerGoal_ar": "صف عملك: ماذا تعمل، ومنذ متى، ومسؤولياتك، ويومك المعتاد.",
+      "targetChunkIds": [
+        "a2_1.u03.c02",
+        "a2_1.u03.c04",
+        "a2_1.u03.c05",
+        "a2_1.u03.c06",
+        "a2_1.u03.c07",
+        "a2_1.u03.c09",
+        "a2_1.u03.c24"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "a2_1.u03.s2",
+      "persona": "Sami, a friend thinking about changing his career",
+      "setting_ar": "صديقك يفكر في تغيير عمله ويسألك عن رأيك في عملك.",
+      "learnerGoal_ar": "قل أفضل ما في عملك وأسوأه، وهل تفكر في التغيير ولماذا.",
+      "targetChunkIds": [
+        "a2_1.u03.c14",
+        "a2_1.u03.c15",
+        "a2_1.u03.c16",
+        "a2_1.u03.c17",
+        "a2_1.u03.c25",
+        "a2_1.u03.c11"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "a2_1.u03.s3",
+      "persona": "Mona, a new colleague on her first day",
+      "setting_ar": "زميلة جديدة في يومها الأول تسألك عن مكان العمل.",
+      "learnerGoal_ar": "عرّفها بالعمل: الزملاء والمدير والاجتماعات وما يجب عليها وما لا يجب.",
+      "targetChunkIds": [
+        "a2_1.u03.c18",
+        "a2_1.u03.c19",
+        "a2_1.u03.c20",
+        "a2_1.u03.c07",
+        "a2_1.u03.c08",
+        "a2_1.u03.c12",
+        "a2_1.u03.c13"
+      ],
+      "maxTurns": 12
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2_1.u03.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u03.c01",
+            "a2_1.u03.c02",
+            "a2_1.u03.c04",
+            "a2_1.u03.c06",
+            "a2_1.u03.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you do?",
+            "How long have you worked there?",
+            "Do you like your job?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u03.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u03.c08",
+            "a2_1.u03.c14",
+            "a2_1.u03.c15",
+            "a2_1.u03.c17",
+            "a2_1.u03.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are you responsible for?",
+            "What do you have to do every day?",
+            "What don't you have to do?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u03.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u03.c20",
+            "a2_1.u03.c23",
+            "a2_1.u03.c24",
+            "a2_1.u03.c05",
+            "a2_1.u03.c10"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's the best part of your job?",
+            "What's the worst part?",
+            "Is your job stressful?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u03.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u03.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u03.c11",
+            "a2_1.u03.c12",
+            "a2_1.u03.c13",
+            "a2_1.u03.c16",
+            "a2_1.u03.c19"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What does a typical day look like for you?",
+            "Do you work full-time or part-time?",
+            "What are your colleagues like?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u03.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe your job: what you do, how long you have done it, your responsibilities, and what you like and don't like about it."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe your job to someone who knows nothing about it.",
+            "Would you like to change jobs?",
+            "What job did you want as a child?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_1.u03.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u03.c21",
+            "a2_1.u03.c03",
+            "a2_1.u03.c09",
+            "a2_1.u03.c22",
+            "a2_1.u03.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about your boss or manager.",
+            "Do you work long hours?",
+            "When is your next holiday?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a2_1.u03.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a2_1.u03.task",
+    "type": "final",
+    "prompt_ar": "في مقابلة عمل قصيرة، صف عملك الحالي أو السابق دقيقتين: ماذا تعمل ومنذ متى، ومسؤولياتك، ويومك المعتاد، وما تحبه وما لا تحبه.",
+    "prompt_en": "In a short job interview, describe your current or last job for two minutes: what you do and for how long, your responsibilities, a typical day, and what you like and don't like.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a2_1.u03.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر اسم العمل فقط.",
+            "2": "وصف العمل دون المدة أو المسؤوليات.",
+            "3": "وصف العمل والمدة والمسؤوليات.",
+            "4": "وصف العمل كاملاً بالمدة والمسؤوليات واليوم المعتاد والرأي بكلام متصل."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة بعد كل كلمة تقريباً.",
+            "2": "جمل قصيرة مع توقفات متكررة.",
+            "3": "كلام متصل في معظمه مع توقفات قليلة.",
+            "4": "كلام متصل بإيقاع مريح للسامع."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء كثيرة تمنع الفهم.",
+            "2": "أخطاء متكررة لكن المعنى مفهوم غالباً.",
+            "3": "أخطاء قليلة لا تعيق الفهم.",
+            "4": "أخطاء نادرة في المضارع البسيط والأسئلة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لم يستخدم أي عبارة من الوحدة.",
+            "2": "استخدم عبارة أو اثنتين.",
+            "3": "استخدم من 3 إلى 5 عبارات.",
+            "4": "استخدم أكثر من 5 عبارات بشكل طبيعي."
+          }
+        }
+      ]
+    }
+  }
+}

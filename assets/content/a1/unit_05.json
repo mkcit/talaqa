@@ -1,0 +1,801 @@
+{
+  "schemaVersion": 1,
+  "id": "a1.u05",
+  "stageId": "a1",
+  "order": 1,
+  "topic_ar": "الاتجاهات والأماكن",
+  "goals_ar": [
+    "أسأل عن مكان بأدب",
+    "أفهم الاتجاهات وأعطيها",
+    "أصف مكاناً قرب مكان آخر"
+  ],
+  "patterns": [
+    {
+      "id": "a1.u05.p1",
+      "name_ar": "الأمر لإعطاء الاتجاهات",
+      "formula": "Go straight · Turn left/right · Take the second street",
+      "explanation_ar": "نستعمل الفعل في أوله بلا فاعل لإعطاء التعليمات.",
+      "examples": [
+        "Go straight on.",
+        "Turn left at the bank.",
+        "Take the first street on the right."
+      ]
+    },
+    {
+      "id": "a1.u05.p2",
+      "name_ar": "أحرف المكان",
+      "formula": "next to · opposite · between · near · behind",
+      "explanation_ar": "تصف أين المكان بالنسبة لمكان آخر.",
+      "examples": [
+        "The pharmacy is next to the bakery.",
+        "The bank is opposite the mosque.",
+        "It's between the school and the park."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a1.u05.c01",
+      "text_en": "Excuse me, where is ...?",
+      "meaning_ar": "لو سمحت، أين ...؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u05/c01.opus",
+      "image": null,
+      "examples": [
+        "Excuse me, where is the bank?"
+      ]
+    },
+    {
+      "id": "a1.u05.c02",
+      "text_en": "Is there a ... near here?",
+      "meaning_ar": "هل يوجد ... قريب من هنا؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u05/c02.opus",
+      "image": null,
+      "examples": [
+        "Is there a pharmacy near here?"
+      ]
+    },
+    {
+      "id": "a1.u05.c03",
+      "text_en": "How do I get to ...?",
+      "meaning_ar": "كيف أصل إلى ...؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u05/c03.opus",
+      "image": null,
+      "examples": [
+        "How do I get to the hospital?"
+      ]
+    },
+    {
+      "id": "a1.u05.c04",
+      "text_en": "Go straight on.",
+      "meaning_ar": "امشِ مباشرة.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u05/c04.opus",
+      "image": null,
+      "examples": [
+        "Go straight on for two minutes."
+      ]
+    },
+    {
+      "id": "a1.u05.c05",
+      "text_en": "Turn left.",
+      "meaning_ar": "انعطف يساراً.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u05/c05.opus",
+      "image": null,
+      "examples": [
+        "At the corner, turn left."
+      ]
+    },
+    {
+      "id": "a1.u05.c06",
+      "text_en": "Turn right.",
+      "meaning_ar": "انعطف يميناً.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u05/c06.opus",
+      "image": null,
+      "examples": [
+        "Turn right at the traffic lights."
+      ]
+    },
+    {
+      "id": "a1.u05.c07",
+      "text_en": "at the traffic lights",
+      "meaning_ar": "عند الإشارة الضوئية",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u05/c07.opus",
+      "image": null,
+      "examples": [
+        "Turn left at the traffic lights."
+      ]
+    },
+    {
+      "id": "a1.u05.c08",
+      "text_en": "Take the second street on the left.",
+      "meaning_ar": "خذ الشارع الثاني على اليسار.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u05/c08.opus",
+      "image": null,
+      "examples": [
+        "Take the second street on the left."
+      ]
+    },
+    {
+      "id": "a1.u05.c09",
+      "text_en": "It's next to ...",
+      "meaning_ar": "إنه بجانب ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u05/c09.opus",
+      "image": null,
+      "examples": [
+        "It's next to the bakery."
+      ]
+    },
+    {
+      "id": "a1.u05.c10",
+      "text_en": "It's opposite ...",
+      "meaning_ar": "إنه مقابل ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u05/c10.opus",
+      "image": null,
+      "examples": [
+        "The bank is opposite the mosque."
+      ]
+    },
+    {
+      "id": "a1.u05.c11",
+      "text_en": "between ... and ...",
+      "meaning_ar": "بين ... و ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u05/c11.opus",
+      "image": null,
+      "examples": [
+        "It's between the school and the park."
+      ]
+    },
+    {
+      "id": "a1.u05.c12",
+      "text_en": "on the corner",
+      "meaning_ar": "على الزاوية",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u05/c12.opus",
+      "image": null,
+      "examples": [
+        "The café is on the corner."
+      ]
+    },
+    {
+      "id": "a1.u05.c13",
+      "text_en": "Is it far?",
+      "meaning_ar": "هل هو بعيد؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u05/c13.opus",
+      "image": null,
+      "examples": [
+        "The hospital? Is it far?"
+      ]
+    },
+    {
+      "id": "a1.u05.c14",
+      "text_en": "It's about ten minutes on foot.",
+      "meaning_ar": "حوالي عشر دقائق مشياً.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u05/c14.opus",
+      "image": null,
+      "examples": [
+        "No, it's about ten minutes on foot."
+      ]
+    },
+    {
+      "id": "a1.u05.c15",
+      "text_en": "You can't miss it.",
+      "meaning_ar": "لا يمكن أن يفوتك.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 3,
+      "audio": "audio/a1/u05/c15.opus",
+      "image": null,
+      "examples": [
+        "It's a big blue building. You can't miss it."
+      ]
+    },
+    {
+      "id": "a1.u05.c16",
+      "text_en": "Can you show me on the map?",
+      "meaning_ar": "هل يمكنك أن تريني على الخريطة؟",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u05/c16.opus",
+      "image": null,
+      "examples": [
+        "Sorry, can you show me on the map?"
+      ]
+    },
+    {
+      "id": "a1.u05.c17",
+      "text_en": "Sorry, I'm not from here.",
+      "meaning_ar": "آسف، لست من هنا.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u05/c17.opus",
+      "image": null,
+      "examples": [
+        "Sorry, I'm not from here. Ask him."
+      ]
+    },
+    {
+      "id": "a1.u05.c18",
+      "text_en": "I'm lost.",
+      "meaning_ar": "أنا تائه.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u05/c18.opus",
+      "image": null,
+      "examples": [
+        "Excuse me, I'm lost. Where is the station?"
+      ]
+    },
+    {
+      "id": "a1.u05.c19",
+      "text_en": "Could you say that again?",
+      "meaning_ar": "هل يمكنك أن تعيد ذلك؟",
+      "function": "repair",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u05/c19.opus",
+      "image": null,
+      "examples": [
+        "Left, then right? Could you say that again?"
+      ]
+    },
+    {
+      "id": "a1.u05.c20",
+      "text_en": "So I go straight and then turn left?",
+      "meaning_ar": "إذن أمشي مباشرة ثم أنعطف يساراً؟",
+      "function": "repair",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u05/c20.opus",
+      "image": null,
+      "examples": [
+        "So I go straight and then turn left? Thanks."
+      ]
+    },
+    {
+      "id": "a1.u05.c21",
+      "text_en": "Thanks for your help.",
+      "meaning_ar": "شكراً على مساعدتك.",
+      "function": "closing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u05/c21.opus",
+      "image": null,
+      "examples": [
+        "Great. Thanks for your help."
+      ]
+    },
+    {
+      "id": "a1.u05.c22",
+      "text_en": "the bus station",
+      "meaning_ar": "محطة الحافلات",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u05/c22.opus",
+      "image": null,
+      "examples": [
+        "Where is the bus station?"
+      ]
+    },
+    {
+      "id": "a1.u05.c23",
+      "text_en": "the pharmacy",
+      "meaning_ar": "الصيدلية",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u05/c23.opus",
+      "image": null,
+      "examples": [
+        "The pharmacy is open now."
+      ]
+    },
+    {
+      "id": "a1.u05.c24",
+      "text_en": "the post office",
+      "meaning_ar": "مكتب البريد",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u05/c24.opus",
+      "image": null,
+      "examples": [
+        "Is the post office near here?"
+      ]
+    },
+    {
+      "id": "a1.u05.c25",
+      "text_en": "Take a taxi.",
+      "meaning_ar": "خذ سيارة أجرة.",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u05/c25.opus",
+      "image": null,
+      "examples": [
+        "It's far. Take a taxi."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a1.u05.t1",
+      "title_ar": "أين الصيدلية؟",
+      "audio": "audio/a1/u05/t1.opus",
+      "durationSec": 70,
+      "transcript": "Karim: Excuse me, is there a pharmacy near here?\nWoman: Yes. Go straight on, and turn left at the traffic lights.\nKarim: Left at the traffic lights. And then?\nWoman: Then take the second street on the right. The pharmacy is next to the bakery, opposite the mosque.\nKarim: Could you say that again, please?\nWoman: Sure. Straight on, left at the lights, second street on the right. It's next to the bakery.\nKarim: So I go straight and then turn left? Is it far?\nWoman: No, it's about ten minutes on foot. You can't miss it.\nKarim: Thanks for your help!",
+      "targetChunkIds": [
+        "a1.u05.c02",
+        "a1.u05.c04",
+        "a1.u05.c05",
+        "a1.u05.c07",
+        "a1.u05.c09",
+        "a1.u05.c13",
+        "a1.u05.c14",
+        "a1.u05.c15",
+        "a1.u05.c19",
+        "a1.u05.c20",
+        "a1.u05.c21",
+        "a1.u05.c23"
+      ]
+    },
+    {
+      "id": "a1.u05.t2",
+      "title_ar": "ضائع",
+      "audio": "audio/a1/u05/t2.opus",
+      "durationSec": 70,
+      "transcript": "Mona: Excuse me, I'm lost. How do I get to the bus station?\nMan: Sorry, I'm not from here. Ask him.\nMona: Excuse me, where is the bus station?\nOld Man: The bus station? It's far from here. Take a taxi.\nMona: Is the post office near here? The bus station is opposite the post office, I think.\nOld Man: Yes! The post office is on the corner, between the bank and the school. Turn right here, then go straight on.\nMona: Can you show me on the map?\nOld Man: Here. You are here, and the post office is here.\nMona: Great. Thanks for your help.",
+      "targetChunkIds": [
+        "a1.u05.c01",
+        "a1.u05.c03",
+        "a1.u05.c04",
+        "a1.u05.c06",
+        "a1.u05.c11",
+        "a1.u05.c12",
+        "a1.u05.c16",
+        "a1.u05.c17",
+        "a1.u05.c18",
+        "a1.u05.c21",
+        "a1.u05.c22",
+        "a1.u05.c24",
+        "a1.u05.c25"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a1.u05.s1",
+      "persona": "A friendly local woman on a busy street",
+      "setting_ar": "أنت في مدينة لا تعرفها وتبحث عن صيدلية.",
+      "learnerGoal_ar": "اسأل عن الصيدلية، وكرر الاتجاهات للتأكد، واسأل هل هي بعيدة.",
+      "targetChunkIds": [
+        "a1.u05.c02",
+        "a1.u05.c13",
+        "a1.u05.c19",
+        "a1.u05.c20",
+        "a1.u05.c21",
+        "a1.u05.c23"
+      ],
+      "maxTurns": 10
+    },
+    {
+      "id": "a1.u05.s2",
+      "persona": "A tourist who is lost in your city",
+      "setting_ar": "سائح ضائع يسألك عن مكان في مدينتك.",
+      "learnerGoal_ar": "أعطه اتجاهات واضحة بثلاث خطوات على الأقل، وصف ما بجانب المكان.",
+      "targetChunkIds": [
+        "a1.u05.c04",
+        "a1.u05.c05",
+        "a1.u05.c06",
+        "a1.u05.c07",
+        "a1.u05.c09",
+        "a1.u05.c10",
+        "a1.u05.c15"
+      ],
+      "maxTurns": 10
+    },
+    {
+      "id": "a1.u05.s3",
+      "persona": "A busy man who speaks fast and gives complicated directions",
+      "setting_ar": "تسأل رجلاً مستعجلاً عن الطريق فيجيب بسرعة.",
+      "learnerGoal_ar": "اطلب منه الإعادة، واطلب أن يريك على الخريطة، وتأكد من فهمك.",
+      "targetChunkIds": [
+        "a1.u05.c03",
+        "a1.u05.c18",
+        "a1.u05.c19",
+        "a1.u05.c16",
+        "a1.u05.c20",
+        "a1.u05.c14"
+      ],
+      "maxTurns": 10
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1.u05.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u05.c02",
+            "a1.u05.c04",
+            "a1.u05.c05",
+            "a1.u05.c07",
+            "a1.u05.c09"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is there a pharmacy near your home?",
+            "How do I get to your home from the market?",
+            "Is it far?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u05.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u05.c13",
+            "a1.u05.c14",
+            "a1.u05.c15",
+            "a1.u05.c19",
+            "a1.u05.c20"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Where is the nearest bank to you?",
+            "What's next to your house?",
+            "What's opposite your house?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u05.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u05.c21",
+            "a1.u05.c23",
+            "a1.u05.c01",
+            "a1.u05.c03",
+            "a1.u05.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Give me directions to your favourite café.",
+            "Is it far on foot?",
+            "What's on the corner of your street?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u05.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u05.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u05.c11",
+            "a1.u05.c12",
+            "a1.u05.c16",
+            "a1.u05.c17",
+            "a1.u05.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Do you get lost easily?",
+            "What do you do when you're lost?",
+            "Do you use maps on your phone?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u05.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe your neighbourhood and give directions from your home to an important place."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe your neighbourhood: the places and where they are.",
+            "Where do you buy bread?",
+            "How do you get to work?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u05.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u05.c22",
+            "a1.u05.c24",
+            "a1.u05.c25",
+            "a1.u05.c08",
+            "a1.u05.c10"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "I'm a tourist. Where is the sea?",
+            "Can you show me on the map?",
+            "Is it better to walk or take a taxi?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a1.u05.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a1.u05.task",
+    "type": "final",
+    "prompt_ar": "زائر يريد الوصول من بيتك إلى مكان مهم قريب (سوق، مسجد، مستشفى). أعطه اتجاهات كاملة، وصف ما حول المكان، وكم يستغرق الطريق.",
+    "prompt_en": "A visitor wants to go from your home to an important place nearby. Give full directions, describe what is around the place, and how long it takes.",
+    "timeLimitSec": 150,
+    "rubric": {
+      "id": "a1.u05.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "قال اسم المكان فقط.",
+            "2": "أعطى اتجاهاً واحداً.",
+            "3": "أعطى اتجاهات بخطوات واضحة.",
+            "4": "أعطى اتجاهات كاملة مرتبة ووصف ما حول المكان والمدة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقف بعد كل كلمة تقريباً.",
+            "2": "جمل قصيرة جداً مع توقفات طويلة.",
+            "3": "جمل بسيطة متتابعة مع توقفات قليلة.",
+            "4": "كلام متصل بإيقاع مريح لجمل بسيطة."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع الفهم.",
+            "2": "أخطاء متكررة في الفعل مع he وshe لكن المعنى مفهوم.",
+            "3": "أخطاء قليلة في المضارع البسيط والأوقات.",
+            "4": "المضارع البسيط و at + الوقت وأسئلة do صحيحة غالباً."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد إلا بعد تكرار السؤال.",
+            "2": "يرد بكلمة أو كلمتين.",
+            "3": "يرد بجملة ويطلب الإعادة أو الإبطاء عند الحاجة.",
+            "4": "يرد بجملة أو أكثر ويسأل محاوره سؤالاً بسيطاً."
+          }
+        }
+      ]
+    }
+  }
+}

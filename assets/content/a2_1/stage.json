@@ -6,28 +6,142 @@
   "levelMin": 2.0,
   "levelMax": 2.5,
   "units": [
-    { "id": "a2_1.u01", "order": 1, "topic_ar": "التعارف", "file": "unit_01.json" },
-    { "id": "a2_1.u02", "order": 2, "topic_ar": "الأسرة", "file": null },
-    { "id": "a2_1.u03", "order": 3, "topic_ar": "العمل", "file": null },
-    { "id": "a2_1.u04", "order": 4, "topic_ar": "الروتين اليومي", "file": null },
-    { "id": "a2_1.u05", "order": 5, "topic_ar": "الطعام", "file": null },
-    { "id": "a2_1.u06", "order": 6, "topic_ar": "التسوق", "file": null },
-    { "id": "a2_1.u07", "order": 7, "topic_ar": "البيت", "file": null },
-    { "id": "a2_1.u08", "order": 8, "topic_ar": "الأوقات والمواعيد", "file": null }
+    {
+      "id": "a2_1.u01",
+      "order": 1,
+      "topic_ar": "التعارف",
+      "file": "unit_01.json"
+    },
+    {
+      "id": "a2_1.u02",
+      "order": 2,
+      "topic_ar": "الأسرة",
+      "file": "unit_02.json"
+    },
+    {
+      "id": "a2_1.u03",
+      "order": 3,
+      "topic_ar": "العمل",
+      "file": "unit_03.json"
+    },
+    {
+      "id": "a2_1.u04",
+      "order": 4,
+      "topic_ar": "الروتين اليومي",
+      "file": "unit_04.json"
+    },
+    {
+      "id": "a2_1.u05",
+      "order": 5,
+      "topic_ar": "الطعام",
+      "file": "unit_05.json"
+    },
+    {
+      "id": "a2_1.u06",
+      "order": 6,
+      "topic_ar": "التسوق",
+      "file": "unit_06.json"
+    },
+    {
+      "id": "a2_1.u07",
+      "order": 7,
+      "topic_ar": "البيت",
+      "file": "unit_07.json"
+    },
+    {
+      "id": "a2_1.u08",
+      "order": 8,
+      "topic_ar": "الأوقات والمواعيد",
+      "file": "unit_08.json"
+    }
   ],
   "canDos": [
-    { "id": "a2_1.cd01", "text_ar": "أستطيع أن أعرّف بنفسي: اسمي ومن أين أنا وأين أسكن.", "linkedTaskIds": ["a2_1.u01.task", "a2_1.gate"] },
-    { "id": "a2_1.cd02", "text_ar": "أستطيع أن أقول ماذا أعمل وأين.", "linkedTaskIds": ["a2_1.u01.task", "a2_1.gate"] },
-    { "id": "a2_1.cd03", "text_ar": "أستطيع أن أسأل شخصاً جديداً عن اسمه وبلده وعمله.", "linkedTaskIds": ["a2_1.u01.task"] },
-    { "id": "a2_1.cd04", "text_ar": "أستطيع أن أطلب من محاوري أن يعيد كلامه أو يتهجى كلمة.", "linkedTaskIds": ["a2_1.u01.task"] },
-    { "id": "a2_1.cd05", "text_ar": "أستطيع أن أصف أفراد أسرتي بجمل بسيطة.", "linkedTaskIds": ["a2_1.gate"] },
-    { "id": "a2_1.cd06", "text_ar": "أستطيع أن أتحدث عن عملي وما أفعله فيه كل يوم.", "linkedTaskIds": ["a2_1.gate"] },
-    { "id": "a2_1.cd07", "text_ar": "أستطيع أن أصف يومي العادي من الصباح إلى المساء.", "linkedTaskIds": ["a2_1.gate"] },
-    { "id": "a2_1.cd08", "text_ar": "أستطيع أن أقول ما أحب من الطعام وما لا أحب، مع سبب بسيط.", "linkedTaskIds": ["a2_1.gate"] },
-    { "id": "a2_1.cd09", "text_ar": "أستطيع أن أطلب شيئاً في متجر وأسأل عن سعره.", "linkedTaskIds": ["a2_1.gate"] },
-    { "id": "a2_1.cd10", "text_ar": "أستطيع أن أصف بيتي وغرفه بجمل بسيطة مستخدماً there is و there are.", "linkedTaskIds": ["a2_1.gate"] },
-    { "id": "a2_1.cd11", "text_ar": "أستطيع أن أسأل عن الوقت وأحدد موعداً.", "linkedTaskIds": ["a2_1.gate"] },
-    { "id": "a2_1.cd12", "text_ar": "أستطيع أن أجيب عن خمسة أسئلة متتابعة عن نفسي دون أن أتوقف طويلاً.", "linkedTaskIds": ["a2_1.gate"] }
+    {
+      "id": "a2_1.cd01",
+      "text_ar": "أستطيع أن أعرّف بنفسي: اسمي ومن أين أنا وأين أسكن.",
+      "linkedTaskIds": [
+        "a2_1.u01.task",
+        "a2_1.gate"
+      ]
+    },
+    {
+      "id": "a2_1.cd02",
+      "text_ar": "أستطيع أن أقول ماذا أعمل وأين.",
+      "linkedTaskIds": [
+        "a2_1.u01.task",
+        "a2_1.gate"
+      ]
+    },
+    {
+      "id": "a2_1.cd03",
+      "text_ar": "أستطيع أن أسأل شخصاً جديداً عن اسمه وبلده وعمله.",
+      "linkedTaskIds": [
+        "a2_1.u01.task"
+      ]
+    },
+    {
+      "id": "a2_1.cd04",
+      "text_ar": "أستطيع أن أطلب من محاوري أن يعيد كلامه أو يتهجى كلمة.",
+      "linkedTaskIds": [
+        "a2_1.u01.task"
+      ]
+    },
+    {
+      "id": "a2_1.cd05",
+      "text_ar": "أستطيع أن أصف أفراد أسرتي بجمل بسيطة.",
+      "linkedTaskIds": [
+        "a2_1.gate"
+      ]
+    },
+    {
+      "id": "a2_1.cd06",
+      "text_ar": "أستطيع أن أتحدث عن عملي وما أفعله فيه كل يوم.",
+      "linkedTaskIds": [
+        "a2_1.gate"
+      ]
+    },
+    {
+      "id": "a2_1.cd07",
+      "text_ar": "أستطيع أن أصف يومي العادي من الصباح إلى المساء.",
+      "linkedTaskIds": [
+        "a2_1.gate"
+      ]
+    },
+    {
+      "id": "a2_1.cd08",
+      "text_ar": "أستطيع أن أقول ما أحب من الطعام وما لا أحب، مع سبب بسيط.",
+      "linkedTaskIds": [
+        "a2_1.gate"
+      ]
+    },
+    {
+      "id": "a2_1.cd09",
+      "text_ar": "أستطيع أن أطلب شيئاً في متجر وأسأل عن سعره.",
+      "linkedTaskIds": [
+        "a2_1.gate"
+      ]
+    },
+    {
+      "id": "a2_1.cd10",
+      "text_ar": "أستطيع أن أصف بيتي وغرفه بجمل بسيطة مستخدماً there is و there are.",
+      "linkedTaskIds": [
+        "a2_1.gate"
+      ]
+    },
+    {
+      "id": "a2_1.cd11",
+      "text_ar": "أستطيع أن أسأل عن الوقت وأحدد موعداً.",
+      "linkedTaskIds": [
+        "a2_1.gate"
+      ]
+    },
+    {
+      "id": "a2_1.cd12",
+      "text_ar": "أستطيع أن أجيب عن خمسة أسئلة متتابعة عن نفسي دون أن أتوقف طويلاً.",
+      "linkedTaskIds": [
+        "a2_1.gate"
+      ]
+    }
   ],
   "gateTask": {
     "id": "a2_1.gate",

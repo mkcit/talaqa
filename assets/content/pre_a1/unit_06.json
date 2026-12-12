@@ -1,0 +1,800 @@
+{
+  "schemaVersion": 1,
+  "id": "pre_a1.u06",
+  "stageId": "pre_a1",
+  "order": 1,
+  "topic_ar": "البيت",
+  "goals_ar": [
+    "أسمّي غرف البيت",
+    "أقول ما في بيتي بـ There is و There are",
+    "أصف بيتي ببساطة"
+  ],
+  "patterns": [
+    {
+      "id": "pre_a1.u06.p1",
+      "name_ar": "يوجد",
+      "formula": "There is + a/an + شيء مفرد  ·  There are + جمع",
+      "explanation_ar": "There is لشيء واحد، و There are لأكثر من شيء.",
+      "examples": [
+        "There is a kitchen.",
+        "There are three bedrooms.",
+        "There is a big window."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.p2",
+      "name_ar": "هل يوجد؟",
+      "formula": "Is there a ...?  ·  Are there any ...?",
+      "explanation_ar": "نقلب الترتيب في السؤال: is أو are قبل there.",
+      "examples": [
+        "Is there a garden?",
+        "Are there any chairs?",
+        "Yes, there is. / No, there isn't."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "pre_a1.u06.c01",
+      "text_en": "I live in a ...",
+      "meaning_ar": "أسكن في ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c01.opus",
+      "image": null,
+      "examples": [
+        "I live in a small flat."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c02",
+      "text_en": "a house",
+      "meaning_ar": "بيت",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c02.opus",
+      "image": null,
+      "examples": [
+        "They live in a big house."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c03",
+      "text_en": "a flat",
+      "meaning_ar": "شقة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c03.opus",
+      "image": null,
+      "examples": [
+        "My flat is on the third floor."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c04",
+      "text_en": "There is a ...",
+      "meaning_ar": "يوجد ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c04.opus",
+      "image": null,
+      "examples": [
+        "There is a kitchen."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c05",
+      "text_en": "There are ...",
+      "meaning_ar": "يوجد (جمع) ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c05.opus",
+      "image": null,
+      "examples": [
+        "There are two bedrooms."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c06",
+      "text_en": "Is there a ...?",
+      "meaning_ar": "هل يوجد ...؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c06.opus",
+      "image": null,
+      "examples": [
+        "Is there a garden?"
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c07",
+      "text_en": "Yes, there is.",
+      "meaning_ar": "نعم، يوجد.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c07.opus",
+      "image": null,
+      "examples": [
+        "Is there a balcony? Yes, there is."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c08",
+      "text_en": "No, there isn't.",
+      "meaning_ar": "لا، لا يوجد.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c08.opus",
+      "image": null,
+      "examples": [
+        "Is there a lift? No, there isn't."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c09",
+      "text_en": "the kitchen",
+      "meaning_ar": "المطبخ",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c09.opus",
+      "image": null,
+      "examples": [
+        "My mother is in the kitchen."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c10",
+      "text_en": "the bedroom",
+      "meaning_ar": "غرفة النوم",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c10.opus",
+      "image": null,
+      "examples": [
+        "The bedroom is small."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c11",
+      "text_en": "the bathroom",
+      "meaning_ar": "الحمّام",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c11.opus",
+      "image": null,
+      "examples": [
+        "Where is the bathroom?"
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c12",
+      "text_en": "the living room",
+      "meaning_ar": "غرفة المعيشة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c12.opus",
+      "image": null,
+      "examples": [
+        "We watch TV in the living room."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c13",
+      "text_en": "on the second floor",
+      "meaning_ar": "في الطابق الثاني",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c13.opus",
+      "image": null,
+      "examples": [
+        "My flat is on the second floor."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c14",
+      "text_en": "near the sea",
+      "meaning_ar": "قرب البحر",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c14.opus",
+      "image": null,
+      "examples": [
+        "Our house is near the sea."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c15",
+      "text_en": "a window",
+      "meaning_ar": "نافذة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c15.opus",
+      "image": null,
+      "examples": [
+        "There is a big window."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c16",
+      "text_en": "a balcony",
+      "meaning_ar": "شرفة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c16.opus",
+      "image": null,
+      "examples": [
+        "I drink tea on the balcony."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c17",
+      "text_en": "a garden",
+      "meaning_ar": "حديقة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c17.opus",
+      "image": null,
+      "examples": [
+        "There is a small garden."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c18",
+      "text_en": "Where is the ...?",
+      "meaning_ar": "أين ...؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c18.opus",
+      "image": null,
+      "examples": [
+        "Where is the kitchen?"
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c19",
+      "text_en": "It's next to ...",
+      "meaning_ar": "إنه بجانب ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c19.opus",
+      "image": null,
+      "examples": [
+        "The bathroom is next to the bedroom."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c20",
+      "text_en": "Come in!",
+      "meaning_ar": "تفضّل بالدخول!",
+      "function": "greeting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c20.opus",
+      "image": null,
+      "examples": [
+        "Welcome! Come in!"
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c21",
+      "text_en": "Welcome to my home.",
+      "meaning_ar": "أهلاً بك في بيتي.",
+      "function": "greeting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c21.opus",
+      "image": null,
+      "examples": [
+        "Welcome to my home. Please sit down."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c22",
+      "text_en": "Please sit down.",
+      "meaning_ar": "تفضّل بالجلوس.",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c22.opus",
+      "image": null,
+      "examples": [
+        "Please sit down. Tea?"
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c23",
+      "text_en": "It's very nice.",
+      "meaning_ar": "إنه جميل جداً.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c23.opus",
+      "image": null,
+      "examples": [
+        "Your flat? It's very nice."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c24",
+      "text_en": "It's small but nice.",
+      "meaning_ar": "إنه صغير لكنه جميل.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c24.opus",
+      "image": null,
+      "examples": [
+        "My room is small but nice."
+      ]
+    },
+    {
+      "id": "pre_a1.u06.c25",
+      "text_en": "How many rooms?",
+      "meaning_ar": "كم غرفة؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u06/c25.opus",
+      "image": null,
+      "examples": [
+        "Your new flat? How many rooms?"
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "pre_a1.u06.t1",
+      "title_ar": "بيتي",
+      "audio": "audio/pre_a1/u06/t1.opus",
+      "durationSec": 42,
+      "transcript": "Omar: Where do you live, Rana?\nRana: I live in a flat near the sea. It's on the second floor.\nOmar: How many rooms?\nRana: There are two bedrooms, a living room, a kitchen and a bathroom.\nOmar: Is there a balcony?\nRana: Yes, there is. I drink tea on the balcony every morning.\nOmar: Is there a garden?\nRana: No, there isn't. It's small but nice.",
+      "targetChunkIds": [
+        "pre_a1.u06.c01",
+        "pre_a1.u06.c03",
+        "pre_a1.u06.c05",
+        "pre_a1.u06.c06",
+        "pre_a1.u06.c07",
+        "pre_a1.u06.c08",
+        "pre_a1.u06.c13",
+        "pre_a1.u06.c14",
+        "pre_a1.u06.c16",
+        "pre_a1.u06.c17",
+        "pre_a1.u06.c24",
+        "pre_a1.u06.c25"
+      ]
+    },
+    {
+      "id": "pre_a1.u06.t2",
+      "title_ar": "زيارة",
+      "audio": "audio/pre_a1/u06/t2.opus",
+      "durationSec": 42,
+      "transcript": "Hassan: Welcome to my home. Come in!\nMona: Thank you. It's very nice.\nHassan: Please sit down. This is the living room.\nMona: There is a big window! Where is the kitchen?\nHassan: It's next to the living room. My wife is in the kitchen.\nMona: And where is the bathroom, please?\nHassan: The bathroom is next to the bedroom, on the left.\nMona: Thank you. I like your house!",
+      "targetChunkIds": [
+        "pre_a1.u06.c04",
+        "pre_a1.u06.c09",
+        "pre_a1.u06.c10",
+        "pre_a1.u06.c11",
+        "pre_a1.u06.c12",
+        "pre_a1.u06.c18",
+        "pre_a1.u06.c19",
+        "pre_a1.u06.c20",
+        "pre_a1.u06.c21",
+        "pre_a1.u06.c22",
+        "pre_a1.u06.c23"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "pre_a1.u06.s1",
+      "persona": "Omar, a colleague who wants to rent a flat and asks about yours",
+      "setting_ar": "زميلك يسألك عن بيتك لأنه يبحث عن شقة.",
+      "learnerGoal_ar": "صف بيتك: أين هو، وكم غرفة فيه، وماذا يوجد فيه.",
+      "targetChunkIds": [
+        "pre_a1.u06.c01",
+        "pre_a1.u06.c03",
+        "pre_a1.u06.c05",
+        "pre_a1.u06.c13",
+        "pre_a1.u06.c14",
+        "pre_a1.u06.c25"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "id": "pre_a1.u06.s2",
+      "persona": "Mona, a guest visiting your home for the first time",
+      "setting_ar": "ضيفة تزور بيتك أول مرة.",
+      "learnerGoal_ar": "رحّب بها، وأرها الغرف، وقل لها أين المطبخ والحمّام.",
+      "targetChunkIds": [
+        "pre_a1.u06.c20",
+        "pre_a1.u06.c21",
+        "pre_a1.u06.c22",
+        "pre_a1.u06.c18",
+        "pre_a1.u06.c19",
+        "pre_a1.u06.c09",
+        "pre_a1.u06.c11"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "id": "pre_a1.u06.s3",
+      "persona": "Hassan, a landlord showing you a flat",
+      "setting_ar": "صاحب شقة يريك شقة للإيجار.",
+      "learnerGoal_ar": "اسأله ثلاثة أسئلة بـ Is there a ...? وقل رأيك في الشقة.",
+      "targetChunkIds": [
+        "pre_a1.u06.c06",
+        "pre_a1.u06.c07",
+        "pre_a1.u06.c08",
+        "pre_a1.u06.c16",
+        "pre_a1.u06.c17",
+        "pre_a1.u06.c23",
+        "pre_a1.u06.c24"
+      ],
+      "maxTurns": 6
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pre_a1.u06.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u06.c01",
+            "pre_a1.u06.c03",
+            "pre_a1.u06.c05",
+            "pre_a1.u06.c06",
+            "pre_a1.u06.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Where do you live?",
+            "Do you live in a house or a flat?",
+            "How many rooms are there?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u06.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u06.c08",
+            "pre_a1.u06.c13",
+            "pre_a1.u06.c14",
+            "pre_a1.u06.c16",
+            "pre_a1.u06.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is there a balcony in your home?",
+            "Where is your kitchen?",
+            "Is your home near the sea?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u06.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u06.c24",
+            "pre_a1.u06.c25",
+            "pre_a1.u06.c04",
+            "pre_a1.u06.c09",
+            "pre_a1.u06.c10"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's in your living room?",
+            "Is there a garden?",
+            "What floor is your flat on?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u06.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u06.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u06.c11",
+            "pre_a1.u06.c12",
+            "pre_a1.u06.c18",
+            "pre_a1.u06.c19",
+            "pre_a1.u06.c20"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe your bedroom.",
+            "What do you like in your home?",
+            "Is your home big or small?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u06.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe your home: where it is, the rooms, and what there is in each room."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about your home.",
+            "Where do you drink tea at home?",
+            "How many windows are there in your room?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u06.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u06.c21",
+            "pre_a1.u06.c22",
+            "pre_a1.u06.c23",
+            "pre_a1.u06.c02",
+            "pre_a1.u06.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Welcome me to your home.",
+            "Where is the bathroom?",
+            "What's next to your kitchen?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "pre_a1.u06.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "pre_a1.u06.task",
+    "type": "final",
+    "prompt_ar": "صديق يسألك عن بيتك. صف بيتك: أين هو، وكم غرفة فيه، وماذا يوجد في غرفتين على الأقل، وما رأيك فيه.",
+    "prompt_en": "A friend asks about your home. Describe it: where it is, how many rooms it has, what there is in at least two rooms, and what you think of it.",
+    "timeLimitSec": 120,
+    "rubric": {
+      "id": "pre_a1.u06.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر مكان البيت فقط.",
+            "2": "ذكر عدد الغرف دون تفاصيل.",
+            "3": "وصف الغرف وبعض ما فيها.",
+            "4": "وصف البيت ومكانه وغرفتين بتفصيل وقال رأيه فيه."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "لا يتكلم إلا بعد صمت طويل.",
+            "2": "كلمات منفردة مع توقفات طويلة.",
+            "3": "جمل من كلمتين أو ثلاث مع توقفات.",
+            "4": "جمل قصيرة متصلة بإيقاع مقبول."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "لا تُفهم الكلمات.",
+            "2": "كلمات مفهومة لكن الجمل ناقصة.",
+            "3": "جمل بسيطة صحيحة غالباً مثل My name is.",
+            "4": "جمل بسيطة صحيحة مع I am و It is والأرقام."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على الأسئلة.",
+            "2": "يرد بنعم أو لا فقط.",
+            "3": "يرد بكلمة صحيحة ويطلب الإعادة أحياناً.",
+            "4": "يرد بجملة قصيرة ويسأل سؤالاً بسيطاً."
+          }
+        }
+      ]
+    }
+  }
+}

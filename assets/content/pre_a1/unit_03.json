@@ -1,0 +1,802 @@
+{
+  "schemaVersion": 1,
+  "id": "pre_a1.u03",
+  "stageId": "pre_a1",
+  "order": 1,
+  "topic_ar": "العائلة",
+  "goals_ar": [
+    "أسمّي أفراد عائلتي",
+    "أعرّف بفرد من عائلتي",
+    "أسأل عن عائلة غيري"
+  ],
+  "patterns": [
+    {
+      "id": "pre_a1.u03.p1",
+      "name_ar": "هذا / هؤلاء",
+      "formula": "This is my + فرد العائلة  ·  These are my + جمع",
+      "explanation_ar": "نستعمل This is لشخص واحد، و These are لأكثر من شخص.",
+      "examples": [
+        "This is my mother.",
+        "These are my sons.",
+        "This is my wife, Heba."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.p2",
+      "name_ar": "ملكية his و her",
+      "formula": "his + اسم (له)  ·  her + اسم (لها)",
+      "explanation_ar": "his للمذكر و her للمؤنث، وتأتي قبل الاسم.",
+      "examples": [
+        "His name is Karim.",
+        "Her name is Rana.",
+        "This is her son."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "pre_a1.u03.c01",
+      "text_en": "This is my ...",
+      "meaning_ar": "هذا/هذه ... ي",
+      "function": "introducing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c01.opus",
+      "image": null,
+      "examples": [
+        "This is my father."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c02",
+      "text_en": "These are my ...",
+      "meaning_ar": "هؤلاء ... ي",
+      "function": "introducing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c02.opus",
+      "image": null,
+      "examples": [
+        "These are my children."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c03",
+      "text_en": "mother",
+      "meaning_ar": "أم",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c03.opus",
+      "image": null,
+      "examples": [
+        "My mother is a teacher."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c04",
+      "text_en": "father",
+      "meaning_ar": "أب",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c04.opus",
+      "image": null,
+      "examples": [
+        "My father is at home."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c05",
+      "text_en": "brother",
+      "meaning_ar": "أخ",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c05.opus",
+      "image": null,
+      "examples": [
+        "My brother is tall."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c06",
+      "text_en": "sister",
+      "meaning_ar": "أخت",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c06.opus",
+      "image": null,
+      "examples": [
+        "My sister is a nurse."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c07",
+      "text_en": "wife",
+      "meaning_ar": "زوجة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c07.opus",
+      "image": null,
+      "examples": [
+        "This is my wife."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c08",
+      "text_en": "husband",
+      "meaning_ar": "زوج",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c08.opus",
+      "image": null,
+      "examples": [
+        "Her husband is a doctor."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c09",
+      "text_en": "son",
+      "meaning_ar": "ابن",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c09.opus",
+      "image": null,
+      "examples": [
+        "My son is five."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c10",
+      "text_en": "daughter",
+      "meaning_ar": "ابنة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c10.opus",
+      "image": null,
+      "examples": [
+        "My daughter is at school."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c11",
+      "text_en": "grandmother",
+      "meaning_ar": "جدة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c11.opus",
+      "image": null,
+      "examples": [
+        "My grandmother lives with us."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c12",
+      "text_en": "His name is ...",
+      "meaning_ar": "اسمه ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c12.opus",
+      "image": null,
+      "examples": [
+        "His name is Ali."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c13",
+      "text_en": "Her name is ...",
+      "meaning_ar": "اسمها ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c13.opus",
+      "image": null,
+      "examples": [
+        "Her name is Mona."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c14",
+      "text_en": "Who is this?",
+      "meaning_ar": "من هذا؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c14.opus",
+      "image": null,
+      "examples": [
+        "Nice photo! Who is this?"
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c15",
+      "text_en": "Are you married?",
+      "meaning_ar": "هل أنت متزوج؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c15.opus",
+      "image": null,
+      "examples": [
+        "Are you married, Omar?"
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c16",
+      "text_en": "Yes, I am.",
+      "meaning_ar": "نعم.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c16.opus",
+      "image": null,
+      "examples": [
+        "Are you a teacher? Yes, I am."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c17",
+      "text_en": "No, I'm not.",
+      "meaning_ar": "لا.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c17.opus",
+      "image": null,
+      "examples": [
+        "Are you tired? No, I'm not."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c18",
+      "text_en": "Do you have children?",
+      "meaning_ar": "هل عندك أطفال؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c18.opus",
+      "image": null,
+      "examples": [
+        "Do you have children?"
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c19",
+      "text_en": "a big family",
+      "meaning_ar": "عائلة كبيرة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c19.opus",
+      "image": null,
+      "examples": [
+        "I have a big family: eight people!"
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c20",
+      "text_en": "a small family",
+      "meaning_ar": "عائلة صغيرة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c20.opus",
+      "image": null,
+      "examples": [
+        "We are a small family."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c21",
+      "text_en": "He is a ...",
+      "meaning_ar": "هو ...(مهنة)",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c21.opus",
+      "image": null,
+      "examples": [
+        "He is a driver."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c22",
+      "text_en": "She is a ...",
+      "meaning_ar": "هي ...(مهنة)",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c22.opus",
+      "image": null,
+      "examples": [
+        "She is a student."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c23",
+      "text_en": "What a nice photo!",
+      "meaning_ar": "يا لها من صورة جميلة!",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/pre_a1/u03/c23.opus",
+      "image": null,
+      "examples": [
+        "What a nice photo! Is this your family?"
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c24",
+      "text_en": "They live in ...",
+      "meaning_ar": "هم يسكنون في ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c24.opus",
+      "image": null,
+      "examples": [
+        "They live in Khan Younis."
+      ]
+    },
+    {
+      "id": "pre_a1.u03.c25",
+      "text_en": "I love my family.",
+      "meaning_ar": "أحب عائلتي.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u03/c25.opus",
+      "image": null,
+      "examples": [
+        "I love my family very much."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "pre_a1.u03.t1",
+      "title_ar": "صورة العائلة",
+      "audio": "audio/pre_a1/u03/t1.opus",
+      "durationSec": 45,
+      "transcript": "Rana: What a nice photo! Who is this?\nHassan: This is my father. His name is Ahmad. He is a driver.\nRana: And who is this?\nHassan: This is my mother. Her name is Huda. She is a teacher.\nRana: Do you have brothers and sisters?\nHassan: Yes. This is my brother, Karim, and this is my sister, Nour.\nRana: You have a big family!\nHassan: Yes, and I love my family.",
+      "targetChunkIds": [
+        "pre_a1.u03.c01",
+        "pre_a1.u03.c03",
+        "pre_a1.u03.c04",
+        "pre_a1.u03.c05",
+        "pre_a1.u03.c06",
+        "pre_a1.u03.c12",
+        "pre_a1.u03.c13",
+        "pre_a1.u03.c14",
+        "pre_a1.u03.c19",
+        "pre_a1.u03.c21",
+        "pre_a1.u03.c22",
+        "pre_a1.u03.c23",
+        "pre_a1.u03.c25"
+      ]
+    },
+    {
+      "id": "pre_a1.u03.t2",
+      "title_ar": "هل أنت متزوج؟",
+      "audio": "audio/pre_a1/u03/t2.opus",
+      "durationSec": 48,
+      "transcript": "Mona: Are you married, Sami?\nSami: Yes, I am. This is my wife. Her name is Lina.\nMona: Do you have children?\nSami: Yes. These are my children. This is my son, Ali, and this is my daughter, Sara.\nMona: How old is your son?\nSami: He's six. And my daughter is four.\nMona: Where do your parents live?\nSami: They live in Gaza, with my grandmother.\nMona: That's nice. I have a small family: my husband and me.",
+      "targetChunkIds": [
+        "pre_a1.u03.c01",
+        "pre_a1.u03.c02",
+        "pre_a1.u03.c07",
+        "pre_a1.u03.c08",
+        "pre_a1.u03.c09",
+        "pre_a1.u03.c10",
+        "pre_a1.u03.c11",
+        "pre_a1.u03.c13",
+        "pre_a1.u03.c15",
+        "pre_a1.u03.c16",
+        "pre_a1.u03.c18",
+        "pre_a1.u03.c20",
+        "pre_a1.u03.c24"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "pre_a1.u03.s1",
+      "persona": "Rana, a friendly colleague looking at a family photo on your phone",
+      "setting_ar": "زميلتك ترى صورة عائلتك على هاتفك.",
+      "learnerGoal_ar": "عرّفها بثلاثة أفراد من عائلتك: الاسم والعمل.",
+      "targetChunkIds": [
+        "pre_a1.u03.c01",
+        "pre_a1.u03.c12",
+        "pre_a1.u03.c13",
+        "pre_a1.u03.c14",
+        "pre_a1.u03.c21",
+        "pre_a1.u03.c22"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "id": "pre_a1.u03.s2",
+      "persona": "Mona, a curious neighbour who asks about your family",
+      "setting_ar": "جارتك تسألك عن عائلتك.",
+      "learnerGoal_ar": "أجب عن أسئلتها: هل أنت متزوج؟ هل عندك أطفال؟ أين يسكن والداك؟",
+      "targetChunkIds": [
+        "pre_a1.u03.c15",
+        "pre_a1.u03.c16",
+        "pre_a1.u03.c17",
+        "pre_a1.u03.c18",
+        "pre_a1.u03.c09",
+        "pre_a1.u03.c10",
+        "pre_a1.u03.c24"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "id": "pre_a1.u03.s3",
+      "persona": "Sami, a new friend who shows you his family",
+      "setting_ar": "صديق جديد يعرّفك بعائلته.",
+      "learnerGoal_ar": "اسأله عن أفراد عائلته، ثم عرّفه بعائلتك.",
+      "targetChunkIds": [
+        "pre_a1.u03.c14",
+        "pre_a1.u03.c02",
+        "pre_a1.u03.c19",
+        "pre_a1.u03.c20",
+        "pre_a1.u03.c23",
+        "pre_a1.u03.c25"
+      ],
+      "maxTurns": 6
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pre_a1.u03.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u03.c01",
+            "pre_a1.u03.c03",
+            "pre_a1.u03.c04",
+            "pre_a1.u03.c05",
+            "pre_a1.u03.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Who is in your family?",
+            "What's your father's name?",
+            "Do you have a brother?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u03.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u03.c12",
+            "pre_a1.u03.c13",
+            "pre_a1.u03.c14",
+            "pre_a1.u03.c19",
+            "pre_a1.u03.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Are you married?",
+            "Do you have children?",
+            "What's your mother's name?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u03.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u03.c22",
+            "pre_a1.u03.c23",
+            "pre_a1.u03.c25",
+            "pre_a1.u03.c02",
+            "pre_a1.u03.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is your family big or small?",
+            "Where do your parents live?",
+            "What does your sister do?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u03.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u03.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u03.c08",
+            "pre_a1.u03.c09",
+            "pre_a1.u03.c10",
+            "pre_a1.u03.c11",
+            "pre_a1.u03.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Who is your favourite person in your family?",
+            "How old is your brother?",
+            "Do you live with your family?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u03.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Introduce your family: say who they are, their names, their ages and what they do."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about your family.",
+            "What do your parents do?",
+            "Do you love your family?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u03.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u03.c16",
+            "pre_a1.u03.c18",
+            "pre_a1.u03.c20",
+            "pre_a1.u03.c24",
+            "pre_a1.u03.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Show me a photo and tell me who is in it.",
+            "What's your son's or daughter's name?",
+            "Where does your grandmother live?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "pre_a1.u03.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "pre_a1.u03.task",
+    "type": "final",
+    "prompt_ar": "أرِ صديقاً صورة عائلتك وعرّفه بأربعة أفراد منها على الأقل: من هو، واسمه، وعمره أو عمله.",
+    "prompt_en": "Show a friend a photo of your family and introduce at least four people: who they are, their name, and their age or job.",
+    "timeLimitSec": 120,
+    "rubric": {
+      "id": "pre_a1.u03.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر فرداً واحداً.",
+            "2": "ذكر فردين بالاسم فقط.",
+            "3": "عرّف بثلاثة أفراد بالاسم ومعلومة.",
+            "4": "عرّف بأربعة أفراد أو أكثر بالاسم والعمر أو العمل."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "لا يتكلم إلا بعد صمت طويل.",
+            "2": "كلمات منفردة مع توقفات طويلة.",
+            "3": "جمل من كلمتين أو ثلاث مع توقفات.",
+            "4": "جمل قصيرة متصلة بإيقاع مقبول."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "لا تُفهم الكلمات.",
+            "2": "كلمات مفهومة لكن الجمل ناقصة.",
+            "3": "جمل بسيطة صحيحة غالباً مثل My name is.",
+            "4": "جمل بسيطة صحيحة مع I am و It is والأرقام."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على الأسئلة.",
+            "2": "يرد بنعم أو لا فقط.",
+            "3": "يرد بكلمة صحيحة ويطلب الإعادة أحياناً.",
+            "4": "يرد بجملة قصيرة ويسأل سؤالاً بسيطاً."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -43,24 +43,81 @@ def rubric(rid, task_ar, fluency, accuracy, interaction):
     }
 
 
+def load(name):
+    path = os.path.join(os.path.dirname(__file__), "specs", f"{name}.py")
+    if not os.path.exists(path):
+        return None
+    mod = importlib.util.spec_from_file_location(name, path)
+    m = importlib.util.module_from_spec(mod)
+    mod.loader.exec_module(m)
+    return m
+
+
 def build(sid):
-    spec_path = os.path.join(os.path.dirname(__file__), "specs", f"{sid}.py")
-    mod = importlib.util.spec_from_file_location(sid, spec_path)
-    s = importlib.util.module_from_spec(mod)
-    mod.loader.exec_module(s)
-    st, u = s.STAGE, s.UNIT
-    uid = f"{sid}.u01"
+    """الوحدة 1 في specs/<sid>.py مع وصف المرحلة، والوحدات 2–8 في specs/<sid>_uNN.py."""
+    base = load(sid)
+    out = os.path.join(ROOT, "assets", "content", sid)
+    if getattr(base, "UNIT", None) is None:
+        # مرحلة كُتبت وحدتها الأولى وملف مرحلتها يدوياً: نُبقيهما، ونأخذ أوصاف السلّم من الوحدة الأولى.
+        return build_keeping_unit_01(sid, out)
+    st = base.STAGE
+    written = {1: base.UNIT}
+    for n in range(2, 9):
+        m = load(f"{sid}_u{n:02d}")
+        if m is not None:
+            written[n] = m.UNIT
+    os.makedirs(out, exist_ok=True)
+    for n, u in written.items():
+        unit = build_unit(sid, n, st, u)
+        with open(os.path.join(out, f"unit_{n:02d}.json"), "w", encoding="utf-8") as fh:
+            json.dump(unit, fh, ensure_ascii=False, indent=2)
+            fh.write("\n")
+    stage = build_stage(sid, st, written)
+    with open(os.path.join(out, "stage.json"), "w", encoding="utf-8") as fh:
+        json.dump(stage, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
+    print(f"{sid}: الوحدات المكتوبة {sorted(written)}")
+
+
+def build_keeping_unit_01(sid, out):
+    with open(os.path.join(out, "stage.json"), encoding="utf-8") as fh:
+        stage = json.load(fh)
+    with open(os.path.join(out, "unit_01.json"), encoding="utf-8") as fh:
+        crit = json.load(fh)["finalTask"]["rubric"]["criteria"]
+    st = {k: [c["levels"][x] for x in "1234"] for k, c in
+          zip(["fluency_levels", "accuracy_levels", "interaction_levels"], crit[1:4])}
+    written = []
+    for n in range(2, 9):
+        m = load(f"{sid}_u{n:02d}")
+        if m is None:
+            continue
+        with open(os.path.join(out, f"unit_{n:02d}.json"), "w", encoding="utf-8") as fh:
+            json.dump(build_unit(sid, n, st, m.UNIT), fh, ensure_ascii=False, indent=2)
+            fh.write("\n")
+        written.append(n)
+    for u in stage["units"]:
+        if u["order"] in written:
+            u["file"] = f"unit_{u['order']:02d}.json"
+    with open(os.path.join(out, "stage.json"), "w", encoding="utf-8") as fh:
+        json.dump(stage, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
+    print(f"{sid}: الوحدة 1 كما هي، والمكتوبة الآن {written}")
+
+
+def build_unit(sid, n, st, u):
+    uid = f"{sid}.u{n:02d}"
+    un = f"u{n:02d}"
 
     chunks = []
     for i, (en, ar, fn, cefr, band, example) in enumerate(u["chunks"], 1):
         chunks.append({
             "id": f"{uid}.c{i:02d}", "text_en": en, "meaning_ar": ar, "function": fn, "cefr": cefr,
-            "freqBand": band, "audio": f"audio/{sid}/u01/c{i:02d}.opus", "image": None, "examples": [example],
+            "freqBand": band, "audio": f"audio/{sid}/{un}/c{i:02d}.opus", "image": None, "examples": [example],
         })
     texts = []
     for i, (title, transcript, dur) in enumerate(u["texts"], 1):
         texts.append({
-            "id": f"{uid}.t{i}", "title_ar": title, "audio": f"audio/{sid}/u01/t{i}.opus", "durationSec": dur,
+            "id": f"{uid}.t{i}", "title_ar": title, "audio": f"audio/{sid}/{un}/t{i}.opus", "durationSec": dur,
             "transcript": transcript,
             "targetChunkIds": [c["id"] for c in chunks if contains(transcript, c["text_en"])],
         })
@@ -78,7 +135,7 @@ def build(sid):
     pool = in1 + in2 + rest
     groups = [pool[i * 5:(i + 1) * 5] for i in range(5)]
     if any(len(g) < 5 for g in groups):
-        raise SystemExit(f"{sid}: العبارات أقل من 25")
+        raise SystemExit(f"{uid}: العبارات أقل من 25")
 
     p = u["prompts"]
     T1, T2, S1, S2, S3 = texts[0]["id"], texts[1]["id"], scenarios[0]["id"], scenarios[1]["id"], scenarios[2]["id"]
@@ -106,7 +163,7 @@ def build(sid):
         lesson(6, "إنتاج ختامي", T2, groups[4], None, final=True),
     ]
     tk = u["task"]
-    unit = {
+    return {
         "schemaVersion": 1, "id": uid, "stageId": sid, "order": 1, "topic_ar": u["topic_ar"], "goals_ar": u["goals_ar"],
         "patterns": [
             {"id": f"{uid}.p{i}", "name_ar": n, "formula": f, "explanation_ar": e, "examples": ex}
@@ -119,26 +176,23 @@ def build(sid):
             "rubric": rubric(f"{uid}.rubric", tk["task_levels"], st["fluency_levels"], st["accuracy_levels"], st["interaction_levels"]),
         },
     }
+
+
+def build_stage(sid, st, written):
     g = st["gate"]
     stage = {
         "schemaVersion": 1, "id": sid, "code": st["code"], "title_ar": st["title_ar"],
         "levelMin": st["levelMin"], "levelMax": st["levelMax"],
-        "units": [{"id": f"{sid}.u{i:02d}", "order": i, "topic_ar": t, "file": "unit_01.json" if i == 1 else None}
+        "units": [{"id": f"{sid}.u{i:02d}", "order": i, "topic_ar": t, "file": f"unit_{i:02d}.json" if i in written else None}
                   for i, t in enumerate(st["unit_topics"], 1)],
-        "canDos": [{"id": f"{sid}.cd{i:02d}", "text_ar": t, "linkedTaskIds": [f"{uid}.task", f"{sid}.gate"] if i <= 2 else [f"{sid}.gate"]}
+        "canDos": [{"id": f"{sid}.cd{i:02d}", "text_ar": t, "linkedTaskIds": [f"{sid}.u01.task", f"{sid}.gate"] if i <= 2 else [f"{sid}.gate"]}
                    for i, t in enumerate(st["can_dos"], 1)],
         "gateTask": {
             "id": f"{sid}.gate", "type": "gate", "prompt_ar": g["prompt_ar"], "prompt_en": g["prompt_en"], "timeLimitSec": g["timeLimitSec"],
             "rubric": rubric(f"{sid}.gate.rubric", g["task_levels"], st["fluency_levels"], st["accuracy_levels"], st["interaction_levels"]),
         },
     }
-    out = os.path.join(ROOT, "assets", "content", sid)
-    os.makedirs(out, exist_ok=True)
-    for name, obj in (("stage.json", stage), ("unit_01.json", unit)):
-        with open(os.path.join(out, name), "w", encoding="utf-8") as fh:
-            json.dump(obj, fh, ensure_ascii=False, indent=2)
-            fh.write("\n")
-    print(f"{sid}: {len(chunks)} عبارة، الحوار 1 يحوي {len(texts[0]['targetChunkIds'])}، والحوار 2 يحوي {len(texts[1]['targetChunkIds'])}")
+    return stage
 
 
 if __name__ == "__main__":

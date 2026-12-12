@@ -18,7 +18,15 @@
     "Nour": "af_heart",
     "Adam": "am_fenrir",
     "Rami": "am_michael",
-    "Maya": "af_heart"
+    "Maya": "af_heart",
+    "Waiter": "am_puck",
+    "Shopkeeper": "am_fenrir",
+    "Doctor": "am_fenrir",
+    "Seller": "am_puck",
+    "Woman": "af_bella",
+    "Man": "am_michael",
+    "Old Man": "am_fenrir",
+    "Receptionist": "af_kore"
   },
   "mp3Bitrate": "48k"
 }

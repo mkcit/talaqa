@@ -1,0 +1,800 @@
+{
+  "schemaVersion": 1,
+  "id": "a1.u07",
+  "stageId": "a1",
+  "order": 1,
+  "topic_ar": "الهوايات والعطلة",
+  "goals_ar": [
+    "أتحدث عن هواياتي ومنذ متى أمارسها",
+    "أسأل غيري عن هواياته",
+    "أحكي عن عطلة بالماضي البسيط"
+  ],
+  "patterns": [
+    {
+      "id": "a1.u07.p1",
+      "name_ar": "الهوايات بـ like + ing",
+      "formula": "I like/love/enjoy + verb-ing  ·  I'm good at + verb-ing",
+      "explanation_ar": "بعد like و love و enjoy و good at يأتي الفعل بـ ing.",
+      "examples": [
+        "I enjoy reading.",
+        "She loves swimming.",
+        "I'm good at drawing."
+      ]
+    },
+    {
+      "id": "a1.u07.p2",
+      "name_ar": "الماضي البسيط للعطلة",
+      "formula": "I went · I visited · I stayed · It was",
+      "explanation_ar": "نحكي ما حدث في العطلة بالماضي: الأفعال المنتظمة بـ ed، والشاذة تُحفظ.",
+      "examples": [
+        "I went to Jerusalem.",
+        "We stayed with my uncle.",
+        "It was wonderful."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a1.u07.c01",
+      "text_en": "What do you do in your free time?",
+      "meaning_ar": "ماذا تفعل في وقت فراغك؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u07/c01.opus",
+      "image": null,
+      "examples": [
+        "What do you do in your free time?"
+      ]
+    },
+    {
+      "id": "a1.u07.c02",
+      "text_en": "I enjoy ...",
+      "meaning_ar": "أستمتع بـ ...",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c02.opus",
+      "image": null,
+      "examples": [
+        "I enjoy reading history books."
+      ]
+    },
+    {
+      "id": "a1.u07.c03",
+      "text_en": "I love ...",
+      "meaning_ar": "أحب جداً ...",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u07/c03.opus",
+      "image": null,
+      "examples": [
+        "I love playing football."
+      ]
+    },
+    {
+      "id": "a1.u07.c04",
+      "text_en": "I'm good at ...",
+      "meaning_ar": "أنا جيد في ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c04.opus",
+      "image": null,
+      "examples": [
+        "I'm good at drawing."
+      ]
+    },
+    {
+      "id": "a1.u07.c05",
+      "text_en": "I'm not very good at ...",
+      "meaning_ar": "لست جيداً جداً في ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c05.opus",
+      "image": null,
+      "examples": [
+        "I'm not very good at cooking."
+      ]
+    },
+    {
+      "id": "a1.u07.c06",
+      "text_en": "I play football twice a week.",
+      "meaning_ar": "ألعب كرة القدم مرتين أسبوعياً.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c06.opus",
+      "image": null,
+      "examples": [
+        "I play football twice a week with my friends."
+      ]
+    },
+    {
+      "id": "a1.u07.c07",
+      "text_en": "How often do you ...?",
+      "meaning_ar": "كم مرة ...؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c07.opus",
+      "image": null,
+      "examples": [
+        "How often do you go swimming?"
+      ]
+    },
+    {
+      "id": "a1.u07.c08",
+      "text_en": "since I was a child",
+      "meaning_ar": "منذ كنت طفلاً",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c08.opus",
+      "image": null,
+      "examples": [
+        "I love drawing since I was a child."
+      ]
+    },
+    {
+      "id": "a1.u07.c09",
+      "text_en": "It helps me relax.",
+      "meaning_ar": "يساعدني على الاسترخاء.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c09.opus",
+      "image": null,
+      "examples": [
+        "I read every night. It helps me relax."
+      ]
+    },
+    {
+      "id": "a1.u07.c10",
+      "text_en": "That sounds fun!",
+      "meaning_ar": "يبدو ذلك ممتعاً!",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c10.opus",
+      "image": null,
+      "examples": [
+        "You go fishing? That sounds fun!"
+      ]
+    },
+    {
+      "id": "a1.u07.c11",
+      "text_en": "How about you?",
+      "meaning_ar": "وماذا عنك؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u07/c11.opus",
+      "image": null,
+      "examples": [
+        "I like reading. How about you?"
+      ]
+    },
+    {
+      "id": "a1.u07.c12",
+      "text_en": "Where did you go on holiday?",
+      "meaning_ar": "أين ذهبت في العطلة؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c12.opus",
+      "image": null,
+      "examples": [
+        "Where did you go on holiday last year?"
+      ]
+    },
+    {
+      "id": "a1.u07.c13",
+      "text_en": "I went to ...",
+      "meaning_ar": "ذهبت إلى ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u07/c13.opus",
+      "image": null,
+      "examples": [
+        "I went to the sea with my family."
+      ]
+    },
+    {
+      "id": "a1.u07.c14",
+      "text_en": "We stayed with ...",
+      "meaning_ar": "أقمنا عند ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c14.opus",
+      "image": null,
+      "examples": [
+        "We stayed with my uncle."
+      ]
+    },
+    {
+      "id": "a1.u07.c15",
+      "text_en": "It was wonderful.",
+      "meaning_ar": "كان رائعاً.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c15.opus",
+      "image": null,
+      "examples": [
+        "The trip? It was wonderful."
+      ]
+    },
+    {
+      "id": "a1.u07.c16",
+      "text_en": "It was boring.",
+      "meaning_ar": "كان مملاً.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c16.opus",
+      "image": null,
+      "examples": [
+        "The film was boring."
+      ]
+    },
+    {
+      "id": "a1.u07.c17",
+      "text_en": "What did you do there?",
+      "meaning_ar": "ماذا فعلت هناك؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c17.opus",
+      "image": null,
+      "examples": [
+        "Nice! What did you do there?"
+      ]
+    },
+    {
+      "id": "a1.u07.c18",
+      "text_en": "We visited ...",
+      "meaning_ar": "زرنا ...",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c18.opus",
+      "image": null,
+      "examples": [
+        "We visited the old city."
+      ]
+    },
+    {
+      "id": "a1.u07.c19",
+      "text_en": "We had a great time.",
+      "meaning_ar": "قضينا وقتاً رائعاً.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c19.opus",
+      "image": null,
+      "examples": [
+        "We had a great time at the beach."
+      ]
+    },
+    {
+      "id": "a1.u07.c20",
+      "text_en": "last summer",
+      "meaning_ar": "الصيف الماضي",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u07/c20.opus",
+      "image": null,
+      "examples": [
+        "Last summer we went to the sea."
+      ]
+    },
+    {
+      "id": "a1.u07.c21",
+      "text_en": "for a week",
+      "meaning_ar": "لمدة أسبوع",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u07/c21.opus",
+      "image": null,
+      "examples": [
+        "We stayed there for a week."
+      ]
+    },
+    {
+      "id": "a1.u07.c22",
+      "text_en": "I'd like to try ...",
+      "meaning_ar": "أود أن أجرّب ...",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c22.opus",
+      "image": null,
+      "examples": [
+        "I'd like to try swimming."
+      ]
+    },
+    {
+      "id": "a1.u07.c23",
+      "text_en": "Do you want to join us?",
+      "meaning_ar": "هل تريد أن تنضم إلينا؟",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c23.opus",
+      "image": null,
+      "examples": [
+        "We play on Friday. Do you want to join us?"
+      ]
+    },
+    {
+      "id": "a1.u07.c24",
+      "text_en": "I'd love to!",
+      "meaning_ar": "بكل سرور!",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c24.opus",
+      "image": null,
+      "examples": [
+        "Join you? I'd love to!"
+      ]
+    },
+    {
+      "id": "a1.u07.c25",
+      "text_en": "I don't have much free time.",
+      "meaning_ar": "ليس عندي وقت فراغ كثير.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u07/c25.opus",
+      "image": null,
+      "examples": [
+        "I work a lot. I don't have much free time."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a1.u07.t1",
+      "title_ar": "الهوايات",
+      "audio": "audio/a1/u07/t1.opus",
+      "durationSec": 68,
+      "transcript": "Ali: What do you do in your free time, Nour?\nNour: I enjoy reading, and I love drawing. I'm good at drawing faces.\nAli: That sounds fun! How often do you draw?\nNour: Almost every day. It helps me relax. I love it since I was a child. How about you?\nAli: I play football twice a week. I'm not very good at it, but I love it.\nNour: I'd like to try football!\nAli: Really? We play on Friday. Do you want to join us?\nNour: I'd love to! But I don't have much free time.",
+      "targetChunkIds": [
+        "a1.u07.c01",
+        "a1.u07.c02",
+        "a1.u07.c03",
+        "a1.u07.c04",
+        "a1.u07.c05",
+        "a1.u07.c06",
+        "a1.u07.c07",
+        "a1.u07.c08",
+        "a1.u07.c09",
+        "a1.u07.c10",
+        "a1.u07.c11",
+        "a1.u07.c22",
+        "a1.u07.c23",
+        "a1.u07.c24",
+        "a1.u07.c25"
+      ]
+    },
+    {
+      "id": "a1.u07.t2",
+      "title_ar": "العطلة",
+      "audio": "audio/a1/u07/t2.opus",
+      "durationSec": 70,
+      "transcript": "Mona: Where did you go on holiday last summer?\nAdam: I went to the north with my family. We stayed with my uncle for a week.\nMona: What did you do there?\nAdam: We visited the old city and the market. We swam in the sea every morning.\nMona: How was the food?\nAdam: Wonderful! My aunt cooks very well. We had a great time.\nMona: Was anything boring?\nAdam: The road. It was six hours! And you? Where did you go?\nMona: I stayed at home. It was boring, but I read three books!",
+      "targetChunkIds": [
+        "a1.u07.c12",
+        "a1.u07.c13",
+        "a1.u07.c14",
+        "a1.u07.c16",
+        "a1.u07.c17",
+        "a1.u07.c18",
+        "a1.u07.c19",
+        "a1.u07.c20",
+        "a1.u07.c21"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a1.u07.s1",
+      "persona": "Nour, a new friend who wants to find a shared hobby",
+      "setting_ar": "صديقة جديدة تسألك عن هواياتك.",
+      "learnerGoal_ar": "قل هوايتين لك وكم مرة تمارسهما ولماذا تحبهما، واسألها عن هواياتها.",
+      "targetChunkIds": [
+        "a1.u07.c01",
+        "a1.u07.c02",
+        "a1.u07.c04",
+        "a1.u07.c07",
+        "a1.u07.c09",
+        "a1.u07.c11"
+      ],
+      "maxTurns": 10
+    },
+    {
+      "id": "a1.u07.s2",
+      "persona": "Adam, a colleague just back from holiday",
+      "setting_ar": "زميلك عاد من العطلة ويسألك عن عطلتك الأخيرة.",
+      "learnerGoal_ar": "احكِ عن عطلة سابقة بالماضي: أين ذهبت، وأين أقمت، وماذا فعلت، وكيف كانت.",
+      "targetChunkIds": [
+        "a1.u07.c12",
+        "a1.u07.c13",
+        "a1.u07.c14",
+        "a1.u07.c15",
+        "a1.u07.c17",
+        "a1.u07.c18",
+        "a1.u07.c19"
+      ],
+      "maxTurns": 10
+    },
+    {
+      "id": "a1.u07.s3",
+      "persona": "Ali, a friend inviting you to a sports club",
+      "setting_ar": "صديقك يدعوك للانضمام إلى ناديه.",
+      "learnerGoal_ar": "اسأله عن النشاط ومواعيده، وقل هل أنت جيد فيه، ثم اقبل أو اعتذر.",
+      "targetChunkIds": [
+        "a1.u07.c23",
+        "a1.u07.c24",
+        "a1.u07.c25",
+        "a1.u07.c22",
+        "a1.u07.c05",
+        "a1.u07.c10"
+      ],
+      "maxTurns": 10
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1.u07.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u07.c01",
+            "a1.u07.c02",
+            "a1.u07.c03",
+            "a1.u07.c04",
+            "a1.u07.c05"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you do in your free time?",
+            "How often do you do it?",
+            "Why do you like it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u07.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u07.c06",
+            "a1.u07.c07",
+            "a1.u07.c08",
+            "a1.u07.c09",
+            "a1.u07.c10"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are you good at?",
+            "What are you not very good at?",
+            "What would you like to try?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u07.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u07.c11",
+            "a1.u07.c22",
+            "a1.u07.c23",
+            "a1.u07.c24",
+            "a1.u07.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Where did you go on your last holiday?",
+            "What did you do there?",
+            "Was it wonderful or boring?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u07.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u07.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u07.c12",
+            "a1.u07.c13",
+            "a1.u07.c14",
+            "a1.u07.c16",
+            "a1.u07.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a hobby you had as a child.",
+            "Do you have much free time?",
+            "What helps you relax?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u07.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Talk about your hobbies and tell the story of your last holiday: where you went and what you did."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe your perfect weekend.",
+            "Who do you spend your free time with?",
+            "Do you want to join my football team?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u07.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u07.c18",
+            "a1.u07.c19",
+            "a1.u07.c20",
+            "a1.u07.c21",
+            "a1.u07.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about your best holiday.",
+            "How long did you stay?",
+            "Would you go back?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a1.u07.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a1.u07.task",
+    "type": "final",
+    "prompt_ar": "في تعارف مع مجموعة جديدة، تحدّث دقيقتين عن هواياتك (ما هي، وكم مرة، ولماذا)، ثم احكِ عن أجمل عطلة قضيتها.",
+    "prompt_en": "Meeting a new group, speak for two minutes about your hobbies (what, how often, why), then tell them about your best holiday.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a1.u07.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر هواية واحدة بكلمة.",
+            "2": "تحدث عن الهوايات دون العطلة.",
+            "3": "تحدث عن الهوايات والعطلة بإيجاز.",
+            "4": "تحدث عن الهوايات بتفصيل وحكى العطلة بالماضي بترتيب واضح."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقف بعد كل كلمة تقريباً.",
+            "2": "جمل قصيرة جداً مع توقفات طويلة.",
+            "3": "جمل بسيطة متتابعة مع توقفات قليلة.",
+            "4": "كلام متصل بإيقاع مريح لجمل بسيطة."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع الفهم.",
+            "2": "أخطاء متكررة في الفعل مع he وshe لكن المعنى مفهوم.",
+            "3": "أخطاء قليلة في المضارع البسيط والأوقات.",
+            "4": "المضارع البسيط و at + الوقت وأسئلة do صحيحة غالباً."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد إلا بعد تكرار السؤال.",
+            "2": "يرد بكلمة أو كلمتين.",
+            "3": "يرد بجملة ويطلب الإعادة أو الإبطاء عند الحاجة.",
+            "4": "يرد بجملة أو أكثر ويسأل محاوره سؤالاً بسيطاً."
+          }
+        }
+      ]
+    }
+  }
+}

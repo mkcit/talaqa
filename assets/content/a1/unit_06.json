@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 1,
+  "id": "a1.u06",
+  "stageId": "a1",
+  "order": 1,
+  "topic_ar": "الطقس والفصول",
+  "goals_ar": [
+    "أصف الطقس اليوم",
+    "أتحدث عن الفصول وما أفعله فيها",
+    "أقول ما أحب من الطقس ولماذا"
+  ],
+  "patterns": [
+    {
+      "id": "a1.u06.p1",
+      "name_ar": "وصف الطقس بـ It's",
+      "formula": "It's + صفة (sunny, cold, windy)  ·  It's raining",
+      "explanation_ar": "في الإنجليزية نبدأ جملة الطقس بـ It، ولا نترك الفاعل.",
+      "examples": [
+        "It's sunny today.",
+        "It's very cold in January.",
+        "It's raining now."
+      ]
+    },
+    {
+      "id": "a1.u06.p2",
+      "name_ar": "المستقبل القريب بـ going to",
+      "formula": "It's going to + verb  ·  I'm going to + verb",
+      "explanation_ar": "لما نتوقعه بدليل أمامنا، أو لما خططنا له.",
+      "examples": [
+        "It's going to rain.",
+        "I'm going to stay at home.",
+        "Are you going to the beach?"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a1.u06.c01",
+      "text_en": "What's the weather like?",
+      "meaning_ar": "كيف الطقس؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u06/c01.opus",
+      "image": null,
+      "examples": [
+        "What's the weather like in Gaza today?"
+      ]
+    },
+    {
+      "id": "a1.u06.c02",
+      "text_en": "It's sunny.",
+      "meaning_ar": "الجو مشمس.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u06/c02.opus",
+      "image": null,
+      "examples": [
+        "It's sunny and warm."
+      ]
+    },
+    {
+      "id": "a1.u06.c03",
+      "text_en": "It's raining.",
+      "meaning_ar": "إنها تمطر.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u06/c03.opus",
+      "image": null,
+      "examples": [
+        "Take an umbrella. It's raining."
+      ]
+    },
+    {
+      "id": "a1.u06.c04",
+      "text_en": "It's cold.",
+      "meaning_ar": "الجو بارد.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u06/c04.opus",
+      "image": null,
+      "examples": [
+        "It's cold in the morning."
+      ]
+    },
+    {
+      "id": "a1.u06.c05",
+      "text_en": "It's hot.",
+      "meaning_ar": "الجو حار.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u06/c05.opus",
+      "image": null,
+      "examples": [
+        "It's very hot in August."
+      ]
+    },
+    {
+      "id": "a1.u06.c06",
+      "text_en": "It's windy.",
+      "meaning_ar": "الجو عاصف.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u06/c06.opus",
+      "image": null,
+      "examples": [
+        "It's windy near the sea."
+      ]
+    },
+    {
+      "id": "a1.u06.c07",
+      "text_en": "It's cloudy.",
+      "meaning_ar": "الجو غائم.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u06/c07.opus",
+      "image": null,
+      "examples": [
+        "It's cloudy, but it's not raining."
+      ]
+    },
+    {
+      "id": "a1.u06.c08",
+      "text_en": "It's going to rain.",
+      "meaning_ar": "ستمطر.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u06/c08.opus",
+      "image": null,
+      "examples": [
+        "Look at the sky. It's going to rain."
+      ]
+    },
+    {
+      "id": "a1.u06.c09",
+      "text_en": "in winter",
+      "meaning_ar": "في الشتاء",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u06/c09.opus",
+      "image": null,
+      "examples": [
+        "It rains a lot in winter."
+      ]
+    },
+    {
+      "id": "a1.u06.c10",
+      "text_en": "in summer",
+      "meaning_ar": "في الصيف",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u06/c10.opus",
+      "image": null,
+      "examples": [
+        "We go to the beach in summer."
+      ]
+    },
+    {
+      "id": "a1.u06.c11",
+      "text_en": "in spring",
+      "meaning_ar": "في الربيع",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u06/c11.opus",
+      "image": null,
+      "examples": [
+        "The flowers are beautiful in spring."
+      ]
+    },
+    {
+      "id": "a1.u06.c12",
+      "text_en": "My favourite season is ...",
+      "meaning_ar": "فصلي المفضل هو ...",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u06/c12.opus",
+      "image": null,
+      "examples": [
+        "My favourite season is autumn."
+      ]
+    },
+    {
+      "id": "a1.u06.c13",
+      "text_en": "because ...",
+      "meaning_ar": "لأن ...",
+      "function": "linking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u06/c13.opus",
+      "image": null,
+      "examples": [
+        "I like winter because I love rain."
+      ]
+    },
+    {
+      "id": "a1.u06.c14",
+      "text_en": "Take an umbrella.",
+      "meaning_ar": "خذ مظلة.",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u06/c14.opus",
+      "image": null,
+      "examples": [
+        "It's going to rain. Take an umbrella."
+      ]
+    },
+    {
+      "id": "a1.u06.c15",
+      "text_en": "Wear a jacket.",
+      "meaning_ar": "البس سترة.",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u06/c15.opus",
+      "image": null,
+      "examples": [
+        "It's cold tonight. Wear a jacket."
+      ]
+    },
+    {
+      "id": "a1.u06.c16",
+      "text_en": "What a beautiful day!",
+      "meaning_ar": "يا له من يوم جميل!",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u06/c16.opus",
+      "image": null,
+      "examples": [
+        "Sun and no wind. What a beautiful day!"
+      ]
+    },
+    {
+      "id": "a1.u06.c17",
+      "text_en": "It's terrible weather.",
+      "meaning_ar": "الطقس سيئ جداً.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u06/c17.opus",
+      "image": null,
+      "examples": [
+        "Rain and wind all day. It's terrible weather."
+      ]
+    },
+    {
+      "id": "a1.u06.c18",
+      "text_en": "I can't stand the heat.",
+      "meaning_ar": "لا أحتمل الحر.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 3,
+      "audio": "audio/a1/u06/c18.opus",
+      "image": null,
+      "examples": [
+        "I love summer, but I can't stand the heat."
+      ]
+    },
+    {
+      "id": "a1.u06.c19",
+      "text_en": "How hot does it get?",
+      "meaning_ar": "إلى أي حد يصبح الجو حاراً؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 3,
+      "audio": "audio/a1/u06/c19.opus",
+      "image": null,
+      "examples": [
+        "In your city, how hot does it get?"
+      ]
+    },
+    {
+      "id": "a1.u06.c20",
+      "text_en": "about thirty degrees",
+      "meaning_ar": "حوالي ثلاثين درجة",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u06/c20.opus",
+      "image": null,
+      "examples": [
+        "In summer it's about thirty degrees."
+      ]
+    },
+    {
+      "id": "a1.u06.c21",
+      "text_en": "I'm going to stay at home.",
+      "meaning_ar": "سأبقى في البيت.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u06/c21.opus",
+      "image": null,
+      "examples": [
+        "It's raining, so I'm going to stay at home."
+      ]
+    },
+    {
+      "id": "a1.u06.c22",
+      "text_en": "Let's go to the beach.",
+      "meaning_ar": "لنذهب إلى الشاطئ.",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u06/c22.opus",
+      "image": null,
+      "examples": [
+        "It's sunny. Let's go to the beach."
+      ]
+    },
+    {
+      "id": "a1.u06.c23",
+      "text_en": "Good idea!",
+      "meaning_ar": "فكرة جيدة!",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u06/c23.opus",
+      "image": null,
+      "examples": [
+        "The beach? Good idea!"
+      ]
+    },
+    {
+      "id": "a1.u06.c24",
+      "text_en": "Maybe tomorrow.",
+      "meaning_ar": "ربما غداً.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a1/u06/c24.opus",
+      "image": null,
+      "examples": [
+        "Not today. Maybe tomorrow."
+      ]
+    },
+    {
+      "id": "a1.u06.c25",
+      "text_en": "I feel cold.",
+      "meaning_ar": "أشعر بالبرد.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 2,
+      "audio": "audio/a1/u06/c25.opus",
+      "image": null,
+      "examples": [
+        "Close the window, please. I feel cold."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a1.u06.t1",
+      "title_ar": "الشاطئ",
+      "audio": "audio/a1/u06/t1.opus",
+      "durationSec": 68,
+      "transcript": "Huda: What a beautiful day! It's sunny and it's not windy.\nRami: Yes. Let's go to the beach.\nHuda: Good idea! How hot is it today?\nRami: About twenty-eight degrees.\nHuda: Great. In summer it's too hot for me. I can't stand the heat.\nRami: What's your favourite season?\nHuda: My favourite season is spring, because it's warm but not hot, and the flowers are beautiful.\nRami: Look at those clouds over the sea. Is it going to rain?\nHuda: Maybe. Take an umbrella, just in case.",
+      "targetChunkIds": [
+        "a1.u06.c02",
+        "a1.u06.c10",
+        "a1.u06.c12",
+        "a1.u06.c13",
+        "a1.u06.c14",
+        "a1.u06.c16",
+        "a1.u06.c18",
+        "a1.u06.c22",
+        "a1.u06.c23"
+      ]
+    },
+    {
+      "id": "a1.u06.t2",
+      "title_ar": "الشتاء",
+      "audio": "audio/a1/u06/t2.opus",
+      "durationSec": 70,
+      "transcript": "Omar: What's the weather like in Gaza in winter?\nSara: It's cold, and it rains a lot, especially in January. It's often windy near the sea.\nOmar: How cold does it get?\nSara: About eight degrees at night. I feel cold all the time!\nOmar: And what do you do on rainy days?\nSara: I'm going to stay at home, drink tea and read. That's my winter plan!\nOmar: I like winter because I love the rain.\nSara: Really? For me, it's terrible weather. Wear a jacket if you visit in winter!\nOmar: Maybe I'm going to visit in spring, then.",
+      "targetChunkIds": [
+        "a1.u06.c01",
+        "a1.u06.c04",
+        "a1.u06.c09",
+        "a1.u06.c11",
+        "a1.u06.c13",
+        "a1.u06.c15",
+        "a1.u06.c17",
+        "a1.u06.c21",
+        "a1.u06.c25"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a1.u06.s1",
+      "persona": "Huda, a friend calling to make plans for the weekend",
+      "setting_ar": "صديقتك تتصل لتخطط للعطلة وتسأل عن الطقس.",
+      "learnerGoal_ar": "صف الطقس اليوم، واقترح نشاطاً يناسبه، واتفقا على خطة.",
+      "targetChunkIds": [
+        "a1.u06.c01",
+        "a1.u06.c02",
+        "a1.u06.c08",
+        "a1.u06.c22",
+        "a1.u06.c23",
+        "a1.u06.c24"
+      ],
+      "maxTurns": 10
+    },
+    {
+      "id": "a1.u06.s2",
+      "persona": "Omar, a foreign visitor planning a trip to Gaza",
+      "setting_ar": "زائر أجنبي يسألك عن الطقس في بلدك في الفصول المختلفة.",
+      "learnerGoal_ar": "صف الطقس في الشتاء والصيف، وانصحه بأفضل فصل للزيارة وماذا يلبس.",
+      "targetChunkIds": [
+        "a1.u06.c09",
+        "a1.u06.c10",
+        "a1.u06.c11",
+        "a1.u06.c04",
+        "a1.u06.c05",
+        "a1.u06.c15",
+        "a1.u06.c20"
+      ],
+      "maxTurns": 10
+    },
+    {
+      "id": "a1.u06.s3",
+      "persona": "Rami, a colleague who complains about the weather",
+      "setting_ar": "زميلك يشتكي من الطقس دائماً.",
+      "learnerGoal_ar": "قل فصلك المفضل ولماذا، واختلف معه بلطف.",
+      "targetChunkIds": [
+        "a1.u06.c12",
+        "a1.u06.c13",
+        "a1.u06.c17",
+        "a1.u06.c18",
+        "a1.u06.c16",
+        "a1.u06.c19"
+      ],
+      "maxTurns": 10
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1.u06.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u06.c02",
+            "a1.u06.c10",
+            "a1.u06.c12",
+            "a1.u06.c13",
+            "a1.u06.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's the weather like today?",
+            "Is it hot or cold?",
+            "Is it going to rain?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u06.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u06.c16",
+            "a1.u06.c18",
+            "a1.u06.c22",
+            "a1.u06.c23",
+            "a1.u06.c01"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's the weather like in winter in your city?",
+            "What do you wear in winter?",
+            "Do you like rain?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u06.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u06.c04",
+            "a1.u06.c09",
+            "a1.u06.c11",
+            "a1.u06.c15",
+            "a1.u06.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's your favourite season? Why?",
+            "What do you do in summer?",
+            "How hot does it get?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u06.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u06.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u06.c21",
+            "a1.u06.c25",
+            "a1.u06.c03",
+            "a1.u06.c05",
+            "a1.u06.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you do on a rainy day?",
+            "Can you stand the heat?",
+            "What's the worst weather for you?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u06.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe the weather in your country in each season, your favourite season, and what you do in it."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe the four seasons in your country.",
+            "When is the best time to visit?",
+            "What's the weather like near the sea?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a1.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a1.u06.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a1.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a1.u06.c07",
+            "a1.u06.c08",
+            "a1.u06.c19",
+            "a1.u06.c20",
+            "a1.u06.c24"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "It's a beautiful day. What shall we do?",
+            "What are you going to do this weekend?",
+            "Do you check the weather every day?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a1.u06.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a1.u06.task",
+    "type": "final",
+    "prompt_ar": "صديق من بلد بعيد يخطط لزيارتك. صف الطقس في الفصول، وانصحه بأفضل وقت للزيارة وبما يلبسه، وقل ماذا ستفعلان معاً.",
+    "prompt_en": "A friend from far away plans to visit you. Describe the weather in each season, advise the best time to visit and what to wear, and say what you will do together.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a1.u06.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر الطقس بكلمة.",
+            "2": "وصف فصلاً واحداً.",
+            "3": "وصف الفصول ونصح بوقت للزيارة.",
+            "4": "وصف الفصول ونصح بالوقت والملابس واقترح أنشطة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقف بعد كل كلمة تقريباً.",
+            "2": "جمل قصيرة جداً مع توقفات طويلة.",
+            "3": "جمل بسيطة متتابعة مع توقفات قليلة.",
+            "4": "كلام متصل بإيقاع مريح لجمل بسيطة."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع الفهم.",
+            "2": "أخطاء متكررة في الفعل مع he وshe لكن المعنى مفهوم.",
+            "3": "أخطاء قليلة في المضارع البسيط والأوقات.",
+            "4": "المضارع البسيط و at + الوقت وأسئلة do صحيحة غالباً."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد إلا بعد تكرار السؤال.",
+            "2": "يرد بكلمة أو كلمتين.",
+            "3": "يرد بجملة ويطلب الإعادة أو الإبطاء عند الحاجة.",
+            "4": "يرد بجملة أو أكثر ويسأل محاوره سؤالاً بسيطاً."
+          }
+        }
+      ]
+    }
+  }
+}
