@@ -6,6 +6,9 @@ import 'package:memory_engine/memory_engine.dart';
 import 'package:session_engine/session_engine.dart';
 
 import '../../core/audio/audio_providers.dart';
+import '../../core/audio/audio_services.dart';
+import '../evaluation/evaluation_providers.dart';
+import '../evaluation/evaluation_store.dart';
 import '../../core/ui/strings.dart';
 import '../memory/memory_providers.dart';
 import '../memory/review_view.dart';
@@ -29,6 +32,7 @@ class SessionScreen extends StatefulWidget {
     required this.partnerTemplate,
     required this.memory,
     this.audio,
+    this.evaluation,
   });
 
   final SessionStore store;
@@ -41,6 +45,9 @@ class SessionScreen extends StatefulWidget {
   final String partnerTemplate;
   final MemoryDeps memory;
   final AudioDeps? audio;
+
+  /// طابور التقييم؛ فارغ إن لم يتوفر (المحادثة والمهمة تُحفظان دون تقييم).
+  final EvaluationDeps? evaluation;
 
   @override
   State<SessionScreen> createState() => _SessionScreenState();
@@ -127,6 +134,43 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
     } finally {
       if (mounted) setState(() => _busy = false);
     }
+  }
+
+  String _rubricText(Rubric r) =>
+      [for (final c in r.criteria) '${c.nameAr}: ${c.levels.entries.map((e) => '${e.key}=${e.value}').join('، ')}'].join('\n');
+
+  Future<void> _queueConversation(Scenario scenario, String transcript) async {
+    final e = widget.evaluation!;
+    final id = await e.recordings.save(
+      contextType: 'conversation',
+      contextId: '${widget.unit.id}/${scenario.id}',
+      take: Take(durationSec: 0, transcript: transcript, engine: 'paste'),
+    );
+    await e.store.enqueue(EvalRequest(
+      recordingId: id,
+      unitId: widget.unit.id,
+      contextType: 'conversation',
+      stageCode: widget.stageCode,
+      taskPrompt: '${scenario.settingAr}\n${scenario.learnerGoalAr}',
+      targetChunks: [for (final c in scenario.targetChunkIds) ?widget.unit.chunk(c)?.textEn],
+      rubric: 'محادثة حرة: قدّر التفاعل والدقة والطلاقة والثروة والتماسك من أدوار المتعلم وحده (لا أدوار الشريك).',
+      transcript: transcript,
+    ));
+  }
+
+  Future<void> _queueFinalTask(String recordingId, Take take) async {
+    final task = widget.unit.finalTask;
+    await widget.evaluation!.store.enqueue(EvalRequest(
+      recordingId: recordingId,
+      unitId: widget.unit.id,
+      contextType: 'task',
+      stageCode: widget.stageCode,
+      taskPrompt: task.promptEn,
+      targetChunks: [for (final c in widget.unit.chunks.take(12)) c.textEn],
+      rubric: _rubricText(task.rubric),
+      transcript: take.transcript!,
+      durationSec: take.durationSec,
+    ));
   }
 
   Future<String> _addChunk(Chunk chunk) async {
@@ -238,6 +282,8 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
                     onAddChunk: _addChunk,
                     audio: widget.audio,
                     contextPrefix: '${widget.unit.id}/${widget.lesson.id}',
+                    onConversationPasted: widget.evaluation == null ? null : _queueConversation,
+                    onFinalTaskTake: widget.evaluation == null ? null : _queueFinalTask,
                   ),
                 ]),
               ),

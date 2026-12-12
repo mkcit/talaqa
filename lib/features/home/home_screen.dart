@@ -3,6 +3,11 @@ import 'package:material_ui/material_ui.dart';
 import 'package:session_engine/session_engine.dart';
 
 import '../../core/audio/audio_providers.dart';
+import '../evaluation/evaluation_providers.dart';
+import '../evaluation/pending_screen.dart';
+import '../placement/placement_providers.dart';
+import '../placement/placement_screen.dart';
+import '../../core/providers.dart';
 import '../../core/ui/strings.dart';
 import '../session/session_providers.dart';
 import '../session/session_screen.dart';
@@ -28,12 +33,40 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     });
   }
 
+  Future<void> _openPlacement(BuildContext context, WidgetRef ref) async {
+    final navigator = Navigator.of(context);
+    final config = await ref.read(placementConfigProvider.future);
+    final learner = await ref.read(learnerIdProvider.future);
+    AudioDeps? audio;
+    EvaluationDeps? evaluation;
+    try {
+      audio = await ref.read(audioDepsProvider.future);
+    } catch (_) {}
+    try {
+      evaluation = await ref.read(evaluationDepsProvider.future);
+    } catch (_) {}
+    await navigator.push(MaterialPageRoute<void>(
+      builder: (_) => PlacementScreen(
+        config: config,
+        onComplete: (r) => ref.read(eventLogProvider).append(learnerId: learner, type: PlacementEvents.completed, payload: r),
+        audio: audio,
+        evaluation: evaluation,
+      ),
+    ));
+    ref.invalidate(placementResultProvider);
+    ref.invalidate(openEvaluationsCountProvider);
+  }
+
   Future<void> _open(BuildContext context, WidgetRef ref, HomeState h, SessionMode mode) async {
     final resume = h.resumable;
     // الصوت اختياري: إن تعذّر (منصة بلا ميكروفون مثلاً) تعمل الجلسة نصاً.
     AudioDeps? audio;
     try {
       audio = await ref.read(audioDepsProvider.future);
+    } catch (_) {}
+    EvaluationDeps? evaluation;
+    try {
+      evaluation = await ref.read(evaluationDepsProvider.future);
     } catch (_) {}
     late final SessionScreen screen;
     if (mode == SessionMode.full && resume != null) {
@@ -47,6 +80,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
         config: h.config,
         partnerTemplate: h.partnerTemplate,
         audio: audio,
+        evaluation: evaluation,
         memory: h.memory,
       );
     } else {
@@ -64,6 +98,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
         config: h.config,
         partnerTemplate: h.partnerTemplate,
         audio: audio,
+        evaluation: evaluation,
         memory: h.memory,
       );
     }
@@ -132,14 +167,31 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                 label: Text(minimumMinutes == null ? S.minimumSession : '${SessionMode.minimum.labelAr} · ${S.minutes(minimumMinutes)}'),
               ),
               const SizedBox(height: 24),
-              const _InfoCard(icon: Icons.school_outlined, title: S.levelCardTitle, value: S.levelUnknown),
+              _InfoCard(
+                icon: Icons.school_outlined,
+                title: S.levelCardTitle,
+                value: switch (ref.watch(placementResultProvider).value) {
+                  {'stage': final String s} => S.placementStage(s),
+                  _ => S.takePlacement,
+                },
+                onTap: () => _openPlacement(context, ref),
+              ),
               const _InfoCard(icon: Icons.local_fire_department_outlined, title: S.streakTitle, value: '0'),
               _InfoCard(
                 icon: Icons.style_outlined,
                 title: S.dueReviews,
                 value: counts == null ? S.loading : S.reviewCounts(counts.due, counts.newToday),
               ),
-              const _InfoCard(icon: Icons.content_paste_outlined, title: S.pendingEvaluations, value: '0'),
+              _InfoCard(
+                icon: Icons.content_paste_outlined,
+                title: S.pendingEvaluations,
+                value: '${ref.watch(openEvaluationsCountProvider).value ?? 0}',
+                onTap: () async {
+                  await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const PendingEvaluationsScreen()));
+                  ref.invalidate(openEvaluationsCountProvider);
+                  ref.invalidate(reviewCountsProvider);
+                },
+              ),
             ],
           ),
         ),
@@ -149,14 +201,21 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
 }
 
 class _InfoCard extends StatelessWidget {
-  const _InfoCard({required this.icon, required this.title, required this.value});
+  const _InfoCard({required this.icon, required this.title, required this.value, this.onTap});
 
   final IconData icon;
   final String title;
   final String value;
+  final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) => Card(
-        child: ListTile(leading: Icon(icon), title: Text(title), subtitle: Text(value)),
+        child: ListTile(
+          leading: Icon(icon),
+          title: Text(title),
+          subtitle: Text(value),
+          trailing: onTap == null ? null : const Icon(Icons.chevron_left_rounded),
+          onTap: onTap,
+        ),
       );
 }

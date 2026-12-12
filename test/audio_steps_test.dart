@@ -7,6 +7,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:memory_engine/memory_engine.dart';
 import 'package:talaqa/app.dart';
 import 'package:talaqa/core/audio/audio_providers.dart';
+import 'package:talaqa/core/audio/audio_services.dart';
 import 'package:talaqa/core/ui/strings.dart';
 import 'package:talaqa/features/memory/memory_providers.dart';
 import 'package:talaqa/features/memory/review_view.dart';
@@ -35,7 +36,15 @@ Future<void> _host(WidgetTester tester, Widget child) async {
   await tester.pumpAndSettle();
 }
 
-Widget _step(LessonStep step, AudioDeps? audio) => StepView(
+Widget _step(
+  LessonStep step,
+  AudioDeps? audio, {
+  Future<void> Function(Scenario, String)? onPasted,
+  Future<void> Function(String, Take)? onFinal,
+}) =>
+    StepView(
+      onConversationPasted: onPasted,
+      onFinalTaskTake: onFinal,
       step: step,
       unit: unit,
       drafts: SessionDrafts(),
@@ -120,6 +129,27 @@ void main() {
     expect(a.store.saved.single.contextType, 'task');
     expect(a.store.saved.single.contextId, 'a2_1.u01/l/final');
     expect(find.text(S.finalTaskSaved), findsOneWidget);
+  });
+
+  testWidgets('المهمة الختامية تُرسل إلى طابور التقييم إن سُمع كلام', (tester) async {
+    final a = FakeAudio(recognizer: FakeRecognizer(heard: 'hello everyone'));
+    final queued = <String>[];
+    await _host(tester, _step(stepOf('a2_1.u01.l6', StepType.finalTask), a.deps, onFinal: (id, t) async => queued.add('$id:${t.transcript}')));
+    await _recordOnce(tester);
+    expect(queued, ['rec-1:hello everyone']);
+    expect(find.text(S.taskQueued), findsOneWidget);
+  });
+
+  testWidgets('المحادثة: لصق نصها يحفظه للتقييم', (tester) async {
+    final pasted = <String>[];
+    await _host(tester, _step(stepOf('a2_1.u01.l1', StepType.freeConversation), null, onPasted: (s, t) async => pasted.add(t)));
+    final field = find.byKey(const ValueKey('conversation-paste'));
+    await tester.ensureVisible(field);
+    await tester.enterText(field, '  Me: hi\nClaude: hello  ');
+    await tester.tap(find.text(S.saveForEvaluation));
+    await tester.pumpAndSettle();
+    expect(pasted, ['Me: hi\nClaude: hello']);
+    expect(find.text(S.conversationQueued), findsOneWidget);
   });
 
   testWidgets('بلا خدمات صوت: الخطوات نص فقط مع ملاحظة', (tester) async {

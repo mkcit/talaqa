@@ -5,7 +5,7 @@ import '../../core/ui/theme.dart';
 import '../home/home_screen.dart';
 import '../memory/review_screen.dart';
 import '../more/more_screen.dart';
-import 'placeholder_screen.dart';
+import '../progress/progress_screen.dart';
 
 /// هيكل التنقل نفسه على الجهازين، والذي يتغير هو مكانه فقط:
 /// شريط سفلي على الهاتف، وشريط جانبي ثابت (على اليمين) في الشاشات العريضة.
@@ -29,7 +29,7 @@ class _AdaptiveShellState extends State<AdaptiveShell> {
   Widget _page(int i) => switch (i) {
         0 => const HomeScreen(),
         1 => const ReviewScreen(),
-        2 => const PlaceholderScreen(title: S.navProgress, message: S.progressPlaceholder),
+        2 => const ProgressScreen(),
         _ => const MoreScreen(),
       };
 

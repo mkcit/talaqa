@@ -55,10 +55,15 @@ final audioConfigProvider = FutureProvider<AudioConfig>((ref) async {
   return AudioConfig.fromJson(jsonDecode(text) as Map<String, dynamic>);
 });
 
-final audioDepsProvider = FutureProvider<AudioDeps>((ref) async {
-  final config = await ref.watch(audioConfigProvider.future);
+/// يحفظ التسجيلات (والنصوص الملصوقة) ومؤشراتها.
+final recordingStoreProvider = FutureProvider<RecordingStore>((ref) async {
   final learner = await ref.watch(learnerIdProvider.future);
   final assessment = await ref.watch(assessmentConfigProvider.future);
+  return DriftRecordingStore(ref.watch(databaseProvider), ref.watch(eventLogProvider), learner, assessment);
+});
+
+final audioDepsProvider = FutureProvider<AudioDeps>((ref) async {
+  final config = await ref.watch(audioConfigProvider.future);
   final speaker = ClipSpeaker(
     manifest: await ref.watch(speechManifestProvider.future),
     fallback: DeviceSpeaker(config, await ref.watch(speechProfileProvider.future)),
@@ -74,6 +79,6 @@ final audioDepsProvider = FutureProvider<AudioDeps>((ref) async {
     speaker: speaker,
     recorder: recorder,
     recognizer: createPlatformRecognizer(),
-    store: DriftRecordingStore(ref.watch(databaseProvider), ref.watch(eventLogProvider), learner, assessment),
+    store: await ref.watch(recordingStoreProvider.future),
   );
 });

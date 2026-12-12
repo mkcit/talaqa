@@ -37,7 +37,6 @@ abstract final class S {
   static const next = 'التالي';
   static const finishSession = 'أنهِ الجلسة';
   static const timeUp = 'انتهى الوقت المقترح لهذه الخطوة. أكمل براحتك أو انتقل للتالية.';
-  static const comingInBatch4 = 'لصق الحوار وتقييمه يُضاف في الدفعة 4 (التقييمات المعلّقة).';
   static const showTranscript = 'إظهار النص';
   static const hideTranscript = 'إخفاء النص';
   static const listenTwice = 'استمع مرتين: الأولى بلا نص، والثانية مع النص والعبارات المبرزة.';
@@ -101,7 +100,6 @@ abstract final class S {
   static const alreadyInCards = 'موجودة في بطاقاتك من قبل';
 
   // شاشات المرحلة القادمة
-  static const progressPlaceholder = 'لوحة التقدم والرسم الراداري تأتيان في المرحلة 1.';
 
   // المزيد
   static const systemCheck = 'فحص النظام';
@@ -142,8 +140,93 @@ abstract final class S {
   static String roundResult(String clock, int words, int wpm) => 'المدة $clock، $words كلمة تقريباً، نحو $wpm كلمة في الدقيقة';
   static String roundLocked(int n) => 'تُفتح بعد المحاولة ${n - 1}';
   static const finalTaskRecord = 'سجّل المهمة';
-  static const finalTaskSaved = 'حُفظت مهمتك. تقييمها بالمعايير مع Claude يُضاف في الدفعة 4.';
+  static const finalTaskSaved = 'حُفظت مهمتك.';
   static const sayIt = 'قُلها بصوتك';
   static const suggested = 'مقترح';
   static String matchPct(int pct) => 'طابقتَ $pct٪ من العبارة';
+
+  // ─── التقييمات (الدفعة 4) ───
+  static const evalWaiting = 'بانتظار التقييم';
+  static const evalNone = 'لا شيء ينتظر التقييم. المهمة الختامية والمحادثات الملصوقة تصل إلى هنا.';
+  static const evalStep1 = '1. انسخ الطلب وافتح Claude';
+  static const evalStep1Hint = 'ينسخ كل ما ينتظر في نص واحد. الصقه في محادثة جديدة مع Claude.';
+  static const evalCopyOpen = 'انسخ الكل وافتح Claude';
+  static const evalCopied = 'نُسخ الطلب. الصقه في محادثة جديدة مع Claude، ثم انسخ كتلة الكود من رده.';
+  static const evalCopyFailed = 'لم يسمح الجهاز بالنسخ. حاول مرة أخرى.';
+  static const evalStep2 = '2. الصق رد Claude';
+  static const evalPasteHint = 'الصق هنا كتلة الكود من رد Claude';
+  static const evalPasteFromClipboard = 'الصق من الحافظة';
+  static const evalSave = 'احفظ التقييم';
+  static const evalProblems = 'لم أستطع قبول النص:';
+  static const evalUnknownIds = 'بعض النتائج لعناصر غير منتظرة، فتجاهلتها:';
+  static String evalSaved(int n, int cards) =>
+      'حُفظ تقييم $n${cards > 0 ? '، وأُضيفت $cards بطاقات تصحيح من أخطائك' : ''}.';
+  static const evalFoundInClipboard = 'وجدتُ نتيجة تقييم في الحافظة. أستوردها؟';
+  static const evalImport = 'استورد';
+  static const cancel = 'إلغاء';
+  static const evalHistory = 'التقييمات السابقة';
+  static const evalStrengths = 'نقاط قوتك';
+  static const evalTopErrors = 'أهم الأخطاء';
+  static const evalSuggested = 'عبارة مقترحة';
+  static const evalDimensions = 'تقدير الأبعاد';
+  static String contextLabel(String t) => switch (t) {
+        'task' => 'المهمة الختامية',
+        'conversation' => 'محادثة',
+        'placement' => 'اختبار تحديد المستوى',
+        _ => 'تسجيل',
+      };
+  static const pasteConversation = 'الصق نص المحادثة';
+  static const pasteConversationHint = 'بعد انتهاء المحادثة في Claude، انسخ نصها كاملاً والصقه هنا';
+  static const saveForEvaluation = 'احفظ للتقييم';
+  static const conversationQueued = 'حُفظت المحادثة، وتنتظر التقييم في «التقييمات المعلّقة».';
+  static const taskQueued = 'تنتظر مهمتك التقييم في «التقييمات المعلّقة».';
+
+  // ─── لوحة التقدم ───
+  static const progressEmpty = 'يظهر تقدمك هنا بعد أول جلسة فيها تسجيل صوتي. ابدأ جلسة اليوم وسجّل في خطوة المحاكاة.';
+  static const yourLevel = 'مستواك الآن';
+  static String inStage(String code, int pct) => 'في المرحلة $code: $pct٪';
+  static String confidenceLabel(String c) => 'الثقة: $c';
+  static const lowConfidenceHint = 'الثقة منخفضة لقلة التسجيلات في آخر أسبوعين؛ تزيد مع كل جلسة.';
+  static String weakestHint(String d) => 'أضعف بُعد: $d. التركيز عليه يرفع مستواك أكثر من غيره.';
+  static const levelPending = 'يكتمل المستوى الكلي حين تتوفر الأبعاد الستة. ينقصك:';
+  static const levelPendingHow = 'النطق يأتي من المحاكاة، والطلاقة والدقة والثروة والتفاعل والتماسك من تقييم المهمة الختامية أو المحادثة في «التقييمات المعلّقة».';
+  static const dimensionsNow = 'الأبعاد الستة';
+  static const radarLegend = 'المساحة الملوّنة: الآن. الخط الرمادي: أول يوم.';
+  static const levelOverTime = 'المستوى عبر الأيام';
+  static const needsReview = 'بحاجة لمراجعة: اختلف التقييم الآلي عن المؤشرات';
+  static const beforeAfter = 'قبل وبعد';
+  static const beforeAfterHint = 'استمع إلى أول تسجيل لك ثم إلى آخر تسجيل.';
+  static const beforeAfterWaiting = 'يظهر هنا حين يكون لديك تسجيلان من المهمة الختامية أو تمرين 4/3/2.';
+  static String recordingOn(String label, DateTime d) => '$label · ${d.year}/${d.month}/${d.day}';
+  static const before = 'أول تسجيل';
+  static const after = 'آخر تسجيل';
+  static const play = 'تشغيل';
+  static const stop = 'إيقاف';
+
+  // ─── اختبار تحديد المستوى ───
+  static const placementTitle = 'اختبار تحديد المستوى';
+  static const placementIntro = 'ثلاث خطوات في نحو 15 دقيقة: هدفك، ثم اختبار مفردات سريع، ثم ثلاث مهام كلام قصيرة تُحفظ كتسجيل بداية تقارن به تقدمك لاحقاً.';
+  static const placementGoal = 'لماذا تتعلم الإنجليزية؟';
+  static const placementGoalHint = 'مثلاً: أتحدث بثقة في العمل';
+  static const placementDaily = 'كم دقيقة تستطيع يومياً؟';
+  static const placementStart = 'ابدأ';
+  static const vocabTitle = 'هل تعرف معنى هذه الكلمة؟';
+  static const vocabHint = 'أجب بصدق: بعض الكلمات مخترعة لا معنى لها، والتخمين يُخصم من النتيجة.';
+  static const iKnow = 'أعرفها';
+  static const iDontKnow = 'لا أعرفها';
+  static String itemOf(int i, int n) => '$i من $n';
+  static const speakingTitle = 'مهام الكلام';
+  static const speakingHint = 'تكلّم بحرية دقيقة أو أكثر لكل مهمة. لا بأس بالأخطاء: هذا تسجيل البداية.';
+  static String taskOf(int i, int n) => 'المهمة $i من $n';
+  static const recorded = 'سُجّلت ✓';
+  static const skip = 'تخطَّ';
+  static const placementResult = 'النتيجة الأولية';
+  static String vocabEstimate(int n) => 'تقدير مفرداتك: نحو $n كلمة';
+  static String startStage(String s) => 'مرحلة البداية المقترحة: $s';
+  static const unreliable = 'قلتَ «أعرفها» لكثير من الكلمات المخترعة، فالتقدير غير موثوق. أعد الاختبار لاحقاً بتأنٍّ.';
+  static const placementNextSteps = 'هذا تقدير أوّلي من المفردات. ستكتمل صورة مستواك حين تقيّم مهام الكلام من «التقييمات المعلّقة»، ويظهر في «التقدم».';
+  static const placementOnlyA21 = 'المحتوى المتاح الآن من المرحلة A2.1، فتبدأ منها مهما كانت النتيجة، وتُضاف المراحل الأخرى لاحقاً.';
+  static const done = 'تم';
+  static const takePlacement = 'اضغط لإجراء اختبار تحديد المستوى';
+  static String placementStage(String s) => 'تقدير البداية: $s';
 }

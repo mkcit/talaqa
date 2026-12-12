@@ -60,18 +60,7 @@ class DriftRecordingStore implements RecordingStore {
             transcript: Value(take.transcript),
             engine: take.engine,
           ));
-      for (final MapEntry(:key, :value) in valid.entries) {
-        final spec = _assessment.metrics[key];
-        if (spec == null) continue;
-        await _db.into(_db.metricSamples).insert(MetricSamplesCompanion.insert(
-              id: _uuid.v4(),
-              recordingId: id,
-              metricKey: key,
-              rawValue: value,
-              levelValue: toLevelValue(value, spec.thresholds, scaleMin: _assessment.scaleMin),
-              configVersion: _assessment.version,
-            ));
-      }
+      await insertMetricSamples(_db, id, valid, _assessment);
       await _log.append(learnerId: _learnerId, type: RecordingEvents.saved, payload: {
         'recordingId': id,
         'contextType': contextType,
@@ -85,5 +74,28 @@ class DriftRecordingStore implements RecordingStore {
       });
     });
     return id;
+  }
+}
+
+/// يحفظ المؤشرات المعروفة في الإعدادات مع رقم المستوى المقابل. المؤشر المجهول
+/// أو غير الرقمي يُتجاهل. يُستدعى داخل معاملة المستدعي.
+Future<void> insertMetricSamples(
+  AppDatabase db,
+  String recordingId,
+  Map<String, double> metrics,
+  AssessmentConfig config, {
+  Uuid uuid = const Uuid(),
+}) async {
+  for (final MapEntry(:key, :value) in metrics.entries) {
+    final spec = config.metrics[key];
+    if (spec == null || !value.isFinite) continue;
+    await db.into(db.metricSamples).insert(MetricSamplesCompanion.insert(
+          id: uuid.v4(),
+          recordingId: recordingId,
+          metricKey: key,
+          rawValue: value,
+          levelValue: toLevelValue(value, spec.thresholds, scaleMin: config.scaleMin),
+          configVersion: config.version,
+        ));
   }
 }

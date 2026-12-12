@@ -44,6 +44,8 @@ class StepView extends StatelessWidget {
     required this.onAddChunk,
     this.audio,
     this.contextPrefix = '',
+    this.onConversationPasted,
+    this.onFinalTaskTake,
   });
 
   final LessonStep step;
@@ -64,6 +66,12 @@ class StepView extends StatelessWidget {
   /// يميّز تسجيلات هذا الدرس عن غيره: الوحدة/الدرس.
   final String contextPrefix;
 
+  /// يحفظ نص محادثة Claude الملصوق ويرسله إلى طابور التقييم؛ فارغ إن لم يتوفر الطابور.
+  final Future<void> Function(Scenario scenario, String transcript)? onConversationPasted;
+
+  /// يرسل تسجيل المهمة الختامية إلى طابور التقييم.
+  final Future<void> Function(String recordingId, Take take)? onFinalTaskTake;
+
   InputText? get _text => unit.inputTexts.where((t) => t.id == step.ref).firstOrNull;
 
   @override
@@ -80,6 +88,7 @@ class StepView extends StatelessWidget {
           _PromptsPractice(prompts: step.prompts, audio: audio!, contextId: '$contextPrefix/guided'),
         StepType.guidedProduction => _PromptsStep(hint: S.guidedHint, prompts: step.prompts),
         StepType.freeConversation => _ConversationStep(
+            onPasted: onConversationPasted,
             scenario: unit.scenarios.firstWhere((s) => s.id == step.ref),
             unit: unit,
             onCopy: onCopyPartner,
@@ -87,7 +96,8 @@ class StepView extends StatelessWidget {
         StepType.fluency432 when audio != null =>
           _FluencyPractice(prompt: step.prompt ?? '', audio: audio!, contextId: '$contextPrefix/432'),
         StepType.fluency432 => _FluencyStep(prompt: step.prompt ?? ''),
-        StepType.finalTask => _FinalTaskStep(task: unit.finalTask, audio: audio, contextId: '$contextPrefix/final'),
+        StepType.finalTask =>
+          _FinalTaskStep(task: unit.finalTask, audio: audio, contextId: '$contextPrefix/final', onTake: onFinalTaskTake),
         StepType.reflection => _ReflectionStep(drafts: drafts, onMood: onMood),
       };
 }
@@ -319,11 +329,35 @@ class _FluencyStep extends StatelessWidget {
 
 // ─── المحادثة والمهمة والتأمل ─────────────────────────────────────────────
 
-class _ConversationStep extends StatelessWidget {
-  const _ConversationStep({required this.scenario, required this.unit, required this.onCopy});
+class _ConversationStep extends StatefulWidget {
+  const _ConversationStep({required this.scenario, required this.unit, required this.onCopy, this.onPasted});
   final Scenario scenario;
   final Unit unit;
   final Future<void> Function(Scenario) onCopy;
+  final Future<void> Function(Scenario, String)? onPasted;
+
+  @override
+  State<_ConversationStep> createState() => _ConversationStepState();
+}
+
+class _ConversationStepState extends State<_ConversationStep> {
+  final _text = TextEditingController();
+  bool _saved = false;
+
+  Scenario get scenario => widget.scenario;
+  Unit get unit => widget.unit;
+
+  @override
+  void dispose() {
+    _text.dispose();
+    super.dispose();
+  }
+
+  Future<void> _save() async {
+    if (_text.text.trim().isEmpty) return;
+    await widget.onPasted!(scenario, _text.text.trim());
+    if (mounted) setState(() => _saved = true);
+  }
 
   @override
   Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -341,20 +375,39 @@ class _ConversationStep extends StatelessWidget {
         ]),
         FilledButton.icon(
           style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(56)),
-          onPressed: () => onCopy(scenario),
+          onPressed: () => widget.onCopy(scenario),
           icon: const Icon(Icons.copy_rounded),
           label: const Text(S.copyPartner),
         ),
         const SizedBox(height: 12),
-        const _Note(icon: Icons.content_paste_outlined, text: S.comingInBatch4),
+        if (widget.onPasted != null)
+          _Panel(children: [
+            Text(S.pasteConversation, style: Theme.of(context).textTheme.titleSmall),
+            Directionality(
+              textDirection: TextDirection.ltr,
+              child: TextField(
+                key: const ValueKey('conversation-paste'),
+                controller: _text,
+                minLines: 3,
+                maxLines: 8,
+                enabled: !_saved,
+                decoration: const InputDecoration(border: OutlineInputBorder(), hintText: S.pasteConversationHint),
+              ),
+            ),
+            if (_saved)
+              const _Note(icon: Icons.check_circle_outline, text: S.conversationQueued)
+            else
+              FilledButton.tonal(onPressed: _save, child: const Text(S.saveForEvaluation)),
+          ]),
       ]);
 }
 
 class _FinalTaskStep extends StatelessWidget {
-  const _FinalTaskStep({required this.task, required this.audio, required this.contextId});
+  const _FinalTaskStep({required this.task, required this.audio, required this.contextId, this.onTake});
   final Task task;
   final AudioDeps? audio;
   final String contextId;
+  final Future<void> Function(String recordingId, Take take)? onTake;
 
   @override
   Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -368,7 +421,7 @@ class _FinalTaskStep extends StatelessWidget {
           for (final c in task.rubric.criteria) Text('• ${c.nameAr}: ${c.levels[c.levels.keys.last]}'),
         ]),
         if (audio case final a?)
-          _FinalTaskPractice(task: task, audio: a, contextId: contextId)
+          _FinalTaskPractice(task: task, audio: a, contextId: contextId, onQueued: onTake)
         else
           const _Note(icon: Icons.mic_none, text: S.audioUnavailable),
       ]);

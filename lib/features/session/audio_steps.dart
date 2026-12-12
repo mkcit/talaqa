@@ -216,10 +216,11 @@ class _FluencyPracticeState extends State<_FluencyPractice> {
 // ─── المهمة الختامية: تسجيل واحد طويل يُحفظ للتقييم بالمعايير ────────────
 
 class _FinalTaskPractice extends StatefulWidget {
-  const _FinalTaskPractice({required this.task, required this.audio, required this.contextId});
+  const _FinalTaskPractice({required this.task, required this.audio, required this.contextId, this.onQueued});
   final Task task;
   final AudioDeps audio;
   final String contextId;
+  final Future<void> Function(String recordingId, Take take)? onQueued;
 
   @override
   State<_FinalTaskPractice> createState() => _FinalTaskPracticeState();
@@ -227,16 +228,24 @@ class _FinalTaskPractice extends StatefulWidget {
 
 class _FinalTaskPracticeState extends State<_FinalTaskPractice> {
   Take? _take;
+  bool _queued = false;
 
   Future<void> _onTake(Take take) async {
     final rate = roughRate(take);
-    await widget.audio.store.save(
+    final id = await widget.audio.store.save(
       contextType: 'task',
       contextId: widget.contextId,
       take: take,
       extra: {'promptEn': widget.task.promptEn, 'wordCount': rate.words, 'wpmApprox': rate.wpm},
     );
-    if (mounted) setState(() => _take = take);
+    final queue = take.heardSomething && widget.onQueued != null;
+    if (queue) await widget.onQueued!(id, take);
+    if (mounted) {
+      setState(() {
+        _take = take;
+        _queued = queue;
+      });
+    }
   }
 
   @override
@@ -247,7 +256,7 @@ class _FinalTaskPracticeState extends State<_FinalTaskPractice> {
             Text(S.youSaid, style: Theme.of(context).textTheme.labelLarge),
             EnText(t.transcript!, style: _en(context, size: 15)),
           ],
-          const _Note(icon: Icons.check_circle_outline, text: S.finalTaskSaved),
+          _Note(icon: Icons.check_circle_outline, text: _queued ? S.taskQueued : S.finalTaskSaved),
         ],
         TakeButton(
           audio: widget.audio,

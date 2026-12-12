@@ -7,12 +7,17 @@ import 'package:talaqa/app.dart';
 import 'package:session_engine/session_engine.dart';
 import 'package:talaqa/core/audio/audio_providers.dart';
 import 'package:talaqa/core/providers.dart';
+import 'package:talaqa/features/evaluation/evaluation_providers.dart';
+import 'package:talaqa/features/progress/progress_screen.dart';
+import 'package:talaqa/features/placement/placement_providers.dart';
+import 'package:assessment_engine/assessment_engine.dart' show LevelHistory;
 import 'package:talaqa/features/memory/memory_providers.dart';
 import 'package:talaqa/features/session/session_providers.dart';
 import 'package:talaqa/features/session/session_store.dart';
 import 'package:talaqa/core/ui/strings.dart';
 
 import 'support/fake_audio.dart';
+import 'support/fake_evaluation_store.dart';
 import 'support/fake_card_store.dart';
 import 'support/fake_session_store.dart';
 
@@ -66,6 +71,17 @@ void main() {
       sessionStoreProvider.overrideWith((ref) async => store),
       cardStoreProvider.overrideWith((ref) async => FakeCardStore()),
       audioDepsProvider.overrideWith((ref) async => FakeAudio().deps),
+      evaluationStoreProvider.overrideWith((ref) async => FakeEvaluationStore()),
+      placementResultProvider.overrideWith((ref) async => null),
+      progressProvider.overrideWith((ref) async => ProgressData(
+            history: const LevelHistory([]),
+            config: await ref.watch(assessmentConfigProvider.future),
+            before: null,
+            after: null,
+            audio: (_) async => null,
+          )),
+      evaluationDepsProvider.overrideWith(
+          (ref) async => EvaluationDeps(store: FakeEvaluationStore(), recordings: FakeRecordingStore())),
     ]);
     addTearDown(container.dispose);
     // قراءة الملفات عملية حقيقية، فتبدأ وتُنتظر خارج الزمن الوهمي للاختبار.
@@ -126,8 +142,9 @@ void main() {
     await tester.pump(const Duration(milliseconds: 400));
     expect(find.widgetWithText(AppBar, S.navReview), findsOneWidget);
     await tester.tap(find.text(S.navProgress));
-    await tester.pumpAndSettle();
-    expect(find.text(S.progressPlaceholder), findsOneWidget);
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(find.widgetWithText(AppBar, S.navProgress), findsOneWidget);
     await tester.tap(find.text(S.navMore));
     await tester.pumpAndSettle();
     expect(find.text(S.systemCheck), findsOneWidget);

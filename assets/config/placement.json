@@ -1,0 +1,27 @@
+{
+  "_doc": "اختبار المفردات «أعرف / لا أعرف»: 8 كلمات من كل شريحة تكرار (كل شريحة ألف كلمة)، و10 كلمات مخترعة تكشف التخمين. تقدير حجم المفردات = مجموع (ألف × نسبة المعرفة المصحَّحة) لكل شريحة، والتصحيح: (الإصابة − الإنذار الكاذب) ÷ (1 − الإنذار الكاذب). انتماء الكلمات إلى الشرائح تقريبي، والنتيجة تقدير أوّلي يُصحَّح بتقييم مهام الكلام.",
+  "bandSize": 1000,
+  "bands": [
+    ["time", "house", "friend", "water", "open", "money", "family", "young"],
+    ["borrow", "kitchen", "quiet", "journey", "invite", "plenty", "lazy", "wedding"],
+    ["ancient", "rescue", "grateful", "harvest", "fierce", "puzzle", "wander", "tidy"],
+    ["reluctant", "glimpse", "stubborn", "verdict", "linger", "thrive", "dwell", "cramped"],
+    ["frugal", "scrutiny", "meticulous", "deter", "plight", "wary", "quell", "tenacious"]
+  ],
+  "pseudowords": ["plinder", "brastle", "morphet", "quelpish", "trindle", "sorvent", "blenture", "crandle", "voshing", "fethery"],
+  "maxFalseAlarmRate": 0.3,
+  "stageByVocab": [
+    {"min": 0, "stage": "A1"},
+    {"min": 1000, "stage": "A2.1"},
+    {"min": 1750, "stage": "A2.2"},
+    {"min": 2500, "stage": "B1.1"},
+    {"min": 3000, "stage": "B1.2"},
+    {"min": 3500, "stage": "B2.1"},
+    {"min": 4000, "stage": "B2.2"}
+  ],
+  "speakingTasks": [
+    {"id": "intro", "promptAr": "عرّف بنفسك: اسمك، ومن أين أنت، وأين تسكن، وماذا تعمل.", "promptEn": "Introduce yourself: your name, where you are from, where you live and what you do.", "maxSec": 90},
+    {"id": "describe", "promptAr": "صف بيتك أو الحي الذي تسكن فيه لشخص لم يزره.", "promptEn": "Describe your home or your neighbourhood to someone who has never been there.", "maxSec": 90},
+    {"id": "opinion", "promptAr": "ما رأيك: هل التعلّم من الهاتف أفضل من التعلّم في صف؟ ولماذا؟", "promptEn": "Is learning on a phone better than learning in a classroom? Why?", "maxSec": 90}
+  ]
+}
