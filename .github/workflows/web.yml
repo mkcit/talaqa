@@ -1,0 +1,43 @@
+# ينشر نسخة الويب على GitHub Pages عند كل رفع إلى main: https://mkcit.github.io/talaqa/
+# (تعمل على الآيفون مع الميكروفون، لأن الصفحة على https ومن غير إطار يمنعه).
+name: deploy-web
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.3
+          cache: true
+      - name: بناء الويب
+        run: flutter build web --release --no-web-resources-cdn --no-wasm-dry-run --base-href /talaqa/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/web
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
