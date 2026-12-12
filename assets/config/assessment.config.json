@@ -1,0 +1,58 @@
+{
+  "version": "2026.12.1",
+  "scale": { "min": 1.0, "max": 5.0 },
+  "displayDecimals": 2,
+  "stages": [
+    { "code": "A1", "min": 1.0 },
+    { "code": "A2.1", "min": 2.0 },
+    { "code": "A2.2", "min": 2.5 },
+    { "code": "B1.1", "min": 3.0 },
+    { "code": "B1.2", "min": 3.5 },
+    { "code": "B2.1", "min": 4.0 },
+    { "code": "B2.2", "min": 4.5 },
+    { "code": "C1", "min": 5.0 }
+  ],
+  "metrics": {
+    "speechRateWpm":               { "dimension": "fluency",     "source": "whisper",   "thresholds": [40, 65, 95, 120, 145] },
+    "meanLengthOfRun":             { "dimension": "fluency",     "source": "whisper",   "thresholds": [2, 3.5, 5.5, 8, 11] },
+    "pausesPerMin":                { "dimension": "fluency",     "source": "whisper",   "thresholds": [25, 18, 12, 8, 5] },
+    "errorsPer100Words":           { "dimension": "accuracy",    "source": "ai",        "thresholds": [30, 20, 12, 7, 4] },
+    "errorFreeClausePct":          { "dimension": "accuracy",    "source": "ai",        "thresholds": [30, 50, 65, 78, 88] },
+    "mtld":                        { "dimension": "range",       "source": "local",     "thresholds": [25, 35, 50, 65, 80] },
+    "beyond1000Pct":               { "dimension": "range",       "source": "freqList",  "thresholds": [2, 4, 7, 10, 13] },
+    "meanAsUnitLength":            { "dimension": "range",       "source": "local",     "thresholds": [4, 6, 8.5, 11, 14] },
+    "responseLatencySec":          { "dimension": "interaction", "source": "timing",    "thresholds": [6, 4, 2.5, 1.5, 1] },
+    "interactionMovesPer5Min":     { "dimension": "interaction", "source": "ai",        "thresholds": [0, 2, 4, 7, 10] },
+    "discourseMarkersPer200Words": { "dimension": "coherence",   "source": "markerList","thresholds": [1, 2, 4, 6, 8] },
+    "shadowingClarityPct":         { "dimension": "phonology",   "source": "alignment", "thresholds": [50, 65, 78, 88, 94] }
+  },
+  "dimensionWeights": {
+    "fluency": 0.20,
+    "range": 0.20,
+    "interaction": 0.20,
+    "accuracy": 0.15,
+    "phonology": 0.15,
+    "coherence": 0.10
+  },
+  "objectiveWeight": { "default": 0.7, "coherence": 0.5 },
+  "smoothingAlpha": 0.3,
+  "weakestLinkMargin": 0.5,
+  "aiDisagreementThreshold": 1.0,
+  "fluency": {
+    "pauseThresholdSec": 0.4,
+    "fillers": ["uh", "um", "er", "erm", "ah", "hmm", "mm"],
+    "l1Intrusions": ["يعني", "يلا", "طيب", "خلص"]
+  },
+  "mtld": { "ttrThreshold": 0.72, "minWords": 50 },
+  "confidence": { "windowDays": 14, "minSamples": 3, "minSpeechMinutes": 5 },
+  "gates": {
+    "consecutiveCheckpoints": 2,
+    "dimensionMarginBelowTop": 0.5,
+    "gateRubricMinScore": 3,
+    "recallMin": 0.85,
+    "recallWindowDays": 30,
+    "matureIntervalDays": 21,
+    "matureChunkShareMin": 0.8,
+    "canDoShareMin": 0.75
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "chunksPerUnit": { "min": 25, "max": 35 },
+  "patternsPerUnit": 2,
+  "inputTextsPerUnit": 2,
+  "scenariosPerUnit": 3,
+  "lessonsPerUnit": 6,
+  "lessonMinutes": 40,
+  "chunksPerNoticing": 5,
+  "unitsPerStage": 8,
+  "canDosPerStage": { "min": 12, "max": 20 },
+  "rubricScores": [1, 2, 3, 4],
+  "stageCodes": ["A2.1", "A2.2", "B1.1", "B1.2", "B2.1", "B2.2"],
+  "cefrLevels": ["A1", "A2", "B1", "B2", "C1"],
+  "chunkFunctions": [
+    "greeting", "introducing", "asking", "describing", "opinion", "request",
+    "repair", "time_gaining", "reacting", "closing", "advice", "linking"
+  ]
+}

@@ -1,0 +1,299 @@
+import 'dart:async';
+
+import 'package:curriculum/curriculum.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:memory_engine/memory_engine.dart';
+import 'package:session_engine/session_engine.dart';
+
+import '../../core/audio/audio_providers.dart';
+import '../../core/ui/strings.dart';
+import '../memory/memory_providers.dart';
+import '../memory/review_view.dart';
+import 'session_store.dart';
+import 'step_views.dart';
+
+/// مشغّل الجلسة اليومية: خطوة واحدة في كل وقت، بمؤقت ووقت مقترح.
+///
+/// الموضع يُحفظ كل [SessionConfig.checkpointSeconds] ثانية، وعند خروج التطبيق
+/// إلى الخلفية، وعند كل انتقال. فإن انقطعت الكهرباء تُستأنف الجلسة من الخطوة نفسها.
+class SessionScreen extends StatefulWidget {
+  const SessionScreen({
+    super.key,
+    required this.store,
+    required this.unit,
+    required this.lesson,
+    required this.plan,
+    required this.session,
+    required this.stageCode,
+    required this.config,
+    required this.partnerTemplate,
+    required this.memory,
+    this.audio,
+  });
+
+  final SessionStore store;
+  final Unit unit;
+  final Lesson lesson;
+  final SessionPlan plan;
+  final ActiveSession session;
+  final String stageCode;
+  final SessionConfig config;
+  final String partnerTemplate;
+  final MemoryDeps memory;
+  final AudioDeps? audio;
+
+  @override
+  State<SessionScreen> createState() => _SessionScreenState();
+}
+
+class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserver {
+  late SessionCursor _cursor = widget.session.cursor;
+  final _drafts = SessionDrafts();
+  Timer? _timer;
+  int _sinceCheckpoint = 0;
+  bool _busy = false;
+
+  String get _id => widget.session.sessionId;
+  LessonStep get _step => widget.plan.steps[_cursor.stepIndex];
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    _timer = Timer.periodic(const Duration(seconds: 1), (_) => _tick());
+  }
+
+  void _tick() {
+    if (_cursor.isComplete) return;
+    setState(() => _cursor = _cursor.tick(1));
+    if (++_sinceCheckpoint >= widget.config.checkpointSeconds) _checkpoint();
+  }
+
+  void _checkpoint() {
+    _sinceCheckpoint = 0;
+    if (!_cursor.isComplete) unawaited(widget.store.checkpoint(_id, _cursor));
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.resumed) _checkpoint();
+  }
+
+  @override
+  void dispose() {
+    _checkpoint();
+    _timer?.cancel();
+    WidgetsBinding.instance.removeObserver(this);
+    _drafts.dispose();
+    super.dispose();
+  }
+
+  /// يحفظ ما كتبه المتعلم في الخطوة الحالية قبل مغادرتها.
+  Future<void> _saveStepOutput() async {
+    switch (_step.type) {
+      case StepType.noticing:
+        // كل عبارة لوحظت تصبح بطاقتين: إنتاج من المعنى العربي، وإكمال من جملتك.
+        final now = DateTime.now().toUtc();
+        final cards = <StudyCard>[];
+        for (final id in _step.refs) {
+          final text = _drafts.sentenceFor(id).text.trim();
+          if (text.isNotEmpty) await widget.store.recordPersonalSentence(_id, id, text);
+          final chunk = widget.unit.chunk(id);
+          if (chunk != null) {
+            cards.addAll(cardsForNoticedChunk(chunk,
+                unitId: widget.unit.id, personalSentence: text.isEmpty ? null : text, now: now));
+          }
+        }
+        await widget.memory.store.addCards(cards);
+      case StepType.reflection:
+        final worked = _drafts.worked.text.trim();
+        final missing = _drafts.missing.text.trim();
+        if (worked.isNotEmpty || missing.isNotEmpty || _drafts.mood != null) {
+          await widget.store.recordReflection(_id, whatWorked: worked, missingPhrase: missing, mood: _drafts.mood);
+        }
+      default:
+        break;
+    }
+  }
+
+  Future<void> _next() async {
+    if (_busy) return;
+    setState(() => _busy = true);
+    try {
+      await _saveStepOutput();
+      final next = await widget.store.advance(_id, widget.plan, _cursor);
+      _sinceCheckpoint = 0;
+      if (mounted) setState(() => _cursor = next);
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
+  }
+
+  Future<String> _addChunk(Chunk chunk) async {
+    final added = await widget.memory.store
+        .addCards([cardForTappedChunk(chunk, unitId: widget.unit.id, now: DateTime.now().toUtc())]);
+    return added > 0 ? S.addedToCards : S.alreadyInCards;
+  }
+
+  Future<void> _copyPartner(Scenario scenario) async {
+    final text = partnerPrompt(
+      template: widget.partnerTemplate,
+      scenario: scenario,
+      unit: widget.unit,
+      stageCode: widget.stageCode,
+      config: widget.config,
+    );
+    final ok = await copyToClipboard(text);
+    if (ok) await widget.store.recordPartnerPromptCopied(_id, scenario.id);
+    if (!mounted) return;
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(ok ? S.copied : S.failed)));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (_cursor.isComplete) return _DoneView(plan: widget.plan, lesson: widget.lesson, cursor: _cursor);
+    final theme = Theme.of(context);
+    final steps = widget.plan.steps;
+    final remaining = _cursor.remainingSec(widget.plan);
+    final overtime = remaining < 0;
+    final nextLabel = _cursor.isLastStep(widget.plan)
+        ? S.finishSession
+        : '${S.next}: ${steps[_cursor.stepIndex + 1].type.labelAr}';
+
+    return Scaffold(
+      appBar: AppBar(
+        leading: IconButton(
+          tooltip: S.closeSession,
+          icon: const Icon(Icons.close),
+          onPressed: () => Navigator.of(context).pop(),
+        ),
+        title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text('${widget.plan.mode == SessionMode.minimum ? SessionMode.minimum.labelAr : widget.lesson.titleAr} · ${_step.type.labelAr}',
+              style: theme.textTheme.titleMedium),
+          Text(S.stepOf(_cursor.stepIndex + 1, steps.length), style: theme.textTheme.bodySmall),
+        ]),
+        actions: [
+          Padding(
+            padding: const EdgeInsetsDirectional.only(end: 16),
+            child: Directionality(
+              textDirection: TextDirection.ltr,
+              child: Text(formatClock(remaining),
+                  style: theme.textTheme.titleMedium?.copyWith(
+                    fontFeatures: const [FontFeature.tabularFigures()],
+                    color: overtime ? theme.colorScheme.tertiary : theme.colorScheme.primary,
+                  )),
+            ),
+          ),
+        ],
+        bottom: PreferredSize(
+          preferredSize: const Size.fromHeight(10),
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 6),
+            child: Row(spacing: 4, children: [
+              for (var i = 0; i < steps.length; i++)
+                Expanded(
+                  child: Container(
+                    height: 6,
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(3),
+                      color: i < _cursor.stepIndex
+                          ? theme.colorScheme.primary
+                          : i == _cursor.stepIndex
+                              ? theme.colorScheme.primary.withValues(alpha: 0.45)
+                              : theme.colorScheme.surfaceContainerHighest,
+                    ),
+                  ),
+                ),
+            ]),
+          ),
+        ),
+      ),
+      body: SafeArea(
+        child: Column(children: [
+          Expanded(
+            child: Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 720),
+                child: ListView(padding: const EdgeInsets.all(16), children: [
+                  if (overtime)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 12),
+                      child: Text(S.timeUp, style: TextStyle(color: theme.colorScheme.tertiary)),
+                    ),
+                  StepView(
+                    key: ValueKey(_cursor.stepIndex),
+                    step: _step,
+                    unit: widget.unit,
+                    drafts: _drafts,
+                    onCopyPartner: _copyPartner,
+                    onMood: (_) {},
+                    buildWarmup: () => ReviewSessionView(
+                      deps: widget.memory,
+                      audio: widget.audio,
+                      stageCode: widget.stageCode,
+                      limit: _step.minutes * Duration.secondsPerMinute ~/ widget.config.reviewSecondsPerCard,
+                    ),
+                    onAddChunk: _addChunk,
+                    audio: widget.audio,
+                    contextPrefix: '${widget.unit.id}/${widget.lesson.id}',
+                  ),
+                ]),
+              ),
+            ),
+          ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 720),
+              child: FilledButton(
+                style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(56)),
+                onPressed: _busy ? null : _next,
+                child: Text(nextLabel, style: const TextStyle(fontSize: 17)),
+              ),
+            ),
+          ),
+        ]),
+      ),
+    );
+  }
+}
+
+class _DoneView extends StatelessWidget {
+  const _DoneView({required this.plan, required this.lesson, required this.cursor});
+  final SessionPlan plan;
+  final Lesson lesson;
+  final SessionCursor cursor;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final minutes = (cursor.totalElapsedSec / Duration.secondsPerMinute).round();
+    return Scaffold(
+      body: SafeArea(
+        child: Center(
+          child: Padding(
+            padding: const EdgeInsets.all(24),
+            child: Column(mainAxisSize: MainAxisSize.min, spacing: 12, children: [
+              Icon(Icons.check_circle_rounded, size: 72, color: theme.colorScheme.primary),
+              Text(S.sessionDone, style: theme.textTheme.headlineMedium),
+              Text(
+                plan.mode == SessionMode.minimum ? S.sessionDoneMinimum : S.sessionDoneLesson(lesson.titleAr),
+                textAlign: TextAlign.center,
+                style: theme.textTheme.titleMedium,
+              ),
+              Text(S.sessionDuration(minutes)),
+              const SizedBox(height: 12),
+              FilledButton(
+                style: FilledButton.styleFrom(minimumSize: const Size(240, 52)),
+                onPressed: () => Navigator.of(context).pop(),
+                child: const Text(S.backHome),
+              ),
+            ]),
+          ),
+        ),
+      ),
+    );
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "engine": "kokoro-v1.0",
+  "lang": "en-us",
+  "narrator": "af_heart",
+  "speakers": {
+    "Sami": "am_michael",
+    "Lina": "af_heart",
+    "Ahmad": "am_puck",
+    "Huda": "af_bella",
+    "Teacher": "am_fenrir"
+  },
+  "mp3Bitrate": "48k"
+}

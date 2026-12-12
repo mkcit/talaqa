@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "minimumSession": {
+    "steps": [
+      { "type": "srs_warmup", "minutes": 5 },
+      { "type": "shadowing", "minutes": 5 }
+    ]
+  },
+  "reviewSecondsPerCard": 8,
+  "maxReviewMinutes": 7,
+  "checkpointSeconds": 5,
+  "partnerMaxWords": { "A2": 20, "B1": 35, "B2": 50 }
+}

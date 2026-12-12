@@ -1,0 +1,33 @@
+# يبني ملف تثبيت ويندوز على خوادم GitHub عند كل رفع إلى main، أو يدوياً من تبويب Actions.
+# الناتج يظهر في صفحة التشغيل تحت Artifacts باسم talaqa-windows.
+name: build-windows
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.3
+          cache: true
+      - name: الاختبارات
+        run: flutter test
+      - name: بناء التطبيق
+        run: flutter build windows --release
+      - name: ملف التثبيت (Inno Setup)
+        shell: pwsh
+        run: |
+          choco install innosetup --no-progress -y
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" installer\windows\talaqa.iss
+      - uses: actions/upload-artifact@v4
+        with:
+          name: talaqa-windows
+          path: build/installer/*.exe

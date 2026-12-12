@@ -1,0 +1,848 @@
+{
+ "engine": "kokoro-v1.0",
+ "items": {
+  "Ahmad, can you start?": {
+   "normal": "a2_1.u01/621119ced6acb7e1.mp3",
+   "slow": "a2_1.u01/f903b9e060279a0d.mp3"
+  },
+  "Ahmad|How do you spell that?": {
+   "normal": "a2_1.u01/d05eb4169b19ab1e.mp3",
+   "slow": "a2_1.u01/05112677654aa0bf.mp3"
+  },
+  "Ahmad|I really like cooking too, but I'm not very good at it!": {
+   "normal": "a2_1.u01/5102c90c607463ef.mp3",
+   "slow": "a2_1.u01/5b3e357f5561051a.mp3"
+  },
+  "Ahmad|I work as a driver.": {
+   "normal": "a2_1.u01/b93c07b72db816ee.mp3",
+   "slow": "a2_1.u01/8eb96db4e41a3716.mp3"
+  },
+  "Ahmad|I'm learning English because I want a better job.": {
+   "normal": "a2_1.u01/b9eb4fde4f9220d3.mp3",
+   "slow": "a2_1.u01/6e7ef634bc971fa4.mp3"
+  },
+  "Ahmad|I'm married with three children.": {
+   "normal": "a2_1.u01/55b8a9ad93c616c4.mp3",
+   "slow": "a2_1.u01/00496cee46711b1a.mp3"
+  },
+  "Ahmad|In my free time, I play football with my friends.": {
+   "normal": "a2_1.u01/6da14a8f0b2722b8.mp3",
+   "slow": "a2_1.u01/17ed40e2ba46dc32.mp3"
+  },
+  "Ahmad|Let me think...": {
+   "normal": "a2_1.u01/08deb0db8b76aa18.mp3",
+   "slow": "a2_1.u01/1c9ba2fd645dc715.mp3"
+  },
+  "Ahmad|My name is Ahmad.": {
+   "normal": "a2_1.u01/6796c66538e12f7d.mp3",
+   "slow": "a2_1.u01/f020e6fe9222f511.mp3"
+  },
+  "Ahmad|OK.": {
+   "normal": "a2_1.u01/8cc0a90350bc2bbf.mp3",
+   "slow": "a2_1.u01/3a2261bd6cab7f97.mp3"
+  },
+  "Ahmad|Really?": {
+   "normal": "a2_1.u01/9f6d45a01ab7b8c5.mp3",
+   "slow": "a2_1.u01/18b9add9b0a87a2d.mp3"
+  },
+  "Ahmad|Sorry, I didn't catch your name.": {
+   "normal": "a2_1.u01/537fe723c44fbf53.mp3",
+   "slow": "a2_1.u01/32befb565eeaed79.mp3"
+  },
+  "Ahmad|That's interesting.": {
+   "normal": "a2_1.u01/fdef7112d0c78b6b.mp3",
+   "slow": "a2_1.u01/49700560fb760fa5.mp3"
+  },
+  "And why are you here?": {
+   "normal": "a2_1.u01/c8e4f305d1ddad6a.mp3",
+   "slow": "a2_1.u01/374a57ee4899404b.mp3"
+  },
+  "And you?": {
+   "normal": "a2_1.u01/1b0d36a05b2a2615.mp3",
+   "slow": "a2_1.u01/5cb1935238c9ee04.mp3"
+  },
+  "But my father speaks it at work.": {
+   "normal": "a2_1.u01/2fe594acd3f17a9b.mp3",
+   "slow": "a2_1.u01/37d49d8999203b24.mp3"
+  },
+  "Can you introduce yourself?": {
+   "normal": "a2_1.u01/1f14881cb339297a.mp3",
+   "slow": "a2_1.u01/2f6a8c3ce0f447e0.mp3"
+  },
+  "Could you say that again, please?": {
+   "normal": "a2_1.u01/1e57c3ea04045dd1.mp3",
+   "slow": "a2_1.u01/9b30d89618b45c58.mp3"
+  },
+  "Do you live near here, or do you take the bus?": {
+   "normal": "a2_1.u01/891649f4529db83d.mp3",
+   "slow": "a2_1.u01/95f4ee4da33d3770.mp3"
+  },
+  "Do you live near here?": {
+   "normal": "a2_1.u01/b06a0217928dd605.mp3",
+   "slow": "a2_1.u01/17ccfeb16f9671fa.mp3"
+  },
+  "Does your family speak English at home?": {
+   "normal": "a2_1.u01/b1abc38dc9db1972.mp3",
+   "slow": "a2_1.u01/f583eaf4fb583d3f.mp3"
+  },
+  "Good evening, everyone.": {
+   "normal": "a2_1.u01/9c518b3c8ff45a64.mp3",
+   "slow": "a2_1.u01/6121737e67391e4a.mp3"
+  },
+  "Good evening, everyone. Today we're going to talk about ourselves. Ahmad, can you start? OK. Let me think... My name is Ahmad. I'm married with three children. I work as a driver. Thank you, Ahmad. What do you like doing? In my free time, I play football with my friends. I really like cooking too, but I'm not very good at it! Ha! Me too. And why are you here? I'm learning English because I want a better job. Great. Now, this is my friend Huda. She's new in our class. Hello, everyone. I'm a student at the university. I have two brothers and one sister. Sorry, I didn't catch your name. It's Huda. How do you spell that? H-U-D-A. What about your family, Huda? Does your family speak English at home? Could you say that again, please? Of course. Does your family speak English at home? Not really. But my father speaks it at work. He works in a hotel. Really? That's interesting.": {
+   "normal": "a2_1.u01/7e9d85759ca3c838.mp3",
+   "slow": "a2_1.u01/942b18355f4dd83d.mp3"
+  },
+  "Good morning!": {
+   "normal": "a2_1.u01/83cc36d4eddf0a5d.mp3",
+   "slow": "a2_1.u01/ba6c33b2ec3ab288.mp3"
+  },
+  "Good morning! Let me introduce myself. My name is Sami. I live in the building across the street. Oh, hello! Nice to meet you. I'm Lina. Nice to meet you too. Where are you from, Lina? I'm from Nablus, but I live in Gaza now. How about you? I'm originally from Rafah. What do you do? I work as a nurse at the hospital. And you? I'm a teacher. I teach maths at a school in this street. Do you live near here? Yes, just around the corner. Me too! So we're neighbours. Great! Sorry, my bus is here. It was nice talking to you. You too. See you later! See you! Have a nice day.": {
+   "normal": "a2_1.u01/72ac431575b8a140.mp3",
+   "slow": "a2_1.u01/ace23edc3e8cab47.mp3"
+  },
+  "Good morning, everyone. Let me introduce myself.": {
+   "normal": "a2_1.u01/f7ef0cb3316aadc3.mp3",
+   "slow": "a2_1.u01/70380596482c7219.mp3"
+  },
+  "Great!": {
+   "normal": "a2_1.u01/72f0688e2946b163.mp3",
+   "slow": "a2_1.u01/52bcbdeb1a24d522.mp3"
+  },
+  "Great.": {
+   "normal": "a2_1.u01/0f2aa1a10403739d.mp3",
+   "slow": "a2_1.u01/274fadc77ac4a0ac.mp3"
+  },
+  "H-U-D-A.": {
+   "normal": "a2_1.u01/decc55780530003c.mp3",
+   "slow": "a2_1.u01/067c5a9a0a8aab57.mp3"
+  },
+  "Ha!": {
+   "normal": "a2_1.u01/77e78303ca3385e9.mp3",
+   "slow": "a2_1.u01/ae00652c49a4a04a.mp3"
+  },
+  "Have a nice day.": {
+   "normal": "a2_1.u01/82330367b43dae5d.mp3",
+   "slow": "a2_1.u01/4aa7648659078b66.mp3"
+  },
+  "He works in a hotel.": {
+   "normal": "a2_1.u01/29f39dbffbe06d2a.mp3",
+   "slow": "a2_1.u01/174e9afb317cca6e.mp3"
+  },
+  "Hello, everyone.": {
+   "normal": "a2_1.u01/e42cba4e196d8a27.mp3",
+   "slow": "a2_1.u01/3d14ebf098ef1da9.mp3"
+  },
+  "Hi, I'm Sara. Nice to meet you.": {
+   "normal": "a2_1.u01/3ee1a22136235eb9.mp3",
+   "slow": "a2_1.u01/8adc4b8112f7b7dc.mp3"
+  },
+  "How about you?": {
+   "normal": "a2_1.u01/d8b265d49745a9a5.mp3",
+   "slow": "a2_1.u01/13fb2c8d81ee4a5d.mp3"
+  },
+  "How do you spell that?": {
+   "normal": "a2_1.u01/fbb6a289a627000d.mp3",
+   "slow": "a2_1.u01/0a14c052466164e0.mp3"
+  },
+  "How do you spell your name?": {
+   "normal": "a2_1.u01/7fe660bd5793455e.mp3",
+   "slow": "a2_1.u01/5bb681d6a4318dbc.mp3"
+  },
+  "Huda|But my father speaks it at work.": {
+   "normal": "a2_1.u01/2fe594acd3f17a9b.mp3",
+   "slow": "a2_1.u01/37d49d8999203b24.mp3"
+  },
+  "Huda|Could you say that again, please?": {
+   "normal": "a2_1.u01/607ea0bf0e85d503.mp3",
+   "slow": "a2_1.u01/09ee90fa8bfcdb19.mp3"
+  },
+  "Huda|H-U-D-A.": {
+   "normal": "a2_1.u01/decc55780530003c.mp3",
+   "slow": "a2_1.u01/067c5a9a0a8aab57.mp3"
+  },
+  "Huda|He works in a hotel.": {
+   "normal": "a2_1.u01/29f39dbffbe06d2a.mp3",
+   "slow": "a2_1.u01/174e9afb317cca6e.mp3"
+  },
+  "Huda|Hello, everyone.": {
+   "normal": "a2_1.u01/e42cba4e196d8a27.mp3",
+   "slow": "a2_1.u01/3d14ebf098ef1da9.mp3"
+  },
+  "Huda|I have two brothers and one sister.": {
+   "normal": "a2_1.u01/19147160a45ae84a.mp3",
+   "slow": "a2_1.u01/4d427e1b0de33250.mp3"
+  },
+  "Huda|I'm a student at the university.": {
+   "normal": "a2_1.u01/68632ec128975cd0.mp3",
+   "slow": "a2_1.u01/737ddb95ede3b37a.mp3"
+  },
+  "Huda|It's Huda.": {
+   "normal": "a2_1.u01/0412481d8bc1e04d.mp3",
+   "slow": "a2_1.u01/bbecf356e16beb2c.mp3"
+  },
+  "Huda|Not really.": {
+   "normal": "a2_1.u01/3142ba0e675b829b.mp3",
+   "slow": "a2_1.u01/d27b1774cf679836.mp3"
+  },
+  "I have to go now. It was nice talking to you.": {
+   "normal": "a2_1.u01/6ba71098cba20283.mp3",
+   "slow": "a2_1.u01/e3971ad0488ff72d.mp3"
+  },
+  "I have two brothers and one sister.": {
+   "normal": "a2_1.u01/7b528a47f7ec2042.mp3",
+   "slow": "a2_1.u01/a0779d6303716e03.mp3"
+  },
+  "I have two brothers and one sister. I'm the oldest.": {
+   "normal": "a2_1.u01/ad22add72dd7ea02.mp3",
+   "slow": "a2_1.u01/9ebcffd70de6509f.mp3"
+  },
+  "I live in ...": {
+   "normal": "a2_1.u01/d1b27be3c24ade3c.mp3",
+   "slow": "a2_1.u01/cf6b21a7e5b7f265.mp3"
+  },
+  "I live in Gaza, but I'm originally from Jaffa.": {
+   "normal": "a2_1.u01/0f711641966a9620.mp3",
+   "slow": "a2_1.u01/f41bdb2e60d0cd44.mp3"
+  },
+  "I live in Nuseirat with my family.": {
+   "normal": "a2_1.u01/397337057f83105e.mp3",
+   "slow": "a2_1.u01/e0002726a66e01b0.mp3"
+  },
+  "I live in the building across the street.": {
+   "normal": "a2_1.u01/1e5f4a538b781466.mp3",
+   "slow": "a2_1.u01/33ab6a50a3509ff7.mp3"
+  },
+  "I love tea. Me too!": {
+   "normal": "a2_1.u01/840ca1f29cf392f7.mp3",
+   "slow": "a2_1.u01/383838f5bf4b7257.mp3"
+  },
+  "I really like ...": {
+   "normal": "a2_1.u01/3a61c1c00ece315d.mp3",
+   "slow": "a2_1.u01/e3a645f84e7c9282.mp3"
+  },
+  "I really like computers.": {
+   "normal": "a2_1.u01/58e61211440dc32c.mp3",
+   "slow": "a2_1.u01/e1339f2a14b668c1.mp3"
+  },
+  "I really like cooking too, but I'm not very good at it!": {
+   "normal": "a2_1.u01/5102c90c607463ef.mp3",
+   "slow": "a2_1.u01/5b3e357f5561051a.mp3"
+  },
+  "I teach maths at a school in this street.": {
+   "normal": "a2_1.u01/989ecc11c5776718.mp3",
+   "slow": "a2_1.u01/311f6532564ac2d2.mp3"
+  },
+  "I work as a ...": {
+   "normal": "a2_1.u01/8b046eb073f882e0.mp3",
+   "slow": "a2_1.u01/819372196b721ed3.mp3"
+  },
+  "I work as a computer teacher.": {
+   "normal": "a2_1.u01/dfe48fcf5858e638.mp3",
+   "slow": "a2_1.u01/6fbaa1309c01b66d.mp3"
+  },
+  "I work as a driver.": {
+   "normal": "a2_1.u01/b93c07b72db816ee.mp3",
+   "slow": "a2_1.u01/8eb96db4e41a3716.mp3"
+  },
+  "I work as a nurse at the hospital.": {
+   "normal": "a2_1.u01/ba9b115c2c44b4a9.mp3",
+   "slow": "a2_1.u01/884210720c980109.mp3"
+  },
+  "I'm Lina.": {
+   "normal": "a2_1.u01/2857deb027defb67.mp3",
+   "slow": "a2_1.u01/d155df712463b762.mp3"
+  },
+  "I'm a student at the university.": {
+   "normal": "a2_1.u01/68632ec128975cd0.mp3",
+   "slow": "a2_1.u01/737ddb95ede3b37a.mp3"
+  },
+  "I'm a teacher.": {
+   "normal": "a2_1.u01/1dc0fa25d41e2ec6.mp3",
+   "slow": "a2_1.u01/f4bf8cbc537a19c1.mp3"
+  },
+  "I'm from ...": {
+   "normal": "a2_1.u01/3054dc98d8b5cd0f.mp3",
+   "slow": "a2_1.u01/4a8f46ed76de13ce.mp3"
+  },
+  "I'm from Gaza. How about you?": {
+   "normal": "a2_1.u01/e0a1cbfb8d644f35.mp3",
+   "slow": "a2_1.u01/97760a6c9b6163d4.mp3"
+  },
+  "I'm from Nablus, but I live in Gaza now.": {
+   "normal": "a2_1.u01/707388b90dafff08.mp3",
+   "slow": "a2_1.u01/00d295472db9a401.mp3"
+  },
+  "I'm from Palestine.": {
+   "normal": "a2_1.u01/1e46b969a7b47ca4.mp3",
+   "slow": "a2_1.u01/c559f6bc0a77e4d0.mp3"
+  },
+  "I'm learning English because ...": {
+   "normal": "a2_1.u01/923fac706af3f3f8.mp3",
+   "slow": "a2_1.u01/ca0b0f332531b20f.mp3"
+  },
+  "I'm learning English because I want a better job.": {
+   "normal": "a2_1.u01/b9eb4fde4f9220d3.mp3",
+   "slow": "a2_1.u01/6e7ef634bc971fa4.mp3"
+  },
+  "I'm learning English because I want to travel.": {
+   "normal": "a2_1.u01/ea8b53bbdbaaf21f.mp3",
+   "slow": "a2_1.u01/0bc34bd80a00365e.mp3"
+  },
+  "I'm married with ... children.": {
+   "normal": "a2_1.u01/9dfaf7c5556f4e88.mp3",
+   "slow": "a2_1.u01/98cd5b1052a58ff0.mp3"
+  },
+  "I'm married with three children.": {
+   "normal": "a2_1.u01/b9bf29b142cb1be2.mp3",
+   "slow": "a2_1.u01/c8a937ebb3dcacf7.mp3"
+  },
+  "I'm not very good at ...": {
+   "normal": "a2_1.u01/6007ab9e378ebe05.mp3",
+   "slow": "a2_1.u01/ec67515f508ec2db.mp3"
+  },
+  "I'm not very good at cooking.": {
+   "normal": "a2_1.u01/747f0bdecee8237f.mp3",
+   "slow": "a2_1.u01/2e291fd7865ae84c.mp3"
+  },
+  "I'm originally from ...": {
+   "normal": "a2_1.u01/745e76c430257252.mp3",
+   "slow": "a2_1.u01/0b3de3e105a77831.mp3"
+  },
+  "I'm originally from Rafah.": {
+   "normal": "a2_1.u01/b30a2049c3e5c072.mp3",
+   "slow": "a2_1.u01/7c7acdcaf4055583.mp3"
+  },
+  "In my free time, I ...": {
+   "normal": "a2_1.u01/e57eca97a5d5fb22.mp3",
+   "slow": "a2_1.u01/323175802d186c09.mp3"
+  },
+  "In my free time, I play football with my friends.": {
+   "normal": "a2_1.u01/6da14a8f0b2722b8.mp3",
+   "slow": "a2_1.u01/17ed40e2ba46dc32.mp3"
+  },
+  "In my free time, I read and play with my kids.": {
+   "normal": "a2_1.u01/cea214f719befce0.mp3",
+   "slow": "a2_1.u01/cff8313b44940041.mp3"
+  },
+  "It was nice talking to you.": {
+   "normal": "a2_1.u01/2d825d376cc9a4ee.mp3",
+   "slow": "a2_1.u01/415c1cb591645c5d.mp3"
+  },
+  "It's Huda.": {
+   "normal": "a2_1.u01/0412481d8bc1e04d.mp3",
+   "slow": "a2_1.u01/bbecf356e16beb2c.mp3"
+  },
+  "Let me introduce myself.": {
+   "normal": "a2_1.u01/43eb1f6d0828709c.mp3",
+   "slow": "a2_1.u01/aa2e87f03d46c35b.mp3"
+  },
+  "Let me think...": {
+   "normal": "a2_1.u01/240fae868c22769e.mp3",
+   "slow": "a2_1.u01/4db15752f4aea142.mp3"
+  },
+  "Lina|And you?": {
+   "normal": "a2_1.u01/1b0d36a05b2a2615.mp3",
+   "slow": "a2_1.u01/5cb1935238c9ee04.mp3"
+  },
+  "Lina|Great!": {
+   "normal": "a2_1.u01/72f0688e2946b163.mp3",
+   "slow": "a2_1.u01/52bcbdeb1a24d522.mp3"
+  },
+  "Lina|Have a nice day.": {
+   "normal": "a2_1.u01/82330367b43dae5d.mp3",
+   "slow": "a2_1.u01/4aa7648659078b66.mp3"
+  },
+  "Lina|How about you?": {
+   "normal": "a2_1.u01/d8b265d49745a9a5.mp3",
+   "slow": "a2_1.u01/13fb2c8d81ee4a5d.mp3"
+  },
+  "Lina|I work as a nurse at the hospital.": {
+   "normal": "a2_1.u01/ba9b115c2c44b4a9.mp3",
+   "slow": "a2_1.u01/884210720c980109.mp3"
+  },
+  "Lina|I'm Lina.": {
+   "normal": "a2_1.u01/2857deb027defb67.mp3",
+   "slow": "a2_1.u01/d155df712463b762.mp3"
+  },
+  "Lina|I'm from Nablus, but I live in Gaza now.": {
+   "normal": "a2_1.u01/707388b90dafff08.mp3",
+   "slow": "a2_1.u01/00d295472db9a401.mp3"
+  },
+  "Lina|It was nice talking to you.": {
+   "normal": "a2_1.u01/2d825d376cc9a4ee.mp3",
+   "slow": "a2_1.u01/415c1cb591645c5d.mp3"
+  },
+  "Lina|Nice to meet you.": {
+   "normal": "a2_1.u01/da3c5a3f24aff2b5.mp3",
+   "slow": "a2_1.u01/e0c111918a397631.mp3"
+  },
+  "Lina|Oh, hello!": {
+   "normal": "a2_1.u01/ea8cc8f65e01681a.mp3",
+   "slow": "a2_1.u01/6cd6d4b39fca8e77.mp3"
+  },
+  "Lina|See you!": {
+   "normal": "a2_1.u01/a1364de6c93a5b7e.mp3",
+   "slow": "a2_1.u01/62c6732c8fcab393.mp3"
+  },
+  "Lina|Sorry, my bus is here.": {
+   "normal": "a2_1.u01/2e32e7cc03b06016.mp3",
+   "slow": "a2_1.u01/34032afa6477ea71.mp3"
+  },
+  "Lina|Yes, just around the corner.": {
+   "normal": "a2_1.u01/ef9080c431691b95.mp3",
+   "slow": "a2_1.u01/278e837b0806acec.mp3"
+  },
+  "Me too!": {
+   "normal": "a2_1.u01/23d8c742354e2989.mp3",
+   "slow": "a2_1.u01/919cf0dd5a633edd.mp3"
+  },
+  "Me too.": {
+   "normal": "a2_1.u01/9d4808f6c1126078.mp3",
+   "slow": "a2_1.u01/c46aa955531ee4b2.mp3"
+  },
+  "My favourite food? Let me think... maqluba!": {
+   "normal": "a2_1.u01/0596fbce764c6ada.mp3",
+   "slow": "a2_1.u01/6653d397be6f8a45.mp3"
+  },
+  "My name is ...": {
+   "normal": "a2_1.u01/962f32fcf21e1f8b.mp3",
+   "slow": "a2_1.u01/b8b03fdbd2664a69.mp3"
+  },
+  "My name is Ahmad.": {
+   "normal": "a2_1.u01/6796c66538e12f7d.mp3",
+   "slow": "a2_1.u01/f020e6fe9222f511.mp3"
+  },
+  "My name is Mohammed.": {
+   "normal": "a2_1.u01/581146ac28bb379d.mp3",
+   "slow": "a2_1.u01/78a087ab72e8b661.mp3"
+  },
+  "My name is Sami.": {
+   "normal": "a2_1.u01/20acb5629228b7aa.mp3",
+   "slow": "a2_1.u01/22a75066a5dd4f5d.mp3"
+  },
+  "Nice to meet you too, Sara.": {
+   "normal": "a2_1.u01/c49fec3e6fa50c04.mp3",
+   "slow": "a2_1.u01/f79fdb6044098e26.mp3"
+  },
+  "Nice to meet you too.": {
+   "normal": "a2_1.u01/2423106d568d3c6b.mp3",
+   "slow": "a2_1.u01/d862db522a585ac7.mp3"
+  },
+  "Nice to meet you.": {
+   "normal": "a2_1.u01/da3c5a3f24aff2b5.mp3",
+   "slow": "a2_1.u01/e0c111918a397631.mp3"
+  },
+  "Not really.": {
+   "normal": "a2_1.u01/3142ba0e675b829b.mp3",
+   "slow": "a2_1.u01/d27b1774cf679836.mp3"
+  },
+  "Now, this is my friend Huda.": {
+   "normal": "a2_1.u01/cd3837035668aa2c.mp3",
+   "slow": "a2_1.u01/a04fa9de8f304b31.mp3"
+  },
+  "Nuseirat? How do you spell that?": {
+   "normal": "a2_1.u01/0cf2bc1fb9b25a20.mp3",
+   "slow": "a2_1.u01/7a0c00981566f6e1.mp3"
+  },
+  "OK, see you later!": {
+   "normal": "a2_1.u01/3fbda93706ec6bfa.mp3",
+   "slow": "a2_1.u01/c82e0d8365b51e17.mp3"
+  },
+  "OK.": {
+   "normal": "a2_1.u01/8cc0a90350bc2bbf.mp3",
+   "slow": "a2_1.u01/3a2261bd6cab7f97.mp3"
+  },
+  "Of course.": {
+   "normal": "a2_1.u01/4d25e52d6702782a.mp3",
+   "slow": "a2_1.u01/8555617ee1542d5d.mp3"
+  },
+  "Oh, hello!": {
+   "normal": "a2_1.u01/ea8cc8f65e01681a.mp3",
+   "slow": "a2_1.u01/6cd6d4b39fca8e77.mp3"
+  },
+  "Really?": {
+   "normal": "a2_1.u01/9f6d45a01ab7b8c5.mp3",
+   "slow": "a2_1.u01/18b9add9b0a87a2d.mp3"
+  },
+  "Really? That's interesting.": {
+   "normal": "a2_1.u01/239183b26c0a3e2b.mp3",
+   "slow": "a2_1.u01/325f150f7abfed34.mp3"
+  },
+  "Sami|Do you live near here?": {
+   "normal": "a2_1.u01/24c1a4a4d623f135.mp3",
+   "slow": "a2_1.u01/93064f1478c60b44.mp3"
+  },
+  "Sami|Good morning!": {
+   "normal": "a2_1.u01/83cc36d4eddf0a5d.mp3",
+   "slow": "a2_1.u01/ba6c33b2ec3ab288.mp3"
+  },
+  "Sami|I live in the building across the street.": {
+   "normal": "a2_1.u01/1e5f4a538b781466.mp3",
+   "slow": "a2_1.u01/33ab6a50a3509ff7.mp3"
+  },
+  "Sami|I teach maths at a school in this street.": {
+   "normal": "a2_1.u01/989ecc11c5776718.mp3",
+   "slow": "a2_1.u01/311f6532564ac2d2.mp3"
+  },
+  "Sami|I'm a teacher.": {
+   "normal": "a2_1.u01/1dc0fa25d41e2ec6.mp3",
+   "slow": "a2_1.u01/f4bf8cbc537a19c1.mp3"
+  },
+  "Sami|I'm originally from Rafah.": {
+   "normal": "a2_1.u01/b30a2049c3e5c072.mp3",
+   "slow": "a2_1.u01/7c7acdcaf4055583.mp3"
+  },
+  "Sami|Let me introduce myself.": {
+   "normal": "a2_1.u01/4e13155b07685b5f.mp3",
+   "slow": "a2_1.u01/8c77c8a1e5e916e2.mp3"
+  },
+  "Sami|Me too!": {
+   "normal": "a2_1.u01/23d8c742354e2989.mp3",
+   "slow": "a2_1.u01/919cf0dd5a633edd.mp3"
+  },
+  "Sami|My name is Sami.": {
+   "normal": "a2_1.u01/20acb5629228b7aa.mp3",
+   "slow": "a2_1.u01/22a75066a5dd4f5d.mp3"
+  },
+  "Sami|Nice to meet you too.": {
+   "normal": "a2_1.u01/ba359fd7892d7c96.mp3",
+   "slow": "a2_1.u01/4bd4970a5918ffad.mp3"
+  },
+  "Sami|See you later!": {
+   "normal": "a2_1.u01/ecb40d58900552e7.mp3",
+   "slow": "a2_1.u01/5ec9bfa400d72cc8.mp3"
+  },
+  "Sami|So we're neighbours.": {
+   "normal": "a2_1.u01/82d0c4a268fc338f.mp3",
+   "slow": "a2_1.u01/1cb882ea7486e71a.mp3"
+  },
+  "Sami|What do you do?": {
+   "normal": "a2_1.u01/4a94da9f9c36b107.mp3",
+   "slow": "a2_1.u01/f1938f10e2e2d716.mp3"
+  },
+  "Sami|Where are you from, Lina?": {
+   "normal": "a2_1.u01/8994407fcc785135.mp3",
+   "slow": "a2_1.u01/012902e1785dc408.mp3"
+  },
+  "Sami|You too.": {
+   "normal": "a2_1.u01/9a45ef8938ed0f34.mp3",
+   "slow": "a2_1.u01/8e0fdf72532cb933.mp3"
+  },
+  "See you later!": {
+   "normal": "a2_1.u01/ecb40d58900552e7.mp3",
+   "slow": "a2_1.u01/5ec9bfa400d72cc8.mp3"
+  },
+  "See you later.": {
+   "normal": "a2_1.u01/5a6a2926a5b16716.mp3",
+   "slow": "a2_1.u01/9f8afd4b6e53c992.mp3"
+  },
+  "See you!": {
+   "normal": "a2_1.u01/a1364de6c93a5b7e.mp3",
+   "slow": "a2_1.u01/62c6732c8fcab393.mp3"
+  },
+  "She's new in our class.": {
+   "normal": "a2_1.u01/f28038aeef851c64.mp3",
+   "slow": "a2_1.u01/9f559523921cdc2f.mp3"
+  },
+  "So we're neighbours.": {
+   "normal": "a2_1.u01/82d0c4a268fc338f.mp3",
+   "slow": "a2_1.u01/1cb882ea7486e71a.mp3"
+  },
+  "So, what do you do?": {
+   "normal": "a2_1.u01/e1ffbb181b0752fb.mp3",
+   "slow": "a2_1.u01/9b5d820d81096fae.mp3"
+  },
+  "Sorry, I didn't catch your name.": {
+   "normal": "a2_1.u01/9d73524e27fcd01b.mp3",
+   "slow": "a2_1.u01/a3c029381bfa4d62.mp3"
+  },
+  "Sorry, I didn't catch your name. Is it Huda?": {
+   "normal": "a2_1.u01/3fd0789842426935.mp3",
+   "slow": "a2_1.u01/3d5e6517f84fb5cf.mp3"
+  },
+  "Sorry, could you say that again, please?": {
+   "normal": "a2_1.u01/35f2572c47834899.mp3",
+   "slow": "a2_1.u01/bd4d15ab137ec232.mp3"
+  },
+  "Sorry, my bus is here.": {
+   "normal": "a2_1.u01/2e32e7cc03b06016.mp3",
+   "slow": "a2_1.u01/34032afa6477ea71.mp3"
+  },
+  "Teacher|Ahmad, can you start?": {
+   "normal": "a2_1.u01/621119ced6acb7e1.mp3",
+   "slow": "a2_1.u01/f903b9e060279a0d.mp3"
+  },
+  "Teacher|And why are you here?": {
+   "normal": "a2_1.u01/c8e4f305d1ddad6a.mp3",
+   "slow": "a2_1.u01/374a57ee4899404b.mp3"
+  },
+  "Teacher|Does your family speak English at home?": {
+   "normal": "a2_1.u01/b1abc38dc9db1972.mp3",
+   "slow": "a2_1.u01/f583eaf4fb583d3f.mp3"
+  },
+  "Teacher|Good evening, everyone.": {
+   "normal": "a2_1.u01/9c518b3c8ff45a64.mp3",
+   "slow": "a2_1.u01/6121737e67391e4a.mp3"
+  },
+  "Teacher|Great.": {
+   "normal": "a2_1.u01/0f2aa1a10403739d.mp3",
+   "slow": "a2_1.u01/274fadc77ac4a0ac.mp3"
+  },
+  "Teacher|Ha!": {
+   "normal": "a2_1.u01/77e78303ca3385e9.mp3",
+   "slow": "a2_1.u01/ae00652c49a4a04a.mp3"
+  },
+  "Teacher|Me too.": {
+   "normal": "a2_1.u01/b54f26dc64a33fd5.mp3",
+   "slow": "a2_1.u01/823a70fb5153bc96.mp3"
+  },
+  "Teacher|Now, this is my friend Huda.": {
+   "normal": "a2_1.u01/cd3837035668aa2c.mp3",
+   "slow": "a2_1.u01/a04fa9de8f304b31.mp3"
+  },
+  "Teacher|Of course.": {
+   "normal": "a2_1.u01/4d25e52d6702782a.mp3",
+   "slow": "a2_1.u01/8555617ee1542d5d.mp3"
+  },
+  "Teacher|She's new in our class.": {
+   "normal": "a2_1.u01/f28038aeef851c64.mp3",
+   "slow": "a2_1.u01/9f559523921cdc2f.mp3"
+  },
+  "Teacher|Thank you, Ahmad.": {
+   "normal": "a2_1.u01/5c4cd3eebb52ad9e.mp3",
+   "slow": "a2_1.u01/336125df910ba18e.mp3"
+  },
+  "Teacher|Today we're going to talk about ourselves.": {
+   "normal": "a2_1.u01/6a40dd63a38f1208.mp3",
+   "slow": "a2_1.u01/d772c39df7a46c57.mp3"
+  },
+  "Teacher|What about your family, Huda?": {
+   "normal": "a2_1.u01/d9a9d545c19e3367.mp3",
+   "slow": "a2_1.u01/1e6dbfebe0524dd9.mp3"
+  },
+  "Teacher|What do you like doing?": {
+   "normal": "a2_1.u01/d5b216ee466c86c3.mp3",
+   "slow": "a2_1.u01/21d4c6582fd59c84.mp3"
+  },
+  "Tell me about your family.": {
+   "normal": "a2_1.u01/e3b24ff099268539.mp3",
+   "slow": "a2_1.u01/065eef35c2368cc8.mp3"
+  },
+  "Tell me about your work.": {
+   "normal": "a2_1.u01/dcbb5f182c5e8630.mp3",
+   "slow": "a2_1.u01/dcdcb06659b7d2d0.mp3"
+  },
+  "Thank you, Ahmad.": {
+   "normal": "a2_1.u01/5c4cd3eebb52ad9e.mp3",
+   "slow": "a2_1.u01/336125df910ba18e.mp3"
+  },
+  "Thanks for your help. Have a nice day.": {
+   "normal": "a2_1.u01/bd923dda4dc23561.mp3",
+   "slow": "a2_1.u01/0d9d06cc690f00ac.mp3"
+  },
+  "That's interesting.": {
+   "normal": "a2_1.u01/fdef7112d0c78b6b.mp3",
+   "slow": "a2_1.u01/49700560fb760fa5.mp3"
+  },
+  "This is my friend ...": {
+   "normal": "a2_1.u01/196b7ea5ff16c4d2.mp3",
+   "slow": "a2_1.u01/c1633315999b9e76.mp3"
+  },
+  "This is my friend Omar.": {
+   "normal": "a2_1.u01/7313f8136b394442.mp3",
+   "slow": "a2_1.u01/103e13af421b72c7.mp3"
+  },
+  "Today we're going to talk about ourselves.": {
+   "normal": "a2_1.u01/6a40dd63a38f1208.mp3",
+   "slow": "a2_1.u01/d772c39df7a46c57.mp3"
+  },
+  "What about your family, Huda?": {
+   "normal": "a2_1.u01/d9a9d545c19e3367.mp3",
+   "slow": "a2_1.u01/1e6dbfebe0524dd9.mp3"
+  },
+  "What about your family?": {
+   "normal": "a2_1.u01/e8b635bffe99e360.mp3",
+   "slow": "a2_1.u01/41e53f4ebb3e754a.mp3"
+  },
+  "What about your family? Are they here too?": {
+   "normal": "a2_1.u01/73016d6eef4ed479.mp3",
+   "slow": "a2_1.u01/277beba617fdfde8.mp3"
+  },
+  "What about your family? Where do they live?": {
+   "normal": "a2_1.u01/9581b34e339e5c55.mp3",
+   "slow": "a2_1.u01/8965bd25f46f6720.mp3"
+  },
+  "What are you not very good at?": {
+   "normal": "a2_1.u01/52e18a5987b50027.mp3",
+   "slow": "a2_1.u01/1d8529f7623081c7.mp3"
+  },
+  "What do you do in your free time?": {
+   "normal": "a2_1.u01/19916e380707aa22.mp3",
+   "slow": "a2_1.u01/7f16f56a4efc27ef.mp3"
+  },
+  "What do you do?": {
+   "normal": "a2_1.u01/ba3bcc008b2af61a.mp3",
+   "slow": "a2_1.u01/9536d4a5d50c3327.mp3"
+  },
+  "What do you like doing at the weekend?": {
+   "normal": "a2_1.u01/4cf47bc2582c1cc8.mp3",
+   "slow": "a2_1.u01/587ddceb6b8ccc77.mp3"
+  },
+  "What do you like doing?": {
+   "normal": "a2_1.u01/7a3b68eea05dea14.mp3",
+   "slow": "a2_1.u01/b4c1a5a0f40565ac.mp3"
+  },
+  "What's your favourite food?": {
+   "normal": "a2_1.u01/0b817b0bdc62fc76.mp3",
+   "slow": "a2_1.u01/a38ec9bddc55e097.mp3"
+  },
+  "What's your name?": {
+   "normal": "a2_1.u01/1274227136d90306.mp3",
+   "slow": "a2_1.u01/39930ab849e62bb9.mp3"
+  },
+  "Where are you from, Lina?": {
+   "normal": "a2_1.u01/2d222bdaa77daf8f.mp3",
+   "slow": "a2_1.u01/187f9e4cea74252c.mp3"
+  },
+  "Where are you from?": {
+   "normal": "a2_1.u01/c008e51a13a17a18.mp3",
+   "slow": "a2_1.u01/0770dd72fa65e789.mp3"
+  },
+  "Where are you originally from?": {
+   "normal": "a2_1.u01/b17a80d4f3165af0.mp3",
+   "slow": "a2_1.u01/c31ad246d059826e.mp3"
+  },
+  "Where do you live?": {
+   "normal": "a2_1.u01/33380a238961b858.mp3",
+   "slow": "a2_1.u01/fe3d08c6428a9034.mp3"
+  },
+  "Who is your best friend?": {
+   "normal": "a2_1.u01/9e1e89954764c2bf.mp3",
+   "slow": "a2_1.u01/3622f63fec172b11.mp3"
+  },
+  "Why are you learning English?": {
+   "normal": "a2_1.u01/218a4518636e5611.mp3",
+   "slow": "a2_1.u01/095c8d6c281a772c.mp3"
+  },
+  "Yes, just around the corner.": {
+   "normal": "a2_1.u01/ef9080c431691b95.mp3",
+   "slow": "a2_1.u01/278e837b0806acec.mp3"
+  },
+  "You speak three languages? Really? That's interesting.": {
+   "normal": "a2_1.u01/87a5f42e898031ab.mp3",
+   "slow": "a2_1.u01/6eb9d5d9e4482428.mp3"
+  },
+  "You too.": {
+   "normal": "a2_1.u01/9a45ef8938ed0f34.mp3",
+   "slow": "a2_1.u01/8e0fdf72532cb933.mp3"
+  }
+ },
+ "measuredWpm": {
+  "Ahmad|I really like cooking too, but I'm not very good at it!": {
+   "stage": "A2.1",
+   "normal": 115.6,
+   "slow": 90.7
+  },
+  "Ahmad|I'm learning English because I want a better job.": {
+   "stage": "A2.1",
+   "normal": 117.1,
+   "slow": 91.1
+  },
+  "Ahmad|In my free time, I play football with my friends.": {
+   "stage": "A2.1",
+   "normal": 115.6,
+   "slow": 90.6
+  },
+  "Do you live near here, or do you take the bus?": {
+   "stage": "A2.1",
+   "normal": 115.8,
+   "slow": 90.9
+  },
+  "Good evening, everyone. Today we're going to talk about ourselves. Ahmad, can you start? OK. Let me think... My name is Ahmad. I'm married with three children. I work as a driver. Thank you, Ahmad. What do you like doing? In my free time, I play football with my friends. I really like cooking too, but I'm not very good at it! Ha! Me too. And why are you here? I'm learning English because I want a better job. Great. Now, this is my friend Huda. She's new in our class. Hello, everyone. I'm a student at the university. I have two brothers and one sister. Sorry, I didn't catch your name. It's Huda. How do you spell that? H-U-D-A. What about your family, Huda? Does your family speak English at home? Could you say that again, please? Of course. Does your family speak English at home? Not really. But my father speaks it at work. He works in a hotel. Really? That's interesting.": {
+   "stage": "A2.1",
+   "normal": 117.7,
+   "slow": 92.5
+  },
+  "Good morning! Let me introduce myself. My name is Sami. I live in the building across the street. Oh, hello! Nice to meet you. I'm Lina. Nice to meet you too. Where are you from, Lina? I'm from Nablus, but I live in Gaza now. How about you? I'm originally from Rafah. What do you do? I work as a nurse at the hospital. And you? I'm a teacher. I teach maths at a school in this street. Do you live near here? Yes, just around the corner. Me too! So we're neighbours. Great! Sorry, my bus is here. It was nice talking to you. You too. See you later! See you! Have a nice day.": {
+   "stage": "A2.1",
+   "normal": 111.7,
+   "slow": 87.9
+  },
+  "I have to go now. It was nice talking to you.": {
+   "stage": "A2.1",
+   "normal": 115.8,
+   "slow": 90.9
+  },
+  "I have two brothers and one sister. I'm the oldest.": {
+   "stage": "A2.1",
+   "normal": 115.2,
+   "slow": 90.4
+  },
+  "I live in Gaza, but I'm originally from Jaffa.": {
+   "stage": "A2.1",
+   "normal": 115.4,
+   "slow": 90.5
+  },
+  "I'm learning English because I want to travel.": {
+   "stage": "A2.1",
+   "normal": 115.4,
+   "slow": 90.4
+  },
+  "In my free time, I read and play with my kids.": {
+   "stage": "A2.1",
+   "normal": 115.4,
+   "slow": 90.5
+  },
+  "Lina|I work as a nurse at the hospital.": {
+   "stage": "A2.1",
+   "normal": 115.9,
+   "slow": 91.1
+  },
+  "Lina|I'm from Nablus, but I live in Gaza now.": {
+   "stage": "A2.1",
+   "normal": 115.4,
+   "slow": 90.5
+  },
+  "Sami|I live in the building across the street.": {
+   "stage": "A2.1",
+   "normal": 115.7,
+   "slow": 91.4
+  },
+  "Sami|I teach maths at a school in this street.": {
+   "stage": "A2.1",
+   "normal": 116.1,
+   "slow": 91.4
+  },
+  "Sorry, I didn't catch your name. Is it Huda?": {
+   "stage": "A2.1",
+   "normal": 115.4,
+   "slow": 90.6
+  },
+  "Thanks for your help. Have a nice day.": {
+   "stage": "A2.1",
+   "normal": 115.9,
+   "slow": 90.7
+  },
+  "What about your family? Are they here too?": {
+   "stage": "A2.1",
+   "normal": 115.7,
+   "slow": 90.9
+  },
+  "What about your family? Where do they live?": {
+   "stage": "A2.1",
+   "normal": 116.2,
+   "slow": 91.3
+  },
+  "What do you do in your free time?": {
+   "stage": "A2.1",
+   "normal": 116.5,
+   "slow": 91.3
+  },
+  "What do you like doing at the weekend?": {
+   "stage": "A2.1",
+   "normal": 116.5,
+   "slow": 91.4
+  }
+ }
+}

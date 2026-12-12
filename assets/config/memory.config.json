@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "desiredRetention": 0.9,
+  "learningStepsMinutes": [
+    1,
+    10
+  ],
+  "relearningStepsMinutes": [
+    10
+  ],
+  "maximumIntervalDays": 36500,
+  "enableFuzzing": true,
+  "newCardsPerDay": {
+    "A2": 10,
+    "B1": 15,
+    "B2": 20
+  },
+  "maxDueBeforeNoNew": 60,
+  "maxConsecutiveSameUnit": 2,
+  "matureIntervalDays": 21,
+  "recallWindowDays": 30,
+  "passingRating": 2,
+  "voiceRating": {
+    "fullMatchRatio": 1.0,
+    "partialMatchRatio": 0.5,
+    "easyWithinSec": 3,
+    "goodWithinSec": 6
+  }
+}
