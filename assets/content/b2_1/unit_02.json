@@ -1,0 +1,795 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_1.u02",
+  "stageId": "b2_1",
+  "order": 1,
+  "topic_ar": "العمل عن بعد ومستقبل الوظائف",
+  "goals_ar": [
+    "أقارن بين العمل عن بعد والعمل في المكتب بحجج متوازنة",
+    "أتوقع مستقبل الوظائف بدرجات يقين دقيقة",
+    "أدافع عن موقفي وأرد على الاعتراضات"
+  ],
+  "patterns": [
+    {
+      "id": "b2_1.u02.p1",
+      "name_ar": "المستقبل التام والمستمر للتوقع",
+      "formula": "By 2035, ... will have + past participle  ·  In ten years, we'll be + verb-ing",
+      "explanation_ar": "المستقبل التام لما سيكتمل قبل وقت محدد، والمستمر لما سيكون جارياً.",
+      "examples": [
+        "By 2035, many routine jobs will have disappeared.",
+        "In ten years, most of us will be working from home.",
+        "By then, AI will have changed every office."
+      ]
+    },
+    {
+      "id": "b2_1.u02.p2",
+      "name_ar": "درجات الاحتمال الدقيقة",
+      "formula": "is bound to · is likely to · may well · is unlikely to · There's a good chance that ...",
+      "explanation_ar": "عبارات تعطي توقعاً أدق من will أو might.",
+      "examples": [
+        "Remote work is bound to grow.",
+        "Offices are unlikely to disappear completely.",
+        "There's a good chance that hybrid work will become normal."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_1.u02.c01",
+      "text_en": "is bound to",
+      "meaning_ar": "لا بد أن",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u02/c01.opus",
+      "image": null,
+      "examples": [
+        "Automation is bound to affect teachers too."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c02",
+      "text_en": "is likely to",
+      "meaning_ar": "من المرجح أن",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u02/c02.opus",
+      "image": null,
+      "examples": [
+        "Remote work is likely to keep growing."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c03",
+      "text_en": "may well",
+      "meaning_ar": "قد ... فعلاً",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u02/c03.opus",
+      "image": null,
+      "examples": [
+        "Your job may well look very different in ten years."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c04",
+      "text_en": "is unlikely to",
+      "meaning_ar": "من غير المرجح أن",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u02/c04.opus",
+      "image": null,
+      "examples": [
+        "The office is unlikely to disappear."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c05",
+      "text_en": "There's a good chance that ...",
+      "meaning_ar": "هناك احتمال كبير أن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u02/c05.opus",
+      "image": null,
+      "examples": [
+        "There's a good chance that I'll work online."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c06",
+      "text_en": "By ..., ... will have ...",
+      "meaning_ar": "بحلول ...، سيكون قد ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u02/c06.opus",
+      "image": null,
+      "examples": [
+        "By 2030, the company will have closed its office."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c07",
+      "text_en": "hybrid work",
+      "meaning_ar": "العمل الهجين",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u02/c07.opus",
+      "image": null,
+      "examples": [
+        "Hybrid work gives you the best of both worlds."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c08",
+      "text_en": "the best of both worlds",
+      "meaning_ar": "أفضل ما في الخيارين",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u02/c08.opus",
+      "image": null,
+      "examples": [
+        "Two days at home, three in the office: the best of both worlds."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c09",
+      "text_en": "blur the line between ...",
+      "meaning_ar": "يطمس الحد بين ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u02/c09.opus",
+      "image": null,
+      "examples": [
+        "Working from home blurs the line between work and family."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c10",
+      "text_en": "a sense of isolation",
+      "meaning_ar": "شعور بالعزلة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u02/c10.opus",
+      "image": null,
+      "examples": [
+        "Many remote workers report a sense of isolation."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c11",
+      "text_en": "cut down on commuting",
+      "meaning_ar": "يقلل التنقل",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u02/c11.opus",
+      "image": null,
+      "examples": [
+        "Remote work cuts down on commuting."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c12",
+      "text_en": "be more productive",
+      "meaning_ar": "يكون أكثر إنتاجية",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u02/c12.opus",
+      "image": null,
+      "examples": [
+        "I'm more productive in the early morning."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c13",
+      "text_en": "keep track of ...",
+      "meaning_ar": "يتابع ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u02/c13.opus",
+      "image": null,
+      "examples": [
+        "How do managers keep track of remote teams?"
+      ]
+    },
+    {
+      "id": "b2_1.u02.c14",
+      "text_en": "The flip side is that ...",
+      "meaning_ar": "الوجه الآخر هو أن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u02/c14.opus",
+      "image": null,
+      "examples": [
+        "It's flexible. The flip side is that you never switch off."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c15",
+      "text_en": "That's a fair point.",
+      "meaning_ar": "هذه نقطة منصفة.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u02/c15.opus",
+      "image": null,
+      "examples": [
+        "That's a fair point, but it depends on the job."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c16",
+      "text_en": "I take your point, but ...",
+      "meaning_ar": "أتفهم وجهة نظرك، لكن ...",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u02/c16.opus",
+      "image": null,
+      "examples": [
+        "I take your point, but not everyone has a quiet home."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c17",
+      "text_en": "It's not as straightforward as that.",
+      "meaning_ar": "الأمر ليس بهذه البساطة.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u02/c17.opus",
+      "image": null,
+      "examples": [
+        "Robots replacing everyone? It's not as straightforward as that."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c18",
+      "text_en": "What it boils down to is ...",
+      "meaning_ar": "خلاصة الأمر هي ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u02/c18.opus",
+      "image": null,
+      "examples": [
+        "What it boils down to is trust."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c19",
+      "text_en": "For one thing, ... For another, ...",
+      "meaning_ar": "أولاً ... ومن جهة أخرى ...",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u02/c19.opus",
+      "image": null,
+      "examples": [
+        "For one thing, it's cheaper. For another, it's greener."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c20",
+      "text_en": "adapt to change",
+      "meaning_ar": "يتكيف مع التغيير",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u02/c20.opus",
+      "image": null,
+      "examples": [
+        "Workers will need to adapt to change quickly."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c21",
+      "text_en": "reskill / upskill",
+      "meaning_ar": "يكتسب مهارات جديدة / يطور مهاراته",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u02/c21.opus",
+      "image": null,
+      "examples": [
+        "Many teachers will need to upskill."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c22",
+      "text_en": "in high demand",
+      "meaning_ar": "مطلوب بشدة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u02/c22.opus",
+      "image": null,
+      "examples": [
+        "Programmers are in high demand."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c23",
+      "text_en": "Where do you stand on ...?",
+      "meaning_ar": "ما موقفك من ...؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u02/c23.opus",
+      "image": null,
+      "examples": [
+        "Where do you stand on four-day weeks?"
+      ]
+    },
+    {
+      "id": "b2_1.u02.c24",
+      "text_en": "Off the top of my head, ...",
+      "meaning_ar": "دون تفكير طويل، ...",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u02/c24.opus",
+      "image": null,
+      "examples": [
+        "Off the top of my head, I'd say nursing is safe."
+      ]
+    },
+    {
+      "id": "b2_1.u02.c25",
+      "text_en": "Let me put it another way.",
+      "meaning_ar": "دعني أقولها بطريقة أخرى.",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u02/c25.opus",
+      "image": null,
+      "examples": [
+        "Let me put it another way: skills matter more than titles."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_1.u02.t1",
+      "title_ar": "نقاش العمل من البيت",
+      "audio": "audio/b2_1/u02/t1.opus",
+      "durationSec": 98,
+      "transcript": "Lina: Where do you stand on remote work, Karim?\nKarim: For one thing, it cuts down on commuting. For another, I'm more productive at home. So I'd say it's bound to keep growing.\nLina: I take your point, but the flip side is that it blurs the line between work and family. Many people report a sense of isolation.\nKarim: That's a fair point. But hybrid work gives you the best of both worlds.\nLina: Maybe. What it boils down to is the type of job. A nurse can't work from home.\nKarim: True. Even so, by 2035 most office jobs will have become partly remote. There's a good chance that offices will be used mainly for meetings.\nLina: Possibly, but offices are unlikely to disappear completely.",
+      "targetChunkIds": [
+        "b2_1.u02.c05",
+        "b2_1.u02.c06",
+        "b2_1.u02.c07",
+        "b2_1.u02.c08",
+        "b2_1.u02.c10",
+        "b2_1.u02.c14",
+        "b2_1.u02.c15",
+        "b2_1.u02.c16",
+        "b2_1.u02.c18",
+        "b2_1.u02.c19",
+        "b2_1.u02.c23"
+      ]
+    },
+    {
+      "id": "b2_1.u02.t2",
+      "title_ar": "وظائف المستقبل",
+      "audio": "audio/b2_1/u02/t2.opus",
+      "durationSec": 94,
+      "transcript": "Adam: Do you think AI will take our jobs?\nNour: It's not as straightforward as that. Some routine jobs may well disappear, but new ones will appear.\nAdam: Such as?\nNour: Off the top of my head, people who train and check AI systems. They're already in high demand.\nAdam: And teachers?\nNour: In ten years, we'll still be teaching, but we'll be using AI every day. Let me put it another way: the job won't vanish, it'll change. Teachers who upskill are likely to do well.\nAdam: So the key is to adapt to change.\nNour: Exactly. Those who refuse to reskill are bound to struggle.",
+      "targetChunkIds": [
+        "b2_1.u02.c03",
+        "b2_1.u02.c17",
+        "b2_1.u02.c20",
+        "b2_1.u02.c22",
+        "b2_1.u02.c24",
+        "b2_1.u02.c25"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_1.u02.s1",
+      "persona": "Karim, a manager who wants everyone back in the office full-time",
+      "setting_ar": "مديرك يريد إلغاء العمل عن بعد.",
+      "learnerGoal_ar": "دافع عن العمل الهجين بحجج مرتبة، واعترف بنقاطه المنصفة، ورد على اعتراضاته.",
+      "targetChunkIds": [
+        "b2_1.u02.c07",
+        "b2_1.u02.c08",
+        "b2_1.u02.c11",
+        "b2_1.u02.c12",
+        "b2_1.u02.c15",
+        "b2_1.u02.c16",
+        "b2_1.u02.c19"
+      ],
+      "maxTurns": 14
+    },
+    {
+      "id": "b2_1.u02.s2",
+      "persona": "Nour, a careers journalist interviewing you about the future of your profession",
+      "setting_ar": "صحفية تسألك عن مستقبل مهنتك.",
+      "learnerGoal_ar": "توقع كيف ستتغير مهنتك بحلول 2035 بدرجات يقين دقيقة، واذكر المهارات اللازمة.",
+      "targetChunkIds": [
+        "b2_1.u02.c01",
+        "b2_1.u02.c02",
+        "b2_1.u02.c03",
+        "b2_1.u02.c04",
+        "b2_1.u02.c06",
+        "b2_1.u02.c20",
+        "b2_1.u02.c21"
+      ],
+      "maxTurns": 14
+    },
+    {
+      "id": "b2_1.u02.s3",
+      "persona": "Lina, a friend worried that AI will replace her",
+      "setting_ar": "صديقتك قلقة من أن يحل الذكاء الاصطناعي محلها.",
+      "learnerGoal_ar": "ناقش مخاوفها بتوازن، واذكر الوجه الآخر، واقترح عليها خطة عملية.",
+      "targetChunkIds": [
+        "b2_1.u02.c17",
+        "b2_1.u02.c14",
+        "b2_1.u02.c22",
+        "b2_1.u02.c18",
+        "b2_1.u02.c23",
+        "b2_1.u02.c24",
+        "b2_1.u02.c25"
+      ],
+      "maxTurns": 14
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_1.u02.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u02.c05",
+            "b2_1.u02.c06",
+            "b2_1.u02.c07",
+            "b2_1.u02.c08",
+            "b2_1.u02.c10"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Where do you stand on remote work?",
+            "What's the flip side?",
+            "What does it boil down to?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u02.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u02.c14",
+            "b2_1.u02.c15",
+            "b2_1.u02.c16",
+            "b2_1.u02.c18",
+            "b2_1.u02.c19"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How will your job have changed by 2035?",
+            "What are you likely to be doing?",
+            "What's unlikely to change?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u02.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u02.c23",
+            "b2_1.u02.c03",
+            "b2_1.u02.c17",
+            "b2_1.u02.c20",
+            "b2_1.u02.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Which jobs are bound to disappear?",
+            "Which will be in high demand?",
+            "Why?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u02.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u02.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u02.c24",
+            "b2_1.u02.c25",
+            "b2_1.u02.c01",
+            "b2_1.u02.c02",
+            "b2_1.u02.c04"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is hybrid work really the best of both worlds?",
+            "Give me two reasons, for one thing and for another.",
+            "What would a critic say?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u02.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Give a balanced view of remote work and predict how jobs in your field will have changed in ten years, using precise degrees of certainty."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What skills will people need to upskill in?",
+            "How do you adapt to change?",
+            "Give a personal example."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u02.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u02.c09",
+            "b2_1.u02.c11",
+            "b2_1.u02.c12",
+            "b2_1.u02.c13",
+            "b2_1.u02.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Does working from home blur the line between work and family?",
+            "How do you avoid a sense of isolation?",
+            "How can managers keep track of remote teams?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_1.u02.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_1.u02.task",
+    "type": "final",
+    "prompt_ar": "في ندوة عن مستقبل العمل، قدّم موقفك من العمل عن بعد في ثلاث دقائق: حجتان مرتبتان، واعتراف بالوجه الآخر، وتوقع لمهنتك بحلول 2035 بدرجات يقين دقيقة، ثم خلاصة.",
+    "prompt_en": "At a panel on the future of work, present your position on remote work in three minutes: two ordered arguments, an acknowledgement of the other side, a prediction for your profession by 2035 with precise degrees of certainty, and a conclusion.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_1.u02.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "عبّر عن رأي بلا حجج.",
+            "2": "قدّم حجة دون اعتراف بالرأي الآخر أو توقع.",
+            "3": "قدّم حججاً وتوقعاً مع بعض التوازن.",
+            "4": "موقف متكامل: حجتان مرتبتان واعتراف بالوجه الآخر وتوقع دقيق اليقين وخلاصة واضحة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع الحجة.",
+            "2": "كلام متصل في الجمل البسيطة ويتقطع في الأفكار المجردة.",
+            "3": "كلام متصل في معظمه حتى في الأفكار المجردة.",
+            "4": "كلام متصل وطبيعي، والتوقفات للتفكير لا للبحث عن الكلمات."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متكررة تربك الحجة.",
+            "2": "أخطاء في الجمل المركبة والشرطية.",
+            "3": "أخطاء قليلة في التراكيب المعقدة.",
+            "4": "دقة عالية في الشرطية والروابط والتراكيب المعقدة مع أخطاء نادرة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على حجج المحاور.",
+            "2": "يكرر رأيه دون أن يرد على الحجج.",
+            "3": "يرد على الحجج ويطلب التوضيح.",
+            "4": "يرد ويتنازل جزئياً ويعيد صياغة كلام المحاور ويقود النقاش إلى خلاصة."
+          }
+        }
+      ]
+    }
+  }
+}

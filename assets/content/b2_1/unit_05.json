@@ -1,0 +1,790 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_1.u05",
+  "stageId": "b2_1",
+  "order": 1,
+  "topic_ar": "الإعلام والأخبار",
+  "goals_ar": [
+    "أنقل خبراً أو كلام غيري بدقة بالكلام المنقول",
+    "أميز بين الخبر والرأي وأقيّم مصداقية المصدر",
+    "أناقش دور الإعلام ووسائل التواصل في تشكيل الرأي"
+  ],
+  "patterns": [
+    {
+      "id": "b2_1.u05.p1",
+      "name_ar": "الكلام المنقول وأفعال النقل",
+      "formula": "He said (that) ... · She claimed / denied / admitted / warned that ... · They asked whether ...",
+      "explanation_ar": "عند النقل يرجع الزمن خطوة غالباً، وأفعال النقل تبين موقف القائل.",
+      "examples": [
+        "The minister claimed that prices would fall.",
+        "He denied that the factory had closed.",
+        "They asked whether the schools would reopen."
+      ]
+    },
+    {
+      "id": "b2_1.u05.p2",
+      "name_ar": "المبني للمجهول للنقل والتحفظ",
+      "formula": "It is said / reported / believed that ... · X is said to ...",
+      "explanation_ar": "يستعمله الإعلام حين لا يُذكر المصدر بدقة.",
+      "examples": [
+        "It is reported that ten people were injured.",
+        "The company is said to be in trouble.",
+        "It is believed that the deal will be signed tomorrow."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_1.u05.c01",
+      "text_en": "According to ...",
+      "meaning_ar": "وفقاً لـ ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_1/u05/c01.opus",
+      "image": null,
+      "examples": [
+        "According to the BBC, the talks have failed."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c02",
+      "text_en": "It is reported that ...",
+      "meaning_ar": "أفادت التقارير بأن ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u05/c02.opus",
+      "image": null,
+      "examples": [
+        "It is reported that prices have doubled."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c03",
+      "text_en": "is said to ...",
+      "meaning_ar": "يقال إنه ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u05/c03.opus",
+      "image": null,
+      "examples": [
+        "The new law is said to help small shops."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c04",
+      "text_en": "He claimed that ...",
+      "meaning_ar": "زعم أن ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u05/c04.opus",
+      "image": null,
+      "examples": [
+        "He claimed that the numbers were wrong."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c05",
+      "text_en": "She denied ...",
+      "meaning_ar": "نفت ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u05/c05.opus",
+      "image": null,
+      "examples": [
+        "She denied taking the money."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c06",
+      "text_en": "They admitted that ...",
+      "meaning_ar": "اعترفوا بأن ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u05/c06.opus",
+      "image": null,
+      "examples": [
+        "They admitted that they had made a mistake."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c07",
+      "text_en": "a reliable source",
+      "meaning_ar": "مصدر موثوق",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u05/c07.opus",
+      "image": null,
+      "examples": [
+        "Is that a reliable source?"
+      ]
+    },
+    {
+      "id": "b2_1.u05.c08",
+      "text_en": "fake news",
+      "meaning_ar": "أخبار كاذبة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_1/u05/c08.opus",
+      "image": null,
+      "examples": [
+        "This story is fake news."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c09",
+      "text_en": "go viral",
+      "meaning_ar": "ينتشر بسرعة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u05/c09.opus",
+      "image": null,
+      "examples": [
+        "The video went viral in a few hours."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c10",
+      "text_en": "a biased report",
+      "meaning_ar": "تقرير منحاز",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u05/c10.opus",
+      "image": null,
+      "examples": [
+        "It's a biased report: only one side speaks."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c11",
+      "text_en": "fact or opinion",
+      "meaning_ar": "حقيقة أم رأي",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u05/c11.opus",
+      "image": null,
+      "examples": [
+        "Is that a fact or an opinion?"
+      ]
+    },
+    {
+      "id": "b2_1.u05.c12",
+      "text_en": "check the facts",
+      "meaning_ar": "يتحقق من الوقائع",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u05/c12.opus",
+      "image": null,
+      "examples": [
+        "Always check the facts before sharing."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c13",
+      "text_en": "take it with a pinch of salt",
+      "meaning_ar": "يتعامل معه بحذر",
+      "function": "advice",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u05/c13.opus",
+      "image": null,
+      "examples": [
+        "It's from an anonymous account. Take it with a pinch of salt."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c14",
+      "text_en": "Where did you hear that?",
+      "meaning_ar": "من أين سمعت ذلك؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_1/u05/c14.opus",
+      "image": null,
+      "examples": [
+        "Really? Where did you hear that?"
+      ]
+    },
+    {
+      "id": "b2_1.u05.c15",
+      "text_en": "Who's behind it?",
+      "meaning_ar": "من وراءه؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u05/c15.opus",
+      "image": null,
+      "examples": [
+        "The website looks official, but who's behind it?"
+      ]
+    },
+    {
+      "id": "b2_1.u05.c16",
+      "text_en": "The headline is misleading.",
+      "meaning_ar": "العنوان مضلل.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u05/c16.opus",
+      "image": null,
+      "examples": [
+        "The headline is misleading; the article says something else."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c17",
+      "text_en": "taken out of context",
+      "meaning_ar": "مقتطع من سياقه",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u05/c17.opus",
+      "image": null,
+      "examples": [
+        "His words were taken out of context."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c18",
+      "text_en": "shape public opinion",
+      "meaning_ar": "يشكّل الرأي العام",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u05/c18.opus",
+      "image": null,
+      "examples": [
+        "Social media shapes public opinion."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c19",
+      "text_en": "an echo chamber",
+      "meaning_ar": "غرفة صدى",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u05/c19.opus",
+      "image": null,
+      "examples": [
+        "We live in an echo chamber of people who agree with us."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c20",
+      "text_en": "I'd want to see more evidence.",
+      "meaning_ar": "أريد أن أرى أدلة أكثر.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u05/c20.opus",
+      "image": null,
+      "examples": [
+        "It sounds possible, but I'd want to see more evidence."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c21",
+      "text_en": "That doesn't add up.",
+      "meaning_ar": "هذا غير منطقي.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u05/c21.opus",
+      "image": null,
+      "examples": [
+        "Ten thousand people in a small square? That doesn't add up."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c22",
+      "text_en": "I stand corrected.",
+      "meaning_ar": "أعترف بخطئي.",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u05/c22.opus",
+      "image": null,
+      "examples": [
+        "You're right, it was 2019. I stand corrected."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c23",
+      "text_en": "Correct me if I'm wrong, but ...",
+      "meaning_ar": "صححني إن كنت مخطئاً، لكن ...",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u05/c23.opus",
+      "image": null,
+      "examples": [
+        "Correct me if I'm wrong, but wasn't that last year?"
+      ]
+    },
+    {
+      "id": "b2_1.u05.c24",
+      "text_en": "What struck me was ...",
+      "meaning_ar": "ما لفت انتباهي هو ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u05/c24.opus",
+      "image": null,
+      "examples": [
+        "What struck me was how fast it spread."
+      ]
+    },
+    {
+      "id": "b2_1.u05.c25",
+      "text_en": "on the whole",
+      "meaning_ar": "إجمالاً",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u05/c25.opus",
+      "image": null,
+      "examples": [
+        "On the whole, local news is more reliable."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_1.u05.t1",
+      "title_ar": "خبر انتشر بسرعة",
+      "audio": "audio/b2_1/u05/t1.opus",
+      "durationSec": 92,
+      "transcript": "Huda: Did you see the video about the bakery? It went viral last night.\nSami: Yes. According to the post, they sold old bread. But who's behind it? It's an anonymous account.\nHuda: It is said to be from a customer.\nSami: Take it with a pinch of salt. The headline is misleading. This morning the owner denied that the bread was old, and he admitted that one batch had burned.\nHuda: So the video was taken out of context?\nSami: Correct me if I'm wrong, but the video doesn't show the date either. That doesn't add up.\nHuda: Hmm. I shared it already.\nSami: What struck me was how fast people believed it. Always check the facts first.",
+      "targetChunkIds": [
+        "b2_1.u05.c01",
+        "b2_1.u05.c03",
+        "b2_1.u05.c12",
+        "b2_1.u05.c13",
+        "b2_1.u05.c15",
+        "b2_1.u05.c16",
+        "b2_1.u05.c17",
+        "b2_1.u05.c21",
+        "b2_1.u05.c23",
+        "b2_1.u05.c24"
+      ]
+    },
+    {
+      "id": "b2_1.u05.t2",
+      "title_ar": "الإعلام والرأي العام",
+      "audio": "audio/b2_1/u05/t2.opus",
+      "durationSec": 90,
+      "transcript": "Adam: Do you think social media shapes public opinion more than TV now?\nLina: Definitely. But the problem is the echo chamber. We only follow people who agree with us.\nAdam: Is that a fact or an opinion?\nLina: Fair question. It is reported that most young people get news from social media. That's a fact. That it's bad is my opinion.\nAdam: And TV news? Some channels are clearly biased.\nLina: On the whole, I trust reliable sources that name their sources and correct mistakes.\nAdam: Last week a channel claimed that the border had opened. It hadn't.\nLina: Exactly. I'd want to see more evidence before believing any single source.",
+      "targetChunkIds": [
+        "b2_1.u05.c02",
+        "b2_1.u05.c20",
+        "b2_1.u05.c25"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_1.u05.s1",
+      "persona": "Huda, a friend who forwards every viral story",
+      "setting_ar": "صديقتك تنشر كل خبر منتشر دون تحقق.",
+      "learnerGoal_ar": "انقل لها ما قاله المصدر الأصلي بدقة، وبيّن لماذا الخبر مشكوك فيه، وانصحها.",
+      "targetChunkIds": [
+        "b2_1.u05.c04",
+        "b2_1.u05.c05",
+        "b2_1.u05.c06",
+        "b2_1.u05.c13",
+        "b2_1.u05.c15",
+        "b2_1.u05.c17",
+        "b2_1.u05.c21"
+      ],
+      "maxTurns": 14
+    },
+    {
+      "id": "b2_1.u05.s2",
+      "persona": "Sami, a radio presenter asking you to summarise today's news",
+      "setting_ar": "مذيع يطلب منك تلخيص خبر لبرنامجه.",
+      "learnerGoal_ar": "لخّص خبراً حقيقياً بالكلام المنقول والمبني للمجهول، وميّز الحقيقة من الرأي.",
+      "targetChunkIds": [
+        "b2_1.u05.c01",
+        "b2_1.u05.c02",
+        "b2_1.u05.c03",
+        "b2_1.u05.c07",
+        "b2_1.u05.c11",
+        "b2_1.u05.c25"
+      ],
+      "maxTurns": 14
+    },
+    {
+      "id": "b2_1.u05.s3",
+      "persona": "Lina, a student writing about social media and public opinion",
+      "setting_ar": "طالبة تكتب بحثاً عن أثر الإعلام.",
+      "learnerGoal_ar": "ناقش دور وسائل التواصل في تشكيل الرأي العام بحجج وأمثلة.",
+      "targetChunkIds": [
+        "b2_1.u05.c18",
+        "b2_1.u05.c19",
+        "b2_1.u05.c09",
+        "b2_1.u05.c10",
+        "b2_1.u05.c20",
+        "b2_1.u05.c24",
+        "b2_1.u05.c23"
+      ],
+      "maxTurns": 14
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_1.u05.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u05.c01",
+            "b2_1.u05.c03",
+            "b2_1.u05.c12",
+            "b2_1.u05.c13",
+            "b2_1.u05.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Where do you usually get your news?",
+            "Is it a reliable source?",
+            "How do you know?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u05.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u05.c16",
+            "b2_1.u05.c17",
+            "b2_1.u05.c21",
+            "b2_1.u05.c23",
+            "b2_1.u05.c24"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Report a piece of news you heard recently.",
+            "Who said what?",
+            "Did anyone deny it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u05.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u05.c02",
+            "b2_1.u05.c20",
+            "b2_1.u05.c25",
+            "b2_1.u05.c04",
+            "b2_1.u05.c05"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about something that went viral.",
+            "Was it true?",
+            "What struck you about it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u05.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u05.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u05.c06",
+            "b2_1.u05.c07",
+            "b2_1.u05.c08",
+            "b2_1.u05.c09",
+            "b2_1.u05.c10"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How can you tell fact from opinion?",
+            "Give an example of a misleading headline.",
+            "What should people check before sharing?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u05.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Report a news story you followed recently, explain what different sources said, and evaluate how reliable the reporting was."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Does social media create echo chambers?",
+            "How does it shape public opinion?",
+            "What can individuals do?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u05.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u05.c11",
+            "b2_1.u05.c14",
+            "b2_1.u05.c18",
+            "b2_1.u05.c19",
+            "b2_1.u05.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Have you ever believed fake news?",
+            "When did you realise?",
+            "What did you learn?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_1.u05.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_1.u05.task",
+    "type": "final",
+    "prompt_ar": "انقل في ثلاث دقائق خبراً تابعته: ما قالته الأطراف المختلفة (claimed / denied / admitted)، وما أفادت به التقارير، ثم قيّم مصداقية المصادر وميّز بين الحقيقة والرأي، واختم بنصيحة للمتلقي.",
+    "prompt_en": "In three minutes, report a news story you followed: what different sides said (claimed / denied / admitted) and what was reported, then evaluate the reliability of the sources, separate fact from opinion, and end with advice for the audience.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_1.u05.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر الخبر بجملة.",
+            "2": "نقل الخبر دون أفعال نقل دقيقة أو تقييم.",
+            "3": "نقل الخبر بأفعال نقل صحيحة مع تقييم بسيط.",
+            "4": "نقل دقيق متنوع الأفعال وتقييم للمصادر وتمييز الحقيقة من الرأي ونصيحة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع الحجة.",
+            "2": "كلام متصل في الجمل البسيطة ويتقطع في الأفكار المجردة.",
+            "3": "كلام متصل في معظمه حتى في الأفكار المجردة.",
+            "4": "كلام متصل وطبيعي، والتوقفات للتفكير لا للبحث عن الكلمات."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متكررة تربك الحجة.",
+            "2": "أخطاء في الجمل المركبة والشرطية.",
+            "3": "أخطاء قليلة في التراكيب المعقدة.",
+            "4": "دقة عالية في الشرطية والروابط والتراكيب المعقدة مع أخطاء نادرة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على حجج المحاور.",
+            "2": "يكرر رأيه دون أن يرد على الحجج.",
+            "3": "يرد على الحجج ويطلب التوضيح.",
+            "4": "يرد ويتنازل جزئياً ويعيد صياغة كلام المحاور ويقود النقاش إلى خلاصة."
+          }
+        }
+      ]
+    }
+  }
+}

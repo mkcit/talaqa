@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 1,
+  "id": "b1_1.u08",
+  "stageId": "b1_1",
+  "order": 1,
+  "topic_ar": "المناسبات والتقاليد",
+  "goals_ar": [
+    "أصف مناسبة أو تقليداً من ثقافتي لشخص لا يعرفه",
+    "أحكي ذكرى من مناسبة عائلية",
+    "أقارن بين عادات الماضي والحاضر وأعبر عن رأيي"
+  ],
+  "patterns": [
+    {
+      "id": "b1_1.u08.p1",
+      "name_ar": "وصف التقاليد",
+      "formula": "It's traditional to ... · People usually ... · It's celebrated by + verb-ing · would + verb (عادة ماضية)",
+      "explanation_ar": "would لعادات متكررة في الماضي، مثل used to.",
+      "examples": [
+        "It's traditional to visit relatives on the first day of Eid.",
+        "Ramadan is celebrated by fasting and praying.",
+        "My grandmother would make ka'ak every Eid."
+      ]
+    },
+    {
+      "id": "b1_1.u08.p2",
+      "name_ar": "المقارنة بين الماضي والحاضر",
+      "formula": "Nowadays ... whereas in the past ... · not as ... as before · more and more people ...",
+      "explanation_ar": "whereas تربط بين حالتين متقابلتين.",
+      "examples": [
+        "Nowadays weddings are smaller, whereas in the past the whole village came.",
+        "Eid isn't as simple as before.",
+        "More and more people send greetings online."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b1_1.u08.c01",
+      "text_en": "It's traditional to ...",
+      "meaning_ar": "من التقاليد أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u08/c01.opus",
+      "image": null,
+      "examples": [
+        "It's traditional to wear new clothes on Eid."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c02",
+      "text_en": "People usually ...",
+      "meaning_ar": "عادة يقوم الناس بـ ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u08/c02.opus",
+      "image": null,
+      "examples": [
+        "People usually visit their relatives."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c03",
+      "text_en": "It's celebrated by ...",
+      "meaning_ar": "يُحتفل به عن طريق ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u08/c03.opus",
+      "image": null,
+      "examples": [
+        "It's celebrated by sharing food with neighbours."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c04",
+      "text_en": "It takes place in ...",
+      "meaning_ar": "يقام في ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u08/c04.opus",
+      "image": null,
+      "examples": [
+        "The festival takes place in spring."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c05",
+      "text_en": "It lasts for ... days.",
+      "meaning_ar": "يستمر ... أيام.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u08/c05.opus",
+      "image": null,
+      "examples": [
+        "Eid al-Adha lasts for four days."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c06",
+      "text_en": "The whole family gets together.",
+      "meaning_ar": "تجتمع العائلة كلها.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u08/c06.opus",
+      "image": null,
+      "examples": [
+        "On the first day, the whole family gets together."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c07",
+      "text_en": "My grandmother would ...",
+      "meaning_ar": "كانت جدتي ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u08/c07.opus",
+      "image": null,
+      "examples": [
+        "My grandmother would tell us stories all night."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c08",
+      "text_en": "I remember when ...",
+      "meaning_ar": "أتذكر حين ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u08/c08.opus",
+      "image": null,
+      "examples": [
+        "I remember when we got new clothes for Eid."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c09",
+      "text_en": "It brings back memories.",
+      "meaning_ar": "يعيد الذكريات.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u08/c09.opus",
+      "image": null,
+      "examples": [
+        "The smell of ka'ak brings back memories."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c10",
+      "text_en": "Nowadays, ...",
+      "meaning_ar": "في هذه الأيام، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u08/c10.opus",
+      "image": null,
+      "examples": [
+        "Nowadays, many people celebrate online."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c11",
+      "text_en": "whereas",
+      "meaning_ar": "بينما",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u08/c11.opus",
+      "image": null,
+      "examples": [
+        "We fast in Ramadan, whereas they fast in Lent."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c12",
+      "text_en": "not as ... as before",
+      "meaning_ar": "ليس ... كما كان من قبل",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u08/c12.opus",
+      "image": null,
+      "examples": [
+        "Weddings aren't as big as before."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c13",
+      "text_en": "more and more people",
+      "meaning_ar": "عدد متزايد من الناس",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u08/c13.opus",
+      "image": null,
+      "examples": [
+        "More and more people buy sweets instead of making them."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c14",
+      "text_en": "It means a lot to me.",
+      "meaning_ar": "يعني لي الكثير.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u08/c14.opus",
+      "image": null,
+      "examples": [
+        "This tradition means a lot to me."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c15",
+      "text_en": "What does it mean?",
+      "meaning_ar": "ماذا يعني؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u08/c15.opus",
+      "image": null,
+      "examples": [
+        "This dish has a special name. What does it mean?"
+      ]
+    },
+    {
+      "id": "b1_1.u08.c16",
+      "text_en": "Is there a special reason for ...?",
+      "meaning_ar": "هل هناك سبب خاص لـ ...؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u08/c16.opus",
+      "image": null,
+      "examples": [
+        "Is there a special reason for the red colour?"
+      ]
+    },
+    {
+      "id": "b1_1.u08.c17",
+      "text_en": "Do you have something similar?",
+      "meaning_ar": "هل لديكم شيء مشابه؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u08/c17.opus",
+      "image": null,
+      "examples": [
+        "That's our tradition. Do you have something similar?"
+      ]
+    },
+    {
+      "id": "b1_1.u08.c18",
+      "text_en": "That's fascinating.",
+      "meaning_ar": "هذا رائع جداً.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u08/c18.opus",
+      "image": null,
+      "examples": [
+        "You dance for three days? That's fascinating."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c19",
+      "text_en": "Congratulations!",
+      "meaning_ar": "مبروك!",
+      "function": "greeting",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u08/c19.opus",
+      "image": null,
+      "examples": [
+        "You're getting married? Congratulations!"
+      ]
+    },
+    {
+      "id": "b1_1.u08.c20",
+      "text_en": "Eid Mubarak! / Happy Eid!",
+      "meaning_ar": "عيد مبارك!",
+      "function": "greeting",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u08/c20.opus",
+      "image": null,
+      "examples": [
+        "Eid Mubarak to you and your family!"
+      ]
+    },
+    {
+      "id": "b1_1.u08.c21",
+      "text_en": "wish someone well",
+      "meaning_ar": "يتمنى لأحد الخير",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u08/c21.opus",
+      "image": null,
+      "examples": [
+        "We call friends to wish them well."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c22",
+      "text_en": "How should I put it ...",
+      "meaning_ar": "كيف أقولها ...",
+      "function": "time_gaining",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u08/c22.opus",
+      "image": null,
+      "examples": [
+        "How should I put it ... it's more than a party."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c23",
+      "text_en": "It's hard to explain, but ...",
+      "meaning_ar": "يصعب شرحه، لكن ...",
+      "function": "repair",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u08/c23.opus",
+      "image": null,
+      "examples": [
+        "It's hard to explain, but it's about family."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c24",
+      "text_en": "I think it's a shame that ...",
+      "meaning_ar": "أرى أنه من المؤسف أن ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u08/c24.opus",
+      "image": null,
+      "examples": [
+        "I think it's a shame that kids don't learn the old songs."
+      ]
+    },
+    {
+      "id": "b1_1.u08.c25",
+      "text_en": "We should keep our traditions alive.",
+      "meaning_ar": "يجب أن نحافظ على تقاليدنا حيّة.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u08/c25.opus",
+      "image": null,
+      "examples": [
+        "We should keep our traditions alive for our children."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b1_1.u08.t1",
+      "title_ar": "العيد في غزة",
+      "audio": "audio/b1_1/u08/t1.opus",
+      "durationSec": 88,
+      "transcript": "Maya: What's Eid like in Gaza, Sami?\nSami: It means a lot to us. It lasts for three days. On the first morning, people usually pray, and then the whole family gets together.\nMaya: Is it traditional to give presents?\nSami: Children get money, we call it eidiyya. And it's traditional to visit every relative. It's celebrated by sharing sweets, like ka'ak and ma'amoul.\nMaya: That's fascinating.\nSami: I remember when my grandmother would make ka'ak for days before Eid. The smell still brings back memories.\nMaya: Do people still make it at home?\nSami: Not as much as before. More and more people buy it. I think it's a shame.",
+      "targetChunkIds": [
+        "b1_1.u08.c01",
+        "b1_1.u08.c02",
+        "b1_1.u08.c03",
+        "b1_1.u08.c05",
+        "b1_1.u08.c06",
+        "b1_1.u08.c07",
+        "b1_1.u08.c08",
+        "b1_1.u08.c12",
+        "b1_1.u08.c13",
+        "b1_1.u08.c18"
+      ]
+    },
+    {
+      "id": "b1_1.u08.t2",
+      "title_ar": "الأعراس بين الأمس واليوم",
+      "audio": "audio/b1_1/u08/t2.opus",
+      "durationSec": 84,
+      "transcript": "Adam: How are weddings different now from when you were young?\nHuda: How should I put it ... In the past, the whole neighbourhood would come, and the celebration lasted a week. Nowadays weddings are smaller, whereas the costs are much higher!\nAdam: Is there a special reason for the henna night?\nHuda: It's hard to explain, but it's the bride's night with her family and friends. They sing old songs.\nAdam: Do young people still sing them?\nHuda: Some do. We should keep our traditions alive. Do you have something similar in your culture?\nAdam: We have a party before the wedding, but no henna.",
+      "targetChunkIds": [
+        "b1_1.u08.c10",
+        "b1_1.u08.c11",
+        "b1_1.u08.c16",
+        "b1_1.u08.c17",
+        "b1_1.u08.c22",
+        "b1_1.u08.c23",
+        "b1_1.u08.c25"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b1_1.u08.s1",
+      "persona": "Maya, a foreign colleague curious about your culture",
+      "setting_ar": "زميلة أجنبية تسأل عن مناسبة مهمة عندكم.",
+      "learnerGoal_ar": "صف المناسبة: متى وكم تستمر وماذا يفعل الناس ولماذا، وأجب عن أسئلتها.",
+      "targetChunkIds": [
+        "b1_1.u08.c01",
+        "b1_1.u08.c02",
+        "b1_1.u08.c03",
+        "b1_1.u08.c04",
+        "b1_1.u08.c05",
+        "b1_1.u08.c06",
+        "b1_1.u08.c23"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u08.s2",
+      "persona": "Adam, a friend who asks about your childhood memories",
+      "setting_ar": "صديقك يسألك عن ذكريات المناسبات في طفولتك.",
+      "learnerGoal_ar": "احكِ ذكرى من مناسبة عائلية بـ would و I remember when، وصف مشاعرك.",
+      "targetChunkIds": [
+        "b1_1.u08.c07",
+        "b1_1.u08.c08",
+        "b1_1.u08.c09",
+        "b1_1.u08.c14",
+        "b1_1.u08.c22",
+        "b1_1.u08.c20"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u08.s3",
+      "persona": "Huda, an older relative who thinks traditions are disappearing",
+      "setting_ar": "قريبة كبيرة في السن ترى أن التقاليد تختفي.",
+      "learnerGoal_ar": "قارن بين الماضي والحاضر، ووافق أو خالف بأدب، وقل رأيك في الحفاظ على التقاليد.",
+      "targetChunkIds": [
+        "b1_1.u08.c10",
+        "b1_1.u08.c11",
+        "b1_1.u08.c12",
+        "b1_1.u08.c13",
+        "b1_1.u08.c24",
+        "b1_1.u08.c25",
+        "b1_1.u08.c17"
+      ],
+      "maxTurns": 12
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1_1.u08.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u08.c01",
+            "b1_1.u08.c02",
+            "b1_1.u08.c03",
+            "b1_1.u08.c05",
+            "b1_1.u08.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's the most important celebration in your culture?",
+            "When does it take place?",
+            "How long does it last?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u08.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u08.c07",
+            "b1_1.u08.c08",
+            "b1_1.u08.c12",
+            "b1_1.u08.c13",
+            "b1_1.u08.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What is it traditional to do?",
+            "Is there a special reason for that?",
+            "What does it mean to you?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u08.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u08.c10",
+            "b1_1.u08.c11",
+            "b1_1.u08.c16",
+            "b1_1.u08.c17",
+            "b1_1.u08.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a childhood memory of Eid or a wedding.",
+            "What would your family do?",
+            "What brings back memories?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u08.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u08.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u08.c23",
+            "b1_1.u08.c25",
+            "b1_1.u08.c04",
+            "b1_1.u08.c09",
+            "b1_1.u08.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How are celebrations different nowadays?",
+            "Is that good or bad?",
+            "Use whereas in your answer."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u08.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe an important celebration in your culture to someone who has never seen it, and say how it has changed over the years."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Which tradition would you like to keep alive?",
+            "Why?",
+            "How can families do that?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u08.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u08.c15",
+            "b1_1.u08.c19",
+            "b1_1.u08.c20",
+            "b1_1.u08.c21",
+            "b1_1.u08.c24"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Explain a tradition to a foreigner.",
+            "Do they have something similar?",
+            "What do you say to wish someone well?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b1_1.u08.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b1_1.u08.task",
+    "type": "final",
+    "prompt_ar": "صف دقيقتين مناسبة مهمة في ثقافتك لشخص أجنبي: متى تقام وكيف يُحتفل بها ومعناها، واحكِ ذكرى منها، ثم قارن بين الماضي والحاضر وقل رأيك.",
+    "prompt_en": "For two minutes, describe an important celebration in your culture to a foreigner: when it takes place, how it is celebrated and what it means, tell a memory of it, then compare the past and the present and give your opinion.",
+    "timeLimitSec": 240,
+    "rubric": {
+      "id": "b1_1.u08.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر اسم المناسبة فقط.",
+            "2": "وصف بعض العادات دون ذكرى أو مقارنة.",
+            "3": "وصف المناسبة مع ذكرى أو مقارنة.",
+            "4": "وصف متكامل: المناسبة ومعناها وذكرى شخصية ومقارنة بين الماضي والحاضر ورأي."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع القصة.",
+            "2": "كلام متقطع مع إعادة بدء الجمل كثيراً.",
+            "3": "كلام متصل في معظمه مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع طبيعي، ويستعمل عبارات كسب الوقت بدل الصمت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم ما حدث.",
+            "2": "خلط متكرر بين الماضي والمضارع.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة أحياناً.",
+            "4": "الماضي البسيط والمستمر صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع أسئلة المحاور.",
+            "2": "يجيب بجمل قصيرة دون تفاصيل.",
+            "3": "يجيب بتفصيل ويعلّق على كلام المحاور.",
+            "4": "يجيب ويعلّق ويسأل أسئلة متابعة ويعيد الصياغة عند سوء الفهم."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,801 @@
+{
+  "schemaVersion": 1,
+  "id": "b1_1.u06",
+  "stageId": "b1_1",
+  "order": 1,
+  "topic_ar": "الصحة ونمط الحياة",
+  "goals_ar": [
+    "أصف عاداتي الصحية وما غيّرته فيها",
+    "أعطي نصائح صحية وأبررها",
+    "أناقش رأياً في نمط الحياة وأوافق أو أخالف"
+  ],
+  "patterns": [
+    {
+      "id": "b1_1.u06.p1",
+      "name_ar": "العادات القديمة والجديدة",
+      "formula": "used to + verb (عادة ماضية) · be used to + verb-ing (معتاد على) · I've started / stopped + verb-ing",
+      "explanation_ar": "used to لما كان يحدث ولم يعد، و be used to لما أصبح مألوفاً.",
+      "examples": [
+        "I used to drink five cups of coffee a day.",
+        "I'm used to getting up early now.",
+        "I've stopped eating late at night."
+      ]
+    },
+    {
+      "id": "b1_1.u06.p2",
+      "name_ar": "النصيحة المبرَّرة",
+      "formula": "You should / ought to ... because ...  ·  It's a good idea to ...  ·  Try + verb-ing",
+      "explanation_ar": "Try + ing تعني جرّب هذه الطريقة.",
+      "examples": [
+        "You ought to sleep more because you look tired.",
+        "It's a good idea to walk after dinner.",
+        "Try drinking water before every meal."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b1_1.u06.c01",
+      "text_en": "I used to ...",
+      "meaning_ar": "كنت ... (في الماضي)",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u06/c01.opus",
+      "image": null,
+      "examples": [
+        "I used to smoke, but I stopped."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c02",
+      "text_en": "I'm used to ...",
+      "meaning_ar": "أنا معتاد على ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u06/c02.opus",
+      "image": null,
+      "examples": [
+        "I'm used to walking to work now."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c03",
+      "text_en": "I've cut down on ...",
+      "meaning_ar": "قللت من ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u06/c03.opus",
+      "image": null,
+      "examples": [
+        "I've cut down on sugar."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c04",
+      "text_en": "I've given up ...",
+      "meaning_ar": "أقلعت عن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u06/c04.opus",
+      "image": null,
+      "examples": [
+        "I've given up fizzy drinks."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c05",
+      "text_en": "I try to ...",
+      "meaning_ar": "أحاول أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u06/c05.opus",
+      "image": null,
+      "examples": [
+        "I try to sleep seven hours a night."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c06",
+      "text_en": "stay in shape",
+      "meaning_ar": "يحافظ على لياقته",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u06/c06.opus",
+      "image": null,
+      "examples": [
+        "How do you stay in shape?"
+      ]
+    },
+    {
+      "id": "b1_1.u06.c07",
+      "text_en": "a healthy lifestyle",
+      "meaning_ar": "نمط حياة صحي",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u06/c07.opus",
+      "image": null,
+      "examples": [
+        "A healthy lifestyle is not only about food."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c08",
+      "text_en": "get enough sleep",
+      "meaning_ar": "ينام ما يكفي",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u06/c08.opus",
+      "image": null,
+      "examples": [
+        "I don't get enough sleep."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c09",
+      "text_en": "I feel much more energetic.",
+      "meaning_ar": "أشعر بنشاط أكبر بكثير.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u06/c09.opus",
+      "image": null,
+      "examples": [
+        "Since I started walking, I feel much more energetic."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c10",
+      "text_en": "stressed out",
+      "meaning_ar": "مضغوط جداً",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u06/c10.opus",
+      "image": null,
+      "examples": [
+        "I've been stressed out at work."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c11",
+      "text_en": "It's a good idea to ...",
+      "meaning_ar": "من الجيد أن ...",
+      "function": "advice",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u06/c11.opus",
+      "image": null,
+      "examples": [
+        "It's a good idea to take short breaks."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c12",
+      "text_en": "You ought to ...",
+      "meaning_ar": "ينبغي أن ...",
+      "function": "advice",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u06/c12.opus",
+      "image": null,
+      "examples": [
+        "You ought to see a doctor."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c13",
+      "text_en": "Try ...ing",
+      "meaning_ar": "جرّب أن ...",
+      "function": "advice",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u06/c13.opus",
+      "image": null,
+      "examples": [
+        "Try turning off your phone an hour before bed."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c14",
+      "text_en": "It works for me.",
+      "meaning_ar": "ينجح معي.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u06/c14.opus",
+      "image": null,
+      "examples": [
+        "Walking after dinner works for me."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c15",
+      "text_en": "It's easier said than done.",
+      "meaning_ar": "القول أسهل من الفعل.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u06/c15.opus",
+      "image": null,
+      "examples": [
+        "Sleep more? It's easier said than done."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c16",
+      "text_en": "in moderation",
+      "meaning_ar": "باعتدال",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u06/c16.opus",
+      "image": null,
+      "examples": [
+        "Sweets are fine in moderation."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c17",
+      "text_en": "I couldn't agree more.",
+      "meaning_ar": "أتفق تماماً.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u06/c17.opus",
+      "image": null,
+      "examples": [
+        "Sleep is important? I couldn't agree more."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c18",
+      "text_en": "I'm not so sure about that.",
+      "meaning_ar": "لست متأكداً من ذلك.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u06/c18.opus",
+      "image": null,
+      "examples": [
+        "No bread at all? I'm not so sure about that."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c19",
+      "text_en": "It's not that simple.",
+      "meaning_ar": "الأمر ليس بهذه البساطة.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u06/c19.opus",
+      "image": null,
+      "examples": [
+        "Exercise every day? It's not that simple with three kids."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c20",
+      "text_en": "Studies show that ...",
+      "meaning_ar": "تُظهر الدراسات أن ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u06/c20.opus",
+      "image": null,
+      "examples": [
+        "Studies show that walking helps your heart."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c21",
+      "text_en": "The thing is, ...",
+      "meaning_ar": "المسألة أن ...",
+      "function": "time_gaining",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u06/c21.opus",
+      "image": null,
+      "examples": [
+        "The thing is, I don't have time."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c22",
+      "text_en": "make a habit of ...",
+      "meaning_ar": "يجعل ... عادة",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u06/c22.opus",
+      "image": null,
+      "examples": [
+        "I made a habit of walking every evening."
+      ]
+    },
+    {
+      "id": "b1_1.u06.c23",
+      "text_en": "How do you manage to ...?",
+      "meaning_ar": "كيف تتمكن من ...؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u06/c23.opus",
+      "image": null,
+      "examples": [
+        "How do you manage to exercise with your job?"
+      ]
+    },
+    {
+      "id": "b1_1.u06.c24",
+      "text_en": "What made you change?",
+      "meaning_ar": "ما الذي جعلك تتغير؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u06/c24.opus",
+      "image": null,
+      "examples": [
+        "You look great! What made you change?"
+      ]
+    },
+    {
+      "id": "b1_1.u06.c25",
+      "text_en": "Small changes make a big difference.",
+      "meaning_ar": "التغييرات الصغيرة تصنع فرقاً كبيراً.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u06/c25.opus",
+      "image": null,
+      "examples": [
+        "Start slowly. Small changes make a big difference."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b1_1.u06.t1",
+      "title_ar": "تغيير العادات",
+      "audio": "audio/b1_1/u06/t1.opus",
+      "durationSec": 86,
+      "transcript": "Mona: You look great, Karim! What made you change?\nKarim: Thanks! Last year I was always stressed out and tired. I used to drink five cups of coffee a day and I didn't get enough sleep.\nMona: And now?\nKarim: I've cut down on coffee, I've given up fizzy drinks, and I try to walk every evening. At first it was hard, but now I'm used to it. I feel much more energetic.\nMona: How do you manage to walk with your job?\nKarim: I made a habit of walking after dinner with my wife. It works for me. Small changes make a big difference.\nMona: I should try that. The thing is, I hate walking!",
+      "targetChunkIds": [
+        "b1_1.u06.c01",
+        "b1_1.u06.c02",
+        "b1_1.u06.c03",
+        "b1_1.u06.c04",
+        "b1_1.u06.c05",
+        "b1_1.u06.c08",
+        "b1_1.u06.c09",
+        "b1_1.u06.c10",
+        "b1_1.u06.c13",
+        "b1_1.u06.c14",
+        "b1_1.u06.c21",
+        "b1_1.u06.c23",
+        "b1_1.u06.c24",
+        "b1_1.u06.c25"
+      ]
+    },
+    {
+      "id": "b1_1.u06.t2",
+      "title_ar": "نقاش حول الحمية",
+      "audio": "audio/b1_1/u06/t2.opus",
+      "durationSec": 78,
+      "transcript": "Ali: My cousin says the healthiest diet is no bread at all.\nNour: Hmm, I'm not so sure about that. Studies show that whole bread is actually good for you.\nAli: So what's a healthy lifestyle, in your opinion?\nNour: Eating everything in moderation, getting enough sleep, and moving every day.\nAli: I couldn't agree more about sleep. But exercise every day? It's not that simple with three kids.\nNour: It's easier said than done, I know. Try playing football with the kids. That's exercise too!\nAli: Good idea. You ought to be a doctor.",
+      "targetChunkIds": [
+        "b1_1.u06.c07",
+        "b1_1.u06.c12",
+        "b1_1.u06.c13",
+        "b1_1.u06.c15",
+        "b1_1.u06.c16",
+        "b1_1.u06.c17",
+        "b1_1.u06.c18",
+        "b1_1.u06.c19",
+        "b1_1.u06.c20"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b1_1.u06.s1",
+      "persona": "Mona, a friend who has noticed you changed your habits",
+      "setting_ar": "صديقتك لاحظت أنك غيّرت عاداتك.",
+      "learnerGoal_ar": "صف عاداتك القديمة والجديدة وما الذي جعلك تتغير وكيف تشعر الآن.",
+      "targetChunkIds": [
+        "b1_1.u06.c01",
+        "b1_1.u06.c02",
+        "b1_1.u06.c03",
+        "b1_1.u06.c04",
+        "b1_1.u06.c09",
+        "b1_1.u06.c22",
+        "b1_1.u06.c24"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u06.s2",
+      "persona": "Ali, a colleague who is always stressed and tired",
+      "setting_ar": "زميلك مرهق ومضغوط دائماً.",
+      "learnerGoal_ar": "اسأله عن عاداته وقدم له نصائح عملية مبرَّرة.",
+      "targetChunkIds": [
+        "b1_1.u06.c10",
+        "b1_1.u06.c08",
+        "b1_1.u06.c11",
+        "b1_1.u06.c12",
+        "b1_1.u06.c13",
+        "b1_1.u06.c14",
+        "b1_1.u06.c25"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u06.s3",
+      "persona": "Nour, a friend with strong opinions about diets",
+      "setting_ar": "صديقتك لها آراء قوية عن الحميات.",
+      "learnerGoal_ar": "ناقش رأيها، ووافق على بعضه وخالف بعضه بأدب، وقدّم رأيك مع سبب.",
+      "targetChunkIds": [
+        "b1_1.u06.c17",
+        "b1_1.u06.c18",
+        "b1_1.u06.c19",
+        "b1_1.u06.c16",
+        "b1_1.u06.c20",
+        "b1_1.u06.c15",
+        "b1_1.u06.c21"
+      ],
+      "maxTurns": 12
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1_1.u06.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u06.c01",
+            "b1_1.u06.c02",
+            "b1_1.u06.c03",
+            "b1_1.u06.c04",
+            "b1_1.u06.c05"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What did you use to do that you don't do now?",
+            "Why did you stop?",
+            "Are you used to the change now?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u06.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u06.c08",
+            "b1_1.u06.c09",
+            "b1_1.u06.c10",
+            "b1_1.u06.c13",
+            "b1_1.u06.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do you stay in shape?",
+            "Do you get enough sleep?",
+            "What works for you?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u06.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u06.c21",
+            "b1_1.u06.c23",
+            "b1_1.u06.c24",
+            "b1_1.u06.c25",
+            "b1_1.u06.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What have you cut down on recently?",
+            "Was it easy?",
+            "How do you feel now?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u06.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u06.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u06.c12",
+            "b1_1.u06.c15",
+            "b1_1.u06.c16",
+            "b1_1.u06.c17",
+            "b1_1.u06.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Give me three pieces of health advice, with reasons.",
+            "Which is easier said than done?",
+            "Why?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u06.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Compare your lifestyle now with how it used to be: what you have changed, why, and how it has affected you."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is a healthy lifestyle expensive?",
+            "Do you agree that small changes make a big difference?",
+            "Give an example."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u06.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u06.c19",
+            "b1_1.u06.c20",
+            "b1_1.u06.c06",
+            "b1_1.u06.c11",
+            "b1_1.u06.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What stresses you out?",
+            "How do you deal with stress?",
+            "What would you like to make a habit of?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b1_1.u06.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b1_1.u06.task",
+    "type": "final",
+    "prompt_ar": "قارن نمط حياتك الآن بما كان عليه قبل سنوات دقيقتين: ما كنت تفعله (used to) وما غيرته وسببه وأثره، ثم انصح سامعك بتغيير صغير مع السبب.",
+    "prompt_en": "Compare your lifestyle now with how it was years ago for two minutes: what you used to do, what you changed, why and its effect, then advise your listener to make one small change and say why.",
+    "timeLimitSec": 240,
+    "rubric": {
+      "id": "b1_1.u06.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر عادة واحدة فقط.",
+            "2": "ذكر عادات قديمة أو جديدة دون مقارنة.",
+            "3": "قارن بين القديم والجديد مع السبب.",
+            "4": "مقارنة كاملة بـ used to والأسباب والأثر وختام بنصيحة مبرَّرة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع القصة.",
+            "2": "كلام متقطع مع إعادة بدء الجمل كثيراً.",
+            "3": "كلام متصل في معظمه مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع طبيعي، ويستعمل عبارات كسب الوقت بدل الصمت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم ما حدث.",
+            "2": "خلط متكرر بين الماضي والمضارع.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة أحياناً.",
+            "4": "الماضي البسيط والمستمر صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع أسئلة المحاور.",
+            "2": "يجيب بجمل قصيرة دون تفاصيل.",
+            "3": "يجيب بتفصيل ويعلّق على كلام المحاور.",
+            "4": "يجيب ويعلّق ويسأل أسئلة متابعة ويعيد الصياغة عند سوء الفهم."
+          }
+        }
+      ]
+    }
+  }
+}

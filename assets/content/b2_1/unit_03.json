@@ -1,0 +1,797 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_1.u03",
+  "stageId": "b2_1",
+  "order": 1,
+  "topic_ar": "التعليم والتقنية",
+  "goals_ar": [
+    "أقيّم استعمال التقنية في التعليم بأمثلة من تجربتي",
+    "أناقش سياسة تعليمية وأقترح تعديلاً عليها",
+    "أشرح فكرة معقدة بلغة بسيطة لجمهور غير متخصص"
+  ],
+  "patterns": [
+    {
+      "id": "b2_1.u03.p1",
+      "name_ar": "الشرط الثاني والثالث للتقييم",
+      "formula": "If schools had ..., students would ... · If we had known ..., we would have ...",
+      "explanation_ar": "الثاني لحالة متخيلة الآن، والثالث لماضٍ لم يحدث وندمٍ أو درس.",
+      "examples": [
+        "If every student had a tablet, lessons would be more interactive.",
+        "If we had trained teachers first, the project would have worked.",
+        "Students wouldn't have fallen behind if lessons had been recorded."
+      ]
+    },
+    {
+      "id": "b2_1.u03.p2",
+      "name_ar": "التعبير عن الشرط والتحفظ",
+      "formula": "provided that · as long as · on condition that · only if",
+      "explanation_ar": "تضع شرطاً لموافقتك على فكرة.",
+      "examples": [
+        "Phones in class are fine, provided that teachers set clear rules.",
+        "AI can help, as long as students still think for themselves.",
+        "I'd support it only if it were free."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_1.u03.c01",
+      "text_en": "From my experience, ...",
+      "meaning_ar": "من تجربتي، ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u03/c01.opus",
+      "image": null,
+      "examples": [
+        "From my experience, students learn more by doing."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c02",
+      "text_en": "hands-on learning",
+      "meaning_ar": "التعلم بالممارسة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u03/c02.opus",
+      "image": null,
+      "examples": [
+        "Simulations allow hands-on learning."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c03",
+      "text_en": "fall behind",
+      "meaning_ar": "يتأخر عن الركب",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u03/c03.opus",
+      "image": null,
+      "examples": [
+        "Students without internet fall behind."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c04",
+      "text_en": "the digital divide",
+      "meaning_ar": "الفجوة الرقمية",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u03/c04.opus",
+      "image": null,
+      "examples": [
+        "The digital divide is a huge problem here."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c05",
+      "text_en": "a one-size-fits-all approach",
+      "meaning_ar": "نهج واحد يناسب الجميع",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u03/c05.opus",
+      "image": null,
+      "examples": [
+        "A one-size-fits-all approach doesn't work."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c06",
+      "text_en": "tailor ... to ...",
+      "meaning_ar": "يكيّف ... لـ ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u03/c06.opus",
+      "image": null,
+      "examples": [
+        "Good apps tailor the lesson to each student."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c07",
+      "text_en": "If ... had ..., ... would have ...",
+      "meaning_ar": "لو كان ... لكان ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u03/c07.opus",
+      "image": null,
+      "examples": [
+        "If we had planned better, it would have worked."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c08",
+      "text_en": "provided that",
+      "meaning_ar": "شريطة أن",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u03/c08.opus",
+      "image": null,
+      "examples": [
+        "Phones are useful, provided that they're used wisely."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c09",
+      "text_en": "as long as",
+      "meaning_ar": "طالما",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u03/c09.opus",
+      "image": null,
+      "examples": [
+        "AI is fine as long as students do the thinking."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c10",
+      "text_en": "It's a means to an end.",
+      "meaning_ar": "إنها وسيلة لا غاية.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u03/c10.opus",
+      "image": null,
+      "examples": [
+        "Technology is a means to an end, not the goal."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c11",
+      "text_en": "rote learning",
+      "meaning_ar": "الحفظ الآلي",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u03/c11.opus",
+      "image": null,
+      "examples": [
+        "Exams still reward rote learning."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c12",
+      "text_en": "critical thinking",
+      "meaning_ar": "التفكير الناقد",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u03/c12.opus",
+      "image": null,
+      "examples": [
+        "We need more critical thinking in class."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c13",
+      "text_en": "cheat / copy",
+      "meaning_ar": "يغش / ينسخ",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_1/u03/c13.opus",
+      "image": null,
+      "examples": [
+        "Some students use AI to copy their homework."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c14",
+      "text_en": "To put it simply, ...",
+      "meaning_ar": "ببساطة، ...",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u03/c14.opus",
+      "image": null,
+      "examples": [
+        "To put it simply, the app tells you what you don't know."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c15",
+      "text_en": "Think of it as ...",
+      "meaning_ar": "تخيّله كأنه ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u03/c15.opus",
+      "image": null,
+      "examples": [
+        "Think of it as a private tutor in your pocket."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c16",
+      "text_en": "In other words, ...",
+      "meaning_ar": "بعبارة أخرى، ...",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u03/c16.opus",
+      "image": null,
+      "examples": [
+        "In other words, it adapts to your level."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c17",
+      "text_en": "The research suggests that ...",
+      "meaning_ar": "تشير الأبحاث إلى أن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u03/c17.opus",
+      "image": null,
+      "examples": [
+        "The research suggests that short videos help."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c18",
+      "text_en": "It remains to be seen whether ...",
+      "meaning_ar": "يبقى أن نرى هل ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u03/c18.opus",
+      "image": null,
+      "examples": [
+        "It remains to be seen whether AI improves results."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c19",
+      "text_en": "I'm in favour of ..., but ...",
+      "meaning_ar": "أؤيد ... لكن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u03/c19.opus",
+      "image": null,
+      "examples": [
+        "I'm in favour of tablets, but not for young kids."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c20",
+      "text_en": "I'd be wary of ...",
+      "meaning_ar": "سأكون حذراً من ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u03/c20.opus",
+      "image": null,
+      "examples": [
+        "I'd be wary of replacing teachers with screens."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c21",
+      "text_en": "What would you change about ...?",
+      "meaning_ar": "ماذا تغير في ...؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u03/c21.opus",
+      "image": null,
+      "examples": [
+        "What would you change about the exam system?"
+      ]
+    },
+    {
+      "id": "b2_1.u03.c22",
+      "text_en": "How do you see it?",
+      "meaning_ar": "كيف تراه؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_1/u03/c22.opus",
+      "image": null,
+      "examples": [
+        "That's my view. How do you see it?"
+      ]
+    },
+    {
+      "id": "b2_1.u03.c23",
+      "text_en": "That's a good question; let me think.",
+      "meaning_ar": "سؤال جيد؛ دعني أفكر.",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_1/u03/c23.opus",
+      "image": null,
+      "examples": [
+        "Would I ban phones? That's a good question; let me think."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c24",
+      "text_en": "If I'm honest, ...",
+      "meaning_ar": "إن كنت صريحاً، ...",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u03/c24.opus",
+      "image": null,
+      "examples": [
+        "If I'm honest, the online lessons didn't work well."
+      ]
+    },
+    {
+      "id": "b2_1.u03.c25",
+      "text_en": "lessons learned",
+      "meaning_ar": "دروس مستفادة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u03/c25.opus",
+      "image": null,
+      "examples": [
+        "The main lesson learned is to train teachers first."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_1.u03.t1",
+      "title_ar": "تجربة التعليم عن بعد",
+      "audio": "audio/b2_1/u03/t1.opus",
+      "durationSec": 96,
+      "transcript": "Rana: You taught online during the war. How did it go?\nHassan: If I'm honest, it was hard. From my experience, the biggest problem was the digital divide. Many students had no power or internet, so they fell behind.\nRana: What would you change?\nHassan: If we had recorded the lessons, students could have watched them later. And if the ministry had trained teachers first, it would have worked much better.\nRana: So technology isn't the answer?\nHassan: It's a means to an end. Technology helps, provided that students can actually reach it. A one-size-fits-all approach doesn't work.\nRana: And the lessons learned?\nHassan: Keep it simple, short, and available offline.",
+      "targetChunkIds": [
+        "b2_1.u03.c01",
+        "b2_1.u03.c04",
+        "b2_1.u03.c05",
+        "b2_1.u03.c07",
+        "b2_1.u03.c08",
+        "b2_1.u03.c10",
+        "b2_1.u03.c24",
+        "b2_1.u03.c25"
+      ]
+    },
+    {
+      "id": "b2_1.u03.t2",
+      "title_ar": "الذكاء الاصطناعي في الصف",
+      "audio": "audio/b2_1/u03/t2.opus",
+      "durationSec": 94,
+      "transcript": "Sara: Should schools allow AI in homework?\nAdam: I'm in favour of it, but with rules. To put it simply, it can explain things in a different way. Think of it as a private tutor in your pocket.\nSara: But students will just cheat.\nAdam: That's the risk. I'd be wary of using it for writing tasks. It's fine as long as students do the thinking themselves.\nSara: The research suggests that it helps weaker students.\nAdam: In other words, it can tailor the lesson to each student. But it remains to be seen whether it improves critical thinking or just replaces it.\nSara: So, how do you see it in five years?\nAdam: That's a good question; let me think ... Normal, like calculators.",
+      "targetChunkIds": [
+        "b2_1.u03.c06",
+        "b2_1.u03.c09",
+        "b2_1.u03.c12",
+        "b2_1.u03.c14",
+        "b2_1.u03.c15",
+        "b2_1.u03.c16",
+        "b2_1.u03.c17",
+        "b2_1.u03.c18",
+        "b2_1.u03.c19",
+        "b2_1.u03.c20",
+        "b2_1.u03.c22",
+        "b2_1.u03.c23"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_1.u03.s1",
+      "persona": "Rana, an education officer collecting teachers' experiences",
+      "setting_ar": "مسؤولة تعليمية تجمع تجارب المعلمين مع التعليم الرقمي.",
+      "learnerGoal_ar": "قيّم تجربة حقيقية مع التقنية في التعليم، واذكر ما كان سيحدث لو تغيرت أشياء.",
+      "targetChunkIds": [
+        "b2_1.u03.c01",
+        "b2_1.u03.c03",
+        "b2_1.u03.c04",
+        "b2_1.u03.c07",
+        "b2_1.u03.c24",
+        "b2_1.u03.c25",
+        "b2_1.u03.c10"
+      ],
+      "maxTurns": 14
+    },
+    {
+      "id": "b2_1.u03.s2",
+      "persona": "Sara, a parent who wants to ban AI completely at school",
+      "setting_ar": "ولية أمر تريد منع الذكاء الاصطناعي في المدرسة.",
+      "learnerGoal_ar": "ناقش رأيها، وضع شروطاً لاستعماله، واقترح سياسة متوازنة.",
+      "targetChunkIds": [
+        "b2_1.u03.c08",
+        "b2_1.u03.c09",
+        "b2_1.u03.c13",
+        "b2_1.u03.c19",
+        "b2_1.u03.c20",
+        "b2_1.u03.c12",
+        "b2_1.u03.c18"
+      ],
+      "maxTurns": 14
+    },
+    {
+      "id": "b2_1.u03.s3",
+      "persona": "Adam, a grandparent who doesn't understand educational apps",
+      "setting_ar": "جد لا يفهم تطبيقات التعليم التي يستعملها حفيده.",
+      "learnerGoal_ar": "اشرح له فكرة التطبيق بلغة بسيطة وتشبيهات، وتأكد أنه فهم.",
+      "targetChunkIds": [
+        "b2_1.u03.c14",
+        "b2_1.u03.c15",
+        "b2_1.u03.c16",
+        "b2_1.u03.c06",
+        "b2_1.u03.c02",
+        "b2_1.u03.c22"
+      ],
+      "maxTurns": 14
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_1.u03.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u03.c01",
+            "b2_1.u03.c04",
+            "b2_1.u03.c05",
+            "b2_1.u03.c07",
+            "b2_1.u03.c08"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "From your experience, does technology help students learn?",
+            "Give a concrete example.",
+            "What would have worked better?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u03.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u03.c10",
+            "b2_1.u03.c24",
+            "b2_1.u03.c25",
+            "b2_1.u03.c06",
+            "b2_1.u03.c09"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Should schools allow phones in class?",
+            "Under what conditions?",
+            "What would you be wary of?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u03.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u03.c12",
+            "b2_1.u03.c14",
+            "b2_1.u03.c15",
+            "b2_1.u03.c16",
+            "b2_1.u03.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Explain an educational app to someone who has never used one.",
+            "Think of it as what?",
+            "In other words?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u03.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u03.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u03.c18",
+            "b2_1.u03.c19",
+            "b2_1.u03.c20",
+            "b2_1.u03.c22",
+            "b2_1.u03.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's wrong with rote learning?",
+            "How can teachers encourage critical thinking?",
+            "Is a one-size-fits-all approach ever OK?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u03.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Evaluate an experience you have had with technology in education: what worked, what didn't, what would have been better, and what you would recommend."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "If you were minister of education, what would you change?",
+            "Why?",
+            "What would critics say?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u03.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u03.c02",
+            "b2_1.u03.c03",
+            "b2_1.u03.c11",
+            "b2_1.u03.c13",
+            "b2_1.u03.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Does AI help or harm learning?",
+            "What does the research suggest?",
+            "What remains to be seen?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_1.u03.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_1.u03.task",
+    "type": "final",
+    "prompt_ar": "قدّم لمجلس أولياء الأمور في ثلاث دقائق تقييماً لاستعمال التقنية في مدرسة ما: تجربة حقيقية وما نجح وما فشل، وما كان سيحدث لو تغير شيء (الشرط الثالث)، ثم سياسة مقترحة بشروط واضحة.",
+    "prompt_en": "In three minutes, give a parents' council an evaluation of technology use in a school: a real experience, what worked and what failed, what would have happened if something had changed (third conditional), then a proposed policy with clear conditions.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_1.u03.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "عبّر عن رأي عام فقط.",
+            "2": "وصف تجربة دون تقييم أو اقتراح.",
+            "3": "قيّم التجربة واقترح سياسة دون شروط دقيقة أو شرط ثالث.",
+            "4": "تقييم متكامل بالتجربة والشرط الثالث وسياسة مقترحة بشروط واضحة وبلغة مفهومة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع الحجة.",
+            "2": "كلام متصل في الجمل البسيطة ويتقطع في الأفكار المجردة.",
+            "3": "كلام متصل في معظمه حتى في الأفكار المجردة.",
+            "4": "كلام متصل وطبيعي، والتوقفات للتفكير لا للبحث عن الكلمات."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متكررة تربك الحجة.",
+            "2": "أخطاء في الجمل المركبة والشرطية.",
+            "3": "أخطاء قليلة في التراكيب المعقدة.",
+            "4": "دقة عالية في الشرطية والروابط والتراكيب المعقدة مع أخطاء نادرة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على حجج المحاور.",
+            "2": "يكرر رأيه دون أن يرد على الحجج.",
+            "3": "يرد على الحجج ويطلب التوضيح.",
+            "4": "يرد ويتنازل جزئياً ويعيد صياغة كلام المحاور ويقود النقاش إلى خلاصة."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,793 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_1.u07",
+  "stageId": "b2_1",
+  "order": 1,
+  "topic_ar": "العلاقات والتواصل",
+  "goals_ar": [
+    "أناقش ما يجعل العلاقات ناجحة بحجج وأمثلة",
+    "أعبر عن مشاعر دقيقة وأتحدث عن موقف حساس بلباقة",
+    "أقدم ملاحظة أو نقداً بأسلوب بنّاء"
+  ],
+  "patterns": [
+    {
+      "id": "b2_1.u07.p1",
+      "name_ar": "أفعال الحدس والتخمين في الماضي",
+      "formula": "must have / can't have / might have + past participle",
+      "explanation_ar": "للاستنتاج عن الماضي بدرجات يقين مختلفة.",
+      "examples": [
+        "She must have been upset; she left early.",
+        "He can't have meant it that way.",
+        "They might have misunderstood the message."
+      ]
+    },
+    {
+      "id": "b2_1.u07.p2",
+      "name_ar": "التلطيف في الكلام الحساس",
+      "formula": "I was wondering if ... · I hope you don't mind me saying ... · It might be worth ...",
+      "explanation_ar": "عبارات تجعل النقد والطلب ألطف وأسهل قبولاً.",
+      "examples": [
+        "I was wondering if we could talk about yesterday.",
+        "I hope you don't mind me saying, but you seemed stressed.",
+        "It might be worth calling him first."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_1.u07.c01",
+      "text_en": "get on well with",
+      "meaning_ar": "يتفاهم جيداً مع",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_1/u07/c01.opus",
+      "image": null,
+      "examples": [
+        "I get on well with my colleagues."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c02",
+      "text_en": "fall out with",
+      "meaning_ar": "يتخاصم مع",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c02.opus",
+      "image": null,
+      "examples": [
+        "I fell out with my cousin over a small thing."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c03",
+      "text_en": "make up",
+      "meaning_ar": "يتصالح",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u07/c03.opus",
+      "image": null,
+      "examples": [
+        "We argued, but we made up the next day."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c04",
+      "text_en": "drift apart",
+      "meaning_ar": "يتباعد تدريجياً",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c04.opus",
+      "image": null,
+      "examples": [
+        "We were close at school, but we drifted apart."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c05",
+      "text_en": "I can rely on ...",
+      "meaning_ar": "أستطيع الاعتماد على ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u07/c05.opus",
+      "image": null,
+      "examples": [
+        "I can always rely on my brother."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c06",
+      "text_en": "trust is earned",
+      "meaning_ar": "الثقة تُكتسب",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c06.opus",
+      "image": null,
+      "examples": [
+        "Trust is earned, not given."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c07",
+      "text_en": "must have ...",
+      "meaning_ar": "لا بد أنه ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c07.opus",
+      "image": null,
+      "examples": [
+        "He must have forgotten our meeting."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c08",
+      "text_en": "can't have ...",
+      "meaning_ar": "لا يمكن أنه ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c08.opus",
+      "image": null,
+      "examples": [
+        "She can't have seen my message."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c09",
+      "text_en": "might have ...",
+      "meaning_ar": "ربما ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u07/c09.opus",
+      "image": null,
+      "examples": [
+        "They might have been busy."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c10",
+      "text_en": "I was wondering if ...",
+      "meaning_ar": "كنت أتساءل إن كان ...",
+      "function": "request",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u07/c10.opus",
+      "image": null,
+      "examples": [
+        "I was wondering if you had a minute."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c11",
+      "text_en": "I hope you don't mind me saying, but ...",
+      "meaning_ar": "أرجو ألا تمانع قولي، لكن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c11.opus",
+      "image": null,
+      "examples": [
+        "I hope you don't mind me saying, but that hurt a little."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c12",
+      "text_en": "It might be worth ...",
+      "meaning_ar": "قد يستحق الأمر أن ...",
+      "function": "advice",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c12.opus",
+      "image": null,
+      "examples": [
+        "It might be worth talking to her directly."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c13",
+      "text_en": "I felt a bit let down.",
+      "meaning_ar": "شعرت بخيبة أمل بسيطة.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c13.opus",
+      "image": null,
+      "examples": [
+        "When you didn't call, I felt a bit let down."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c14",
+      "text_en": "hurt someone's feelings",
+      "meaning_ar": "يجرح مشاعر أحد",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u07/c14.opus",
+      "image": null,
+      "examples": [
+        "I didn't mean to hurt your feelings."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c15",
+      "text_en": "That wasn't my intention.",
+      "meaning_ar": "لم تكن تلك نيتي.",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u07/c15.opus",
+      "image": null,
+      "examples": [
+        "If it sounded rude, that wasn't my intention."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c16",
+      "text_en": "Let's clear the air.",
+      "meaning_ar": "لنصفِّ الأجواء.",
+      "function": "request",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c16.opus",
+      "image": null,
+      "examples": [
+        "Let's clear the air before the meeting."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c17",
+      "text_en": "see things from someone's point of view",
+      "meaning_ar": "يرى الأمور من وجهة نظر غيره",
+      "function": "advice",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c17.opus",
+      "image": null,
+      "examples": [
+        "Try to see things from her point of view."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c18",
+      "text_en": "give someone the benefit of the doubt",
+      "meaning_ar": "يحسن الظن بأحد",
+      "function": "advice",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c18.opus",
+      "image": null,
+      "examples": [
+        "Give him the benefit of the doubt; he's under pressure."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c19",
+      "text_en": "constructive feedback",
+      "meaning_ar": "ملاحظات بنّاءة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c19.opus",
+      "image": null,
+      "examples": [
+        "Good managers give constructive feedback."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c20",
+      "text_en": "What I really appreciate is ...",
+      "meaning_ar": "ما أقدّره حقاً هو ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u07/c20.opus",
+      "image": null,
+      "examples": [
+        "What I really appreciate is your honesty."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c21",
+      "text_en": "One thing you could work on is ...",
+      "meaning_ar": "شيء يمكنك تحسينه هو ...",
+      "function": "advice",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c21.opus",
+      "image": null,
+      "examples": [
+        "One thing you could work on is listening."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c22",
+      "text_en": "How did that make you feel?",
+      "meaning_ar": "بماذا شعرت حينها؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u07/c22.opus",
+      "image": null,
+      "examples": [
+        "He said that in front of everyone? How did that make you feel?"
+      ]
+    },
+    {
+      "id": "b2_1.u07.c23",
+      "text_en": "I see where you're coming from.",
+      "meaning_ar": "أفهم منطلقك.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c23.opus",
+      "image": null,
+      "examples": [
+        "I see where you're coming from, but I disagree."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c24",
+      "text_en": "How shall I put this ...",
+      "meaning_ar": "كيف أقول هذا ...",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u07/c24.opus",
+      "image": null,
+      "examples": [
+        "How shall I put this ... your report needs more work."
+      ]
+    },
+    {
+      "id": "b2_1.u07.c25",
+      "text_en": "No hard feelings.",
+      "meaning_ar": "لا ضغينة.",
+      "function": "closing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u07/c25.opus",
+      "image": null,
+      "examples": [
+        "We see it differently, but no hard feelings."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_1.u07.t1",
+      "title_ar": "سوء فهم بين صديقين",
+      "audio": "audio/b2_1/u07/t1.opus",
+      "durationSec": 96,
+      "transcript": "Rana: You look upset. What happened?\nOmar: Karim didn't come to my brother's engagement. I felt a bit let down.\nRana: He must have had a good reason. Did he say anything?\nOmar: Nothing. And he can't have forgotten; I reminded him the day before.\nRana: He might have had a problem at home. Give him the benefit of the doubt.\nOmar: Maybe. But we're drifting apart. We used to talk every day.\nRana: It might be worth calling him. Say how it made you feel, without blaming him.\nOmar: You're right. I'll say, \"I was wondering if everything's OK.\" Let's clear the air.\n(Later)\nOmar: His father was in hospital. I'm glad I didn't fall out with him.",
+      "targetChunkIds": [
+        "b2_1.u07.c02",
+        "b2_1.u07.c07",
+        "b2_1.u07.c08",
+        "b2_1.u07.c09",
+        "b2_1.u07.c10",
+        "b2_1.u07.c12",
+        "b2_1.u07.c13",
+        "b2_1.u07.c16"
+      ]
+    },
+    {
+      "id": "b2_1.u07.t2",
+      "title_ar": "ملاحظات بنّاءة",
+      "audio": "audio/b2_1/u07/t2.opus",
+      "durationSec": 86,
+      "transcript": "Sara: Can I give you some feedback on your presentation?\nAli: Sure, go ahead.\nSara: What I really appreciate is how clear your slides were. The examples were excellent.\nAli: Thanks. And?\nSara: How shall I put this ... One thing you could work on is time. You spoke for twenty minutes instead of ten. I hope you don't mind me saying, but some people lost focus.\nAli: I see where you're coming from. I was nervous, so I kept talking.\nSara: That's normal. It might be worth practising with a timer.\nAli: Good idea. Thanks for being honest. No hard feelings at all.",
+      "targetChunkIds": [
+        "b2_1.u07.c11",
+        "b2_1.u07.c12",
+        "b2_1.u07.c20",
+        "b2_1.u07.c21",
+        "b2_1.u07.c23",
+        "b2_1.u07.c24",
+        "b2_1.u07.c25"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_1.u07.s1",
+      "persona": "Omar, a close friend who has become distant",
+      "setting_ar": "صديق مقرب أصبح بعيداً ولا يرد.",
+      "learnerGoal_ar": "عبّر عن شعورك بلباقة، وخمّن أسبابه بـ must/might have، وحاول تصفية الأجواء.",
+      "targetChunkIds": [
+        "b2_1.u07.c04",
+        "b2_1.u07.c07",
+        "b2_1.u07.c09",
+        "b2_1.u07.c10",
+        "b2_1.u07.c13",
+        "b2_1.u07.c16",
+        "b2_1.u07.c03"
+      ],
+      "maxTurns": 14
+    },
+    {
+      "id": "b2_1.u07.s2",
+      "persona": "Ali, a colleague who asked you for honest feedback",
+      "setting_ar": "زميل طلب رأيك الصريح في عمله.",
+      "learnerGoal_ar": "قدّم ملاحظات بنّاءة: ابدأ بما تقدره، ثم ما يمكن تحسينه بلطف، واقترح خطوة.",
+      "targetChunkIds": [
+        "b2_1.u07.c19",
+        "b2_1.u07.c20",
+        "b2_1.u07.c21",
+        "b2_1.u07.c11",
+        "b2_1.u07.c12",
+        "b2_1.u07.c24",
+        "b2_1.u07.c25"
+      ],
+      "maxTurns": 14
+    },
+    {
+      "id": "b2_1.u07.s3",
+      "persona": "Sara, a friend who thinks real friendships don't exist anymore",
+      "setting_ar": "صديقة ترى أن الصداقات الحقيقية لم تعد موجودة.",
+      "learnerGoal_ar": "ناقش رأيها عما يجعل العلاقات ناجحة، بأمثلة من حياتك.",
+      "targetChunkIds": [
+        "b2_1.u07.c01",
+        "b2_1.u07.c05",
+        "b2_1.u07.c06",
+        "b2_1.u07.c17",
+        "b2_1.u07.c18",
+        "b2_1.u07.c23",
+        "b2_1.u07.c22"
+      ],
+      "maxTurns": 14
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_1.u07.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u07.c02",
+            "b2_1.u07.c07",
+            "b2_1.u07.c08",
+            "b2_1.u07.c09",
+            "b2_1.u07.c10"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What makes a friendship last?",
+            "Who can you always rely on?",
+            "Is trust earned or given?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u07.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u07.c12",
+            "b2_1.u07.c13",
+            "b2_1.u07.c16",
+            "b2_1.u07.c11",
+            "b2_1.u07.c20"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Have you ever fallen out with someone?",
+            "How did you make up?",
+            "What did you learn?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u07.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u07.c21",
+            "b2_1.u07.c23",
+            "b2_1.u07.c24",
+            "b2_1.u07.c25",
+            "b2_1.u07.c01"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Someone didn't reply to your messages for a week. What must have happened?",
+            "What might have happened?",
+            "What can't have happened?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u07.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u07.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u07.c03",
+            "b2_1.u07.c04",
+            "b2_1.u07.c05",
+            "b2_1.u07.c06",
+            "b2_1.u07.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do you tell a friend something difficult?",
+            "Show me with a softening phrase.",
+            "What if they get upset?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u07.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe a time when a relationship faced a misunderstanding: what happened, how people felt, what you think caused it, and how it was resolved."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Give me constructive feedback on something I might do.",
+            "What do you appreciate?",
+            "What could I work on?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u07.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u07.c15",
+            "b2_1.u07.c17",
+            "b2_1.u07.c18",
+            "b2_1.u07.c19",
+            "b2_1.u07.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Why do people drift apart?",
+            "Does social media help or hurt relationships?",
+            "How can people see things from each other's point of view?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_1.u07.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_1.u07.task",
+    "type": "final",
+    "prompt_ar": "احكِ في ثلاث دقائق موقف سوء فهم في علاقة (صداقة أو عمل): ماذا حدث، وتخميناتك لأسبابه (must / might / can't have)، وكيف عبّرت عن شعورك بلباقة، وكيف انتهى، ثم رأيك فيما يجعل العلاقات تنجح.",
+    "prompt_en": "In three minutes, tell about a misunderstanding in a relationship (friendship or work): what happened, your guesses about its causes (must / might / can't have), how you expressed your feelings tactfully, how it ended, then your view on what makes relationships work.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_1.u07.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر الموقف بجملة.",
+            "2": "حكى الموقف دون تخمين للأسباب أو لغة لبقة.",
+            "3": "حكى الموقف مع تخمينات ولباقة دون رأي عام.",
+            "4": "رواية متكاملة: تخمينات دقيقة ولغة لبقة ونهاية واضحة ورأي مدعوم في نجاح العلاقات."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع الحجة.",
+            "2": "كلام متصل في الجمل البسيطة ويتقطع في الأفكار المجردة.",
+            "3": "كلام متصل في معظمه حتى في الأفكار المجردة.",
+            "4": "كلام متصل وطبيعي، والتوقفات للتفكير لا للبحث عن الكلمات."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متكررة تربك الحجة.",
+            "2": "أخطاء في الجمل المركبة والشرطية.",
+            "3": "أخطاء قليلة في التراكيب المعقدة.",
+            "4": "دقة عالية في الشرطية والروابط والتراكيب المعقدة مع أخطاء نادرة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على حجج المحاور.",
+            "2": "يكرر رأيه دون أن يرد على الحجج.",
+            "3": "يرد على الحجج ويطلب التوضيح.",
+            "4": "يرد ويتنازل جزئياً ويعيد صياغة كلام المحاور ويقود النقاش إلى خلاصة."
+          }
+        }
+      ]
+    }
+  }
+}

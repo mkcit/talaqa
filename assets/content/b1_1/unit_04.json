@@ -1,0 +1,795 @@
+{
+  "schemaVersion": 1,
+  "id": "b1_1.u04",
+  "stageId": "b1_1",
+  "order": 1,
+  "topic_ar": "المشكلات والحلول",
+  "goals_ar": [
+    "أشرح مشكلة في العمل أو الحياة بوضوح وأسبابها",
+    "أقترح حلولاً وأقارن بينها",
+    "أتفاوض على حل مع غيري وأوافق أو أخالف بأدب"
+  ],
+  "patterns": [
+    {
+      "id": "b1_1.u04.p1",
+      "name_ar": "الشرط الأول للحلول ونتائجها",
+      "formula": "If + present simple, will + verb  ·  unless = if not",
+      "explanation_ar": "نستعمله لنتيجة محتملة لحل مقترح.",
+      "examples": [
+        "If we start earlier, we'll finish on time.",
+        "If the power goes off, we'll lose the work.",
+        "It won't work unless everyone helps."
+      ]
+    },
+    {
+      "id": "b1_1.u04.p2",
+      "name_ar": "الاقتراح المهذب",
+      "formula": "Why don't we ...?  ·  What if we ...?  ·  It might be better to ...  ·  I'd suggest + verb-ing",
+      "explanation_ar": "طرق ألطف من You must لتقديم الحل.",
+      "examples": [
+        "Why don't we ask the manager?",
+        "What if we split the work?",
+        "I'd suggest saving the files every hour."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b1_1.u04.c01",
+      "text_en": "The problem is that ...",
+      "meaning_ar": "المشكلة هي أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u04/c01.opus",
+      "image": null,
+      "examples": [
+        "The problem is that the internet keeps cutting out."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c02",
+      "text_en": "It keeps happening.",
+      "meaning_ar": "يتكرر باستمرار.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c02.opus",
+      "image": null,
+      "examples": [
+        "The printer stops working. It keeps happening."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c03",
+      "text_en": "It's getting worse.",
+      "meaning_ar": "يزداد سوءاً.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c03.opus",
+      "image": null,
+      "examples": [
+        "The noise is getting worse every day."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c04",
+      "text_en": "As a result, ...",
+      "meaning_ar": "ونتيجة لذلك، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c04.opus",
+      "image": null,
+      "examples": [
+        "The bus was late. As a result, I missed the meeting."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c05",
+      "text_en": "The main cause is ...",
+      "meaning_ar": "السبب الرئيسي هو ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c05.opus",
+      "image": null,
+      "examples": [
+        "The main cause is poor planning."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c06",
+      "text_en": "Why don't we ...?",
+      "meaning_ar": "لماذا لا ...؟",
+      "function": "request",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u04/c06.opus",
+      "image": null,
+      "examples": [
+        "Why don't we meet earlier?"
+      ]
+    },
+    {
+      "id": "b1_1.u04.c07",
+      "text_en": "What if we ...?",
+      "meaning_ar": "ماذا لو ...؟",
+      "function": "request",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c07.opus",
+      "image": null,
+      "examples": [
+        "What if we work in two groups?"
+      ]
+    },
+    {
+      "id": "b1_1.u04.c08",
+      "text_en": "I'd suggest ...",
+      "meaning_ar": "أقترح ...",
+      "function": "advice",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c08.opus",
+      "image": null,
+      "examples": [
+        "I'd suggest talking to him directly."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c09",
+      "text_en": "It might be better to ...",
+      "meaning_ar": "ربما يكون من الأفضل أن ...",
+      "function": "advice",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u04/c09.opus",
+      "image": null,
+      "examples": [
+        "It might be better to wait until Monday."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c10",
+      "text_en": "If we ..., we'll ...",
+      "meaning_ar": "إذا ... فسوف ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c10.opus",
+      "image": null,
+      "examples": [
+        "If we buy a battery, we'll keep working."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c11",
+      "text_en": "unless",
+      "meaning_ar": "ما لم",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u04/c11.opus",
+      "image": null,
+      "examples": [
+        "It won't work unless we test it first."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c12",
+      "text_en": "The good thing about that is ...",
+      "meaning_ar": "الجميل في ذلك أن ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c12.opus",
+      "image": null,
+      "examples": [
+        "The good thing about that is it's cheap."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c13",
+      "text_en": "The downside is ...",
+      "meaning_ar": "العيب هو ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u04/c13.opus",
+      "image": null,
+      "examples": [
+        "The downside is it takes more time."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c14",
+      "text_en": "That's a good point, but ...",
+      "meaning_ar": "نقطة جيدة، لكن ...",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c14.opus",
+      "image": null,
+      "examples": [
+        "That's a good point, but who will pay?"
+      ]
+    },
+    {
+      "id": "b1_1.u04.c15",
+      "text_en": "I'm not sure that would work.",
+      "meaning_ar": "لست متأكداً أن ذلك سينجح.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c15.opus",
+      "image": null,
+      "examples": [
+        "Working at night? I'm not sure that would work."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c16",
+      "text_en": "I see what you mean.",
+      "meaning_ar": "أفهم ما تقصد.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c16.opus",
+      "image": null,
+      "examples": [
+        "I see what you mean, but we need a quick solution."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c17",
+      "text_en": "Let's go with ...",
+      "meaning_ar": "لنعتمد ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c17.opus",
+      "image": null,
+      "examples": [
+        "OK, let's go with your idea."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c18",
+      "text_en": "deal with the problem",
+      "meaning_ar": "يتعامل مع المشكلة",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c18.opus",
+      "image": null,
+      "examples": [
+        "We need to deal with the problem today."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c19",
+      "text_en": "sort it out",
+      "meaning_ar": "يحلّه",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u04/c19.opus",
+      "image": null,
+      "examples": [
+        "Don't worry, I'll sort it out."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c20",
+      "text_en": "as soon as possible",
+      "meaning_ar": "في أقرب وقت ممكن",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u04/c20.opus",
+      "image": null,
+      "examples": [
+        "Please fix it as soon as possible."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c21",
+      "text_en": "Could you explain what happened?",
+      "meaning_ar": "هل يمكنك شرح ما حدث؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c21.opus",
+      "image": null,
+      "examples": [
+        "Could you explain what happened exactly?"
+      ]
+    },
+    {
+      "id": "b1_1.u04.c22",
+      "text_en": "So you mean ...?",
+      "meaning_ar": "تقصد أن ...؟",
+      "function": "repair",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c22.opus",
+      "image": null,
+      "examples": [
+        "So you mean the file is lost?"
+      ]
+    },
+    {
+      "id": "b1_1.u04.c23",
+      "text_en": "How can I put it ...",
+      "meaning_ar": "كيف أعبّر عن ذلك ...",
+      "function": "time_gaining",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c23.opus",
+      "image": null,
+      "examples": [
+        "How can I put it ... the plan isn't realistic."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c24",
+      "text_en": "It's not the end of the world.",
+      "meaning_ar": "ليست نهاية العالم.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c24.opus",
+      "image": null,
+      "examples": [
+        "We lost one day. It's not the end of the world."
+      ]
+    },
+    {
+      "id": "b1_1.u04.c25",
+      "text_en": "Lesson learned.",
+      "meaning_ar": "درس تعلمناه.",
+      "function": "closing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u04/c25.opus",
+      "image": null,
+      "examples": [
+        "We'll back up the files from now on. Lesson learned."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b1_1.u04.t1",
+      "title_ar": "مشكلة الكهرباء في المختبر",
+      "audio": "audio/b1_1/u04/t1.opus",
+      "durationSec": 92,
+      "transcript": "Rana: Hassan, could you explain what happened in the lab today?\nHassan: The problem is that the power keeps cutting out. It's getting worse. As a result, the students lost their work twice.\nRana: That's terrible. What's the main cause?\nHassan: The generator can't handle all the computers. Why don't we use only ten computers at a time?\nRana: I see what you mean, but the classes are big. What if we buy a battery for the lab?\nHassan: That's a good point, but it's expensive. The good thing about a battery is that we won't lose work. The downside is the cost.\nRana: I'd suggest asking the parents' council. If they help, we'll buy it this month.\nHassan: OK, let's go with that.",
+      "targetChunkIds": [
+        "b1_1.u04.c01",
+        "b1_1.u04.c03",
+        "b1_1.u04.c04",
+        "b1_1.u04.c06",
+        "b1_1.u04.c07",
+        "b1_1.u04.c08",
+        "b1_1.u04.c10",
+        "b1_1.u04.c13",
+        "b1_1.u04.c14",
+        "b1_1.u04.c16",
+        "b1_1.u04.c17",
+        "b1_1.u04.c21"
+      ]
+    },
+    {
+      "id": "b1_1.u04.t2",
+      "title_ar": "خلاف بين جارين",
+      "audio": "audio/b1_1/u04/t2.opus",
+      "durationSec": 82,
+      "transcript": "Maya: Ali, can we talk? The problem is the noise from your workshop in the evening. My kids can't sleep.\nAli: Oh, I'm sorry. I didn't know. I work late because of my orders.\nMaya: I understand. It's not the end of the world, but it keeps happening.\nAli: What if I stop at nine?\nMaya: That would help. Unless it's very urgent, of course.\nAli: And I'll move the loud machine to the back room. So you mean the drilling is the worst part?\nMaya: Exactly. Thank you for sorting it out so quickly.\nAli: No problem. Lesson learned: talk to the neighbours first!",
+      "targetChunkIds": [
+        "b1_1.u04.c02",
+        "b1_1.u04.c11",
+        "b1_1.u04.c22",
+        "b1_1.u04.c24",
+        "b1_1.u04.c25"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b1_1.u04.s1",
+      "persona": "Rana, your manager, who wants a clear report and practical solutions",
+      "setting_ar": "مديرتك تسألك عن مشكلة متكررة في العمل.",
+      "learnerGoal_ar": "اشرح المشكلة وأسبابها ونتائجها، واقترح حلين وقارن بينهما.",
+      "targetChunkIds": [
+        "b1_1.u04.c01",
+        "b1_1.u04.c02",
+        "b1_1.u04.c04",
+        "b1_1.u04.c05",
+        "b1_1.u04.c08",
+        "b1_1.u04.c12",
+        "b1_1.u04.c13"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u04.s2",
+      "persona": "Ali, a neighbour who is causing a problem without knowing it",
+      "setting_ar": "جارك يسبب إزعاجاً متكرراً.",
+      "learnerGoal_ar": "اشرح المشكلة بأدب، وتفاوضا على حل يرضيكما.",
+      "targetChunkIds": [
+        "b1_1.u04.c03",
+        "b1_1.u04.c06",
+        "b1_1.u04.c07",
+        "b1_1.u04.c10",
+        "b1_1.u04.c11",
+        "b1_1.u04.c24",
+        "b1_1.u04.c16"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u04.s3",
+      "persona": "Maya, a team member who disagrees with your solution",
+      "setting_ar": "زميلتك تعترض على حلك.",
+      "learnerGoal_ar": "استمع لرأيها، ووافق أو خالف بأدب، وتوصلا إلى قرار.",
+      "targetChunkIds": [
+        "b1_1.u04.c14",
+        "b1_1.u04.c15",
+        "b1_1.u04.c16",
+        "b1_1.u04.c17",
+        "b1_1.u04.c09",
+        "b1_1.u04.c23",
+        "b1_1.u04.c25"
+      ],
+      "maxTurns": 12
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1_1.u04.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u04.c01",
+            "b1_1.u04.c03",
+            "b1_1.u04.c04",
+            "b1_1.u04.c06",
+            "b1_1.u04.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a problem you have at work or at home.",
+            "What's the main cause?",
+            "Is it getting worse?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u04.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u04.c08",
+            "b1_1.u04.c10",
+            "b1_1.u04.c13",
+            "b1_1.u04.c14",
+            "b1_1.u04.c16"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What solutions can you think of?",
+            "What's the good thing about each one?",
+            "And the downside?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u04.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u04.c17",
+            "b1_1.u04.c21",
+            "b1_1.u04.c02",
+            "b1_1.u04.c11",
+            "b1_1.u04.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a problem you solved.",
+            "How did you sort it out?",
+            "What did you learn?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u04.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u04.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u04.c24",
+            "b1_1.u04.c25",
+            "b1_1.u04.c05",
+            "b1_1.u04.c09",
+            "b1_1.u04.c12"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "If the power goes off during your work, what will you do?",
+            "What won't work unless you plan it?",
+            "What's your backup plan?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u04.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe a real problem you faced, explain its causes and results, the solutions you considered, and what you finally did."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do you disagree politely?",
+            "What do you say when someone has a good point?",
+            "Tell me about a disagreement that ended well."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u04.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u04.c15",
+            "b1_1.u04.c18",
+            "b1_1.u04.c19",
+            "b1_1.u04.c20",
+            "b1_1.u04.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Suggest a solution to a problem in your town.",
+            "Why don't people do it already?",
+            "What will happen if nothing changes?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b1_1.u04.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b1_1.u04.task",
+    "type": "final",
+    "prompt_ar": "اعرض على مديرك مشكلة حقيقية في عملك دقيقتين: صفها وأسبابها ونتائجها، واقترح حلين وقارن بينهما بالشرط الأول، ثم أوصِ بأحدهما مع السبب.",
+    "prompt_en": "Present a real work problem to your manager for two minutes: describe it, its causes and results, suggest two solutions and compare them with the first conditional, then recommend one with a reason.",
+    "timeLimitSec": 240,
+    "rubric": {
+      "id": "b1_1.u04.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر المشكلة فقط.",
+            "2": "وصف المشكلة مع حل واحد بلا مقارنة.",
+            "3": "وصف المشكلة وأسبابها مع حلين.",
+            "4": "عرض متكامل: المشكلة والأسباب والنتائج وحلان مقارنان وتوصية مبرَّرة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع القصة.",
+            "2": "كلام متقطع مع إعادة بدء الجمل كثيراً.",
+            "3": "كلام متصل في معظمه مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع طبيعي، ويستعمل عبارات كسب الوقت بدل الصمت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم ما حدث.",
+            "2": "خلط متكرر بين الماضي والمضارع.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة أحياناً.",
+            "4": "الماضي البسيط والمستمر صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع أسئلة المحاور.",
+            "2": "يجيب بجمل قصيرة دون تفاصيل.",
+            "3": "يجيب بتفصيل ويعلّق على كلام المحاور.",
+            "4": "يجيب ويعلّق ويسأل أسئلة متابعة ويعيد الصياغة عند سوء الفهم."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -16,43 +16,43 @@
       "id": "b2_1.u02",
       "order": 2,
       "topic_ar": "العمل عن بعد ومستقبل الوظائف",
-      "file": null
+      "file": "unit_02.json"
     },
     {
       "id": "b2_1.u03",
       "order": 3,
       "topic_ar": "التعليم والتقنية",
-      "file": null
+      "file": "unit_03.json"
     },
     {
       "id": "b2_1.u04",
       "order": 4,
       "topic_ar": "المدن والبيئة",
-      "file": null
+      "file": "unit_04.json"
     },
     {
       "id": "b2_1.u05",
       "order": 5,
       "topic_ar": "الإعلام والأخبار",
-      "file": null
+      "file": "unit_05.json"
     },
     {
       "id": "b2_1.u06",
       "order": 6,
       "topic_ar": "الاقتصاد اليومي",
-      "file": null
+      "file": "unit_06.json"
     },
     {
       "id": "b2_1.u07",
       "order": 7,
       "topic_ar": "العلاقات والتواصل",
-      "file": null
+      "file": "unit_07.json"
     },
     {
       "id": "b2_1.u08",
       "order": 8,
       "topic_ar": "التفاوض وحل الخلافات",
-      "file": null
+      "file": "unit_08.json"
     }
   ],
   "canDos": [

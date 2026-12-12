@@ -1,0 +1,798 @@
+{
+  "schemaVersion": 1,
+  "id": "b1_1.u07",
+  "stageId": "b1_1",
+  "order": 1,
+  "topic_ar": "التقنية في حياتنا",
+  "goals_ar": [
+    "أصف كيف أستعمل التقنية وأثرها في حياتي",
+    "أشرح طريقة عمل تطبيق أو أداة لغيري",
+    "أناقش إيجابيات التقنية وسلبياتها وأعبر عن رأيي"
+  ],
+  "patterns": [
+    {
+      "id": "b1_1.u07.p1",
+      "name_ar": "المبني للمجهول البسيط",
+      "formula": "is/are + past participle (المضارع) · was/were + past participle (الماضي)",
+      "explanation_ar": "نستعمله حين يكون الفعل أهم من فاعله.",
+      "examples": [
+        "Millions of messages are sent every minute.",
+        "The app was designed for students.",
+        "My account was hacked last year."
+      ]
+    },
+    {
+      "id": "b1_1.u07.p2",
+      "name_ar": "الإيجابيات والسلبيات",
+      "formula": "One advantage is that ... · The main drawback is ... · However, ... · Although ..., ...",
+      "explanation_ar": "although تربط فكرتين متعارضتين في جملة واحدة.",
+      "examples": [
+        "One advantage is that it saves time.",
+        "Although phones are useful, they can be addictive.",
+        "It's fast. However, it isn't always safe."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b1_1.u07.c01",
+      "text_en": "I can't imagine life without ...",
+      "meaning_ar": "لا أتخيل الحياة بدون ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c01.opus",
+      "image": null,
+      "examples": [
+        "I can't imagine life without my phone."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c02",
+      "text_en": "I spend too much time on ...",
+      "meaning_ar": "أقضي وقتاً طويلاً جداً على ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c02.opus",
+      "image": null,
+      "examples": [
+        "I spend too much time on social media."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c03",
+      "text_en": "I mainly use it for ...",
+      "meaning_ar": "أستعمله أساساً لـ ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c03.opus",
+      "image": null,
+      "examples": [
+        "I mainly use my laptop for work."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c04",
+      "text_en": "It's really handy.",
+      "meaning_ar": "إنه مفيد جداً.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c04.opus",
+      "image": null,
+      "examples": [
+        "This app is really handy for shopping."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c05",
+      "text_en": "It saves a lot of time.",
+      "meaning_ar": "يوفر الكثير من الوقت.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u07/c05.opus",
+      "image": null,
+      "examples": [
+        "Online banking saves a lot of time."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c06",
+      "text_en": "First you ..., then you ...",
+      "meaning_ar": "أولاً ... ثم ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u07/c06.opus",
+      "image": null,
+      "examples": [
+        "First you download it, then you sign up."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c07",
+      "text_en": "Just tap here.",
+      "meaning_ar": "فقط اضغط هنا.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u07/c07.opus",
+      "image": null,
+      "examples": [
+        "To send a photo, just tap here."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c08",
+      "text_en": "sign up / log in",
+      "meaning_ar": "إنشاء حساب / تسجيل الدخول",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c08.opus",
+      "image": null,
+      "examples": [
+        "You need to sign up before you log in."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c09",
+      "text_en": "It's designed for ...",
+      "meaning_ar": "مصمم لـ ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c09.opus",
+      "image": null,
+      "examples": [
+        "It's designed for people who learn alone."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c10",
+      "text_en": "It was invented in ...",
+      "meaning_ar": "اختُرع عام ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c10.opus",
+      "image": null,
+      "examples": [
+        "The internet was invented in the 1960s."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c11",
+      "text_en": "One advantage is that ...",
+      "meaning_ar": "من المزايا أن ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c11.opus",
+      "image": null,
+      "examples": [
+        "One advantage is that it's free."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c12",
+      "text_en": "The main drawback is ...",
+      "meaning_ar": "العيب الرئيسي هو ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u07/c12.opus",
+      "image": null,
+      "examples": [
+        "The main drawback is the battery life."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c13",
+      "text_en": "Although ..., ...",
+      "meaning_ar": "رغم أن ...، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c13.opus",
+      "image": null,
+      "examples": [
+        "Although it's expensive, it's worth it."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c14",
+      "text_en": "However, ...",
+      "meaning_ar": "لكن، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c14.opus",
+      "image": null,
+      "examples": [
+        "It's fast. However, it isn't safe."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c15",
+      "text_en": "addictive",
+      "meaning_ar": "يسبب الإدمان",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c15.opus",
+      "image": null,
+      "examples": [
+        "Some games are very addictive."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c16",
+      "text_en": "screen time",
+      "meaning_ar": "وقت الشاشة",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c16.opus",
+      "image": null,
+      "examples": [
+        "We limit our children's screen time."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c17",
+      "text_en": "My account was hacked.",
+      "meaning_ar": "اختُرق حسابي.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c17.opus",
+      "image": null,
+      "examples": [
+        "I lost everything when my account was hacked."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c18",
+      "text_en": "Keep your password safe.",
+      "meaning_ar": "احفظ كلمة مرورك.",
+      "function": "advice",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u07/c18.opus",
+      "image": null,
+      "examples": [
+        "Never share it. Keep your password safe."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c19",
+      "text_en": "It's not very user-friendly.",
+      "meaning_ar": "ليس سهل الاستعمال.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u07/c19.opus",
+      "image": null,
+      "examples": [
+        "The new system is not very user-friendly."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c20",
+      "text_en": "I'm not very good with technology.",
+      "meaning_ar": "لست ماهراً في التقنية.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u07/c20.opus",
+      "image": null,
+      "examples": [
+        "Can you help me? I'm not very good with technology."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c21",
+      "text_en": "Let me show you.",
+      "meaning_ar": "دعني أريك.",
+      "function": "request",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u07/c21.opus",
+      "image": null,
+      "examples": [
+        "It's easy. Let me show you."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c22",
+      "text_en": "Does that make sense?",
+      "meaning_ar": "هل هذا واضح؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c22.opus",
+      "image": null,
+      "examples": [
+        "Then you press save. Does that make sense?"
+      ]
+    },
+    {
+      "id": "b1_1.u07.c23",
+      "text_en": "Sorry, could you go back a step?",
+      "meaning_ar": "عذراً، هل يمكنك الرجوع خطوة؟",
+      "function": "repair",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u07/c23.opus",
+      "image": null,
+      "examples": [
+        "Sorry, could you go back a step? I missed that."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c24",
+      "text_en": "It has changed the way we ...",
+      "meaning_ar": "غيّر طريقة ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u07/c24.opus",
+      "image": null,
+      "examples": [
+        "The phone has changed the way we talk."
+      ]
+    },
+    {
+      "id": "b1_1.u07.c25",
+      "text_en": "It's a double-edged sword.",
+      "meaning_ar": "سلاح ذو حدين.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u07/c25.opus",
+      "image": null,
+      "examples": [
+        "Social media is a double-edged sword."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b1_1.u07.t1",
+      "title_ar": "تطبيق للمعلمين",
+      "audio": "audio/b1_1/u07/t1.opus",
+      "durationSec": 86,
+      "transcript": "Rami: Hassan, what's that app?\nHassan: It's designed for teachers. I mainly use it for quizzes. It saves a lot of time.\nRami: I'm not very good with technology. Is it difficult?\nHassan: Not at all. Let me show you. First you sign up with your email, then you log in. To make a quiz, just tap here and type the questions. The answers are marked automatically.\nRami: Sorry, could you go back a step? How do I add a question?\nHassan: Tap the plus. Does that make sense?\nRami: Yes! It's really handy. Although the screen is small, it's easy.\nHassan: One advantage is that students get their results immediately.",
+      "targetChunkIds": [
+        "b1_1.u07.c03",
+        "b1_1.u07.c04",
+        "b1_1.u07.c05",
+        "b1_1.u07.c06",
+        "b1_1.u07.c07",
+        "b1_1.u07.c09",
+        "b1_1.u07.c11",
+        "b1_1.u07.c13",
+        "b1_1.u07.c20",
+        "b1_1.u07.c21",
+        "b1_1.u07.c22",
+        "b1_1.u07.c23"
+      ]
+    },
+    {
+      "id": "b1_1.u07.t2",
+      "title_ar": "التقنية سلاح ذو حدين",
+      "audio": "audio/b1_1/u07/t2.opus",
+      "durationSec": 84,
+      "transcript": "Sara: I can't imagine life without my phone. It has changed the way we work and learn.\nAdam: That's true. However, I think it's a double-edged sword. I spend too much time on social media, and it's addictive.\nSara: The main drawback for me is privacy. My account was hacked last year, and my photos were shared everywhere.\nAdam: That's terrible! Did you change your password?\nSara: Of course. Now I keep my passwords safe and I use two-step login.\nAdam: And kids? My son's screen time is five hours a day.\nSara: Although technology helps them learn, I think we need clear rules at home.",
+      "targetChunkIds": [
+        "b1_1.u07.c01",
+        "b1_1.u07.c02",
+        "b1_1.u07.c13",
+        "b1_1.u07.c14",
+        "b1_1.u07.c15",
+        "b1_1.u07.c16",
+        "b1_1.u07.c17",
+        "b1_1.u07.c24",
+        "b1_1.u07.c25"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b1_1.u07.s1",
+      "persona": "Rami, a colleague who is not good with technology",
+      "setting_ar": "زميلك لا يجيد التقنية ويحتاج تطبيقاً تستعمله.",
+      "learnerGoal_ar": "اشرح له التطبيق خطوة بخطوة، وتأكد أنه فهم، وأجب عن أسئلته.",
+      "targetChunkIds": [
+        "b1_1.u07.c03",
+        "b1_1.u07.c06",
+        "b1_1.u07.c07",
+        "b1_1.u07.c08",
+        "b1_1.u07.c21",
+        "b1_1.u07.c22",
+        "b1_1.u07.c23"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u07.s2",
+      "persona": "Sara, a friend who thinks technology is only positive",
+      "setting_ar": "صديقتك ترى التقنية إيجابية بالكامل.",
+      "learnerGoal_ar": "ناقشها: اعترف بالمزايا واذكر العيوب، وأعطِ رأيك برابط مناسب.",
+      "targetChunkIds": [
+        "b1_1.u07.c11",
+        "b1_1.u07.c12",
+        "b1_1.u07.c13",
+        "b1_1.u07.c14",
+        "b1_1.u07.c15",
+        "b1_1.u07.c25",
+        "b1_1.u07.c24"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u07.s3",
+      "persona": "Adam, a parent worried about his son's screen time",
+      "setting_ar": "أب قلق من وقت شاشة ابنه.",
+      "learnerGoal_ar": "اسأله عن عادات ابنه، وانصحه بقواعد عملية، وتحدث عن الأمان على الإنترنت.",
+      "targetChunkIds": [
+        "b1_1.u07.c16",
+        "b1_1.u07.c02",
+        "b1_1.u07.c17",
+        "b1_1.u07.c18",
+        "b1_1.u07.c01",
+        "b1_1.u07.c04"
+      ],
+      "maxTurns": 12
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1_1.u07.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u07.c03",
+            "b1_1.u07.c04",
+            "b1_1.u07.c05",
+            "b1_1.u07.c06",
+            "b1_1.u07.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What technology can't you imagine life without?",
+            "What do you mainly use it for?",
+            "How much time do you spend on it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u07.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u07.c09",
+            "b1_1.u07.c11",
+            "b1_1.u07.c13",
+            "b1_1.u07.c20",
+            "b1_1.u07.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Explain how to use an app you like.",
+            "Who is it designed for?",
+            "Is it user-friendly?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u07.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u07.c22",
+            "b1_1.u07.c23",
+            "b1_1.u07.c01",
+            "b1_1.u07.c02",
+            "b1_1.u07.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's one advantage of social media?",
+            "What's the main drawback?",
+            "Is it a double-edged sword?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u07.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u07.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u07.c15",
+            "b1_1.u07.c16",
+            "b1_1.u07.c17",
+            "b1_1.u07.c24",
+            "b1_1.u07.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Has your account ever been hacked?",
+            "How do you keep your passwords safe?",
+            "What advice would you give?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u07.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe how technology has changed your life: what you use, what it is good for, what its problems are, and your overall opinion."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How has technology changed the way you work?",
+            "Is that good or bad?",
+            "Give a reason."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u07.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u07.c08",
+            "b1_1.u07.c10",
+            "b1_1.u07.c12",
+            "b1_1.u07.c18",
+            "b1_1.u07.c19"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How much screen time is OK for children?",
+            "What rules do you have at home?",
+            "Although ..., ... — finish the sentence about phones."
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b1_1.u07.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b1_1.u07.task",
+    "type": "final",
+    "prompt_ar": "اشرح دقيقتين أداة تقنية تستعملها يومياً: ما هي وكيف تعمل باختصار، ومزاياها وعيوبها (مستعملاً although / however)، ثم رأيك النهائي في أثر التقنية على حياتك.",
+    "prompt_en": "For two minutes, explain a piece of technology you use every day: what it is and briefly how it works, its advantages and drawbacks (using although / however), then your overall view of technology's effect on your life.",
+    "timeLimitSec": 240,
+    "rubric": {
+      "id": "b1_1.u07.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر اسم الأداة فقط.",
+            "2": "وصف الأداة دون مزايا وعيوب.",
+            "3": "وصف الأداة مع مزايا وعيوب دون رأي نهائي.",
+            "4": "شرح متكامل: الأداة وطريقة عملها ومزايا وعيوب مربوطة ورأي نهائي مبرَّر."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع القصة.",
+            "2": "كلام متقطع مع إعادة بدء الجمل كثيراً.",
+            "3": "كلام متصل في معظمه مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع طبيعي، ويستعمل عبارات كسب الوقت بدل الصمت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم ما حدث.",
+            "2": "خلط متكرر بين الماضي والمضارع.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة أحياناً.",
+            "4": "الماضي البسيط والمستمر صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع أسئلة المحاور.",
+            "2": "يجيب بجمل قصيرة دون تفاصيل.",
+            "3": "يجيب بتفصيل ويعلّق على كلام المحاور.",
+            "4": "يجيب ويعلّق ويسأل أسئلة متابعة ويعيد الصياغة عند سوء الفهم."
+          }
+        }
+      ]
+    }
+  }
+}

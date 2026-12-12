@@ -1,0 +1,798 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_1.u04",
+  "stageId": "b2_1",
+  "order": 1,
+  "topic_ar": "المدن والبيئة",
+  "goals_ar": [
+    "أصف مشكلات بيئية وعمرانية في مدينتي بأسبابها وآثارها",
+    "أقترح حلولاً وأرتبها حسب الأولوية",
+    "أقنع جمهوراً بفكرة بحجج وأدلة"
+  ],
+  "patterns": [
+    {
+      "id": "b2_1.u04.p1",
+      "name_ar": "السبب والأثر بلغة متقدمة",
+      "formula": "leads to · results in · is caused by · is due to · contributes to",
+      "explanation_ar": "أفعال وعبارات تربط السبب بالنتيجة بدقة.",
+      "examples": [
+        "Overcrowding leads to water shortages.",
+        "The flooding was caused by blocked drains.",
+        "Burning rubbish contributes to air pollution."
+      ]
+    },
+    {
+      "id": "b2_1.u04.p2",
+      "name_ar": "الأولوية والتوصية",
+      "formula": "The top priority should be ... · It's essential that ... · What needs to happen first is ... · Ideally, ...",
+      "explanation_ar": "It's essential that يتبعها فعل مجرد: It's essential that the city act now.",
+      "examples": [
+        "The top priority should be clean water.",
+        "It's essential that everyone take part.",
+        "What needs to happen first is collecting rubbish regularly."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_1.u04.c01",
+      "text_en": "leads to",
+      "meaning_ar": "يؤدي إلى",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u04/c01.opus",
+      "image": null,
+      "examples": [
+        "Overcrowding leads to more pollution."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c02",
+      "text_en": "results in",
+      "meaning_ar": "ينتج عنه",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u04/c02.opus",
+      "image": null,
+      "examples": [
+        "Poor planning results in traffic jams."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c03",
+      "text_en": "is caused by",
+      "meaning_ar": "سببه",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u04/c03.opus",
+      "image": null,
+      "examples": [
+        "The smell is caused by sewage."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c04",
+      "text_en": "contributes to",
+      "meaning_ar": "يساهم في",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u04/c04.opus",
+      "image": null,
+      "examples": [
+        "Plastic contributes to the problem."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c05",
+      "text_en": "due to",
+      "meaning_ar": "بسبب",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u04/c05.opus",
+      "image": null,
+      "examples": [
+        "Due to the power cuts, people use generators."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c06",
+      "text_en": "air pollution",
+      "meaning_ar": "تلوث الهواء",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_1/u04/c06.opus",
+      "image": null,
+      "examples": [
+        "Generators cause serious air pollution."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c07",
+      "text_en": "water shortage",
+      "meaning_ar": "شح المياه",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u04/c07.opus",
+      "image": null,
+      "examples": [
+        "Gaza suffers from a water shortage."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c08",
+      "text_en": "overcrowding",
+      "meaning_ar": "الاكتظاظ",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u04/c08.opus",
+      "image": null,
+      "examples": [
+        "Overcrowding puts pressure on services."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c09",
+      "text_en": "green spaces",
+      "meaning_ar": "المساحات الخضراء",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u04/c09.opus",
+      "image": null,
+      "examples": [
+        "Children need more green spaces."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c10",
+      "text_en": "waste management",
+      "meaning_ar": "إدارة النفايات",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u04/c10.opus",
+      "image": null,
+      "examples": [
+        "Waste management is a huge challenge."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c11",
+      "text_en": "renewable energy",
+      "meaning_ar": "الطاقة المتجددة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u04/c11.opus",
+      "image": null,
+      "examples": [
+        "Solar panels are the cheapest renewable energy here."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c12",
+      "text_en": "The top priority should be ...",
+      "meaning_ar": "يجب أن تكون الأولوية القصوى ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u04/c12.opus",
+      "image": null,
+      "examples": [
+        "The top priority should be clean water."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c13",
+      "text_en": "It's essential that ...",
+      "meaning_ar": "من الضروري أن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u04/c13.opus",
+      "image": null,
+      "examples": [
+        "It's essential that the city act now."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c14",
+      "text_en": "What needs to happen first is ...",
+      "meaning_ar": "ما يجب أن يحدث أولاً هو ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u04/c14.opus",
+      "image": null,
+      "examples": [
+        "What needs to happen first is cleaning the drains."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c15",
+      "text_en": "in the short term / in the long term",
+      "meaning_ar": "على المدى القريب / البعيد",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u04/c15.opus",
+      "image": null,
+      "examples": [
+        "In the short term, we can recycle more."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c16",
+      "text_en": "raise awareness",
+      "meaning_ar": "يرفع الوعي",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u04/c16.opus",
+      "image": null,
+      "examples": [
+        "Schools can raise awareness about recycling."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c17",
+      "text_en": "make a real difference",
+      "meaning_ar": "يحدث فرقاً حقيقياً",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u04/c17.opus",
+      "image": null,
+      "examples": [
+        "Small community projects can make a real difference."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c18",
+      "text_en": "Let's not forget that ...",
+      "meaning_ar": "لا ننسَ أن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u04/c18.opus",
+      "image": null,
+      "examples": [
+        "Let's not forget that people are struggling to survive."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c19",
+      "text_en": "The evidence is clear: ...",
+      "meaning_ar": "الأدلة واضحة: ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u04/c19.opus",
+      "image": null,
+      "examples": [
+        "The evidence is clear: trees cool the streets."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c20",
+      "text_en": "Imagine a city where ...",
+      "meaning_ar": "تخيلوا مدينة ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u04/c20.opus",
+      "image": null,
+      "examples": [
+        "Imagine a city where every roof has a solar panel."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c21",
+      "text_en": "It's easy to say, but who's going to pay?",
+      "meaning_ar": "سهل القول، لكن من سيدفع؟",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u04/c21.opus",
+      "image": null,
+      "examples": [
+        "More parks? It's easy to say, but who's going to pay?"
+      ]
+    },
+    {
+      "id": "b2_1.u04.c22",
+      "text_en": "That's precisely the point.",
+      "meaning_ar": "هذه هي النقطة بالضبط.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u04/c22.opus",
+      "image": null,
+      "examples": [
+        "It's expensive now? That's precisely the point: it saves money later."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c23",
+      "text_en": "Granted, ... but ...",
+      "meaning_ar": "صحيح أن ... لكن ...",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u04/c23.opus",
+      "image": null,
+      "examples": [
+        "Granted, it's costly, but it lasts twenty years."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c24",
+      "text_en": "Bear with me.",
+      "meaning_ar": "تحمّلوني قليلاً.",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u04/c24.opus",
+      "image": null,
+      "examples": [
+        "Bear with me, I'll explain the numbers."
+      ]
+    },
+    {
+      "id": "b2_1.u04.c25",
+      "text_en": "To sum up, ...",
+      "meaning_ar": "باختصار، ...",
+      "function": "closing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_1/u04/c25.opus",
+      "image": null,
+      "examples": [
+        "To sum up, we need water, energy and clean streets."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_1.u04.t1",
+      "title_ar": "مشكلات المدينة",
+      "audio": "audio/b2_1/u04/t1.opus",
+      "durationSec": 96,
+      "transcript": "Omar: What do you think is the biggest problem in the city?\nMona: It's hard to pick one. Overcrowding leads to so many others: water shortage, traffic, and waste everywhere.\nOmar: And the air?\nMona: Air pollution is mostly caused by generators, due to the power cuts. Burning rubbish contributes to it too.\nOmar: So what's the solution?\nMona: In my view, the top priority should be waste management. What needs to happen first is collecting rubbish regularly. In the long term, renewable energy, mainly solar, would solve two problems at once.\nOmar: It's easy to say, but who's going to pay?\nMona: Granted, solar panels are expensive, but they pay for themselves in a few years.",
+      "targetChunkIds": [
+        "b2_1.u04.c01",
+        "b2_1.u04.c04",
+        "b2_1.u04.c05",
+        "b2_1.u04.c06",
+        "b2_1.u04.c07",
+        "b2_1.u04.c08",
+        "b2_1.u04.c10",
+        "b2_1.u04.c11",
+        "b2_1.u04.c12",
+        "b2_1.u04.c14",
+        "b2_1.u04.c21",
+        "b2_1.u04.c23"
+      ]
+    },
+    {
+      "id": "b2_1.u04.t2",
+      "title_ar": "كلمة في اجتماع الحي",
+      "audio": "audio/b2_1/u04/t2.opus",
+      "durationSec": 88,
+      "transcript": "Rami: Good evening, everyone. Bear with me for three minutes. Imagine a neighbourhood where children can play safely in green spaces. Right now, we have none. The evidence is clear: trees cool the streets and clean the air. I'm not asking for a miracle. In the short term, we can clear the empty land behind the school and plant twenty trees. Schools can raise awareness, and each family can take care of one tree. Let's not forget that this costs very little. It's essential that we start this month, before summer. To sum up: small steps, together, can make a real difference. Thank you.",
+      "targetChunkIds": [
+        "b2_1.u04.c09",
+        "b2_1.u04.c13",
+        "b2_1.u04.c16",
+        "b2_1.u04.c17",
+        "b2_1.u04.c18",
+        "b2_1.u04.c19",
+        "b2_1.u04.c24",
+        "b2_1.u04.c25"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_1.u04.s1",
+      "persona": "Mona, a city council member collecting residents' opinions",
+      "setting_ar": "عضوة مجلس بلدي تجمع آراء السكان.",
+      "learnerGoal_ar": "صف مشكلتين في مدينتك بأسبابهما ونتائجهما، ورتّب الحلول حسب الأولوية.",
+      "targetChunkIds": [
+        "b2_1.u04.c01",
+        "b2_1.u04.c03",
+        "b2_1.u04.c05",
+        "b2_1.u04.c08",
+        "b2_1.u04.c10",
+        "b2_1.u04.c12",
+        "b2_1.u04.c14"
+      ],
+      "maxTurns": 14
+    },
+    {
+      "id": "b2_1.u04.s2",
+      "persona": "Omar, a sceptical neighbour who thinks nothing can change",
+      "setting_ar": "جار متشكك يرى أن لا شيء سيتغير.",
+      "learnerGoal_ar": "أقنعه بمشروع صغير بحجج وأدلة، ورد على اعتراضه على التكلفة.",
+      "targetChunkIds": [
+        "b2_1.u04.c17",
+        "b2_1.u04.c19",
+        "b2_1.u04.c21",
+        "b2_1.u04.c22",
+        "b2_1.u04.c23",
+        "b2_1.u04.c16",
+        "b2_1.u04.c18"
+      ],
+      "maxTurns": 14
+    },
+    {
+      "id": "b2_1.u04.s3",
+      "persona": "Rami, the organiser of a neighbourhood meeting",
+      "setting_ar": "منظم اجتماع الحي يطلب منك كلمة قصيرة.",
+      "learnerGoal_ar": "ألقِ كلمة مقنعة عن مشروع بيئي، وابدأ بصورة جذابة واختم بخلاصة.",
+      "targetChunkIds": [
+        "b2_1.u04.c20",
+        "b2_1.u04.c09",
+        "b2_1.u04.c11",
+        "b2_1.u04.c13",
+        "b2_1.u04.c15",
+        "b2_1.u04.c24",
+        "b2_1.u04.c25"
+      ],
+      "maxTurns": 14
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_1.u04.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u04.c01",
+            "b2_1.u04.c04",
+            "b2_1.u04.c05",
+            "b2_1.u04.c06",
+            "b2_1.u04.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's the biggest environmental problem where you live?",
+            "What is it caused by?",
+            "What does it lead to?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u04.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u04.c08",
+            "b2_1.u04.c10",
+            "b2_1.u04.c11",
+            "b2_1.u04.c12",
+            "b2_1.u04.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What should the top priority be in your city?",
+            "What needs to happen first?",
+            "In the short term or the long term?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u04.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u04.c21",
+            "b2_1.u04.c23",
+            "b2_1.u04.c09",
+            "b2_1.u04.c13",
+            "b2_1.u04.c16"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is renewable energy realistic in your area?",
+            "Granted it's expensive, but ...?",
+            "Who should pay?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u04.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u04.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u04.c17",
+            "b2_1.u04.c18",
+            "b2_1.u04.c19",
+            "b2_1.u04.c24",
+            "b2_1.u04.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How can ordinary people make a real difference?",
+            "How can schools raise awareness?",
+            "Give an example."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u04.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe the main environmental or urban problems in your city, their causes and effects, and the solutions you would prioritise."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Imagine your city in twenty years. Describe it.",
+            "What would have to change?",
+            "Is it realistic?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u04.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u04.c02",
+            "b2_1.u04.c03",
+            "b2_1.u04.c15",
+            "b2_1.u04.c20",
+            "b2_1.u04.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Convince me to join a clean-up campaign.",
+            "What's your strongest evidence?",
+            "Sum up in one sentence."
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_1.u04.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_1.u04.task",
+    "type": "final",
+    "prompt_ar": "ألقِ كلمة مدتها ثلاث دقائق في اجتماع الحي: صف مشكلة بيئية بأسبابها وآثارها، واقترح حلاً بأولويات زمنية، ورد على اعتراض متوقع، واختم بدعوة واضحة للعمل.",
+    "prompt_en": "Give a three-minute talk at a neighbourhood meeting: describe an environmental problem with its causes and effects, propose a solution with priorities over time, answer an expected objection, and end with a clear call to action.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_1.u04.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر المشكلة فقط.",
+            "2": "وصف المشكلة مع حل عام.",
+            "3": "وصف المشكلة وأسبابها وحلاً بأولويات دون رد على اعتراض.",
+            "4": "كلمة متكاملة: سبب وأثر دقيقان وحل بأولويات ورد على اعتراض ودعوة للعمل."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع الحجة.",
+            "2": "كلام متصل في الجمل البسيطة ويتقطع في الأفكار المجردة.",
+            "3": "كلام متصل في معظمه حتى في الأفكار المجردة.",
+            "4": "كلام متصل وطبيعي، والتوقفات للتفكير لا للبحث عن الكلمات."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متكررة تربك الحجة.",
+            "2": "أخطاء في الجمل المركبة والشرطية.",
+            "3": "أخطاء قليلة في التراكيب المعقدة.",
+            "4": "دقة عالية في الشرطية والروابط والتراكيب المعقدة مع أخطاء نادرة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على حجج المحاور.",
+            "2": "يكرر رأيه دون أن يرد على الحجج.",
+            "3": "يرد على الحجج ويطلب التوضيح.",
+            "4": "يرد ويتنازل جزئياً ويعيد صياغة كلام المحاور ويقود النقاش إلى خلاصة."
+          }
+        }
+      ]
+    }
+  }
+}

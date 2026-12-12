@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 1,
+  "id": "b1_1.u03",
+  "stageId": "b1_1",
+  "order": 1,
+  "topic_ar": "السفر والتنقل",
+  "goals_ar": [
+    "أصف رحلة أو مكاناً زرته بتفاصيل حية",
+    "أتعامل مع مواقف السفر: الحجز والمطار والتأخير",
+    "أنصح غيري بمكان يزوره وأبرر نصيحتي"
+  ],
+  "patterns": [
+    {
+      "id": "b1_1.u03.p1",
+      "name_ar": "الماضي التام لما سبق حدثاً ماضياً",
+      "formula": "By the time + past simple, I had + past participle  ·  When I arrived, the bus had left.",
+      "explanation_ar": "الماضي التام لحدث وقع قبل حدث ماضٍ آخر.",
+      "examples": [
+        "When we got to the station, the train had already left.",
+        "I had never seen the sea before that trip.",
+        "By the time we arrived, it had started to rain."
+      ]
+    },
+    {
+      "id": "b1_1.u03.p2",
+      "name_ar": "الوصف الحي بالصفات القوية",
+      "formula": "absolutely + amazing/exhausted/freezing  ·  It was so ... that ...",
+      "explanation_ar": "مع الصفات القوية نستعمل absolutely لا very.",
+      "examples": [
+        "The view was absolutely amazing.",
+        "We were absolutely exhausted.",
+        "It was so cold that we stayed inside."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b1_1.u03.c01",
+      "text_en": "The best trip I've ever had was ...",
+      "meaning_ar": "أفضل رحلة قمت بها كانت ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u03/c01.opus",
+      "image": null,
+      "examples": [
+        "The best trip I've ever had was to Jordan."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c02",
+      "text_en": "We set off early.",
+      "meaning_ar": "انطلقنا مبكراً.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u03/c02.opus",
+      "image": null,
+      "examples": [
+        "We set off early to avoid the traffic."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c03",
+      "text_en": "It was a long journey.",
+      "meaning_ar": "كانت رحلة طويلة.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u03/c03.opus",
+      "image": null,
+      "examples": [
+        "It was a long journey, about ten hours."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c04",
+      "text_en": "By the time we arrived, ...",
+      "meaning_ar": "حين وصلنا كان ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u03/c04.opus",
+      "image": null,
+      "examples": [
+        "By the time we arrived, the shops had closed."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c05",
+      "text_en": "had already left",
+      "meaning_ar": "كان قد غادر",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u03/c05.opus",
+      "image": null,
+      "examples": [
+        "When we got there, the bus had already left."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c06",
+      "text_en": "I had never ... before.",
+      "meaning_ar": "لم يسبق لي أن ... قبل ذلك.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u03/c06.opus",
+      "image": null,
+      "examples": [
+        "I had never flown before."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c07",
+      "text_en": "absolutely amazing",
+      "meaning_ar": "مذهل تماماً",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u03/c07.opus",
+      "image": null,
+      "examples": [
+        "The old city was absolutely amazing."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c08",
+      "text_en": "absolutely exhausted",
+      "meaning_ar": "منهك تماماً",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u03/c08.opus",
+      "image": null,
+      "examples": [
+        "After the walk we were absolutely exhausted."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c09",
+      "text_en": "It was so ... that ...",
+      "meaning_ar": "كان ... لدرجة أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u03/c09.opus",
+      "image": null,
+      "examples": [
+        "It was so hot that we swam twice a day."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c10",
+      "text_en": "The flight was delayed.",
+      "meaning_ar": "تأخرت الرحلة.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u03/c10.opus",
+      "image": null,
+      "examples": [
+        "The flight was delayed by three hours."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c11",
+      "text_en": "We missed the connection.",
+      "meaning_ar": "فاتنا الربط.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u03/c11.opus",
+      "image": null,
+      "examples": [
+        "Because of the delay, we missed the connection."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c12",
+      "text_en": "I'd like to book ...",
+      "meaning_ar": "أود أن أحجز ...",
+      "function": "request",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u03/c12.opus",
+      "image": null,
+      "examples": [
+        "I'd like to book a room for two nights."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c13",
+      "text_en": "Is breakfast included?",
+      "meaning_ar": "هل الفطور مشمول؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u03/c13.opus",
+      "image": null,
+      "examples": [
+        "How much is the room? Is breakfast included?"
+      ]
+    },
+    {
+      "id": "b1_1.u03.c14",
+      "text_en": "What time does ... leave?",
+      "meaning_ar": "متى يغادر ...؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u03/c14.opus",
+      "image": null,
+      "examples": [
+        "What time does the last bus leave?"
+      ]
+    },
+    {
+      "id": "b1_1.u03.c15",
+      "text_en": "off the beaten track",
+      "meaning_ar": "بعيداً عن الأماكن السياحية المعتادة",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u03/c15.opus",
+      "image": null,
+      "examples": [
+        "We found a village off the beaten track."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c16",
+      "text_en": "It's worth visiting.",
+      "meaning_ar": "يستحق الزيارة.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u03/c16.opus",
+      "image": null,
+      "examples": [
+        "The castle is worth visiting."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c17",
+      "text_en": "You should definitely ...",
+      "meaning_ar": "يجب عليك حتماً أن ...",
+      "function": "advice",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u03/c17.opus",
+      "image": null,
+      "examples": [
+        "You should definitely try the local food."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c18",
+      "text_en": "If I were you, I'd ...",
+      "meaning_ar": "لو كنت مكانك لـ ...",
+      "function": "advice",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u03/c18.opus",
+      "image": null,
+      "examples": [
+        "If I were you, I'd go in spring."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c19",
+      "text_en": "Make sure you ...",
+      "meaning_ar": "تأكد أن ...",
+      "function": "advice",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u03/c19.opus",
+      "image": null,
+      "examples": [
+        "Make sure you book early."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c20",
+      "text_en": "The locals were very friendly.",
+      "meaning_ar": "كان السكان المحليون ودودين جداً.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u03/c20.opus",
+      "image": null,
+      "examples": [
+        "The locals were very friendly and helpful."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c21",
+      "text_en": "What was the highlight?",
+      "meaning_ar": "ما أجمل ما فيها؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u03/c21.opus",
+      "image": null,
+      "examples": [
+        "Sounds great! What was the highlight?"
+      ]
+    },
+    {
+      "id": "b1_1.u03.c22",
+      "text_en": "The highlight was ...",
+      "meaning_ar": "أجمل ما فيها كان ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u03/c22.opus",
+      "image": null,
+      "examples": [
+        "The highlight was sunset over the sea."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c23",
+      "text_en": "Did anything go wrong?",
+      "meaning_ar": "هل حدث أي خطأ؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u03/c23.opus",
+      "image": null,
+      "examples": [
+        "Did anything go wrong on the trip?"
+      ]
+    },
+    {
+      "id": "b1_1.u03.c24",
+      "text_en": "In the end, ...",
+      "meaning_ar": "في النهاية، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u03/c24.opus",
+      "image": null,
+      "examples": [
+        "In the end, it was the best day of the trip."
+      ]
+    },
+    {
+      "id": "b1_1.u03.c25",
+      "text_en": "Where was I? Oh yes, ...",
+      "meaning_ar": "أين كنت؟ آه نعم، ...",
+      "function": "repair",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u03/c25.opus",
+      "image": null,
+      "examples": [
+        "Where was I? Oh yes, the hotel."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b1_1.u03.t1",
+      "title_ar": "رحلة لا تُنسى",
+      "audio": "audio/b1_1/u03/t1.opus",
+      "durationSec": 90,
+      "transcript": "Nour: The best trip I've ever had was to Petra, in Jordan. I had never seen anything like it before.\nAdam: How did you get there?\nNour: We set off very early. It was a long journey, and at the border the bus was delayed for hours. By the time we arrived, the sun had already gone down, so we were absolutely exhausted.\nAdam: Did anything else go wrong?\nNour: Well, our hotel had lost our booking! But the locals were very friendly, and a family helped us find another place.\nAdam: What was the highlight?\nNour: The highlight was walking into Petra early the next morning. It was absolutely amazing. In the end, the problems didn't matter.",
+      "targetChunkIds": [
+        "b1_1.u03.c01",
+        "b1_1.u03.c03",
+        "b1_1.u03.c04",
+        "b1_1.u03.c06",
+        "b1_1.u03.c07",
+        "b1_1.u03.c08",
+        "b1_1.u03.c20",
+        "b1_1.u03.c21",
+        "b1_1.u03.c22",
+        "b1_1.u03.c24"
+      ]
+    },
+    {
+      "id": "b1_1.u03.t2",
+      "title_ar": "نصيحة للمسافر",
+      "audio": "audio/b1_1/u03/t2.opus",
+      "durationSec": 82,
+      "transcript": "Sara: I'm going to Turkey next month. Any advice?\nOmar: You should definitely visit Istanbul, but if I were you, I'd also go somewhere off the beaten track, like the Black Sea villages.\nSara: Is it easy to travel around?\nOmar: The buses are good. But make sure you book early in summer. Last year we missed a bus because the station had changed!\nSara: And hotels?\nOmar: Small hotels are cheaper, and breakfast is usually included. Where was I? Oh yes, food. It's so good that you'll eat all day.\nSara: Sounds absolutely amazing.",
+      "targetChunkIds": [
+        "b1_1.u03.c07",
+        "b1_1.u03.c15",
+        "b1_1.u03.c17",
+        "b1_1.u03.c18",
+        "b1_1.u03.c19",
+        "b1_1.u03.c25"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b1_1.u03.s1",
+      "persona": "Adam, a friend who loves travel stories and asks for details",
+      "setting_ar": "صديق يسألك عن رحلة لا تنساها.",
+      "learnerGoal_ar": "احكِ رحلتك بترتيب ووصف حي، واذكر مشكلة حدثت وكيف انتهت، وأجمل لحظة.",
+      "targetChunkIds": [
+        "b1_1.u03.c01",
+        "b1_1.u03.c02",
+        "b1_1.u03.c04",
+        "b1_1.u03.c06",
+        "b1_1.u03.c07",
+        "b1_1.u03.c22",
+        "b1_1.u03.c24"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u03.s2",
+      "persona": "A hotel receptionist who has a problem with your booking",
+      "setting_ar": "وصلت فندقاً متأخراً فاكتشفت مشكلة في حجزك.",
+      "learnerGoal_ar": "اشرح ما حدث في رحلتك، واطلب حلاً، واسأل عن الغرفة والفطور والمواعيد.",
+      "targetChunkIds": [
+        "b1_1.u03.c10",
+        "b1_1.u03.c11",
+        "b1_1.u03.c12",
+        "b1_1.u03.c13",
+        "b1_1.u03.c14",
+        "b1_1.u03.c08"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u03.s3",
+      "persona": "Sara, a colleague planning her first trip abroad",
+      "setting_ar": "زميلتك تخطط لأول رحلة خارج البلاد.",
+      "learnerGoal_ar": "انصحها بمكان يستحق الزيارة، وأعطها نصائح عملية مع أسبابها.",
+      "targetChunkIds": [
+        "b1_1.u03.c15",
+        "b1_1.u03.c16",
+        "b1_1.u03.c17",
+        "b1_1.u03.c18",
+        "b1_1.u03.c19",
+        "b1_1.u03.c20"
+      ],
+      "maxTurns": 12
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1_1.u03.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u03.c01",
+            "b1_1.u03.c03",
+            "b1_1.u03.c04",
+            "b1_1.u03.c06",
+            "b1_1.u03.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's the best trip you've ever had?",
+            "How did you get there?",
+            "What was the highlight?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u03.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u03.c08",
+            "b1_1.u03.c20",
+            "b1_1.u03.c21",
+            "b1_1.u03.c22",
+            "b1_1.u03.c24"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a journey when something went wrong.",
+            "What had happened before you arrived?",
+            "How did it end?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u03.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u03.c15",
+            "b1_1.u03.c17",
+            "b1_1.u03.c18",
+            "b1_1.u03.c19",
+            "b1_1.u03.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a place you visited using strong adjectives.",
+            "Were the locals friendly?",
+            "Would you go back?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u03.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u03.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u03.c02",
+            "b1_1.u03.c05",
+            "b1_1.u03.c09",
+            "b1_1.u03.c10",
+            "b1_1.u03.c11"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Have you ever missed a bus, a flight or an appointment?",
+            "Why?",
+            "What did you do?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u03.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe a memorable journey: where you went, what happened on the way, what went wrong or right, and the highlight."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Which place in your country is worth visiting?",
+            "What should a visitor definitely do there?",
+            "If you were me, when would you go?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u03.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u03.c12",
+            "b1_1.u03.c13",
+            "b1_1.u03.c14",
+            "b1_1.u03.c16",
+            "b1_1.u03.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Do you prefer famous places or places off the beaten track?",
+            "Why?",
+            "Where would you like to travel next?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b1_1.u03.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b1_1.u03.task",
+    "type": "final",
+    "prompt_ar": "احكِ رحلة لا تنساها دقيقتين بوصف حي: كيف بدأت، وما حدث في الطريق (مستخدماً الماضي التام)، وأجمل لحظة، ثم انصح سامعك بزيارة المكان أو لا مع السبب.",
+    "prompt_en": "Tell the story of an unforgettable trip for two minutes with vivid description: how it began, what happened on the way (using the past perfect), the highlight, then advise your listener whether to visit and why.",
+    "timeLimitSec": 240,
+    "rubric": {
+      "id": "b1_1.u03.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر المكان فقط.",
+            "2": "حكى أحداثاً دون ترتيب أو وصف.",
+            "3": "حكى الرحلة بترتيب ووصف دون نصيحة مبرَّرة.",
+            "4": "حكى الرحلة بترتيب ووصف حي وماضٍ تام صحيح وختم بنصيحة مبرَّرة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع القصة.",
+            "2": "كلام متقطع مع إعادة بدء الجمل كثيراً.",
+            "3": "كلام متصل في معظمه مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع طبيعي، ويستعمل عبارات كسب الوقت بدل الصمت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم ما حدث.",
+            "2": "خلط متكرر بين الماضي والمضارع.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة أحياناً.",
+            "4": "الماضي البسيط والمستمر صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع أسئلة المحاور.",
+            "2": "يجيب بجمل قصيرة دون تفاصيل.",
+            "3": "يجيب بتفصيل ويعلّق على كلام المحاور.",
+            "4": "يجيب ويعلّق ويسأل أسئلة متابعة ويعيد الصياغة عند سوء الفهم."
+          }
+        }
+      ]
+    }
+  }
+}

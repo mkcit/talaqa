@@ -1,0 +1,800 @@
+{
+  "schemaVersion": 1,
+  "id": "b1_1.u05",
+  "stageId": "b1_1",
+  "order": 1,
+  "topic_ar": "الخطط والمستقبل",
+  "goals_ar": [
+    "أتحدث عن خططي وطموحاتي وأسبابها",
+    "أعبر عن درجات اليقين في توقعاتي",
+    "أناقش أحلام غيري وأشجعه"
+  ],
+  "patterns": [
+    {
+      "id": "b1_1.u05.p1",
+      "name_ar": "صيغ المستقبل",
+      "formula": "going to (خطة) · will (قرار لحظي أو توقع) · present continuous (ترتيب) · I hope to / I'd like to",
+      "explanation_ar": "كل صيغة تعبر عن درجة مختلفة من التخطيط.",
+      "examples": [
+        "I'm going to finish my course this year.",
+        "I think prices will go up.",
+        "I'm starting a new job on Sunday."
+      ]
+    },
+    {
+      "id": "b1_1.u05.p2",
+      "name_ar": "درجات اليقين",
+      "formula": "I'll definitely ... · I'll probably ... · I might ... · I probably won't ... · I'm sure / I doubt ...",
+      "explanation_ar": "probably بعد will وقبل won't.",
+      "examples": [
+        "I'll probably move next year.",
+        "I might open a small shop.",
+        "I doubt I'll have time."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b1_1.u05.c01",
+      "text_en": "I'm planning to ...",
+      "meaning_ar": "أخطط لأن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u05/c01.opus",
+      "image": null,
+      "examples": [
+        "I'm planning to start my own business."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c02",
+      "text_en": "My goal is to ...",
+      "meaning_ar": "هدفي أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u05/c02.opus",
+      "image": null,
+      "examples": [
+        "My goal is to speak English fluently."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c03",
+      "text_en": "I hope to ...",
+      "meaning_ar": "آمل أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u05/c03.opus",
+      "image": null,
+      "examples": [
+        "I hope to finish by the summer."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c04",
+      "text_en": "I'd love to ... one day.",
+      "meaning_ar": "أتمنى أن ... يوماً ما.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u05/c04.opus",
+      "image": null,
+      "examples": [
+        "I'd love to travel around the world one day."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c05",
+      "text_en": "in the next few years",
+      "meaning_ar": "في السنوات القليلة القادمة",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u05/c05.opus",
+      "image": null,
+      "examples": [
+        "I want to buy a house in the next few years."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c06",
+      "text_en": "in the long run",
+      "meaning_ar": "على المدى البعيد",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u05/c06.opus",
+      "image": null,
+      "examples": [
+        "In the long run, I want to work for myself."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c07",
+      "text_en": "I'll definitely ...",
+      "meaning_ar": "سأ... بالتأكيد",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u05/c07.opus",
+      "image": null,
+      "examples": [
+        "I'll definitely finish this course."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c08",
+      "text_en": "I'll probably ...",
+      "meaning_ar": "على الأرجح سأ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u05/c08.opus",
+      "image": null,
+      "examples": [
+        "I'll probably stay in this job for a while."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c09",
+      "text_en": "I might ...",
+      "meaning_ar": "ربما ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u05/c09.opus",
+      "image": null,
+      "examples": [
+        "I might study again next year."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c10",
+      "text_en": "I doubt ...",
+      "meaning_ar": "أشك أن ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u05/c10.opus",
+      "image": null,
+      "examples": [
+        "I doubt I'll have time this month."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c11",
+      "text_en": "It depends on ...",
+      "meaning_ar": "يعتمد على ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u05/c11.opus",
+      "image": null,
+      "examples": [
+        "It depends on the situation."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c12",
+      "text_en": "as long as ...",
+      "meaning_ar": "ما دام ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u05/c12.opus",
+      "image": null,
+      "examples": [
+        "I'll do it as long as my family agrees."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c13",
+      "text_en": "The reason I want to ... is ...",
+      "meaning_ar": "سبب رغبتي في ... هو ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u05/c13.opus",
+      "image": null,
+      "examples": [
+        "The reason I want to learn English is my work."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c14",
+      "text_en": "I've always wanted to ...",
+      "meaning_ar": "لطالما أردت أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u05/c14.opus",
+      "image": null,
+      "examples": [
+        "I've always wanted to write a book."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c15",
+      "text_en": "step by step",
+      "meaning_ar": "خطوة بخطوة",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u05/c15.opus",
+      "image": null,
+      "examples": [
+        "I'm learning step by step."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c16",
+      "text_en": "The first step is ...",
+      "meaning_ar": "الخطوة الأولى هي ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u05/c16.opus",
+      "image": null,
+      "examples": [
+        "The first step is saving money."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c17",
+      "text_en": "What are your plans for ...?",
+      "meaning_ar": "ما خططك لـ ...؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u05/c17.opus",
+      "image": null,
+      "examples": [
+        "What are your plans for next year?"
+      ]
+    },
+    {
+      "id": "b1_1.u05.c18",
+      "text_en": "Where do you see yourself in five years?",
+      "meaning_ar": "أين ترى نفسك بعد خمس سنوات؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u05/c18.opus",
+      "image": null,
+      "examples": [
+        "So, where do you see yourself in five years?"
+      ]
+    },
+    {
+      "id": "b1_1.u05.c19",
+      "text_en": "Go for it!",
+      "meaning_ar": "انطلق!",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u05/c19.opus",
+      "image": null,
+      "examples": [
+        "You want to open a café? Go for it!"
+      ]
+    },
+    {
+      "id": "b1_1.u05.c20",
+      "text_en": "You've got nothing to lose.",
+      "meaning_ar": "لن تخسر شيئاً.",
+      "function": "advice",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u05/c20.opus",
+      "image": null,
+      "examples": [
+        "Apply for it. You've got nothing to lose."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c21",
+      "text_en": "That sounds ambitious.",
+      "meaning_ar": "يبدو ذلك طموحاً.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u05/c21.opus",
+      "image": null,
+      "examples": [
+        "Three languages in a year? That sounds ambitious."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c22",
+      "text_en": "What's stopping you?",
+      "meaning_ar": "ما الذي يمنعك؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u05/c22.opus",
+      "image": null,
+      "examples": [
+        "You love cooking. What's stopping you?"
+      ]
+    },
+    {
+      "id": "b1_1.u05.c23",
+      "text_en": "Things don't always go to plan.",
+      "meaning_ar": "الأمور لا تسير دائماً حسب الخطة.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u05/c23.opus",
+      "image": null,
+      "examples": [
+        "Be ready. Things don't always go to plan."
+      ]
+    },
+    {
+      "id": "b1_1.u05.c24",
+      "text_en": "Have you got a plan B?",
+      "meaning_ar": "هل لديك خطة بديلة؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u05/c24.opus",
+      "image": null,
+      "examples": [
+        "It's risky. Have you got a plan B?"
+      ]
+    },
+    {
+      "id": "b1_1.u05.c25",
+      "text_en": "Well, to be honest, ...",
+      "meaning_ar": "حسناً، بصراحة، ...",
+      "function": "time_gaining",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u05/c25.opus",
+      "image": null,
+      "examples": [
+        "Well, to be honest, I'm not sure yet."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b1_1.u05.t1",
+      "title_ar": "خطط خمس سنوات",
+      "audio": "audio/b1_1/u05/t1.opus",
+      "durationSec": 88,
+      "transcript": "Lina: Where do you see yourself in five years, Sami?\nSami: Well, to be honest, it depends on many things. But my goal is to have my own small software company.\nLina: That sounds ambitious! What's the first step?\nSami: The first step is to finish my programming course. I'll definitely finish it this year. Then I'm planning to build two or three apps for local shops.\nLina: And money?\nSami: I'll probably keep my job for now, as long as I can work on my projects in the evening. In the long run, I hope to work for myself.\nLina: Have you got a plan B?\nSami: Things don't always go to plan, I know. If it doesn't work, I'll still have the skills.",
+      "targetChunkIds": [
+        "b1_1.u05.c01",
+        "b1_1.u05.c02",
+        "b1_1.u05.c03",
+        "b1_1.u05.c06",
+        "b1_1.u05.c07",
+        "b1_1.u05.c08",
+        "b1_1.u05.c11",
+        "b1_1.u05.c12",
+        "b1_1.u05.c16",
+        "b1_1.u05.c18",
+        "b1_1.u05.c21",
+        "b1_1.u05.c23",
+        "b1_1.u05.c24",
+        "b1_1.u05.c25"
+      ]
+    },
+    {
+      "id": "b1_1.u05.t2",
+      "title_ar": "حلم قديم",
+      "audio": "audio/b1_1/u05/t2.opus",
+      "durationSec": 80,
+      "transcript": "Omar: I've always wanted to open a small bakery.\nHuda: Really? What's stopping you?\nOmar: Money, mostly. And I doubt my family will agree. They want me to stay in my job.\nHuda: Go for it! You can start step by step. What if you sell from home first?\nOmar: Hmm. I might try that. The reason I want to do it is that I love baking more than anything.\nHuda: Then you've got nothing to lose. Start next month!\nOmar: OK. I'm going to talk to my wife tonight. I'll probably start with bread and cakes.\nHuda: I'll be your first customer.",
+      "targetChunkIds": [
+        "b1_1.u05.c08",
+        "b1_1.u05.c09",
+        "b1_1.u05.c10",
+        "b1_1.u05.c13",
+        "b1_1.u05.c14",
+        "b1_1.u05.c15",
+        "b1_1.u05.c19",
+        "b1_1.u05.c20",
+        "b1_1.u05.c22"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b1_1.u05.s1",
+      "persona": "Lina, a mentor helping you plan the next five years",
+      "setting_ar": "مرشدة تساعدك في التخطيط لمستقبلك.",
+      "learnerGoal_ar": "تحدث عن أهدافك وخطواتك ودرجة يقينك من كل خطة، وعن خطتك البديلة.",
+      "targetChunkIds": [
+        "b1_1.u05.c01",
+        "b1_1.u05.c02",
+        "b1_1.u05.c05",
+        "b1_1.u05.c07",
+        "b1_1.u05.c08",
+        "b1_1.u05.c09",
+        "b1_1.u05.c16"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u05.s2",
+      "persona": "Omar, a friend with a dream he is afraid to start",
+      "setting_ar": "صديقك عنده حلم قديم لكنه متردد.",
+      "learnerGoal_ar": "اسأله عن حلمه وما يمنعه، وشجعه بنصائح عملية.",
+      "targetChunkIds": [
+        "b1_1.u05.c14",
+        "b1_1.u05.c22",
+        "b1_1.u05.c19",
+        "b1_1.u05.c20",
+        "b1_1.u05.c24",
+        "b1_1.u05.c15"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u05.s3",
+      "persona": "Huda, a colleague asking about your plans for the coming year",
+      "setting_ar": "زميلتك تسأل عن خططك للعام القادم.",
+      "learnerGoal_ar": "صف خططك وأسبابها، وما تتوقعه وما تشك فيه.",
+      "targetChunkIds": [
+        "b1_1.u05.c17",
+        "b1_1.u05.c03",
+        "b1_1.u05.c13",
+        "b1_1.u05.c10",
+        "b1_1.u05.c11",
+        "b1_1.u05.c12",
+        "b1_1.u05.c25"
+      ],
+      "maxTurns": 12
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1_1.u05.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u05.c01",
+            "b1_1.u05.c02",
+            "b1_1.u05.c03",
+            "b1_1.u05.c06",
+            "b1_1.u05.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are your plans for next year?",
+            "Why is that important to you?",
+            "What's the first step?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u05.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u05.c08",
+            "b1_1.u05.c11",
+            "b1_1.u05.c12",
+            "b1_1.u05.c16",
+            "b1_1.u05.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Where do you see yourself in five years?",
+            "How sure are you?",
+            "What might change your plans?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u05.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u05.c21",
+            "b1_1.u05.c23",
+            "b1_1.u05.c24",
+            "b1_1.u05.c25",
+            "b1_1.u05.c09"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What have you always wanted to do?",
+            "What's stopping you?",
+            "Have you got a plan B?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u05.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u05.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u05.c10",
+            "b1_1.u05.c13",
+            "b1_1.u05.c14",
+            "b1_1.u05.c15",
+            "b1_1.u05.c19"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Make three predictions about your life, with definitely, probably and might.",
+            "Which one do you doubt most?",
+            "Why?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u05.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Talk about your plans and dreams for the next few years: what you want to do, why, the steps you will take, and how sure you are."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What would you tell a friend who is afraid to start something new?",
+            "Is it better to plan or just start?",
+            "Tell me about a plan that didn't go to plan."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u05.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u05.c20",
+            "b1_1.u05.c22",
+            "b1_1.u05.c04",
+            "b1_1.u05.c05",
+            "b1_1.u05.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are your long-run goals for your family?",
+            "What does it depend on?",
+            "What will you do this week to get closer?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b1_1.u05.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b1_1.u05.task",
+    "type": "final",
+    "prompt_ar": "قدّم خطتك للسنوات الخمس القادمة دقيقتين: هدفك وسببه، والخطوات بترتيب، ودرجة يقينك (definitely / probably / might)، وخطتك البديلة إن لم تسر الأمور كما تريد.",
+    "prompt_en": "Present your five-year plan for two minutes: your goal and why, the steps in order, how sure you are (definitely / probably / might), and your plan B if things don't go to plan.",
+    "timeLimitSec": 240,
+    "rubric": {
+      "id": "b1_1.u05.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر هدفاً فقط.",
+            "2": "ذكر هدفاً وخطوات دون أسباب أو يقين.",
+            "3": "عرض الهدف والسبب والخطوات مع بعض درجات اليقين.",
+            "4": "خطة متكاملة: هدف مبرَّر وخطوات مرتبة ودرجات يقين متنوعة وخطة بديلة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع القصة.",
+            "2": "كلام متقطع مع إعادة بدء الجمل كثيراً.",
+            "3": "كلام متصل في معظمه مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع طبيعي، ويستعمل عبارات كسب الوقت بدل الصمت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم ما حدث.",
+            "2": "خلط متكرر بين الماضي والمضارع.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة أحياناً.",
+            "4": "الماضي البسيط والمستمر صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع أسئلة المحاور.",
+            "2": "يجيب بجمل قصيرة دون تفاصيل.",
+            "3": "يجيب بتفصيل ويعلّق على كلام المحاور.",
+            "4": "يجيب ويعلّق ويسأل أسئلة متابعة ويعيد الصياغة عند سوء الفهم."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,798 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_1.u08",
+  "stageId": "b2_1",
+  "order": 1,
+  "topic_ar": "التفاوض وحل الخلافات",
+  "goals_ar": [
+    "أفاوض للوصول إلى اتفاق يرضي الطرفين",
+    "أقدّم عروضاً وتنازلات مشروطة وأرفض بأدب",
+    "أدير خلافاً وألخص الاتفاق في النهاية"
+  ],
+  "patterns": [
+    {
+      "id": "b2_1.u08.p1",
+      "name_ar": "العروض المشروطة",
+      "formula": "If you could ..., we'd be able to ... · We'd be willing to ... provided that ... · What if we met halfway?",
+      "explanation_ar": "الشرط الثاني يجعل العرض مرناً غير ملزم بعد.",
+      "examples": [
+        "If you could pay half now, we'd be able to start on Sunday.",
+        "We'd be willing to lower the price provided that you order fifty.",
+        "What if we met halfway, at 1,500?"
+      ]
+    },
+    {
+      "id": "b2_1.u08.p2",
+      "name_ar": "الرفض المهذب وكسب الوقت",
+      "formula": "I'm afraid that's not something we can ... · That's a bit more than we had in mind. · Let me get back to you on that.",
+      "explanation_ar": "رفض واضح دون إغلاق باب التفاوض.",
+      "examples": [
+        "I'm afraid that's not something we can agree to.",
+        "That's a bit more than we had in mind.",
+        "Let me get back to you on that tomorrow."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_1.u08.c01",
+      "text_en": "Let's find a solution that works for both of us.",
+      "meaning_ar": "لنجد حلاً يناسبنا معاً.",
+      "function": "request",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u08/c01.opus",
+      "image": null,
+      "examples": [
+        "We both want this. Let's find a solution that works for both of us."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c02",
+      "text_en": "What matters most to you?",
+      "meaning_ar": "ما الأهم بالنسبة لك؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u08/c02.opus",
+      "image": null,
+      "examples": [
+        "Before we talk numbers, what matters most to you?"
+      ]
+    },
+    {
+      "id": "b2_1.u08.c03",
+      "text_en": "Our main concern is ...",
+      "meaning_ar": "قلقنا الرئيسي هو ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u08/c03.opus",
+      "image": null,
+      "examples": [
+        "Our main concern is the delivery time."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c04",
+      "text_en": "We'd be willing to ...",
+      "meaning_ar": "نحن مستعدون لـ ...",
+      "function": "request",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u08/c04.opus",
+      "image": null,
+      "examples": [
+        "We'd be willing to pay in advance."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c05",
+      "text_en": "provided that",
+      "meaning_ar": "شريطة أن",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u08/c05.opus",
+      "image": null,
+      "examples": [
+        "We'll agree, provided that the quality stays the same."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c06",
+      "text_en": "If you could ..., we could ...",
+      "meaning_ar": "لو استطعتم ...، لاستطعنا ...",
+      "function": "request",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u08/c06.opus",
+      "image": null,
+      "examples": [
+        "If you could deliver by Friday, we could pay more."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c07",
+      "text_en": "meet halfway",
+      "meaning_ar": "يلتقي في منتصف الطريق",
+      "function": "request",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u08/c07.opus",
+      "image": null,
+      "examples": [
+        "You want 2,000, I offer 1,000. What if we met halfway?"
+      ]
+    },
+    {
+      "id": "b2_1.u08.c08",
+      "text_en": "That's a bit more than we had in mind.",
+      "meaning_ar": "هذا أكثر قليلاً مما كنا نتوقع.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u08/c08.opus",
+      "image": null,
+      "examples": [
+        "Three thousand? That's a bit more than we had in mind."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c09",
+      "text_en": "I'm afraid that's not something we can ...",
+      "meaning_ar": "أخشى أن هذا ليس شيئاً يمكننا ...",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u08/c09.opus",
+      "image": null,
+      "examples": [
+        "I'm afraid that's not something we can accept."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c10",
+      "text_en": "That sounds reasonable.",
+      "meaning_ar": "يبدو ذلك معقولاً.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_1/u08/c10.opus",
+      "image": null,
+      "examples": [
+        "Half now and half later? That sounds reasonable."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c11",
+      "text_en": "Let me get back to you on that.",
+      "meaning_ar": "دعني أعود إليك بخصوص ذلك.",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u08/c11.opus",
+      "image": null,
+      "examples": [
+        "I need to check with my partner. Let me get back to you on that."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c12",
+      "text_en": "Can I just clarify ...?",
+      "meaning_ar": "هل يمكنني توضيح ...؟",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u08/c12.opus",
+      "image": null,
+      "examples": [
+        "Can I just clarify: is delivery included?"
+      ]
+    },
+    {
+      "id": "b2_1.u08.c13",
+      "text_en": "So, if I've understood correctly, ...",
+      "meaning_ar": "إذاً، إن فهمت جيداً، ...",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u08/c13.opus",
+      "image": null,
+      "examples": [
+        "So, if I've understood correctly, you'll pay by the 10th."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c14",
+      "text_en": "a win-win situation",
+      "meaning_ar": "حالة يربح فيها الطرفان",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u08/c14.opus",
+      "image": null,
+      "examples": [
+        "This deal is a win-win situation."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c15",
+      "text_en": "common ground",
+      "meaning_ar": "أرضية مشتركة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u08/c15.opus",
+      "image": null,
+      "examples": [
+        "Let's start from our common ground."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c16",
+      "text_en": "Let's not get personal.",
+      "meaning_ar": "لنبتعد عن الأمور الشخصية.",
+      "function": "request",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u08/c16.opus",
+      "image": null,
+      "examples": [
+        "Let's not get personal; let's look at the facts."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c17",
+      "text_en": "I understand your frustration.",
+      "meaning_ar": "أتفهم انزعاجك.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u08/c17.opus",
+      "image": null,
+      "examples": [
+        "I understand your frustration. The delay was our fault."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c18",
+      "text_en": "Let's focus on the way forward.",
+      "meaning_ar": "لنركز على الخطوة القادمة.",
+      "function": "request",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u08/c18.opus",
+      "image": null,
+      "examples": [
+        "We can't change the past. Let's focus on the way forward."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c19",
+      "text_en": "That's a deal-breaker for us.",
+      "meaning_ar": "هذا شرط لا يمكن تجاوزه لنا.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u08/c19.opus",
+      "image": null,
+      "examples": [
+        "Payment in six months is a deal-breaker for us."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c20",
+      "text_en": "in return",
+      "meaning_ar": "في المقابل",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u08/c20.opus",
+      "image": null,
+      "examples": [
+        "We'll lower the price. In return, you sign for a year."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c21",
+      "text_en": "Is there any flexibility on ...?",
+      "meaning_ar": "هل هناك مرونة في ...؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u08/c21.opus",
+      "image": null,
+      "examples": [
+        "Is there any flexibility on the price?"
+      ]
+    },
+    {
+      "id": "b2_1.u08.c22",
+      "text_en": "That's our final offer.",
+      "meaning_ar": "هذا عرضنا الأخير.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u08/c22.opus",
+      "image": null,
+      "examples": [
+        "Fifteen hundred. That's our final offer."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c23",
+      "text_en": "put it in writing",
+      "meaning_ar": "يكتبه رسمياً",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u08/c23.opus",
+      "image": null,
+      "examples": [
+        "Great. Let's put it in writing."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c24",
+      "text_en": "To recap what we've agreed, ...",
+      "meaning_ar": "لتلخيص ما اتفقنا عليه، ...",
+      "function": "closing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u08/c24.opus",
+      "image": null,
+      "examples": [
+        "To recap what we've agreed: three payments, starting Sunday."
+      ]
+    },
+    {
+      "id": "b2_1.u08.c25",
+      "text_en": "I think we've got a deal.",
+      "meaning_ar": "أظن أننا اتفقنا.",
+      "function": "closing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u08/c25.opus",
+      "image": null,
+      "examples": [
+        "Then I think we've got a deal."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_1.u08.t1",
+      "title_ar": "التفاوض مع مورّد",
+      "audio": "audio/b2_1/u08/t1.opus",
+      "durationSec": 100,
+      "transcript": "Huda: Thanks for coming. Let's find a solution that works for both of us. Our main concern is the price of the flour.\nRami: I understand. But our costs have doubled. Two thousand is fair.\nHuda: That's a bit more than we had in mind. Is there any flexibility on the price?\nRami: If you could order for three months, we could go down to 1,800.\nHuda: We'd be willing to sign for three months, provided that you deliver every Sunday.\nRami: Sunday is difficult. What if we met halfway: Sunday or Monday, and 1,700?\nHuda: That sounds reasonable. Can I just clarify: is delivery included?\nRami: It is.\nHuda: Then to recap what we've agreed: three months, 1,700, delivery included, Sunday or Monday. I think we've got a deal. Let's put it in writing.",
+      "targetChunkIds": [
+        "b2_1.u08.c01",
+        "b2_1.u08.c03",
+        "b2_1.u08.c04",
+        "b2_1.u08.c05",
+        "b2_1.u08.c06",
+        "b2_1.u08.c08",
+        "b2_1.u08.c10",
+        "b2_1.u08.c12",
+        "b2_1.u08.c21",
+        "b2_1.u08.c23",
+        "b2_1.u08.c24",
+        "b2_1.u08.c25"
+      ]
+    },
+    {
+      "id": "b2_1.u08.t2",
+      "title_ar": "حل خلاف بين شريكين",
+      "audio": "audio/b2_1/u08/t2.opus",
+      "durationSec": 92,
+      "transcript": "Adam: I'm not happy, Karim. You opened the shop late three times this week.\nKarim: Let's not get personal. You don't know what's happening at home.\nAdam: You're right, I'm sorry. I understand your frustration. Can you tell me?\nKarim: My mother is ill. I take her to the clinic in the morning.\nAdam: I didn't know. Let's focus on the way forward. What if you opened at ten on those days, and I came in early?\nKarim: That's fair. In return, I'll stay late in the evenings.\nAdam: So, if I've understood correctly, I open on clinic days, and you close every day.\nKarim: Exactly. A win-win situation.\nAdam: Good. And next time, just tell me.",
+      "targetChunkIds": [
+        "b2_1.u08.c13",
+        "b2_1.u08.c14",
+        "b2_1.u08.c16",
+        "b2_1.u08.c17",
+        "b2_1.u08.c18",
+        "b2_1.u08.c20"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_1.u08.s1",
+      "persona": "Rami, a supplier who wants to raise his prices",
+      "setting_ar": "مورّد يريد رفع أسعاره على مطعمك.",
+      "learnerGoal_ar": "فاوض للوصول إلى اتفاق: اعرف أولوياته، وقدّم عروضاً مشروطة، وارفض بأدب، ولخّص الاتفاق.",
+      "targetChunkIds": [
+        "b2_1.u08.c02",
+        "b2_1.u08.c03",
+        "b2_1.u08.c06",
+        "b2_1.u08.c07",
+        "b2_1.u08.c08",
+        "b2_1.u08.c21",
+        "b2_1.u08.c24"
+      ],
+      "maxTurns": 16
+    },
+    {
+      "id": "b2_1.u08.s2",
+      "persona": "Karim, a business partner you disagree with",
+      "setting_ar": "شريكك في العمل وبينكما خلاف.",
+      "learnerGoal_ar": "أدر الخلاف بهدوء: تفهّم انزعاجه، وابحث عن أرضية مشتركة، واتفقا على خطوة قادمة.",
+      "targetChunkIds": [
+        "b2_1.u08.c15",
+        "b2_1.u08.c16",
+        "b2_1.u08.c17",
+        "b2_1.u08.c18",
+        "b2_1.u08.c20",
+        "b2_1.u08.c13",
+        "b2_1.u08.c25"
+      ],
+      "maxTurns": 16
+    },
+    {
+      "id": "b2_1.u08.s3",
+      "persona": "Huda, a landlord renewing your rental contract",
+      "setting_ar": "مالكة البيت تجدد عقد الإيجار بسعر أعلى.",
+      "learnerGoal_ar": "تفاوض على السعر والشروط، واطلب التوضيح، وحدد ما لا يمكنك قبوله.",
+      "targetChunkIds": [
+        "b2_1.u08.c01",
+        "b2_1.u08.c04",
+        "b2_1.u08.c05",
+        "b2_1.u08.c09",
+        "b2_1.u08.c11",
+        "b2_1.u08.c12",
+        "b2_1.u08.c19",
+        "b2_1.u08.c22",
+        "b2_1.u08.c23"
+      ],
+      "maxTurns": 16
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_1.u08.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u08.c01",
+            "b2_1.u08.c03",
+            "b2_1.u08.c04",
+            "b2_1.u08.c05",
+            "b2_1.u08.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a time you negotiated something.",
+            "What mattered most to you?",
+            "Did you meet halfway?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u08.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u08.c08",
+            "b2_1.u08.c10",
+            "b2_1.u08.c12",
+            "b2_1.u08.c21",
+            "b2_1.u08.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Make me a conditional offer for a service you provide.",
+            "What would you be willing to do?",
+            "What's a deal-breaker for you?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u08.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u08.c24",
+            "b2_1.u08.c25",
+            "b2_1.u08.c13",
+            "b2_1.u08.c14",
+            "b2_1.u08.c16"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do you say no politely in a negotiation?",
+            "How do you gain time to think?",
+            "Show me."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u08.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u08.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u08.c17",
+            "b2_1.u08.c18",
+            "b2_1.u08.c20",
+            "b2_1.u08.c02",
+            "b2_1.u08.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a disagreement you helped to resolve.",
+            "How did you avoid getting personal?",
+            "What was the way forward?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u08.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe a negotiation or disagreement you were part of: what each side wanted, what offers were made, how it was resolved, and what you would do differently."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What makes a win-win situation?",
+            "How do you find common ground?",
+            "Give an example."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u08.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u08.c09",
+            "b2_1.u08.c11",
+            "b2_1.u08.c15",
+            "b2_1.u08.c19",
+            "b2_1.u08.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Recap an agreement you made recently.",
+            "Was it put in writing?",
+            "Would you change anything?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_1.u08.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_1.u08.task",
+    "type": "final",
+    "prompt_ar": "مثّل تفاوضاً مدته ثلاث دقائق مع مورّد أو مالك أو شريك: حدد أولوياتك، وقدّم عرضين مشروطين، وارفض طلباً واحداً بأدب، واطلب توضيحاً، ثم لخّص الاتفاق النهائي بدقة.",
+    "prompt_en": "Role-play a three-minute negotiation with a supplier, landlord or partner: state your priorities, make two conditional offers, politely refuse one request, ask for clarification, then recap the final agreement precisely.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_1.u08.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "عبّر عن طلبه فقط.",
+            "2": "قدّم عرضاً دون شروط أو تلخيص.",
+            "3": "قدّم عروضاً مشروطة ورفضاً مهذباً دون تلخيص دقيق.",
+            "4": "تفاوض متكامل: أولويات وعرضان مشروطان ورفض مهذب وطلب توضيح وتلخيص دقيق للاتفاق."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع الحجة.",
+            "2": "كلام متصل في الجمل البسيطة ويتقطع في الأفكار المجردة.",
+            "3": "كلام متصل في معظمه حتى في الأفكار المجردة.",
+            "4": "كلام متصل وطبيعي، والتوقفات للتفكير لا للبحث عن الكلمات."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متكررة تربك الحجة.",
+            "2": "أخطاء في الجمل المركبة والشرطية.",
+            "3": "أخطاء قليلة في التراكيب المعقدة.",
+            "4": "دقة عالية في الشرطية والروابط والتراكيب المعقدة مع أخطاء نادرة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على حجج المحاور.",
+            "2": "يكرر رأيه دون أن يرد على الحجج.",
+            "3": "يرد على الحجج ويطلب التوضيح.",
+            "4": "يرد ويتنازل جزئياً ويعيد صياغة كلام المحاور ويقود النقاش إلى خلاصة."
+          }
+        }
+      ]
+    }
+  }
+}

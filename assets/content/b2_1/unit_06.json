@@ -1,0 +1,797 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_1.u06",
+  "stageId": "b2_1",
+  "order": 1,
+  "topic_ar": "الاقتصاد اليومي",
+  "goals_ar": [
+    "أشرح أثر الأسعار والدخل على الحياة اليومية بأرقام بسيطة",
+    "أصف اتجاهات وتغيرات بلغة دقيقة",
+    "أناقش قرارات مالية شخصية وأقدم نصيحة متوازنة"
+  ],
+  "patterns": [
+    {
+      "id": "b2_1.u06.p1",
+      "name_ar": "وصف الاتجاهات والتغير",
+      "formula": "rise / fall / double / halve + sharply / slightly / steadily · a sharp rise in ...",
+      "explanation_ar": "فعل للتغير مع ظرف لسرعته، أو اسم مع صفة.",
+      "examples": [
+        "The price of flour has risen sharply.",
+        "Salaries have stayed the same.",
+        "There's been a slight fall in fuel prices."
+      ]
+    },
+    {
+      "id": "b2_1.u06.p2",
+      "name_ar": "المقارنة بالنسب والكميات",
+      "formula": "twice as much as · three times more expensive · the more ..., the more ...",
+      "explanation_ar": "the more ... the more للعلاقة بين أمرين يتغيران معاً.",
+      "examples": [
+        "Sugar costs twice as much as last year.",
+        "Rent is three times more expensive than before.",
+        "The more prices rise, the less people save."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_1.u06.c01",
+      "text_en": "the cost of living",
+      "meaning_ar": "تكلفة المعيشة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u06/c01.opus",
+      "image": null,
+      "examples": [
+        "The cost of living has gone up a lot."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c02",
+      "text_en": "has risen sharply",
+      "meaning_ar": "ارتفع بحدة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u06/c02.opus",
+      "image": null,
+      "examples": [
+        "The price of cooking gas has risen sharply."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c03",
+      "text_en": "has fallen slightly",
+      "meaning_ar": "انخفض قليلاً",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u06/c03.opus",
+      "image": null,
+      "examples": [
+        "The dollar has fallen slightly this week."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c04",
+      "text_en": "has doubled",
+      "meaning_ar": "تضاعف",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u06/c04.opus",
+      "image": null,
+      "examples": [
+        "The rent has doubled since last year."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c05",
+      "text_en": "twice as much as",
+      "meaning_ar": "ضعف ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u06/c05.opus",
+      "image": null,
+      "examples": [
+        "I pay twice as much as I did before."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c06",
+      "text_en": "make ends meet",
+      "meaning_ar": "يغطي احتياجاته بالكاد",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u06/c06.opus",
+      "image": null,
+      "examples": [
+        "Many families struggle to make ends meet."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c07",
+      "text_en": "live within your means",
+      "meaning_ar": "يعيش في حدود إمكاناته",
+      "function": "advice",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u06/c07.opus",
+      "image": null,
+      "examples": [
+        "The best advice: live within your means."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c08",
+      "text_en": "a tight budget",
+      "meaning_ar": "ميزانية محدودة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u06/c08.opus",
+      "image": null,
+      "examples": [
+        "We're on a tight budget this month."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c09",
+      "text_en": "cut back on ...",
+      "meaning_ar": "يقلل من الإنفاق على ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u06/c09.opus",
+      "image": null,
+      "examples": [
+        "We've cut back on meat."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c10",
+      "text_en": "put money aside",
+      "meaning_ar": "يدّخر مالاً",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u06/c10.opus",
+      "image": null,
+      "examples": [
+        "I try to put some money aside every month."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c11",
+      "text_en": "in debt",
+      "meaning_ar": "مديون",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u06/c11.opus",
+      "image": null,
+      "examples": [
+        "Many shop owners are in debt."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c12",
+      "text_en": "cash flow",
+      "meaning_ar": "السيولة النقدية",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u06/c12.opus",
+      "image": null,
+      "examples": [
+        "Small shops have cash-flow problems."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c13",
+      "text_en": "the more ..., the more ...",
+      "meaning_ar": "كلما ... كلما ...",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u06/c13.opus",
+      "image": null,
+      "examples": [
+        "The more you plan, the less you worry."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c14",
+      "text_en": "It's a vicious circle.",
+      "meaning_ar": "إنها حلقة مفرغة.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u06/c14.opus",
+      "image": null,
+      "examples": [
+        "No money, no business, no jobs. It's a vicious circle."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c15",
+      "text_en": "supply and demand",
+      "meaning_ar": "العرض والطلب",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u06/c15.opus",
+      "image": null,
+      "examples": [
+        "Prices depend on supply and demand."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c16",
+      "text_en": "It's not worth it.",
+      "meaning_ar": "لا يستحق.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_1/u06/c16.opus",
+      "image": null,
+      "examples": [
+        "Paying that much for a phone? It's not worth it."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c17",
+      "text_en": "a sound investment",
+      "meaning_ar": "استثمار سليم",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u06/c17.opus",
+      "image": null,
+      "examples": [
+        "Solar panels are a sound investment."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c18",
+      "text_en": "weigh up the pros and cons",
+      "meaning_ar": "يوازن بين الإيجابيات والسلبيات",
+      "function": "advice",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u06/c18.opus",
+      "image": null,
+      "examples": [
+        "Weigh up the pros and cons before you borrow."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c19",
+      "text_en": "If you ask me, ...",
+      "meaning_ar": "إن سألتني، ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u06/c19.opus",
+      "image": null,
+      "examples": [
+        "If you ask me, saving is more important now."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c20",
+      "text_en": "Roughly speaking, ...",
+      "meaning_ar": "بشكل تقريبي، ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u06/c20.opus",
+      "image": null,
+      "examples": [
+        "Roughly speaking, food is half of our budget."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c21",
+      "text_en": "Let me give you an example.",
+      "meaning_ar": "دعني أعطيك مثالاً.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_1/u06/c21.opus",
+      "image": null,
+      "examples": [
+        "Let me give you an example: a kilo of tomatoes."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c22",
+      "text_en": "What does that mean in practice?",
+      "meaning_ar": "ماذا يعني ذلك عملياً؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u06/c22.opus",
+      "image": null,
+      "examples": [
+        "Inflation is 20%? What does that mean in practice?"
+      ]
+    },
+    {
+      "id": "b2_1.u06.c23",
+      "text_en": "How do you get by?",
+      "meaning_ar": "كيف تتدبر أمورك؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u06/c23.opus",
+      "image": null,
+      "examples": [
+        "With these prices, how do you get by?"
+      ]
+    },
+    {
+      "id": "b2_1.u06.c24",
+      "text_en": "Sorry, I meant per month, not per week.",
+      "meaning_ar": "آسف، قصدت شهرياً لا أسبوعياً.",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u06/c24.opus",
+      "image": null,
+      "examples": [
+        "It costs 300. Sorry, I meant per month, not per week."
+      ]
+    },
+    {
+      "id": "b2_1.u06.c25",
+      "text_en": "It all adds up.",
+      "meaning_ar": "كل شيء يتراكم.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u06/c25.opus",
+      "image": null,
+      "examples": [
+        "A shekel here, a shekel there. It all adds up."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_1.u06.t1",
+      "title_ar": "الأسعار والدخل",
+      "audio": "audio/b2_1/u06/t1.opus",
+      "durationSec": 94,
+      "transcript": "Karim: How are you getting by with these prices?\nNour: It's hard. The cost of living has risen sharply. Roughly speaking, food is now half of our budget.\nKarim: What does that mean in practice?\nNour: Let me give you an example. A sack of flour costs twice as much as it did last year, and cooking gas has doubled. But salaries have stayed the same.\nKarim: So how do you make ends meet?\nNour: We've cut back on meat and we're on a tight budget. I still try to put a little money aside, even fifty shekels. It all adds up.\nKarim: The more prices rise, the less people buy, and then shops close. It's a vicious circle.",
+      "targetChunkIds": [
+        "b2_1.u06.c01",
+        "b2_1.u06.c02",
+        "b2_1.u06.c04",
+        "b2_1.u06.c05",
+        "b2_1.u06.c06",
+        "b2_1.u06.c08",
+        "b2_1.u06.c09",
+        "b2_1.u06.c13",
+        "b2_1.u06.c14",
+        "b2_1.u06.c20",
+        "b2_1.u06.c21",
+        "b2_1.u06.c22",
+        "b2_1.u06.c25"
+      ]
+    },
+    {
+      "id": "b2_1.u06.t2",
+      "title_ar": "قرار مالي",
+      "audio": "audio/b2_1/u06/t2.opus",
+      "durationSec": 86,
+      "transcript": "Ahmad: I'm thinking of borrowing money to buy solar panels for the shop.\nMona: If you ask me, it's a sound investment. You pay about five hundred shekels a month for generator power, right?\nAhmad: Sorry, I meant per month for the house. For the shop it's more.\nMona: Even better. But weigh up the pros and cons. Can you pay back the loan if sales fall?\nAhmad: My cash flow isn't great in winter.\nMona: Then don't borrow the whole amount. Start with two panels. Live within your means and add more later.\nAhmad: That makes sense. I don't want to end up in debt.",
+      "targetChunkIds": [
+        "b2_1.u06.c07",
+        "b2_1.u06.c11",
+        "b2_1.u06.c12",
+        "b2_1.u06.c17",
+        "b2_1.u06.c18",
+        "b2_1.u06.c19"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_1.u06.s1",
+      "persona": "Karim, a foreign journalist writing about daily life and prices in Gaza",
+      "setting_ar": "صحفي أجنبي يسأل عن الحياة اليومية والأسعار.",
+      "learnerGoal_ar": "اشرح كيف تغيرت الأسعار والدخل بأرقام تقريبية ولغة اتجاهات دقيقة، وكيف تتدبر الأسر أمورها.",
+      "targetChunkIds": [
+        "b2_1.u06.c01",
+        "b2_1.u06.c02",
+        "b2_1.u06.c04",
+        "b2_1.u06.c05",
+        "b2_1.u06.c06",
+        "b2_1.u06.c20",
+        "b2_1.u06.c21"
+      ],
+      "maxTurns": 14
+    },
+    {
+      "id": "b2_1.u06.s2",
+      "persona": "Ahmad, a friend considering a loan for his small business",
+      "setting_ar": "صديقك يفكر في قرض لمشروعه الصغير.",
+      "learnerGoal_ar": "ساعده على موازنة الإيجابيات والسلبيات، وانصحه نصيحة متوازنة.",
+      "targetChunkIds": [
+        "b2_1.u06.c18",
+        "b2_1.u06.c17",
+        "b2_1.u06.c12",
+        "b2_1.u06.c11",
+        "b2_1.u06.c07",
+        "b2_1.u06.c16",
+        "b2_1.u06.c19"
+      ],
+      "maxTurns": 14
+    },
+    {
+      "id": "b2_1.u06.s3",
+      "persona": "Mona, a relative who can't save any money",
+      "setting_ar": "قريبة لا تستطيع الادخار.",
+      "learnerGoal_ar": "اسألها عن مصاريفها، واقترح طرقاً عملية للتقليل والادخار.",
+      "targetChunkIds": [
+        "b2_1.u06.c08",
+        "b2_1.u06.c09",
+        "b2_1.u06.c10",
+        "b2_1.u06.c25",
+        "b2_1.u06.c13",
+        "b2_1.u06.c23",
+        "b2_1.u06.c22"
+      ],
+      "maxTurns": 14
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_1.u06.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u06.c01",
+            "b2_1.u06.c02",
+            "b2_1.u06.c04",
+            "b2_1.u06.c05",
+            "b2_1.u06.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How has the cost of living changed where you live?",
+            "Give me a concrete example with numbers.",
+            "What does that mean in practice?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u06.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u06.c08",
+            "b2_1.u06.c09",
+            "b2_1.u06.c13",
+            "b2_1.u06.c14",
+            "b2_1.u06.c20"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Which prices have risen sharply?",
+            "Have any fallen?",
+            "Compare with last year."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u06.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u06.c21",
+            "b2_1.u06.c22",
+            "b2_1.u06.c25",
+            "b2_1.u06.c07",
+            "b2_1.u06.c11"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do families make ends meet?",
+            "What have you cut back on?",
+            "Is it possible to put money aside?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u06.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u06.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u06.c12",
+            "b2_1.u06.c17",
+            "b2_1.u06.c18",
+            "b2_1.u06.c19",
+            "b2_1.u06.c03"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is borrowing money ever a good idea?",
+            "What are the pros and cons?",
+            "If you ask me, ... — finish the sentence."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u06.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Explain how prices and incomes have changed in your area, how this affects ordinary families, and what financial advice you would give."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Explain supply and demand with an example from your market.",
+            "Is it a vicious circle?",
+            "What could break it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u06.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u06.c10",
+            "b2_1.u06.c15",
+            "b2_1.u06.c16",
+            "b2_1.u06.c23",
+            "b2_1.u06.c24"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's a sound investment for an ordinary family?",
+            "What isn't worth it?",
+            "What's your best money advice?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_1.u06.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_1.u06.task",
+    "type": "final",
+    "prompt_ar": "اشرح في ثلاث دقائق لصحفي أجنبي أثر تغير الأسعار على أسرة عادية: اتجاهات الأسعار بلغة دقيقة وأرقام تقريبية، ومثال عملي، وكيف تتدبر الأسر أمورها، ثم نصيحة مالية متوازنة.",
+    "prompt_en": "In three minutes, explain to a foreign journalist how price changes affect an ordinary family: price trends in precise language with rough figures, a practical example, how families get by, then balanced financial advice.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_1.u06.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "قال إن الأسعار مرتفعة فقط.",
+            "2": "ذكر أمثلة دون لغة اتجاهات أو أرقام.",
+            "3": "وصف الاتجاهات بأرقام ومثال دون نصيحة متوازنة.",
+            "4": "شرح متكامل بلغة اتجاهات دقيقة وأرقام ومثال وأثر على الأسر ونصيحة متوازنة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع الحجة.",
+            "2": "كلام متصل في الجمل البسيطة ويتقطع في الأفكار المجردة.",
+            "3": "كلام متصل في معظمه حتى في الأفكار المجردة.",
+            "4": "كلام متصل وطبيعي، والتوقفات للتفكير لا للبحث عن الكلمات."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متكررة تربك الحجة.",
+            "2": "أخطاء في الجمل المركبة والشرطية.",
+            "3": "أخطاء قليلة في التراكيب المعقدة.",
+            "4": "دقة عالية في الشرطية والروابط والتراكيب المعقدة مع أخطاء نادرة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على حجج المحاور.",
+            "2": "يكرر رأيه دون أن يرد على الحجج.",
+            "3": "يرد على الحجج ويطلب التوضيح.",
+            "4": "يرد ويتنازل جزئياً ويعيد صياغة كلام المحاور ويقود النقاش إلى خلاصة."
+          }
+        }
+      ]
+    }
+  }
+}

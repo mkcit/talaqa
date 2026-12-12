@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 1,
+  "id": "b1_1.u02",
+  "stageId": "b1_1",
+  "order": 1,
+  "topic_ar": "العمل والدراسة",
+  "goals_ar": [
+    "أتحدث عن مساري في الدراسة والعمل وأسباب قراراتي",
+    "أصف مهارة تعلمتها وكيف تعلمتها",
+    "أعبر عن رأيي في التعلم والعمل وأدعمه بسبب"
+  ],
+  "patterns": [
+    {
+      "id": "b1_1.u02.p1",
+      "name_ar": "المضارع التام للخبرة والمدة",
+      "formula": "I've + past participle (ever/never/since/for)  ·  Have you ever ...?",
+      "explanation_ar": "نستعمله لخبرة دون وقت محدد، أو لشيء بدأ في الماضي ومستمر.",
+      "examples": [
+        "I've taught computers since 2011.",
+        "Have you ever worked abroad?",
+        "I've never studied online before."
+      ]
+    },
+    {
+      "id": "b1_1.u02.p2",
+      "name_ar": "ذكر السبب والنتيجة",
+      "formula": "because + جملة · because of + اسم · so + نتيجة · That's why ...",
+      "explanation_ar": "because of يتبعها اسم، و so و That's why للنتيجة.",
+      "examples": [
+        "I chose IT because I love solving problems.",
+        "I stopped because of the war.",
+        "I needed English for work. That's why I started this course."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b1_1.u02.c01",
+      "text_en": "I studied ... at university.",
+      "meaning_ar": "درست ... في الجامعة.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u02/c01.opus",
+      "image": null,
+      "examples": [
+        "I studied computer science at university."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c02",
+      "text_en": "I graduated in ...",
+      "meaning_ar": "تخرجت عام ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u02/c02.opus",
+      "image": null,
+      "examples": [
+        "I graduated in 2008."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c03",
+      "text_en": "I've been working as ... since ...",
+      "meaning_ar": "أعمل ... منذ ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u02/c03.opus",
+      "image": null,
+      "examples": [
+        "I've been working as a teacher since 2011."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c04",
+      "text_en": "I decided to ... because ...",
+      "meaning_ar": "قررت أن ... لأن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u02/c04.opus",
+      "image": null,
+      "examples": [
+        "I decided to study English because I need it for work."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c05",
+      "text_en": "That's why ...",
+      "meaning_ar": "لهذا السبب ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u02/c05.opus",
+      "image": null,
+      "examples": [
+        "I love children. That's why I became a teacher."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c06",
+      "text_en": "because of ...",
+      "meaning_ar": "بسبب ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u02/c06.opus",
+      "image": null,
+      "examples": [
+        "I couldn't finish because of the situation."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c07",
+      "text_en": "I'm good at ...",
+      "meaning_ar": "أنا جيد في ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u02/c07.opus",
+      "image": null,
+      "examples": [
+        "I'm good at explaining difficult ideas."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c08",
+      "text_en": "I'm not very good at ...",
+      "meaning_ar": "لست جيداً جداً في ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u02/c08.opus",
+      "image": null,
+      "examples": [
+        "I'm not very good at public speaking."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c09",
+      "text_en": "I taught myself ...",
+      "meaning_ar": "علّمت نفسي ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u02/c09.opus",
+      "image": null,
+      "examples": [
+        "I taught myself programming from YouTube."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c10",
+      "text_en": "I picked it up quickly.",
+      "meaning_ar": "تعلمته بسرعة.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u02/c10.opus",
+      "image": null,
+      "examples": [
+        "Excel? I picked it up quickly."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c11",
+      "text_en": "It took me a long time to ...",
+      "meaning_ar": "استغرق مني وقتاً طويلاً أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u02/c11.opus",
+      "image": null,
+      "examples": [
+        "It took me a long time to understand grammar."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c12",
+      "text_en": "Have you ever ...?",
+      "meaning_ar": "هل سبق أن ...؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u02/c12.opus",
+      "image": null,
+      "examples": [
+        "Have you ever changed careers?"
+      ]
+    },
+    {
+      "id": "b1_1.u02.c13",
+      "text_en": "What made you choose ...?",
+      "meaning_ar": "ما الذي جعلك تختار ...؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u02/c13.opus",
+      "image": null,
+      "examples": [
+        "What made you choose medicine?"
+      ]
+    },
+    {
+      "id": "b1_1.u02.c14",
+      "text_en": "I'm thinking of ...",
+      "meaning_ar": "أفكر في ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u02/c14.opus",
+      "image": null,
+      "examples": [
+        "I'm thinking of doing a master's."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c15",
+      "text_en": "gain experience",
+      "meaning_ar": "يكتسب خبرة",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u02/c15.opus",
+      "image": null,
+      "examples": [
+        "I worked for free to gain experience."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c16",
+      "text_en": "a career change",
+      "meaning_ar": "تغيير المسار المهني",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u02/c16.opus",
+      "image": null,
+      "examples": [
+        "At forty, a career change is not easy."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c17",
+      "text_en": "work-life balance",
+      "meaning_ar": "التوازن بين العمل والحياة",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u02/c17.opus",
+      "image": null,
+      "examples": [
+        "My new job has a better work-life balance."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c18",
+      "text_en": "In my opinion, ...",
+      "meaning_ar": "في رأيي، ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u02/c18.opus",
+      "image": null,
+      "examples": [
+        "In my opinion, experience is more important than a degree."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c19",
+      "text_en": "The main reason is that ...",
+      "meaning_ar": "السبب الرئيسي هو أن ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u02/c19.opus",
+      "image": null,
+      "examples": [
+        "The main reason is that I enjoy it."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c20",
+      "text_en": "On the one hand, ... On the other hand, ...",
+      "meaning_ar": "من ناحية ... ومن ناحية أخرى ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u02/c20.opus",
+      "image": null,
+      "examples": [
+        "On the one hand, it pays well. On the other hand, it's stressful."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c21",
+      "text_en": "Let me think ...",
+      "meaning_ar": "دعني أفكر ...",
+      "function": "time_gaining",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_1/u02/c21.opus",
+      "image": null,
+      "examples": [
+        "My biggest mistake? Let me think ..."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c22",
+      "text_en": "What I mean is ...",
+      "meaning_ar": "ما أقصده هو ...",
+      "function": "repair",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u02/c22.opus",
+      "image": null,
+      "examples": [
+        "What I mean is, a degree isn't everything."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c23",
+      "text_en": "I learned a lot from ...",
+      "meaning_ar": "تعلمت كثيراً من ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u02/c23.opus",
+      "image": null,
+      "examples": [
+        "I learned a lot from my first manager."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c24",
+      "text_en": "If I could start again, I'd ...",
+      "meaning_ar": "لو عاد بي الزمن لـ ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u02/c24.opus",
+      "image": null,
+      "examples": [
+        "If I could start again, I'd study languages."
+      ]
+    },
+    {
+      "id": "b1_1.u02.c25",
+      "text_en": "It's never too late to learn.",
+      "meaning_ar": "ليس متأخراً أبداً أن تتعلم.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u02/c25.opus",
+      "image": null,
+      "examples": [
+        "I'm forty, but it's never too late to learn."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b1_1.u02.t1",
+      "title_ar": "مساري المهني",
+      "audio": "audio/b1_1/u02/t1.opus",
+      "durationSec": 90,
+      "transcript": "Adam: So, what made you choose teaching, Hassan?\nHassan: Well, I studied computer science at university and graduated in 2008. At first I worked in a company, but I wasn't happy there.\nAdam: Why not?\nHassan: The main reason is that I missed working with people. I love explaining things. That's why I decided to become a teacher. I've been working as a computer teacher since 2011.\nAdam: Have you ever thought about a career change?\nHassan: Let me think ... Sometimes, yes. I've taught myself programming again, and I'm thinking of building apps. On the one hand, teaching is stable. On the other hand, I'd like a new challenge.\nAdam: Well, it's never too late to learn.",
+      "targetChunkIds": [
+        "b1_1.u02.c01",
+        "b1_1.u02.c03",
+        "b1_1.u02.c04",
+        "b1_1.u02.c05",
+        "b1_1.u02.c12",
+        "b1_1.u02.c13",
+        "b1_1.u02.c14",
+        "b1_1.u02.c16",
+        "b1_1.u02.c19",
+        "b1_1.u02.c20",
+        "b1_1.u02.c21",
+        "b1_1.u02.c25"
+      ]
+    },
+    {
+      "id": "b1_1.u02.t2",
+      "title_ar": "تعلم مهارة جديدة",
+      "audio": "audio/b1_1/u02/t2.opus",
+      "durationSec": 85,
+      "transcript": "Maya: You speak English well now. How did you learn?\nKarim: It took me a long time. At school I wasn't very good at it because of the grammar. I was afraid of mistakes.\nMaya: So what changed?\nKarim: I needed it for work, so I started watching videos and talking to people online every day. I picked up the speaking part quickly, but writing is still hard.\nMaya: What did you learn from it?\nKarim: I learned a lot, actually. What I mean is, mistakes are part of learning. If I could start again, I'd speak more and worry less.\nMaya: That's good advice.",
+      "targetChunkIds": [
+        "b1_1.u02.c06",
+        "b1_1.u02.c22",
+        "b1_1.u02.c24"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b1_1.u02.s1",
+      "persona": "Adam, an HR manager interviewing you for a new position",
+      "setting_ar": "مقابلة عمل لوظيفة جديدة.",
+      "learnerGoal_ar": "تحدث عن دراستك وخبرتك وأسباب قراراتك، وعن نقاط قوتك وضعفك.",
+      "targetChunkIds": [
+        "b1_1.u02.c01",
+        "b1_1.u02.c03",
+        "b1_1.u02.c04",
+        "b1_1.u02.c05",
+        "b1_1.u02.c07",
+        "b1_1.u02.c08",
+        "b1_1.u02.c19"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u02.s2",
+      "persona": "Maya, a friend who wants to learn a new skill but feels too old",
+      "setting_ar": "صديقتك تشعر أنها كبرت على التعلم.",
+      "learnerGoal_ar": "احكِ لها كيف تعلمت مهارة، وكم استغرق ذلك، وأقنعها برأيك مع سبب.",
+      "targetChunkIds": [
+        "b1_1.u02.c09",
+        "b1_1.u02.c10",
+        "b1_1.u02.c11",
+        "b1_1.u02.c23",
+        "b1_1.u02.c25",
+        "b1_1.u02.c18"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u02.s3",
+      "persona": "Karim, a colleague considering a career change",
+      "setting_ar": "زميلك يفكر في تغيير مساره المهني.",
+      "learnerGoal_ar": "ناقش معه إيجابيات التغيير وسلبياته، واسأله عن أسبابه، وقدّم رأيك.",
+      "targetChunkIds": [
+        "b1_1.u02.c13",
+        "b1_1.u02.c16",
+        "b1_1.u02.c17",
+        "b1_1.u02.c20",
+        "b1_1.u02.c24",
+        "b1_1.u02.c21",
+        "b1_1.u02.c22"
+      ],
+      "maxTurns": 12
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1_1.u02.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u02.c01",
+            "b1_1.u02.c03",
+            "b1_1.u02.c04",
+            "b1_1.u02.c05",
+            "b1_1.u02.c12"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What did you study, and why?",
+            "What made you choose it?",
+            "Would you choose the same again?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u02.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u02.c13",
+            "b1_1.u02.c14",
+            "b1_1.u02.c16",
+            "b1_1.u02.c19",
+            "b1_1.u02.c20"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How long have you been doing your job?",
+            "What have you learned from it?",
+            "Who did you learn the most from?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u02.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u02.c21",
+            "b1_1.u02.c25",
+            "b1_1.u02.c06",
+            "b1_1.u02.c22",
+            "b1_1.u02.c24"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are you good at?",
+            "What are you not very good at?",
+            "How are you trying to improve?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u02.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u02.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u02.c02",
+            "b1_1.u02.c07",
+            "b1_1.u02.c08",
+            "b1_1.u02.c09",
+            "b1_1.u02.c10"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Have you ever taught yourself something?",
+            "How long did it take?",
+            "Was it easy to pick up?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u02.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Tell the story of your studies and career: the choices you made, why you made them, and what you have learned along the way."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is a degree more important than experience?",
+            "Give me your main reason.",
+            "What would the other side say?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u02.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u02.c11",
+            "b1_1.u02.c15",
+            "b1_1.u02.c17",
+            "b1_1.u02.c18",
+            "b1_1.u02.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Are you thinking of changing anything in your career?",
+            "What does work-life balance mean to you?",
+            "If you could start again, what would you do?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b1_1.u02.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b1_1.u02.task",
+    "type": "final",
+    "prompt_ar": "في مقابلة عمل، احكِ مسارك في الدراسة والعمل دقيقتين: محطاته الرئيسية وأسباب قراراتك وما تعلمته، ثم قل ما تخطط له مهنياً ولماذا.",
+    "prompt_en": "In a job interview, tell the story of your studies and work for two minutes: the main stages, the reasons for your decisions and what you learned, then say what you plan next and why.",
+    "timeLimitSec": 240,
+    "rubric": {
+      "id": "b1_1.u02.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر عمله الحالي فقط.",
+            "2": "عدّد محطات دون أسباب.",
+            "3": "حكى المسار مع الأسباب دون خطة.",
+            "4": "حكى المسار مترابطاً بالأسباب والدروس وختم بخطة مبرَّرة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع القصة.",
+            "2": "كلام متقطع مع إعادة بدء الجمل كثيراً.",
+            "3": "كلام متصل في معظمه مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع طبيعي، ويستعمل عبارات كسب الوقت بدل الصمت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم ما حدث.",
+            "2": "خلط متكرر بين الماضي والمضارع.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة أحياناً.",
+            "4": "الماضي البسيط والمستمر صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع أسئلة المحاور.",
+            "2": "يجيب بجمل قصيرة دون تفاصيل.",
+            "3": "يجيب بتفصيل ويعلّق على كلام المحاور.",
+            "4": "يجيب ويعلّق ويسأل أسئلة متابعة ويعيد الصياغة عند سوء الفهم."
+          }
+        }
+      ]
+    }
+  }
+}
