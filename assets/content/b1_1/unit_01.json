@@ -1,0 +1,846 @@
+{
+  "schemaVersion": 1,
+  "id": "b1_1.u01",
+  "stageId": "b1_1",
+  "order": 1,
+  "topic_ar": "تجارب وقصص من الماضي",
+  "goals_ar": [
+    "أحكي قصة شخصية بترتيب واضح",
+    "أصف مشاعري في الماضي",
+    "أتفاعل مع قصص الآخرين",
+    "أكسب الوقت للتفكير دون صمت طويل"
+  ],
+  "patterns": [
+    {
+      "id": "b1_1.u01.p1",
+      "name_ar": "الماضي البسيط والماضي المستمر في القصة",
+      "formula": "I was + verb-ing ... when + past simple",
+      "explanation_ar": "الماضي المستمر يرسم الخلفية (ما كان يحدث)، والماضي البسيط يحكي الحدث الذي قطعها.",
+      "examples": [
+        "I was walking home when it started to rain.",
+        "We were having dinner when the power went off.",
+        "She was sleeping when I called."
+      ]
+    },
+    {
+      "id": "b1_1.u01.p2",
+      "name_ar": "روابط ترتيب القصة",
+      "formula": "At first ... · Then ... · After that ... · Suddenly ... · In the end ...",
+      "explanation_ar": "هذه الكلمات تجعل السامع يتابع القصة بسهولة؛ اختر رابطاً عند كل انتقال إلى حدث جديد.",
+      "examples": [
+        "At first, I was nervous.",
+        "Suddenly, the bus stopped.",
+        "In the end, everything was fine."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b1_1.u01.c01",
+      "text_en": "I'll never forget ...",
+      "meaning_ar": "لن أنسى أبداً ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c01.opus",
+      "image": null,
+      "examples": [
+        "I'll never forget my first day at work."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c02",
+      "text_en": "It happened when ...",
+      "meaning_ar": "حدث ذلك عندما ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c02.opus",
+      "image": null,
+      "examples": [
+        "It happened when I was a student."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c03",
+      "text_en": "At first, ...",
+      "meaning_ar": "في البداية، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c03.opus",
+      "image": null,
+      "examples": [
+        "At first, I didn't understand anything."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c04",
+      "text_en": "Suddenly, ...",
+      "meaning_ar": "فجأة، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c04.opus",
+      "image": null,
+      "examples": [
+        "Suddenly, the lights went out."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c05",
+      "text_en": "After a while, ...",
+      "meaning_ar": "بعد فترة، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u01/c05.opus",
+      "image": null,
+      "examples": [
+        "After a while, we found the way."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c06",
+      "text_en": "In the end, ...",
+      "meaning_ar": "في النهاية، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c06.opus",
+      "image": null,
+      "examples": [
+        "In the end, it was a great day."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c07",
+      "text_en": "I was really nervous.",
+      "meaning_ar": "كنت متوتراً جداً.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c07.opus",
+      "image": null,
+      "examples": [
+        "Before the interview, I was really nervous."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c08",
+      "text_en": "I couldn't believe it.",
+      "meaning_ar": "لم أصدّق ذلك.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c08.opus",
+      "image": null,
+      "examples": [
+        "I won the prize. I couldn't believe it!"
+      ]
+    },
+    {
+      "id": "b1_1.u01.c09",
+      "text_en": "It turned out that ...",
+      "meaning_ar": "اتضح أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u01/c09.opus",
+      "image": null,
+      "examples": [
+        "It turned out that the shop was closed."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c10",
+      "text_en": "What happened next?",
+      "meaning_ar": "ماذا حدث بعد ذلك؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c10.opus",
+      "image": null,
+      "examples": [
+        "Wow! What happened next?"
+      ]
+    },
+    {
+      "id": "b1_1.u01.c11",
+      "text_en": "How did you feel?",
+      "meaning_ar": "كيف شعرت؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c11.opus",
+      "image": null,
+      "examples": [
+        "How did you feel when you heard the news?"
+      ]
+    },
+    {
+      "id": "b1_1.u01.c12",
+      "text_en": "That sounds amazing!",
+      "meaning_ar": "يبدو ذلك رائعاً!",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c12.opus",
+      "image": null,
+      "examples": [
+        "You travelled to Jordan? That sounds amazing!"
+      ]
+    },
+    {
+      "id": "b1_1.u01.c13",
+      "text_en": "Oh no! That's terrible.",
+      "meaning_ar": "يا إلهي! هذا فظيع.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c13.opus",
+      "image": null,
+      "examples": [
+        "You lost your bag? Oh no! That's terrible."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c14",
+      "text_en": "Let me think ...",
+      "meaning_ar": "دعني أفكر ...",
+      "function": "time_gaining",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c14.opus",
+      "image": null,
+      "examples": [
+        "My best trip? Let me think ..."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c15",
+      "text_en": "How can I put it?",
+      "meaning_ar": "كيف أعبّر عن ذلك؟",
+      "function": "time_gaining",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u01/c15.opus",
+      "image": null,
+      "examples": [
+        "It was, how can I put it, a strange feeling."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c16",
+      "text_en": "Anyway, ...",
+      "meaning_ar": "على أي حال، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c16.opus",
+      "image": null,
+      "examples": [
+        "Anyway, we arrived at midnight."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c17",
+      "text_en": "To be honest, ...",
+      "meaning_ar": "بصراحة، ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c17.opus",
+      "image": null,
+      "examples": [
+        "To be honest, I was a bit scared."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c18",
+      "text_en": "It was the first time I ...",
+      "meaning_ar": "كانت أول مرة ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c18.opus",
+      "image": null,
+      "examples": [
+        "It was the first time I spoke English with a tourist."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c19",
+      "text_en": "I was about to ...",
+      "meaning_ar": "كنت على وشك أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u01/c19.opus",
+      "image": null,
+      "examples": [
+        "I was about to leave when he called me."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c20",
+      "text_en": "Luckily, ...",
+      "meaning_ar": "لحسن الحظ، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c20.opus",
+      "image": null,
+      "examples": [
+        "Luckily, a kind man helped us."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c21",
+      "text_en": "Unfortunately, ...",
+      "meaning_ar": "لسوء الحظ، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c21.opus",
+      "image": null,
+      "examples": [
+        "Unfortunately, it started to rain."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c22",
+      "text_en": "I learned a lot from it.",
+      "meaning_ar": "تعلّمت منه الكثير.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c22.opus",
+      "image": null,
+      "examples": [
+        "It was difficult, but I learned a lot from it."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c23",
+      "text_en": "Did that ever happen to you?",
+      "meaning_ar": "هل حدث معك ذلك من قبل؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c23.opus",
+      "image": null,
+      "examples": [
+        "I got lost in the city. Did that ever happen to you?"
+      ]
+    },
+    {
+      "id": "b1_1.u01.c24",
+      "text_en": "You must have been ...",
+      "meaning_ar": "لا بد أنك كنت ...",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u01/c24.opus",
+      "image": null,
+      "examples": [
+        "You waited five hours? You must have been tired."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c25",
+      "text_en": "Something similar happened to me.",
+      "meaning_ar": "حدث معي شيء مشابه.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c25.opus",
+      "image": null,
+      "examples": [
+        "Really? Something similar happened to me."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c26",
+      "text_en": "What I mean is ...",
+      "meaning_ar": "ما أقصده هو ...",
+      "function": "repair",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c26.opus",
+      "image": null,
+      "examples": [
+        "No, what I mean is the bus was late."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c27",
+      "text_en": "I was so relieved.",
+      "meaning_ar": "شعرت بارتياح كبير.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_1/u01/c27.opus",
+      "image": null,
+      "examples": [
+        "When I found my passport, I was so relieved."
+      ]
+    },
+    {
+      "id": "b1_1.u01.c28",
+      "text_en": "It was worth it.",
+      "meaning_ar": "كان يستحق ذلك.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_1/u01/c28.opus",
+      "image": null,
+      "examples": [
+        "The road was long, but it was worth it."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b1_1.u01.t1",
+      "title_ar": "المقابلة الأولى",
+      "audio": "audio/b1_1/u01/t1.opus",
+      "durationSec": 95,
+      "transcript": "Nour: Tell me about your first job interview. Do you remember it?\nAdam: Oh, I'll never forget it. It happened when I was twenty-two. At first, I was really nervous. I was waiting outside the office when, suddenly, the power went off.\nNour: Oh no! That's terrible. What happened next?\nAdam: Let me think ... We waited in the dark for a while. Then the manager came out with a phone light and said, 'Let's do the interview in the garden.'\nNour: In the garden? I couldn't believe it! How did you feel?\nAdam: To be honest, I felt better outside. It was the first time I talked to a manager like a normal person. In the end, it turned out that they liked me, and I got the job.\nNour: That sounds amazing! You must have been so happy.\nAdam: I was so relieved. It was a strange day, but it was worth it.",
+      "targetChunkIds": [
+        "b1_1.u01.c01",
+        "b1_1.u01.c02",
+        "b1_1.u01.c03",
+        "b1_1.u01.c04",
+        "b1_1.u01.c06",
+        "b1_1.u01.c07",
+        "b1_1.u01.c08",
+        "b1_1.u01.c09",
+        "b1_1.u01.c10",
+        "b1_1.u01.c11",
+        "b1_1.u01.c12",
+        "b1_1.u01.c13",
+        "b1_1.u01.c14",
+        "b1_1.u01.c17",
+        "b1_1.u01.c18",
+        "b1_1.u01.c24",
+        "b1_1.u01.c27",
+        "b1_1.u01.c28"
+      ]
+    },
+    {
+      "id": "b1_1.u01.t2",
+      "title_ar": "ضائع في المدينة",
+      "audio": "audio/b1_1/u01/t2.opus",
+      "durationSec": 85,
+      "transcript": "Rami: Did that ever happen to you? Getting lost in a new city?\nHuda: Yes! Something similar happened to me in Amman. I was about to take a taxi to the hotel when my phone died.\nRami: Unfortunately, that always happens at the worst time.\nHuda: Exactly. At first, I walked in the wrong direction for an hour. After a while, I asked a woman for help. How can I put it? She didn't just give me directions. She walked with me all the way.\nRami: Luckily, there are always kind people.\nHuda: Anyway, I arrived at midnight, tired but happy. What I mean is, it was a bad night, but I learned a lot from it. Now I always carry a small map.",
+      "targetChunkIds": [
+        "b1_1.u01.c03",
+        "b1_1.u01.c05",
+        "b1_1.u01.c15",
+        "b1_1.u01.c16",
+        "b1_1.u01.c19",
+        "b1_1.u01.c20",
+        "b1_1.u01.c21",
+        "b1_1.u01.c22",
+        "b1_1.u01.c23",
+        "b1_1.u01.c25",
+        "b1_1.u01.c26"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b1_1.u01.s1",
+      "persona": "Nour, a curious friend who loves personal stories and asks many follow-up questions",
+      "setting_ar": "صديقة تسألك عن يوم لا تنساه.",
+      "learnerGoal_ar": "احكِ قصة حقيقية من ماضيك بترتيب واضح، وصف شعورك، وأجب عن أسئلتها.",
+      "targetChunkIds": [
+        "b1_1.u01.c01",
+        "b1_1.u01.c02",
+        "b1_1.u01.c03",
+        "b1_1.u01.c04",
+        "b1_1.u01.c06",
+        "b1_1.u01.c07",
+        "b1_1.u01.c14"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u01.s2",
+      "persona": "Rami, a colleague who just came back from a trip with a funny problem",
+      "setting_ar": "زميلك يحكي لك عن مشكلة واجهته في سفره.",
+      "learnerGoal_ar": "تفاعل مع قصته بعبارات مناسبة، واسأله ثلاثة أسئلة متابعة، ثم احكِ له قصة مشابهة.",
+      "targetChunkIds": [
+        "b1_1.u01.c10",
+        "b1_1.u01.c11",
+        "b1_1.u01.c12",
+        "b1_1.u01.c13",
+        "b1_1.u01.c24",
+        "b1_1.u01.c25",
+        "b1_1.u01.c23"
+      ],
+      "maxTurns": 12
+    },
+    {
+      "id": "b1_1.u01.s3",
+      "persona": "Huda, a patient friend who sometimes misunderstands you",
+      "setting_ar": "تحكي لصديقتك قصة، وهي تفهم بعض التفاصيل خطأ.",
+      "learnerGoal_ar": "احكِ القصة، وعندما تفهم شيئاً خطأ أعد الصياغة، واختم بما تعلّمته.",
+      "targetChunkIds": [
+        "b1_1.u01.c26",
+        "b1_1.u01.c15",
+        "b1_1.u01.c16",
+        "b1_1.u01.c19",
+        "b1_1.u01.c22",
+        "b1_1.u01.c28"
+      ],
+      "maxTurns": 12
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1_1.u01.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u01.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u01.c01",
+            "b1_1.u01.c02",
+            "b1_1.u01.c03",
+            "b1_1.u01.c04",
+            "b1_1.u01.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a day you will never forget.",
+            "How did you feel at first?",
+            "What happened in the end?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u01.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u01.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u01.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u01.c07",
+            "b1_1.u01.c08",
+            "b1_1.u01.c09",
+            "b1_1.u01.c10",
+            "b1_1.u01.c11"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What were you doing when you heard some good news?",
+            "Did something surprising happen to you this year?",
+            "What happened next?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u01.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u01.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u01.c12",
+            "b1_1.u01.c13",
+            "b1_1.u01.c14",
+            "b1_1.u01.c17",
+            "b1_1.u01.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Have you ever got lost? What happened?",
+            "Who helped you?",
+            "What did you learn from it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u01.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u01.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u01.c24",
+            "b1_1.u01.c27",
+            "b1_1.u01.c28",
+            "b1_1.u01.c05",
+            "b1_1.u01.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a mistake you made.",
+            "Was it worth it?",
+            "What would you do differently?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u01.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u01.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Tell the story of a day you will never forget: what happened, how you felt and how it ended."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe your first day at work or university.",
+            "Were you nervous?",
+            "Did that ever happen to you before?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_1.u01.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_1.u01.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_1.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_1.u01.c16",
+            "b1_1.u01.c19",
+            "b1_1.u01.c20",
+            "b1_1.u01.c21",
+            "b1_1.u01.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a trip you enjoyed.",
+            "What was the best moment?",
+            "Would you go there again? Why?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b1_1.u01.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b1_1.u01.task",
+    "type": "final",
+    "prompt_ar": "في جلسة مع أصدقاء جدد، كل واحد يحكي قصة لا ينساها. احكِ قصتك دقيقتين بترتيب واضح، وصف مشاعرك، واختم بما تعلمته منها.",
+    "prompt_en": "At a gathering with new friends, everyone tells an unforgettable story. Tell yours for two minutes in a clear order, describe your feelings and finish with what you learned.",
+    "timeLimitSec": 240,
+    "rubric": {
+      "id": "b1_1.u01.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر الحدث الرئيسي فقط.",
+            "2": "حكى أحداثاً بلا ترتيب واضح أو بلا مشاعر.",
+            "3": "حكى القصة بترتيب ومشاعر دون خاتمة واضحة.",
+            "4": "حكى القصة كاملة بالروابط والمشاعر وختمها بما تعلّمه."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع القصة.",
+            "2": "كلام متقطع مع إعادة بدء الجمل كثيراً.",
+            "3": "كلام متصل في معظمه مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع طبيعي، ويستعمل عبارات كسب الوقت بدل الصمت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم ما حدث.",
+            "2": "خلط متكرر بين الماضي والمضارع.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة أحياناً.",
+            "4": "الماضي البسيط والمستمر صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع أسئلة المحاور.",
+            "2": "يجيب بجمل قصيرة دون تفاصيل.",
+            "3": "يجيب بتفصيل ويعلّق على كلام المحاور.",
+            "4": "يجيب ويعلّق ويسأل أسئلة متابعة ويعيد الصياغة عند سوء الفهم."
+          }
+        }
+      ]
+    }
+  }
+}

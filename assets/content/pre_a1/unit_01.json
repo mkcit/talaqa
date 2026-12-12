@@ -1,0 +1,832 @@
+{
+  "schemaVersion": 1,
+  "id": "pre_a1.u01",
+  "stageId": "pre_a1",
+  "order": 1,
+  "topic_ar": "التحية والاسم",
+  "goals_ar": [
+    "ألقي التحية وأرد عليها",
+    "أقول اسمي وأتهجاه",
+    "أقول عمري ومن أين أنا",
+    "أودّع وأشكر"
+  ],
+  "patterns": [
+    {
+      "id": "pre_a1.u01.p1",
+      "name_ar": "جملة التعريف بـ am و is",
+      "formula": "I am + اسم/صفة  ·  My name is + اسم  ·  It is + شيء",
+      "explanation_ar": "نستعمل am مع I فقط، و is مع he و she و it و my name. هذا أساس أول جمل نقولها عن أنفسنا.",
+      "examples": [
+        "I am Mohammed.",
+        "My name is Lina.",
+        "It is my phone."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.p2",
+      "name_ar": "السؤال بـ What و Where و How",
+      "formula": "What is your name?  ·  Where are you from?  ·  How old are you?",
+      "explanation_ar": "نضع كلمة السؤال أولاً ثم are أو is. الجواب يكون بجملة قصيرة تبدأ غالباً بـ I am أو My.",
+      "examples": [
+        "What is your name?",
+        "Where are you from?",
+        "How old are you?"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "pre_a1.u01.c01",
+      "text_en": "Hello!",
+      "meaning_ar": "مرحباً!",
+      "function": "greeting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c01.opus",
+      "image": null,
+      "examples": [
+        "Hello! I'm Omar."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c02",
+      "text_en": "Hi!",
+      "meaning_ar": "أهلاً!",
+      "function": "greeting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c02.opus",
+      "image": null,
+      "examples": [
+        "Hi! How are you?"
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c03",
+      "text_en": "Good morning.",
+      "meaning_ar": "صباح الخير.",
+      "function": "greeting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c03.opus",
+      "image": null,
+      "examples": [
+        "Good morning, teacher."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c04",
+      "text_en": "How are you?",
+      "meaning_ar": "كيف حالك؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c04.opus",
+      "image": null,
+      "examples": [
+        "Hi Sara, how are you?"
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c05",
+      "text_en": "I'm fine, thank you.",
+      "meaning_ar": "أنا بخير، شكراً.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c05.opus",
+      "image": null,
+      "examples": [
+        "I'm fine, thank you. And you?"
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c06",
+      "text_en": "And you?",
+      "meaning_ar": "وأنت؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c06.opus",
+      "image": null,
+      "examples": [
+        "I'm fine. And you?"
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c07",
+      "text_en": "What's your name?",
+      "meaning_ar": "ما اسمك؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c07.opus",
+      "image": null,
+      "examples": [
+        "Hello! What's your name?"
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c08",
+      "text_en": "My name is ...",
+      "meaning_ar": "اسمي ...",
+      "function": "introducing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c08.opus",
+      "image": null,
+      "examples": [
+        "My name is Ahmad."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c09",
+      "text_en": "I'm ...",
+      "meaning_ar": "أنا ...",
+      "function": "introducing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c09.opus",
+      "image": null,
+      "examples": [
+        "I'm Mona."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c10",
+      "text_en": "How do you spell it?",
+      "meaning_ar": "كيف تتهجاه؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c10.opus",
+      "image": null,
+      "examples": [
+        "Your name is Hiba? How do you spell it?"
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c11",
+      "text_en": "Nice to meet you.",
+      "meaning_ar": "سعيد بلقائك.",
+      "function": "greeting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c11.opus",
+      "image": null,
+      "examples": [
+        "Hi Omar. Nice to meet you."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c12",
+      "text_en": "Nice to meet you too.",
+      "meaning_ar": "وأنا سعيد بلقائك أيضاً.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c12.opus",
+      "image": null,
+      "examples": [
+        "Nice to meet you too, Lina."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c13",
+      "text_en": "Where are you from?",
+      "meaning_ar": "من أين أنت؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c13.opus",
+      "image": null,
+      "examples": [
+        "Where are you from, Ali?"
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c14",
+      "text_en": "I'm from ...",
+      "meaning_ar": "أنا من ...",
+      "function": "introducing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c14.opus",
+      "image": null,
+      "examples": [
+        "I'm from Gaza."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c15",
+      "text_en": "How old are you?",
+      "meaning_ar": "كم عمرك؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c15.opus",
+      "image": null,
+      "examples": [
+        "How old are you, Yousef?"
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c16",
+      "text_en": "I'm ... years old.",
+      "meaning_ar": "عمري ... سنة.",
+      "function": "introducing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c16.opus",
+      "image": null,
+      "examples": [
+        "I'm twelve years old."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c17",
+      "text_en": "Thank you.",
+      "meaning_ar": "شكراً.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c17.opus",
+      "image": null,
+      "examples": [
+        "Here you are. Thank you."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c18",
+      "text_en": "You're welcome.",
+      "meaning_ar": "عفواً.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c18.opus",
+      "image": null,
+      "examples": [
+        "Thank you! You're welcome."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c19",
+      "text_en": "Sorry?",
+      "meaning_ar": "عفواً؟ (لم أسمع)",
+      "function": "repair",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c19.opus",
+      "image": null,
+      "examples": [
+        "Sorry? Again, please."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c20",
+      "text_en": "Again, please.",
+      "meaning_ar": "مرة أخرى من فضلك.",
+      "function": "repair",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c20.opus",
+      "image": null,
+      "examples": [
+        "Sorry, I don't understand. Again, please."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c21",
+      "text_en": "I don't understand.",
+      "meaning_ar": "لا أفهم.",
+      "function": "repair",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c21.opus",
+      "image": null,
+      "examples": [
+        "Sorry, I don't understand."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c22",
+      "text_en": "Yes.",
+      "meaning_ar": "نعم.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c22.opus",
+      "image": null,
+      "examples": [
+        "Are you Sami? Yes."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c23",
+      "text_en": "No.",
+      "meaning_ar": "لا.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c23.opus",
+      "image": null,
+      "examples": [
+        "Are you from Egypt? No, I'm from Gaza."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c24",
+      "text_en": "Goodbye.",
+      "meaning_ar": "مع السلامة.",
+      "function": "closing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c24.opus",
+      "image": null,
+      "examples": [
+        "Goodbye, teacher!"
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c25",
+      "text_en": "See you tomorrow.",
+      "meaning_ar": "أراك غداً.",
+      "function": "closing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c25.opus",
+      "image": null,
+      "examples": [
+        "Bye, Lina! See you tomorrow."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c26",
+      "text_en": "This is my ...",
+      "meaning_ar": "هذا/هذه ... ي",
+      "function": "introducing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c26.opus",
+      "image": null,
+      "examples": [
+        "This is my brother, Khaled."
+      ]
+    },
+    {
+      "id": "pre_a1.u01.c27",
+      "text_en": "Please.",
+      "meaning_ar": "من فضلك.",
+      "function": "request",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/pre_a1/u01/c27.opus",
+      "image": null,
+      "examples": [
+        "Water, please."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "pre_a1.u01.t1",
+      "title_ar": "في أول يوم",
+      "audio": "audio/pre_a1/u01/t1.opus",
+      "durationSec": 45,
+      "transcript": "Teacher: Good morning. I'm Mr Adam.\nOmar: Good morning.\nTeacher: What's your name?\nOmar: My name is Omar.\nTeacher: How do you spell it?\nOmar: O-M-A-R.\nTeacher: Thank you. Where are you from, Omar?\nOmar: I'm from Gaza.\nTeacher: How old are you?\nOmar: I'm forty years old.\nTeacher: Nice to meet you, Omar.\nOmar: Nice to meet you too.",
+      "targetChunkIds": [
+        "pre_a1.u01.c03",
+        "pre_a1.u01.c07",
+        "pre_a1.u01.c08",
+        "pre_a1.u01.c09",
+        "pre_a1.u01.c10",
+        "pre_a1.u01.c11",
+        "pre_a1.u01.c12",
+        "pre_a1.u01.c13",
+        "pre_a1.u01.c14",
+        "pre_a1.u01.c15",
+        "pre_a1.u01.c16",
+        "pre_a1.u01.c17"
+      ]
+    },
+    {
+      "id": "pre_a1.u01.t2",
+      "title_ar": "في الشارع",
+      "audio": "audio/pre_a1/u01/t2.opus",
+      "durationSec": 40,
+      "transcript": "Lina: Hi! How are you?\nSara: I'm fine, thank you. And you?\nLina: I'm fine. This is my brother. His name is Ali.\nSara: Hello, Ali. Nice to meet you.\nAli: Sorry? I don't understand.\nSara: Nice to meet you. Again, please?\nAli: Oh, yes! Nice to meet you too.\nLina: Goodbye, Sara. See you tomorrow.\nSara: Goodbye!",
+      "targetChunkIds": [
+        "pre_a1.u01.c01",
+        "pre_a1.u01.c02",
+        "pre_a1.u01.c04",
+        "pre_a1.u01.c05",
+        "pre_a1.u01.c06",
+        "pre_a1.u01.c09",
+        "pre_a1.u01.c11",
+        "pre_a1.u01.c12",
+        "pre_a1.u01.c16",
+        "pre_a1.u01.c17",
+        "pre_a1.u01.c19",
+        "pre_a1.u01.c20",
+        "pre_a1.u01.c21",
+        "pre_a1.u01.c22",
+        "pre_a1.u01.c24",
+        "pre_a1.u01.c25",
+        "pre_a1.u01.c26",
+        "pre_a1.u01.c27"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "pre_a1.u01.s1",
+      "persona": "Mr Adam, a kind English teacher meeting a new adult student on the first day",
+      "setting_ar": "أول يوم في دورة اللغة الإنجليزية، والمعلّم يسألك عن نفسك.",
+      "learnerGoal_ar": "ألقِ التحية، وقل اسمك وتهجَّه، وقل من أين أنت وكم عمرك.",
+      "targetChunkIds": [
+        "pre_a1.u01.c03",
+        "pre_a1.u01.c07",
+        "pre_a1.u01.c08",
+        "pre_a1.u01.c10",
+        "pre_a1.u01.c13",
+        "pre_a1.u01.c15"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "id": "pre_a1.u01.s2",
+      "persona": "Sara, a friendly neighbour who speaks very slowly and simply",
+      "setting_ar": "تلتقي جارتك سارة في الشارع ومعك أحد أفراد عائلتك.",
+      "learnerGoal_ar": "ألقِ التحية، واسألها عن حالها، وعرّفها بفرد من عائلتك، ثم ودّعها.",
+      "targetChunkIds": [
+        "pre_a1.u01.c02",
+        "pre_a1.u01.c04",
+        "pre_a1.u01.c05",
+        "pre_a1.u01.c26",
+        "pre_a1.u01.c24",
+        "pre_a1.u01.c25"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "id": "pre_a1.u01.s3",
+      "persona": "Ali, a shy new classmate who sometimes speaks too fast",
+      "setting_ar": "زميل جديد في الصف يكلمك بسرعة.",
+      "learnerGoal_ar": "عرّف بنفسك واسأله عن اسمه، وإذا لم تفهم فاطلب الإعادة.",
+      "targetChunkIds": [
+        "pre_a1.u01.c01",
+        "pre_a1.u01.c07",
+        "pre_a1.u01.c11",
+        "pre_a1.u01.c19",
+        "pre_a1.u01.c20",
+        "pre_a1.u01.c21"
+      ],
+      "maxTurns": 6
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pre_a1.u01.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u01.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u01.c03",
+            "pre_a1.u01.c07",
+            "pre_a1.u01.c08",
+            "pre_a1.u01.c09",
+            "pre_a1.u01.c10"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's your name?",
+            "How are you?",
+            "Where are you from?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u01.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u01.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u01.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u01.c11",
+            "pre_a1.u01.c12",
+            "pre_a1.u01.c13",
+            "pre_a1.u01.c14",
+            "pre_a1.u01.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do you spell your name?",
+            "How old are you?",
+            "Good morning! How are you?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u01.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u01.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u01.c16",
+            "pre_a1.u01.c17",
+            "pre_a1.u01.c01",
+            "pre_a1.u01.c02",
+            "pre_a1.u01.c04"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Who is this? Is this your brother?",
+            "Nice to meet you.",
+            "Thank you!"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u01.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u01.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u01.c05",
+            "pre_a1.u01.c06",
+            "pre_a1.u01.c19",
+            "pre_a1.u01.c20",
+            "pre_a1.u01.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Are you from Egypt?",
+            "Sorry, what's your name again?",
+            "See you tomorrow!"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u01.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u01.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Say hello. Say your name and spell it. Say where you are from and how old you are."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How old are you?",
+            "Where are you from?",
+            "Can you say hello to me?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "pre_a1.u01.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "pre_a1.u01.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "pre_a1.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "pre_a1.u01.c22",
+            "pre_a1.u01.c24",
+            "pre_a1.u01.c25",
+            "pre_a1.u01.c26",
+            "pre_a1.u01.c27"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "pre_a1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's your name? Spell it, please.",
+            "How are you today?",
+            "Goodbye!"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "pre_a1.u01.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "pre_a1.u01.task",
+    "type": "final",
+    "prompt_ar": "أنت في أول درس لغة إنجليزية. ألقِ التحية، وقل اسمك وتهجَّه، وقل من أين أنت وكم عمرك، ثم ودّع المعلم.",
+    "prompt_en": "It is your first English class. Say hello, say and spell your name, say where you are from and how old you are, then say goodbye.",
+    "timeLimitSec": 120,
+    "rubric": {
+      "id": "pre_a1.u01.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "قال التحية فقط.",
+            "2": "قال التحية واسمه.",
+            "3": "قال اسمه ومن أين هو وعمره دون التهجئة أو الوداع.",
+            "4": "أدى كل أجزاء المهمة: التحية، الاسم وتهجئته، البلد، العمر، الوداع."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "لا يتكلم إلا بعد صمت طويل.",
+            "2": "كلمات منفردة مع توقفات طويلة.",
+            "3": "جمل من كلمتين أو ثلاث مع توقفات.",
+            "4": "جمل قصيرة متصلة بإيقاع مقبول."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "لا تُفهم الكلمات.",
+            "2": "كلمات مفهومة لكن الجمل ناقصة.",
+            "3": "جمل بسيطة صحيحة غالباً مثل My name is.",
+            "4": "جمل بسيطة صحيحة مع I am و It is والأرقام."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على الأسئلة.",
+            "2": "يرد بنعم أو لا فقط.",
+            "3": "يرد بكلمة صحيحة ويطلب الإعادة أحياناً.",
+            "4": "يرد بجملة قصيرة ويسأل سؤالاً بسيطاً."
+          }
+        }
+      ]
+    }
+  }
+}

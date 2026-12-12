@@ -13,8 +13,9 @@ import 'platform/platform_services.dart';
 abstract final class AssetPaths {
   static const assessmentConfig = 'assets/config/assessment.config.json';
   static const contentRules = 'assets/config/content.rules.json';
-  static const stageA21 = 'assets/content/a2_1/stage.json';
-  static const contentDirA21 = 'assets/content/a2_1/';
+  static const stagesIndex = 'assets/content/stages.json';
+  static String stageFile(String id) => 'assets/content/$id/stage.json';
+  static String contentDir(String id) => 'assets/content/$id/';
 }
 
 /// قارئ الأصول؛ يُستبدل في الاختبارات.
@@ -50,10 +51,54 @@ class ContentStatus {
   bool get isValid => errors.isEmpty;
 }
 
-/// يحمّل مرحلة A2.1 ووحداتها المكتوبة ويفحصها قبل تحويلها إلى نماذج.
+/// المراحل المتاحة بالترتيب، والمرحلة الافتراضية.
+final stagesIndexProvider = FutureProvider<({List<String> ids, String defaultId})>((ref) async {
+  final j = await _json(ref, AssetPaths.stagesIndex);
+  return (ids: [for (final s in j['stages'] as List) s as String], defaultId: j['default'] as String);
+});
+
+/// ملخص كل مرحلة متاحة لشاشة الاختيار.
+final availableStagesProvider = FutureProvider<List<({String id, String code, String titleAr, double levelMin})>>((ref) async {
+  final index = await ref.watch(stagesIndexProvider.future);
+  return [
+    for (final id in index.ids)
+      await _json(ref, AssetPaths.stageFile(id)).then((j) => (
+            id: id,
+            code: j['code'] as String,
+            titleAr: j['title_ar'] as String,
+            levelMin: (j['levelMin'] as num).toDouble(),
+          )),
+  ];
+});
+
+abstract final class StageSettings {
+  static const key = 'currentStage';
+  static const selectedEvent = 'stage_selected';
+}
+
+/// المرحلة التي يتعلم منها المتعلم الآن (من إعدادات الجهاز، وإلا الافتراضية).
+final currentStageIdProvider = FutureProvider<String>((ref) async {
+  final index = await ref.watch(stagesIndexProvider.future);
+  final db = ref.watch(databaseProvider);
+  final row = await (db.select(db.appSettings)..where((s) => s.key.equals(StageSettings.key))).getSingleOrNull();
+  final saved = row?.value;
+  return saved != null && index.ids.contains(saved) ? saved : index.defaultId;
+});
+
+/// يغيّر المرحلة ويسجّل ذلك؛ كل ما يعتمد على المحتوى يُعاد تحميله.
+Future<void> selectStage(WidgetRef ref, String stageId) async {
+  final db = ref.read(databaseProvider);
+  await db.into(db.appSettings).insertOnConflictUpdate(AppSettingsCompanion.insert(key: StageSettings.key, value: stageId));
+  final log = ref.read(eventLogProvider);
+  await log.append(learnerId: await ref.read(learnerIdProvider.future), type: StageSettings.selectedEvent, payload: {'stageId': stageId});
+  ref.invalidate(currentStageIdProvider);
+}
+
+/// يحمّل المرحلة الحالية ووحداتها المكتوبة ويفحصها قبل تحويلها إلى نماذج.
 final contentStatusProvider = FutureProvider<ContentStatus>((ref) async {
   final rules = ContentRules.fromJson(await _json(ref, AssetPaths.contentRules));
-  final stageJson = await _json(ref, AssetPaths.stageA21);
+  final stageId = await ref.watch(currentStageIdProvider.future);
+  final stageJson = await _json(ref, AssetPaths.stageFile(stageId));
   final stageReport = validateStage(stageJson, rules);
   final errors = [...stageReport.errors];
   final warnings = [...stageReport.warnings];
@@ -63,7 +108,7 @@ final contentStatusProvider = FutureProvider<ContentStatus>((ref) async {
   final stage = Stage.fromJson(stageJson);
   final units = <Unit>[];
   for (final unitRef in stage.units.where((u) => u.isWritten)) {
-    final unitJson = await _json(ref, '${AssetPaths.contentDirA21}${unitRef.file}');
+    final unitJson = await _json(ref, '${AssetPaths.contentDir(stageId)}${unitRef.file}');
     final report = validateUnit(unitJson, rules);
     errors.addAll(report.errors.map((e) => '${unitRef.file}: $e'));
     warnings.addAll(report.warnings.map((w) => '${unitRef.file}: $w'));

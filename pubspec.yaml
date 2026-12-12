@@ -51,11 +51,20 @@ flutter:
   uses-material-design: true
   assets:
     - assets/config/
+    - assets/content/
     - assets/content/a2_1/
+    - assets/content/pre_a1/
+    - assets/content/a1/
+    - assets/content/b1_1/
+    - assets/content/b2_1/
     - assets/prompts/
     # المقاطع العصبية الجاهزة: مجلد لكل وحدة (المجلدات هنا لا تُقرأ بما تحتها).
     - assets/audio/
     - assets/audio/a2_1.u01/
+    - assets/audio/pre_a1.u01/
+    - assets/audio/a1.u01/
+    - assets/audio/b1_1.u01/
+    - assets/audio/b2_1.u01/
 
   # خط عربي مضمّن (IBM Plex Sans Arabic، رخصة OFL) حتى تظهر العربية بالشكل
   # نفسه على كل الأنظمة ودون إنترنت، ومنها المتصفح على الآيفون.

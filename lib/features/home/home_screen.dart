@@ -7,6 +7,7 @@ import '../evaluation/evaluation_providers.dart';
 import '../evaluation/pending_screen.dart';
 import '../placement/placement_providers.dart';
 import '../placement/placement_screen.dart';
+import '../stages/stage_picker.dart';
 import '../../core/providers.dart';
 import '../../core/ui/strings.dart';
 import '../session/session_providers.dart';
@@ -49,6 +50,11 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
       builder: (_) => PlacementScreen(
         config: config,
         onComplete: (r) => ref.read(eventLogProvider).append(learnerId: learner, type: PlacementEvents.completed, payload: r),
+        onStartAt: (code) async {
+          final id = nearestAvailable(code, await ref.read(availableStagesProvider.future));
+          if (id != null) await selectStage(ref, id);
+          return id;
+        },
         audio: audio,
         evaluation: evaluation,
       ),

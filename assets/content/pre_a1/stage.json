@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "pre_a1",
+  "code": "Pre-A1",
+  "title_ar": "خطواتي الأولى: كلمات وجمل للحياة اليومية",
+  "levelMin": 0.5,
+  "levelMax": 1.0,
+  "units": [
+    {
+      "id": "pre_a1.u01",
+      "order": 1,
+      "topic_ar": "التحية والاسم",
+      "file": "unit_01.json"
+    },
+    {
+      "id": "pre_a1.u02",
+      "order": 2,
+      "topic_ar": "الأرقام والعمر",
+      "file": null
+    },
+    {
+      "id": "pre_a1.u03",
+      "order": 3,
+      "topic_ar": "العائلة",
+      "file": null
+    },
+    {
+      "id": "pre_a1.u04",
+      "order": 4,
+      "topic_ar": "الألوان والأشياء",
+      "file": null
+    },
+    {
+      "id": "pre_a1.u05",
+      "order": 5,
+      "topic_ar": "الطعام والشراب",
+      "file": null
+    },
+    {
+      "id": "pre_a1.u06",
+      "order": 6,
+      "topic_ar": "البيت",
+      "file": null
+    },
+    {
+      "id": "pre_a1.u07",
+      "order": 7,
+      "topic_ar": "الوقت والأيام",
+      "file": null
+    },
+    {
+      "id": "pre_a1.u08",
+      "order": 8,
+      "topic_ar": "في المتجر",
+      "file": null
+    }
+  ],
+  "canDos": [
+    {
+      "id": "pre_a1.cd01",
+      "text_ar": "أستطيع أن ألقي التحية وأرد عليها.",
+      "linkedTaskIds": [
+        "pre_a1.u01.task",
+        "pre_a1.gate"
+      ]
+    },
+    {
+      "id": "pre_a1.cd02",
+      "text_ar": "أستطيع أن أقول اسمي وأسأل عن اسم غيري.",
+      "linkedTaskIds": [
+        "pre_a1.u01.task",
+        "pre_a1.gate"
+      ]
+    },
+    {
+      "id": "pre_a1.cd03",
+      "text_ar": "أستطيع أن أعدّ من 1 إلى 20.",
+      "linkedTaskIds": [
+        "pre_a1.gate"
+      ]
+    },
+    {
+      "id": "pre_a1.cd04",
+      "text_ar": "أستطيع أن أتهجى اسمي بالحروف الإنجليزية.",
+      "linkedTaskIds": [
+        "pre_a1.gate"
+      ]
+    },
+    {
+      "id": "pre_a1.cd05",
+      "text_ar": "أستطيع أن أقول عمري وأسأل عن العمر.",
+      "linkedTaskIds": [
+        "pre_a1.gate"
+      ]
+    },
+    {
+      "id": "pre_a1.cd06",
+      "text_ar": "أستطيع أن أشكر وأعتذر بكلمات بسيطة.",
+      "linkedTaskIds": [
+        "pre_a1.gate"
+      ]
+    },
+    {
+      "id": "pre_a1.cd07",
+      "text_ar": "أستطيع أن أسمّي أفراد عائلتي.",
+      "linkedTaskIds": [
+        "pre_a1.gate"
+      ]
+    },
+    {
+      "id": "pre_a1.cd08",
+      "text_ar": "أستطيع أن أسمّي ألواناً وأشياء حولي.",
+      "linkedTaskIds": [
+        "pre_a1.gate"
+      ]
+    },
+    {
+      "id": "pre_a1.cd09",
+      "text_ar": "أستطيع أن أطلب طعاماً أو شراباً بكلمة أو جملة قصيرة.",
+      "linkedTaskIds": [
+        "pre_a1.gate"
+      ]
+    },
+    {
+      "id": "pre_a1.cd10",
+      "text_ar": "أستطيع أن أقول إنني لا أفهم وأطلب الإعادة.",
+      "linkedTaskIds": [
+        "pre_a1.gate"
+      ]
+    },
+    {
+      "id": "pre_a1.cd11",
+      "text_ar": "أستطيع أن أسأل عن السعر وأفهم الرقم.",
+      "linkedTaskIds": [
+        "pre_a1.gate"
+      ]
+    },
+    {
+      "id": "pre_a1.cd12",
+      "text_ar": "أستطيع أن أودّع شخصاً بلطف.",
+      "linkedTaskIds": [
+        "pre_a1.gate"
+      ]
+    }
+  ],
+  "gateTask": {
+    "id": "pre_a1.gate",
+    "type": "gate",
+    "prompt_ar": "ألقِ التحية، وقل اسمك وتهجَّه، وقل عمرك ومن أين أنت، ثم أجب عن ثلاثة أسئلة بسيطة.",
+    "prompt_en": "Say hello, say and spell your name, say your age and where you are from, then answer three simple questions.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "pre_a1.gate.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "قال كلمة أو كلمتين فقط.",
+            "2": "قال اسمه وتحية دون التهجئة أو العمر.",
+            "3": "قال معظم المعلومات وأجاب عن سؤالين.",
+            "4": "قال كل المعلومات وتهجّى اسمه وأجاب عن الأسئلة الثلاثة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "لا يتكلم إلا بعد صمت طويل.",
+            "2": "كلمات منفردة مع توقفات طويلة.",
+            "3": "جمل من كلمتين أو ثلاث مع توقفات.",
+            "4": "جمل قصيرة متصلة بإيقاع مقبول."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "لا تُفهم الكلمات.",
+            "2": "كلمات مفهومة لكن الجمل ناقصة.",
+            "3": "جمل بسيطة صحيحة غالباً مثل My name is.",
+            "4": "جمل بسيطة صحيحة مع I am و It is والأرقام."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على الأسئلة.",
+            "2": "يرد بنعم أو لا فقط.",
+            "3": "يرد بكلمة صحيحة ويطلب الإعادة أحياناً.",
+            "4": "يرد بجملة قصيرة ويسأل سؤالاً بسيطاً."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -225,7 +225,6 @@ abstract final class S {
   static String startStage(String s) => 'مرحلة البداية المقترحة: $s';
   static const unreliable = 'قلتَ «أعرفها» لكثير من الكلمات المخترعة، فالتقدير غير موثوق. أعد الاختبار لاحقاً بتأنٍّ.';
   static const placementNextSteps = 'هذا تقدير أوّلي من المفردات. ستكتمل صورة مستواك حين تقيّم مهام الكلام من «التقييمات المعلّقة»، ويظهر في «التقدم».';
-  static const placementOnlyA21 = 'المحتوى المتاح الآن من المرحلة A2.1، فتبدأ منها مهما كانت النتيجة، وتُضاف المراحل الأخرى لاحقاً.';
   static const done = 'تم';
   static const takePlacement = 'اضغط لإجراء اختبار تحديد المستوى';
   static String placementStage(String s) => 'تقدير البداية: $s';
@@ -249,4 +248,11 @@ abstract final class S {
     'عند الانتهاء أغلق وضع الصوت واكتب: النص — فيكتب Claude المحادثة كاملة.',
     'انسخ كتلة الكود، وعد إلى هنا والصقها للتقييم.',
   ];
+
+  // ─── اختيار المرحلة ───
+  static const stageTitle = 'المرحلة';
+  static const stagePickerHint = 'اختر المرحلة التي تتعلم منها. تقدمك في كل مرحلة محفوظ، ويمكنك التنقل بينها متى شئت.';
+  static String stageChanged(String code) => 'انتقلت إلى المرحلة $code.';
+  static String startAtStage(String code) => 'ابدأ من المرحلة $code';
+  static const stageUnitsNote = 'الوحدة الأولى من كل مرحلة جاهزة الآن، وتُضاف الوحدات الباقية تباعاً.';
 }

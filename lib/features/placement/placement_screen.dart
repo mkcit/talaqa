@@ -11,12 +11,15 @@ import '../evaluation/evaluation_store.dart';
 
 /// معالج تحديد المستوى (FR-01 إلى FR-05): الهدف، المفردات، الكلام، النتيجة.
 class PlacementScreen extends StatefulWidget {
-  const PlacementScreen({super.key, required this.config, required this.onComplete, this.audio, this.evaluation});
+  const PlacementScreen({super.key, required this.config, required this.onComplete, this.audio, this.evaluation, this.onStartAt});
 
   final PlacementConfig config;
 
   /// يحفظ النتيجة (حدث placement_completed).
   final Future<void> Function(Map<String, Object?> result) onComplete;
+
+  /// ينقل المتعلم إلى المرحلة المقترحة (أو أقرب متاح لها)، ويعيد رمز ما اختير.
+  final Future<String?> Function(String suggestedCode)? onStartAt;
   final AudioDeps? audio;
   final EvaluationDeps? evaluation;
 
@@ -207,10 +210,19 @@ class _PlacementScreenState extends State<PlacementScreen> {
       Text(S.startStage(v.stage), style: theme.textTheme.titleMedium?.copyWith(color: theme.colorScheme.primary)),
       if (!v.reliable) Text(S.unreliable, style: TextStyle(color: theme.colorScheme.error)),
       const Text(S.placementNextSteps),
-      if (v.stage != 'A2.1') Text(S.placementOnlyA21, style: theme.textTheme.bodySmall),
       const SizedBox(height: 8),
-      FilledButton(
-        style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(52)),
+      if (widget.onStartAt != null)
+        FilledButton(
+          style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(52)),
+          onPressed: () async {
+            final navigator = Navigator.of(context);
+            await widget.onStartAt!(v.stage);
+            navigator.pop();
+          },
+          child: Text(S.startAtStage(v.stage)),
+        ),
+      OutlinedButton(
+        style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(48)),
         onPressed: () => Navigator.of(context).pop(),
         child: const Text(S.done),
       ),

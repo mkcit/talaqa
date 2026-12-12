@@ -1,0 +1,843 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_1.u01",
+  "stageId": "b2_1",
+  "order": 1,
+  "topic_ar": "الرأي والنقاش",
+  "goals_ar": [
+    "أعرض رأيي بأسباب وأمثلة",
+    "أوازن الإيجابيات والسلبيات",
+    "أعترض بأدب وأتنازل جزئياً",
+    "ألخّص النقاش وأصل إلى خلاصة"
+  ],
+  "patterns": [
+    {
+      "id": "b2_1.u01.p1",
+      "name_ar": "التنازل والمقابلة",
+      "formula": "Although ..., ...  ·  ... ; however, ...  ·  Even so, ...",
+      "explanation_ar": "نعترف بجزء من الحجة الأخرى ثم نعود إلى موقفنا؛ هذا يجعل الرأي مقنعاً لا عنيداً.",
+      "examples": [
+        "Although it saves time, it can be lonely.",
+        "It's cheaper; however, the quality is lower.",
+        "Even so, I still prefer the office."
+      ]
+    },
+    {
+      "id": "b2_1.u01.p2",
+      "name_ar": "الافتراض والنتيجة",
+      "formula": "If + past simple, would + verb  ·  If + present, will + verb",
+      "explanation_ar": "الشرط الثاني لما نتخيله أو نستبعده، والأول لما نراه محتملاً فعلاً.",
+      "examples": [
+        "If everyone worked from home, cities would be quieter.",
+        "If we start now, we will finish on time.",
+        "If I were the manager, I would allow it."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_1.u01.c01",
+      "text_en": "As far as I'm concerned, ...",
+      "meaning_ar": "بالنسبة لي، ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c01.opus",
+      "image": null,
+      "examples": [
+        "As far as I'm concerned, remote work is the future."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c02",
+      "text_en": "I'd argue that ...",
+      "meaning_ar": "أرى أن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c02.opus",
+      "image": null,
+      "examples": [
+        "I'd argue that offices are still important."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c03",
+      "text_en": "The main reason is that ...",
+      "meaning_ar": "السبب الرئيسي هو أن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u01/c03.opus",
+      "image": null,
+      "examples": [
+        "The main reason is that people need contact."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c04",
+      "text_en": "For instance, ...",
+      "meaning_ar": "على سبيل المثال، ...",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u01/c04.opus",
+      "image": null,
+      "examples": [
+        "For instance, my brother works from Gaza for a company in Dubai."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c05",
+      "text_en": "On the one hand, ...",
+      "meaning_ar": "من جهة، ...",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u01/c05.opus",
+      "image": null,
+      "examples": [
+        "On the one hand, it saves money."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c06",
+      "text_en": "On the other hand, ...",
+      "meaning_ar": "من جهة أخرى، ...",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u01/c06.opus",
+      "image": null,
+      "examples": [
+        "On the other hand, it can be lonely."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c07",
+      "text_en": "That's a fair point, but ...",
+      "meaning_ar": "هذه نقطة وجيهة، لكن ...",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c07.opus",
+      "image": null,
+      "examples": [
+        "That's a fair point, but not everyone has a quiet home."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c08",
+      "text_en": "I see where you're coming from.",
+      "meaning_ar": "أفهم وجهة نظرك.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c08.opus",
+      "image": null,
+      "examples": [
+        "I see where you're coming from, but I disagree."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c09",
+      "text_en": "I'm not sure I agree.",
+      "meaning_ar": "لست متأكداً أنني أوافق.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u01/c09.opus",
+      "image": null,
+      "examples": [
+        "I'm not sure I agree. It depends on the job."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c10",
+      "text_en": "It depends on ...",
+      "meaning_ar": "يعتمد ذلك على ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u01/c10.opus",
+      "image": null,
+      "examples": [
+        "It depends on the type of work."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c11",
+      "text_en": "What makes you say that?",
+      "meaning_ar": "ما الذي يجعلك تقول ذلك؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c11.opus",
+      "image": null,
+      "examples": [
+        "Really? What makes you say that?"
+      ]
+    },
+    {
+      "id": "b2_1.u01.c12",
+      "text_en": "Do you have any evidence for that?",
+      "meaning_ar": "هل لديك دليل على ذلك؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c12.opus",
+      "image": null,
+      "examples": [
+        "Interesting. Do you have any evidence for that?"
+      ]
+    },
+    {
+      "id": "b2_1.u01.c13",
+      "text_en": "Having said that, ...",
+      "meaning_ar": "ومع ذلك، ...",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 4,
+      "audio": "audio/b2_1/u01/c13.opus",
+      "image": null,
+      "examples": [
+        "Having said that, some people work better at home."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c14",
+      "text_en": "As a result, ...",
+      "meaning_ar": "نتيجة لذلك، ...",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u01/c14.opus",
+      "image": null,
+      "examples": [
+        "As a result, companies save a lot of money."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c15",
+      "text_en": "The thing is, ...",
+      "meaning_ar": "المسألة هي أن ...",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c15.opus",
+      "image": null,
+      "examples": [
+        "The thing is, not everyone has good internet."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c16",
+      "text_en": "Sorry to interrupt, but ...",
+      "meaning_ar": "آسف على المقاطعة، لكن ...",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c16.opus",
+      "image": null,
+      "examples": [
+        "Sorry to interrupt, but can I add something?"
+      ]
+    },
+    {
+      "id": "b2_1.u01.c17",
+      "text_en": "So what you're saying is ...",
+      "meaning_ar": "إذن ما تقوله هو ...",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c17.opus",
+      "image": null,
+      "examples": [
+        "So what you're saying is the office is better for teamwork?"
+      ]
+    },
+    {
+      "id": "b2_1.u01.c18",
+      "text_en": "I'm fairly certain that ...",
+      "meaning_ar": "أنا متأكد إلى حد كبير أن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c18.opus",
+      "image": null,
+      "examples": [
+        "I'm fairly certain that productivity goes up."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c19",
+      "text_en": "It's hard to say.",
+      "meaning_ar": "من الصعب الجزم.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u01/c19.opus",
+      "image": null,
+      "examples": [
+        "Will it last? It's hard to say."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c20",
+      "text_en": "If everyone ..., ... would ...",
+      "meaning_ar": "لو أن الجميع ...، لـ ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c20.opus",
+      "image": null,
+      "examples": [
+        "If everyone worked from home, the roads would be empty."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c21",
+      "text_en": "To sum up, ...",
+      "meaning_ar": "باختصار، ...",
+      "function": "closing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_1/u01/c21.opus",
+      "image": null,
+      "examples": [
+        "To sum up, both sides have a point."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c22",
+      "text_en": "We'll have to agree to disagree.",
+      "meaning_ar": "سنتفق على أن نختلف.",
+      "function": "closing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c22.opus",
+      "image": null,
+      "examples": [
+        "Fine, we'll have to agree to disagree."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c23",
+      "text_en": "I couldn't agree more.",
+      "meaning_ar": "أوافقك تماماً.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c23.opus",
+      "image": null,
+      "examples": [
+        "Flexibility is important. I couldn't agree more."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c24",
+      "text_en": "That's not always the case.",
+      "meaning_ar": "ليس هذا هو الحال دائماً.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c24.opus",
+      "image": null,
+      "examples": [
+        "Remote work is cheaper? That's not always the case."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c25",
+      "text_en": "Let's look at it another way.",
+      "meaning_ar": "لننظر إليها من زاوية أخرى.",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c25.opus",
+      "image": null,
+      "examples": [
+        "Let's look at it another way: what about the children?"
+      ]
+    },
+    {
+      "id": "b2_1.u01.c26",
+      "text_en": "The downside is that ...",
+      "meaning_ar": "العيب هو أن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c26.opus",
+      "image": null,
+      "examples": [
+        "The downside is that you never really leave work."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c27",
+      "text_en": "It's worth bearing in mind that ...",
+      "meaning_ar": "تجدر الإشارة إلى أن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 4,
+      "audio": "audio/b2_1/u01/c27.opus",
+      "image": null,
+      "examples": [
+        "It's worth bearing in mind that power cuts are common here."
+      ]
+    },
+    {
+      "id": "b2_1.u01.c28",
+      "text_en": "All things considered, ...",
+      "meaning_ar": "مع أخذ كل شيء بالاعتبار، ...",
+      "function": "closing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_1/u01/c28.opus",
+      "image": null,
+      "examples": [
+        "All things considered, a mix is best."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_1.u01.t1",
+      "title_ar": "العمل من البيت",
+      "audio": "audio/b2_1/u01/t1.opus",
+      "durationSec": 110,
+      "transcript": "Maya: As far as I'm concerned, working from home is the best change of the last ten years.\nOmar: I see where you're coming from, but I'm not sure I agree. What makes you say that?\nMaya: The main reason is that people save hours every day. For instance, my cousin used to spend two hours on the road. As a result, she was exhausted before she even started.\nOmar: That's a fair point, but the downside is that you never really leave work. The thing is, your kitchen becomes your office.\nMaya: Having said that, it depends on the person. Some people need the office.\nOmar: Exactly. And it's worth bearing in mind that power cuts are common here. If everyone worked from home, half of them would lose a day's work every week.\nMaya: So what you're saying is the problem is the infrastructure, not the idea.\nOmar: I couldn't agree more. To sum up, the idea is good, but the conditions aren't always ready.",
+      "targetChunkIds": [
+        "b2_1.u01.c01",
+        "b2_1.u01.c03",
+        "b2_1.u01.c04",
+        "b2_1.u01.c07",
+        "b2_1.u01.c08",
+        "b2_1.u01.c09",
+        "b2_1.u01.c10",
+        "b2_1.u01.c11",
+        "b2_1.u01.c13",
+        "b2_1.u01.c14",
+        "b2_1.u01.c15",
+        "b2_1.u01.c17",
+        "b2_1.u01.c20",
+        "b2_1.u01.c21",
+        "b2_1.u01.c23",
+        "b2_1.u01.c26",
+        "b2_1.u01.c27"
+      ]
+    },
+    {
+      "id": "b2_1.u01.t2",
+      "title_ar": "التعلّم بالتطبيقات",
+      "audio": "audio/b2_1/u01/t2.opus",
+      "durationSec": 100,
+      "transcript": "Sami: I'd argue that apps can teach a language better than a classroom.\nLina: Sorry to interrupt, but do you have any evidence for that?\nSami: I'm fairly certain that daily practice matters more than long classes. On the one hand, a class meets twice a week. On the other hand, an app is with you every day.\nLina: That's not always the case. Many people download an app and stop after a week.\nSami: True, but let's look at it another way. If schools used apps for homework, students would practise every day.\nLina: It's hard to say. A teacher can see when you're lost; an app can't.\nSami: Well, we'll have to agree to disagree.\nLina: All things considered, I think a mix is best: a teacher for guidance, and an app for practice.",
+      "targetChunkIds": [
+        "b2_1.u01.c02",
+        "b2_1.u01.c05",
+        "b2_1.u01.c06",
+        "b2_1.u01.c12",
+        "b2_1.u01.c16",
+        "b2_1.u01.c18",
+        "b2_1.u01.c19",
+        "b2_1.u01.c22",
+        "b2_1.u01.c24",
+        "b2_1.u01.c25",
+        "b2_1.u01.c28"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_1.u01.s1",
+      "persona": "Omar, a sceptical manager who believes in the office and challenges every claim",
+      "setting_ar": "مديرك يعترض على فكرة العمل من البيت ويطلب منك إقناعه.",
+      "learnerGoal_ar": "اعرض رأيك بسببين ومثال، ورد على اعتراضاته بالتنازل الجزئي، ثم لخّص.",
+      "targetChunkIds": [
+        "b2_1.u01.c01",
+        "b2_1.u01.c03",
+        "b2_1.u01.c04",
+        "b2_1.u01.c07",
+        "b2_1.u01.c13",
+        "b2_1.u01.c21"
+      ],
+      "maxTurns": 14
+    },
+    {
+      "id": "b2_1.u01.s2",
+      "persona": "Lina, a teacher who thinks apps cannot replace classrooms",
+      "setting_ar": "نقاش مع معلمة حول التعلم بالتطبيقات مقابل الصفوف.",
+      "learnerGoal_ar": "وازن بين الجانبين بـ on the one hand و on the other hand، واطلب منها دليلاً، واختم بخلاصة.",
+      "targetChunkIds": [
+        "b2_1.u01.c05",
+        "b2_1.u01.c06",
+        "b2_1.u01.c11",
+        "b2_1.u01.c12",
+        "b2_1.u01.c18",
+        "b2_1.u01.c28"
+      ],
+      "maxTurns": 14
+    },
+    {
+      "id": "b2_1.u01.s3",
+      "persona": "Sami, an enthusiastic friend who talks a lot and makes big claims quickly",
+      "setting_ar": "صديق متحمس يطلق أحكاماً كبيرة بسرعة عن مستقبل الوظائف.",
+      "learnerGoal_ar": "قاطعه بلطف مرة واحدة على الأقل، وأعد صياغة كلامه للتأكد، واعترض بأدب.",
+      "targetChunkIds": [
+        "b2_1.u01.c16",
+        "b2_1.u01.c17",
+        "b2_1.u01.c24",
+        "b2_1.u01.c25",
+        "b2_1.u01.c22",
+        "b2_1.u01.c19"
+      ],
+      "maxTurns": 14
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_1.u01.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u01.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u01.c01",
+            "b2_1.u01.c03",
+            "b2_1.u01.c04",
+            "b2_1.u01.c07",
+            "b2_1.u01.c08"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Should companies let people work from home?",
+            "What's the main reason for your opinion?",
+            "Can you give me an example?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u01.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u01.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "تكرار وتثبيت",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u01.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u01.c09",
+            "b2_1.u01.c10",
+            "b2_1.u01.c11",
+            "b2_1.u01.c13",
+            "b2_1.u01.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are the advantages and disadvantages of remote work?",
+            "Is it the same for every job?",
+            "What would happen if everyone worked from home?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u01.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u01.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تطبيق موجّه",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u01.c15",
+            "b2_1.u01.c17",
+            "b2_1.u01.c20",
+            "b2_1.u01.c21",
+            "b2_1.u01.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Can apps replace teachers?",
+            "Do you have any evidence for that?",
+            "What would you change in schools?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u01.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u01.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تطبيق حر",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u01.c26",
+            "b2_1.u01.c27",
+            "b2_1.u01.c02",
+            "b2_1.u01.c05",
+            "b2_1.u01.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Some people say the office is dead. What do you think?",
+            "That's not always the case, is it?",
+            "How would you convince a sceptical manager?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u01.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u01.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "تحليل وطلاقة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Is working from home good for society? Give your opinion with reasons and examples, consider the other side, and reach a conclusion."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Which is better: a high salary or free time?",
+            "What makes you say that?",
+            "If you were a manager, what would you do?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_1.u01.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_1.u01.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "إنتاج ختامي",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_1.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_1.u01.c12",
+            "b2_1.u01.c16",
+            "b2_1.u01.c18",
+            "b2_1.u01.c19",
+            "b2_1.u01.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Should social media be banned for children?",
+            "What's the downside of your opinion?",
+            "How would you sum up your view?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_1.u01.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_1.u01.task",
+    "type": "final",
+    "prompt_ar": "في اجتماع عمل يُطرح سؤال: هل نسمح للموظفين بالعمل من البيت يومين أسبوعياً؟ اعرض موقفك دقيقتين بأسباب وأمثلة، ووازن بين الجانبين، ثم اختم بتوصية واضحة.",
+    "prompt_en": "In a work meeting the question is: should staff work from home two days a week? Present your position for two minutes with reasons and examples, weigh both sides and finish with a clear recommendation.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_1.u01.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "قال رأيه بلا أسباب أو توصية.",
+            "2": "عرض رأيه بسبب واحد ولم يوازن الجانبين.",
+            "3": "عرض رأيه بأسباب ومثال ووازن الجانبين بإيجاز.",
+            "4": "عرض موقفاً متماسكاً بأسباب وأمثلة، ووازن الجانبين، وختم بتوصية واضحة ومبررة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع الحجة.",
+            "2": "كلام متصل في الجمل البسيطة ويتقطع في الأفكار المجردة.",
+            "3": "كلام متصل في معظمه حتى في الأفكار المجردة.",
+            "4": "كلام متصل وطبيعي، والتوقفات للتفكير لا للبحث عن الكلمات."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متكررة تربك الحجة.",
+            "2": "أخطاء في الجمل المركبة والشرطية.",
+            "3": "أخطاء قليلة في التراكيب المعقدة.",
+            "4": "دقة عالية في الشرطية والروابط والتراكيب المعقدة مع أخطاء نادرة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على حجج المحاور.",
+            "2": "يكرر رأيه دون أن يرد على الحجج.",
+            "3": "يرد على الحجج ويطلب التوضيح.",
+            "4": "يرد ويتنازل جزئياً ويعيد صياغة كلام المحاور ويقود النقاش إلى خلاصة."
+          }
+        }
+      ]
+    }
+  }
+}

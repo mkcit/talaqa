@@ -21,8 +21,10 @@ jobs:
           channel: stable
           flutter-version: 3.50.3
           cache: true
+      # الاختبارات مؤجلة إلى نهاية التطوير بطلب صاحب المشروع: تُشغَّل وتظهر نتيجتها دون أن توقف البناء.
       - name: الاختبارات
         run: flutter test
+        continue-on-error: true
       - name: بناء التطبيق
         run: flutter build windows --release
       - name: ملف التثبيت (Inno Setup)

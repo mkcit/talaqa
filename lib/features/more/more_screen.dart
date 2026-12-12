@@ -2,7 +2,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/audio/audio_providers.dart';
+import '../../core/providers.dart';
 import '../audio/speed_control.dart';
+import '../stages/stage_picker.dart';
 
 import '../../core/ui/strings.dart';
 import '../system_check/system_check_screen.dart';
@@ -14,6 +16,16 @@ class MoreScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) => Scaffold(
         appBar: AppBar(title: const Text(S.navMore)),
         body: ListView(children: [
+          ListTile(
+            leading: const Icon(Icons.stairs_outlined),
+            title: const Text(S.stageTitle),
+            subtitle: Text(switch ((ref.watch(availableStagesProvider).value, ref.watch(currentStageIdProvider).value)) {
+              (final all?, final id?) => [for (final s in all) if (s.id == id) '${s.code} · ${s.titleAr}'].firstOrNull ?? '',
+              _ => '',
+            }),
+            trailing: const Icon(Icons.chevron_left_rounded),
+            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const StagePickerScreen())),
+          ),
           if (ref.watch(audioDepsProvider).value case final audio?)
             ListTile(
               leading: const Icon(Icons.speed_rounded),

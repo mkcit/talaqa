@@ -1,6 +1,90 @@
 {
  "engine": "kokoro-v1.0",
  "items": {
+  "A teacher can see when you're lost; an app can't.": {
+   "normal": "b2_1.u01/e4ade6c66f1262f3.mp3",
+   "slow": "b2_1.u01/19f8369395cfb983.mp3"
+  },
+  "Adam|At first, I was really nervous.": {
+   "normal": "b1_1.u01/737817886482eb77.mp3",
+   "slow": "b1_1.u01/7d331ff723a6cf3d.mp3"
+  },
+  "Adam|I was so relieved.": {
+   "normal": "b1_1.u01/2436f97e86b66005.mp3",
+   "slow": "b1_1.u01/bbb1c64221470511.mp3"
+  },
+  "Adam|I was waiting outside the office when, suddenly, the power went off.": {
+   "normal": "b1_1.u01/b6212725b19b2fcb.mp3",
+   "slow": "b1_1.u01/73dbba76872d9aab.mp3"
+  },
+  "Adam|In the end, it turned out that they liked me, and I got the job.": {
+   "normal": "b1_1.u01/b8bc0383aff539eb.mp3",
+   "slow": "b1_1.u01/479066c6ed60680d.mp3"
+  },
+  "Adam|It happened when I was twenty-two.": {
+   "normal": "b1_1.u01/2fadd0e19eff309c.mp3",
+   "slow": "b1_1.u01/3ea29ece572119a1.mp3"
+  },
+  "Adam|It was a strange day, but it was worth it.": {
+   "normal": "b1_1.u01/d618858b8fb6e4c1.mp3",
+   "slow": "b1_1.u01/ca804cd81f62dafa.mp3"
+  },
+  "Adam|It was the first time I talked to a manager like a normal person.": {
+   "normal": "b1_1.u01/a67f8bd6fa7d6d54.mp3",
+   "slow": "b1_1.u01/9883837256e7472e.mp3"
+  },
+  "Adam|Let me think ...": {
+   "normal": "b1_1.u01/ad2c275d8f326b49.mp3",
+   "slow": "b1_1.u01/7ef6cb06e60229ca.mp3"
+  },
+  "Adam|Oh, I'll never forget it.": {
+   "normal": "b1_1.u01/45da8c7c1bc262b9.mp3",
+   "slow": "b1_1.u01/fb366de15b5e7b24.mp3"
+  },
+  "Adam|Then the manager came out with a phone light and said, 'Let's do the interview in the garden.'": {
+   "normal": "b1_1.u01/c1d6ad3a81da690b.mp3",
+   "slow": "b1_1.u01/72126c4e414d261c.mp3"
+  },
+  "Adam|To be honest, I felt better outside.": {
+   "normal": "b1_1.u01/d437df17619e6bfb.mp3",
+   "slow": "b1_1.u01/8ed9ea8b9b4d2b02.mp3"
+  },
+  "Adam|We waited in the dark for a while.": {
+   "normal": "b1_1.u01/4184d2c67e7f8ad5.mp3",
+   "slow": "b1_1.u01/2258cfc1e94c3ce6.mp3"
+  },
+  "After a while, ...": {
+   "normal": "b1_1.u01/6dc531089a4a5f97.mp3",
+   "slow": "b1_1.u01/fa2c925fc872b2f3.mp3"
+  },
+  "After a while, I asked a woman for help.": {
+   "normal": "b1_1.u01/2de95021c0fcb7d6.mp3",
+   "slow": "b1_1.u01/62a2265d6e780067.mp3"
+  },
+  "After a while, we found the way.": {
+   "normal": "b1_1.u01/3393df83c7de83e1.mp3",
+   "slow": "b1_1.u01/d9e8a3035f40e100.mp3"
+  },
+  "After that, ...": {
+   "normal": "a1.u01/60ee224f95ea2f93.mp3",
+   "slow": "a1.u01/f768b3406c4b2f4c.mp3"
+  },
+  "After that, I have lunch with my children.": {
+   "normal": "a1.u01/3322fd9370609d26.mp3",
+   "slow": "a1.u01/8fef1ae4b82d3de5.mp3"
+  },
+  "After that, I usually visit my parents.": {
+   "normal": "a1.u01/d695a346ad980b83.mp3",
+   "slow": "a1.u01/f43b693ed917791d.mp3"
+  },
+  "Again, please.": {
+   "normal": "pre_a1.u01/1318a7579ad523ba.mp3",
+   "slow": "pre_a1.u01/ef722177a4e8a304.mp3"
+  },
+  "Again, please?": {
+   "normal": "pre_a1.u01/8900037df5709f08.mp3",
+   "slow": "pre_a1.u01/116b3ae701d622b3.mp3"
+  },
   "Ahmad, can you start?": {
    "normal": "a2_1.u01/621119ced6acb7e1.mp3",
    "slow": "a2_1.u01/f903b9e060279a0d.mp3"
@@ -53,25 +137,201 @@
    "normal": "a2_1.u01/fdef7112d0c78b6b.mp3",
    "slow": "a2_1.u01/49700560fb760fa5.mp3"
   },
+  "Ali|I don't understand.": {
+   "normal": "pre_a1.u01/6b61872860ed5134.mp3",
+   "slow": "pre_a1.u01/dec30f2fba556eeb.mp3"
+  },
+  "Ali|Nice to meet you too.": {
+   "normal": "pre_a1.u01/7c99a3e5c6e1116e.mp3",
+   "slow": "pre_a1.u01/461c96ea2d61a4ee.mp3"
+  },
+  "Ali|Oh, yes!": {
+   "normal": "pre_a1.u01/db37aa0a74dafe7b.mp3",
+   "slow": "pre_a1.u01/89343b8b8b8f0ebc.mp3"
+  },
+  "Ali|Sorry?": {
+   "normal": "pre_a1.u01/b27384a1f53d552d.mp3",
+   "slow": "pre_a1.u01/da3c7277178ad1fb.mp3"
+  },
+  "All things considered, ...": {
+   "normal": "b2_1.u01/163d486788d6b6ff.mp3",
+   "slow": "b2_1.u01/c3522bdc3701dbd9.mp3"
+  },
+  "All things considered, I think a mix is best: a teacher for guidance, and an app for practice.": {
+   "normal": "b2_1.u01/8c75df093ba13367.mp3",
+   "slow": "b2_1.u01/cd9a4e877c2db9bf.mp3"
+  },
+  "All things considered, a mix is best.": {
+   "normal": "b2_1.u01/8eeb9cf8fae7e81c.mp3",
+   "slow": "b2_1.u01/400f87e291e1bfba.mp3"
+  },
+  "And in the evening?": {
+   "normal": "a1.u01/c47a6acdd01230ff.mp3",
+   "slow": "a1.u01/e5d78e4739f406b2.mp3"
+  },
+  "And it's worth bearing in mind that power cuts are common here.": {
+   "normal": "b2_1.u01/050c0a11702276fa.mp3",
+   "slow": "b2_1.u01/c1fb775e86ed05c2.mp3"
+  },
   "And why are you here?": {
    "normal": "a2_1.u01/c8e4f305d1ddad6a.mp3",
    "slow": "a2_1.u01/374a57ee4899404b.mp3"
   },
   "And you?": {
-   "normal": "a2_1.u01/1b0d36a05b2a2615.mp3",
-   "slow": "a2_1.u01/5cb1935238c9ee04.mp3"
+   "normal": "pre_a1.u01/68736d95c969ee15.mp3",
+   "slow": "pre_a1.u01/c12d0474b9b837f2.mp3"
+  },
+  "Anyway, ...": {
+   "normal": "b1_1.u01/4abd36f3383381d1.mp3",
+   "slow": "b1_1.u01/f042e14f6e4f121b.mp3"
+  },
+  "Anyway, I arrived at midnight, tired but happy.": {
+   "normal": "b1_1.u01/dbc80e0afea8cd4a.mp3",
+   "slow": "b1_1.u01/bab41062c32c944c.mp3"
+  },
+  "Anyway, we arrived at midnight.": {
+   "normal": "b1_1.u01/aded4b8d5e37f22e.mp3",
+   "slow": "b1_1.u01/e8d0831c45f4f9ee.mp3"
+  },
+  "Are you Sami? Yes.": {
+   "normal": "pre_a1.u01/f4a0c08b2062af5b.mp3",
+   "slow": "pre_a1.u01/6b292f88741e8744.mp3"
+  },
+  "Are you busy on Sunday?": {
+   "normal": "a1.u01/9d5b380dc65a6887.mp3",
+   "slow": "a1.u01/3cc72be6809e8756.mp3"
+  },
+  "Are you from Egypt?": {
+   "normal": "pre_a1.u01/c943090fef76783b.mp3",
+   "slow": "pre_a1.u01/e362dac2666d5200.mp3"
+  },
+  "Are you from Egypt? No, I'm from Gaza.": {
+   "normal": "pre_a1.u01/37ac85024df5aa2b.mp3",
+   "slow": "pre_a1.u01/2968520287ed24cb.mp3"
+  },
+  "As a result, ...": {
+   "normal": "b2_1.u01/c30c22f3a28e0f66.mp3",
+   "slow": "b2_1.u01/12037e1a6d23cf49.mp3"
+  },
+  "As a result, companies save a lot of money.": {
+   "normal": "b2_1.u01/7d0c49cb15efd84a.mp3",
+   "slow": "b2_1.u01/ae13f2147f0625ea.mp3"
+  },
+  "As a result, she was exhausted before she even started.": {
+   "normal": "b2_1.u01/00312dc9eef157b9.mp3",
+   "slow": "b2_1.u01/9fbcbbc426a49cef.mp3"
+  },
+  "As far as I'm concerned, ...": {
+   "normal": "b2_1.u01/4f8e2b9cfb0173ee.mp3",
+   "slow": "b2_1.u01/40af291be4977dab.mp3"
+  },
+  "As far as I'm concerned, remote work is the future.": {
+   "normal": "b2_1.u01/7b1c8bfc8d2be32e.mp3",
+   "slow": "b2_1.u01/dc7473097df9e1ce.mp3"
+  },
+  "As far as I'm concerned, working from home is the best change of the last ten years.": {
+   "normal": "b2_1.u01/02b61098f45049f7.mp3",
+   "slow": "b2_1.u01/718556f84be3ce42.mp3"
+  },
+  "As far as I'm concerned, working from home is the best change of the last ten years. I see where you're coming from, but I'm not sure I agree. What makes you say that? The main reason is that people save hours every day. For instance, my cousin used to spend two hours on the road. As a result, she was exhausted before she even started. That's a fair point, but the downside is that you never really leave work. The thing is, your kitchen becomes your office. Having said that, it depends on the person. Some people need the office. Exactly. And it's worth bearing in mind that power cuts are common here. If everyone worked from home, half of them would lose a day's work every week. So what you're saying is the problem is the infrastructure, not the idea. I couldn't agree more. To sum up, the idea is good, but the conditions aren't always ready.": {
+   "normal": "b2_1.u01/1d1613c8663b9a64.mp3",
+   "slow": "b2_1.u01/dfaae94ab74bba8c.mp3"
+  },
+  "At first, ...": {
+   "normal": "b1_1.u01/19bc197ccee0fb8c.mp3",
+   "slow": "b1_1.u01/72e96eac488d8d26.mp3"
+  },
+  "At first, I didn't understand anything.": {
+   "normal": "b1_1.u01/c529692aa93974a2.mp3",
+   "slow": "b1_1.u01/5281919c8c215794.mp3"
+  },
+  "At first, I walked in the wrong direction for an hour.": {
+   "normal": "b1_1.u01/987174724ba08149.mp3",
+   "slow": "b1_1.u01/a728008417707443.mp3"
+  },
+  "At first, I was really nervous.": {
+   "normal": "b1_1.u01/737817886482eb77.mp3",
+   "slow": "b1_1.u01/7d331ff723a6cf3d.mp3"
+  },
+  "At the weekend, I get up late, at nine.": {
+   "normal": "a1.u01/0aff0602edf828f5.mp3",
+   "slow": "a1.u01/e6b9268cc7047065.mp3"
+  },
+  "Before the interview, I was really nervous.": {
+   "normal": "b1_1.u01/2b582fb8afe3f249.mp3",
+   "slow": "b1_1.u01/4b6f2ce18a90c802.mp3"
   },
   "But my father speaks it at work.": {
    "normal": "a2_1.u01/2fe594acd3f17a9b.mp3",
    "slow": "a2_1.u01/37d49d8999203b24.mp3"
   },
+  "By bus.": {
+   "normal": "a1.u01/44983898498454b1.mp3",
+   "slow": "a1.u01/d92e5b81b7c6b3fc.mp3"
+  },
+  "Bye, Lina! See you tomorrow.": {
+   "normal": "pre_a1.u01/d1856c9afb5b2219.mp3",
+   "slow": "pre_a1.u01/8f857df59dd2b38c.mp3"
+  },
+  "Can apps replace teachers?": {
+   "normal": "b2_1.u01/539d585609cb1c01.mp3",
+   "slow": "b2_1.u01/ee45245b1f39c92d.mp3"
+  },
+  "Can you give me an example?": {
+   "normal": "b2_1.u01/831e9536e9a08137.mp3",
+   "slow": "b2_1.u01/929a507816154b82.mp3"
+  },
   "Can you introduce yourself?": {
    "normal": "a2_1.u01/1f14881cb339297a.mp3",
    "slow": "a2_1.u01/2f6a8c3ce0f447e0.mp3"
   },
+  "Can you say hello to me?": {
+   "normal": "pre_a1.u01/456565303da4e802.mp3",
+   "slow": "pre_a1.u01/844324f068ad62cd.mp3"
+  },
+  "Can you speak slowly, please?": {
+   "normal": "a1.u01/364a34eac12584ac.mp3",
+   "slow": "a1.u01/218bce4c6240f5c0.mp3"
+  },
   "Could you say that again, please?": {
    "normal": "a2_1.u01/1e57c3ea04045dd1.mp3",
    "slow": "a2_1.u01/9b30d89618b45c58.mp3"
+  },
+  "Describe your Friday.": {
+   "normal": "a1.u01/060386f5a7e6baa3.mp3",
+   "slow": "a1.u01/b5256811df30b5b9.mp3"
+  },
+  "Describe your first day at work or university.": {
+   "normal": "b1_1.u01/317c29a1e2fecf40.mp3",
+   "slow": "b1_1.u01/b7e658f4bd6b1b2a.mp3"
+  },
+  "Did something surprising happen to you this year?": {
+   "normal": "b1_1.u01/c63d9348d7f9e428.mp3",
+   "slow": "b1_1.u01/3e583ca76c14e9e4.mp3"
+  },
+  "Did that ever happen to you before?": {
+   "normal": "b1_1.u01/91e935ad26791246.mp3",
+   "slow": "b1_1.u01/23bf89c37ebbdf80.mp3"
+  },
+  "Did that ever happen to you?": {
+   "normal": "b1_1.u01/222bcadd20da30a6.mp3",
+   "slow": "b1_1.u01/289482650f735b6d.mp3"
+  },
+  "Did that ever happen to you? Getting lost in a new city? Yes! Something similar happened to me in Amman. I was about to take a taxi to the hotel when my phone died. Unfortunately, that always happens at the worst time. Exactly. At first, I walked in the wrong direction for an hour. After a while, I asked a woman for help. How can I put it? She didn't just give me directions. She walked with me all the way. Luckily, there are always kind people. Anyway, I arrived at midnight, tired but happy. What I mean is, it was a bad night, but I learned a lot from it. Now I always carry a small map.": {
+   "normal": "b1_1.u01/23ede91cc6a7aa58.mp3",
+   "slow": "b1_1.u01/c50f3604410c04a3.mp3"
+  },
+  "Do you have any evidence for that?": {
+   "normal": "b2_1.u01/78a0ae5482c5af71.mp3",
+   "slow": "b2_1.u01/1b50415273f113a4.mp3"
+  },
+  "Do you have breakfast every day?": {
+   "normal": "a1.u01/656e2a98873c316a.mp3",
+   "slow": "a1.u01/56e72d533605a0b4.mp3"
+  },
+  "Do you like your routine?": {
+   "normal": "a1.u01/37334c8236047422.mp3",
+   "slow": "a1.u01/5b101fdf07346eed.mp3"
   },
   "Do you live near here, or do you take the bus?": {
    "normal": "a2_1.u01/891649f4529db83d.mp3",
@@ -81,9 +341,49 @@
    "normal": "a2_1.u01/b06a0217928dd605.mp3",
    "slow": "a2_1.u01/17ccfeb16f9671fa.mp3"
   },
+  "Do you remember it?": {
+   "normal": "b1_1.u01/bab2f7dbee225e09.mp3",
+   "slow": "b1_1.u01/b15d54fe02b65198.mp3"
+  },
   "Does your family speak English at home?": {
    "normal": "a2_1.u01/b1abc38dc9db1972.mp3",
    "slow": "a2_1.u01/f583eaf4fb583d3f.mp3"
+  },
+  "Every day?": {
+   "normal": "a1.u01/951997f2698c8cac.mp3",
+   "slow": "a1.u01/7bacb0e61823caa2.mp3"
+  },
+  "Exactly.": {
+   "normal": "b1_1.u01/36e7923ac4fedbdb.mp3",
+   "slow": "b1_1.u01/a507de3d99093608.mp3"
+  },
+  "Fine, we'll have to agree to disagree.": {
+   "normal": "b2_1.u01/fc2c954a604fc4d0.mp3",
+   "slow": "b2_1.u01/70870f4fd3ac07c2.mp3"
+  },
+  "Five thirty?": {
+   "normal": "a1.u01/4269533d85f41cbd.mp3",
+   "slow": "a1.u01/c322cea5df40db3b.mp3"
+  },
+  "Flexibility is important. I couldn't agree more.": {
+   "normal": "b2_1.u01/b09a418f328c86d7.mp3",
+   "slow": "b2_1.u01/52fc35c829647044.mp3"
+  },
+  "For instance, ...": {
+   "normal": "b2_1.u01/bb460b7c6f198e97.mp3",
+   "slow": "b2_1.u01/a2bace99c44d1de1.mp3"
+  },
+  "For instance, my brother works from Gaza for a company in Dubai.": {
+   "normal": "b2_1.u01/d2ceb070ed00763b.mp3",
+   "slow": "b2_1.u01/46171479ce5a68a8.mp3"
+  },
+  "For instance, my cousin used to spend two hours on the road.": {
+   "normal": "b2_1.u01/04fb2059dea124fe.mp3",
+   "slow": "b2_1.u01/ff120ca0e0d41b53.mp3"
+  },
+  "Getting lost in a new city?": {
+   "normal": "b1_1.u01/03d10280c58544f8.mp3",
+   "slow": "b1_1.u01/2bf3aa04e6fc7143.mp3"
   },
   "Good evening, everyone.": {
    "normal": "a2_1.u01/9c518b3c8ff45a64.mp3",
@@ -97,6 +397,10 @@
    "normal": "a2_1.u01/83cc36d4eddf0a5d.mp3",
    "slow": "a2_1.u01/ba6c33b2ec3ab288.mp3"
   },
+  "Good morning! How are you?": {
+   "normal": "pre_a1.u01/839f53760e949897.mp3",
+   "slow": "pre_a1.u01/8acb7e3f6c323148.mp3"
+  },
   "Good morning! Let me introduce myself. My name is Sami. I live in the building across the street. Oh, hello! Nice to meet you. I'm Lina. Nice to meet you too. Where are you from, Lina? I'm from Nablus, but I live in Gaza now. How about you? I'm originally from Rafah. What do you do? I work as a nurse at the hospital. And you? I'm a teacher. I teach maths at a school in this street. Do you live near here? Yes, just around the corner. Me too! So we're neighbours. Great! Sorry, my bus is here. It was nice talking to you. You too. See you later! See you! Have a nice day.": {
    "normal": "a2_1.u01/72ac431575b8a140.mp3",
    "slow": "a2_1.u01/ace23edc3e8cab47.mp3"
@@ -104,6 +408,34 @@
   "Good morning, everyone. Let me introduce myself.": {
    "normal": "a2_1.u01/f7ef0cb3316aadc3.mp3",
    "slow": "a2_1.u01/70380596482c7219.mp3"
+  },
+  "Good morning, teacher.": {
+   "normal": "pre_a1.u01/8ad3111e47325244.mp3",
+   "slow": "pre_a1.u01/3235682a6feafb89.mp3"
+  },
+  "Good morning.": {
+   "normal": "pre_a1.u01/c7f35669c91bd5fa.mp3",
+   "slow": "pre_a1.u01/0e218db584efa528.mp3"
+  },
+  "Good morning. I'm Mr Adam. Good morning. What's your name? My name is Omar. How do you spell it? O-M-A-R. Thank you. Where are you from, Omar? I'm from Gaza. How old are you? I'm forty years old. Nice to meet you, Omar. Nice to meet you too.": {
+   "normal": "pre_a1.u01/e35a98451fb9f301.mp3",
+   "slow": "pre_a1.u01/035bb5208fdc6df5.mp3"
+  },
+  "Goodbye!": {
+   "normal": "pre_a1.u01/19d170835b303225.mp3",
+   "slow": "pre_a1.u01/0a4e3461b94a0bd3.mp3"
+  },
+  "Goodbye, Sara.": {
+   "normal": "pre_a1.u01/2e1e14af7d6e0281.mp3",
+   "slow": "pre_a1.u01/18a2c66c6b5e8f78.mp3"
+  },
+  "Goodbye, teacher!": {
+   "normal": "pre_a1.u01/5eeefb2214e103ba.mp3",
+   "slow": "pre_a1.u01/10aad38d5402bf7a.mp3"
+  },
+  "Goodbye.": {
+   "normal": "pre_a1.u01/db5ab505a30a9e3a.mp3",
+   "slow": "pre_a1.u01/4c0f813de34025ab.mp3"
   },
   "Great!": {
    "normal": "a2_1.u01/72f0688e2946b163.mp3",
@@ -121,33 +453,217 @@
    "normal": "a2_1.u01/77e78303ca3385e9.mp3",
    "slow": "a2_1.u01/ae00652c49a4a04a.mp3"
   },
+  "Hassan|And in the evening?": {
+   "normal": "a1.u01/c47a6acdd01230ff.mp3",
+   "slow": "a1.u01/e5d78e4739f406b2.mp3"
+  },
+  "Hassan|Five thirty?": {
+   "normal": "a1.u01/4269533d85f41cbd.mp3",
+   "slow": "a1.u01/c322cea5df40db3b.mp3"
+  },
+  "Hassan|Hi Rana.": {
+   "normal": "a1.u01/0a9d0958edf21cca.mp3",
+   "slow": "a1.u01/9a2c86ec5bc8c00a.mp3"
+  },
+  "Hassan|I get up at seven.": {
+   "normal": "a1.u01/d9992b88f6006178.mp3",
+   "slow": "a1.u01/b0ddccb416e47258.mp3"
+  },
+  "Hassan|I go to work on foot.": {
+   "normal": "a1.u01/21723c4cb8ad59b6.mp3",
+   "slow": "a1.u01/708cd30bacdfab02.mp3"
+  },
+  "Hassan|I never have breakfast!": {
+   "normal": "a1.u01/c941c05cc07445d6.mp3",
+   "slow": "a1.u01/f57f58912610e21c.mp3"
+  },
+  "Hassan|I'm very busy.": {
+   "normal": "a1.u01/856b86cc11b7a40e.mp3",
+   "slow": "a1.u01/8b74715dab9e2296.mp3"
+  },
+  "Hassan|That's early!": {
+   "normal": "a1.u01/ef40189f8bbfacf5.mp3",
+   "slow": "a1.u01/17e548efbad607e6.mp3"
+  },
+  "Hassan|What time do you get up?": {
+   "normal": "a1.u01/2f2d43f5478fe100.mp3",
+   "slow": "a1.u01/39f283c8d7dcd507.mp3"
+  },
+  "Hassan|What time do you start work?": {
+   "normal": "a1.u01/e06a50e30c333d88.mp3",
+   "slow": "a1.u01/1522e7fb430ed449.mp3"
+  },
+  "Hassan|Yes, every day.": {
+   "normal": "a1.u01/161628105b6e325f.mp3",
+   "slow": "a1.u01/4188fa2398138e1d.mp3"
+  },
   "Have a nice day.": {
    "normal": "a2_1.u01/82330367b43dae5d.mp3",
    "slow": "a2_1.u01/4aa7648659078b66.mp3"
+  },
+  "Have you ever got lost? What happened?": {
+   "normal": "b1_1.u01/d314f40187bbb291.mp3",
+   "slow": "b1_1.u01/09cc9dbe5dcef34d.mp3"
+  },
+  "Having said that, ...": {
+   "normal": "b2_1.u01/9c2dd903a7ddc632.mp3",
+   "slow": "b2_1.u01/71065eae52a77fc4.mp3"
+  },
+  "Having said that, it depends on the person.": {
+   "normal": "b2_1.u01/ce80b36706f67a61.mp3",
+   "slow": "b2_1.u01/313dcbf235e17f94.mp3"
+  },
+  "Having said that, some people work better at home.": {
+   "normal": "b2_1.u01/9c8244e4da2a2299.mp3",
+   "slow": "b2_1.u01/5ab69a2c955d8b37.mp3"
   },
   "He works in a hotel.": {
    "normal": "a2_1.u01/29f39dbffbe06d2a.mp3",
    "slow": "a2_1.u01/174e9afb317cca6e.mp3"
   },
+  "Hello!": {
+   "normal": "pre_a1.u01/668244ca2f7c3b5a.mp3",
+   "slow": "pre_a1.u01/7209ff76c7c78a13.mp3"
+  },
+  "Hello! I'm Omar.": {
+   "normal": "pre_a1.u01/d1a4b326387f3903.mp3",
+   "slow": "pre_a1.u01/45ce42796ee851cb.mp3"
+  },
+  "Hello! What's your name?": {
+   "normal": "pre_a1.u01/e63582bf016c7627.mp3",
+   "slow": "pre_a1.u01/3242ae4178efeb49.mp3"
+  },
+  "Hello, Ali.": {
+   "normal": "pre_a1.u01/0242a1a2863b9997.mp3",
+   "slow": "pre_a1.u01/892e45735f2cfd1d.mp3"
+  },
   "Hello, everyone.": {
    "normal": "a2_1.u01/e42cba4e196d8a27.mp3",
    "slow": "a2_1.u01/3d14ebf098ef1da9.mp3"
+  },
+  "Here you are. Thank you.": {
+   "normal": "pre_a1.u01/7481580c8d6de375.mp3",
+   "slow": "pre_a1.u01/0cb620cb33c33e51.mp3"
+  },
+  "Hi Omar. Nice to meet you.": {
+   "normal": "pre_a1.u01/6c1bf7ec39cb4dec.mp3",
+   "slow": "pre_a1.u01/d0c19959ff9af368.mp3"
+  },
+  "Hi Rana.": {
+   "normal": "a1.u01/0a9d0958edf21cca.mp3",
+   "slow": "a1.u01/9a2c86ec5bc8c00a.mp3"
+  },
+  "Hi Rana. What time do you get up? I get up at five thirty. I usually pray, and then I have breakfast. Five thirty? That's early! Yes. I go to work at seven. It takes twenty minutes by bus. What time do you start work? I start work at seven thirty, and I finish work at one. After that, I have lunch with my children. And in the evening? In the evening, I sometimes cook, and I go to bed at ten. What about you? I get up at seven. I never have breakfast! I go to work on foot. Really? Every day? Yes, every day. I'm very busy.": {
+   "normal": "a1.u01/a526395c4021d89a.mp3",
+   "slow": "a1.u01/02095a53c29b2576.mp3"
+  },
+  "Hi Sara, how are you?": {
+   "normal": "pre_a1.u01/555f9087100b78bd.mp3",
+   "slow": "pre_a1.u01/6a29370f105dd18f.mp3"
+  },
+  "Hi!": {
+   "normal": "pre_a1.u01/8ccdf2dac19da82f.mp3",
+   "slow": "pre_a1.u01/8648e7c6f518442d.mp3"
+  },
+  "Hi! How are you?": {
+   "normal": "pre_a1.u01/eed32d9cadb06737.mp3",
+   "slow": "pre_a1.u01/6ce3a698e3c5f704.mp3"
+  },
+  "Hi! How are you? I'm fine, thank you. And you? I'm fine. This is my brother. His name is Ali. Hello, Ali. Nice to meet you. Sorry? I don't understand. Nice to meet you. Again, please? Oh, yes! Nice to meet you too. Goodbye, Sara. See you tomorrow. Goodbye!": {
+   "normal": "pre_a1.u01/2e17ec3c21dbc6c2.mp3",
+   "slow": "pre_a1.u01/821898560c305aea.mp3"
   },
   "Hi, I'm Sara. Nice to meet you.": {
    "normal": "a2_1.u01/3ee1a22136235eb9.mp3",
    "slow": "a2_1.u01/8adc4b8112f7b7dc.mp3"
   },
+  "His name is Ali.": {
+   "normal": "pre_a1.u01/262c833b9cbfa557.mp3",
+   "slow": "pre_a1.u01/c8357893d05e608e.mp3"
+  },
   "How about you?": {
    "normal": "a2_1.u01/d8b265d49745a9a5.mp3",
    "slow": "a2_1.u01/13fb2c8d81ee4a5d.mp3"
+  },
+  "How are you today?": {
+   "normal": "pre_a1.u01/2d6241e39843deb2.mp3",
+   "slow": "pre_a1.u01/3c82473244e69235.mp3"
+  },
+  "How are you?": {
+   "normal": "pre_a1.u01/ef3f92787b5fdc21.mp3",
+   "slow": "pre_a1.u01/fb33b652c7861ae5.mp3"
+  },
+  "How can I put it?": {
+   "normal": "b1_1.u01/b9940758ef2a56bf.mp3",
+   "slow": "b1_1.u01/e9ee631e8b646f1d.mp3"
+  },
+  "How did you feel at first?": {
+   "normal": "b1_1.u01/bb418b4718979f59.mp3",
+   "slow": "b1_1.u01/5c9e4e92ffd7d8cd.mp3"
+  },
+  "How did you feel when you heard the news?": {
+   "normal": "b1_1.u01/4e0feb66080dc267.mp3",
+   "slow": "b1_1.u01/d6860c8dfb783773.mp3"
+  },
+  "How did you feel?": {
+   "normal": "b1_1.u01/c113136489156969.mp3",
+   "slow": "b1_1.u01/5f1101e85445e568.mp3"
+  },
+  "How do you go there?": {
+   "normal": "a1.u01/978e6cfd07a9622c.mp3",
+   "slow": "a1.u01/1d0882831d14d131.mp3"
+  },
+  "How do you go to work?": {
+   "normal": "a1.u01/a0dac8f76e5f6a43.mp3",
+   "slow": "a1.u01/0fd88223c6d0fc69.mp3"
+  },
+  "How do you go to work? By bus?": {
+   "normal": "a1.u01/ffe945f75041c37e.mp3",
+   "slow": "a1.u01/d12a34bd655d1a9f.mp3"
+  },
+  "How do you spell it?": {
+   "normal": "pre_a1.u01/2efd419af56ad770.mp3",
+   "slow": "pre_a1.u01/54aec43ce226c2b7.mp3"
   },
   "How do you spell that?": {
    "normal": "a2_1.u01/fbb6a289a627000d.mp3",
    "slow": "a2_1.u01/0a14c052466164e0.mp3"
   },
   "How do you spell your name?": {
-   "normal": "a2_1.u01/7fe660bd5793455e.mp3",
-   "slow": "a2_1.u01/5bb681d6a4318dbc.mp3"
+   "normal": "pre_a1.u01/dc533c58bd83da6e.mp3",
+   "slow": "pre_a1.u01/981d5146b63df98b.mp3"
+  },
+  "How long does it take?": {
+   "normal": "a1.u01/b02c5322853639a4.mp3",
+   "slow": "a1.u01/d80351a62e692fc3.mp3"
+  },
+  "How old are you, Yousef?": {
+   "normal": "pre_a1.u01/faa751f6bb8be1d4.mp3",
+   "slow": "pre_a1.u01/a034df8da513d845.mp3"
+  },
+  "How old are you?": {
+   "normal": "pre_a1.u01/971d1d44e79a6f7a.mp3",
+   "slow": "pre_a1.u01/cb8653d9a6bdaca1.mp3"
+  },
+  "How would you convince a sceptical manager?": {
+   "normal": "b2_1.u01/662b5a9a3ec4d47b.mp3",
+   "slow": "b2_1.u01/4ed619451ecbea00.mp3"
+  },
+  "How would you sum up your view?": {
+   "normal": "b2_1.u01/73fd82343c0ca629.mp3",
+   "slow": "b2_1.u01/ac2b352472acc9f0.mp3"
+  },
+  "Huda|After a while, I asked a woman for help.": {
+   "normal": "b1_1.u01/2de95021c0fcb7d6.mp3",
+   "slow": "b1_1.u01/62a2265d6e780067.mp3"
+  },
+  "Huda|Anyway, I arrived at midnight, tired but happy.": {
+   "normal": "b1_1.u01/dbc80e0afea8cd4a.mp3",
+   "slow": "b1_1.u01/bab41062c32c944c.mp3"
+  },
+  "Huda|At first, I walked in the wrong direction for an hour.": {
+   "normal": "b1_1.u01/987174724ba08149.mp3",
+   "slow": "b1_1.u01/a728008417707443.mp3"
   },
   "Huda|But my father speaks it at work.": {
    "normal": "a2_1.u01/2fe594acd3f17a9b.mp3",
@@ -156,6 +672,10 @@
   "Huda|Could you say that again, please?": {
    "normal": "a2_1.u01/607ea0bf0e85d503.mp3",
    "slow": "a2_1.u01/09ee90fa8bfcdb19.mp3"
+  },
+  "Huda|Exactly.": {
+   "normal": "b1_1.u01/36e7923ac4fedbdb.mp3",
+   "slow": "b1_1.u01/a507de3d99093608.mp3"
   },
   "Huda|H-U-D-A.": {
    "normal": "a2_1.u01/decc55780530003c.mp3",
@@ -169,9 +689,17 @@
    "normal": "a2_1.u01/e42cba4e196d8a27.mp3",
    "slow": "a2_1.u01/3d14ebf098ef1da9.mp3"
   },
+  "Huda|How can I put it?": {
+   "normal": "b1_1.u01/4ba585a2e576b666.mp3",
+   "slow": "b1_1.u01/0492431193a42486.mp3"
+  },
   "Huda|I have two brothers and one sister.": {
    "normal": "a2_1.u01/19147160a45ae84a.mp3",
    "slow": "a2_1.u01/4d427e1b0de33250.mp3"
+  },
+  "Huda|I was about to take a taxi to the hotel when my phone died.": {
+   "normal": "b1_1.u01/229b0fd9e1a8e16e.mp3",
+   "slow": "b1_1.u01/fefc647f9087b082.mp3"
   },
   "Huda|I'm a student at the university.": {
    "normal": "a2_1.u01/68632ec128975cd0.mp3",
@@ -185,6 +713,134 @@
    "normal": "a2_1.u01/3142ba0e675b829b.mp3",
    "slow": "a2_1.u01/d27b1774cf679836.mp3"
   },
+  "Huda|Now I always carry a small map.": {
+   "normal": "b1_1.u01/9dd2fad11a456faf.mp3",
+   "slow": "b1_1.u01/bf301aef3f327c01.mp3"
+  },
+  "Huda|She didn't just give me directions.": {
+   "normal": "b1_1.u01/0fb1135deecdb7c2.mp3",
+   "slow": "b1_1.u01/bbd7b4cd8d850a02.mp3"
+  },
+  "Huda|She walked with me all the way.": {
+   "normal": "b1_1.u01/634b921fc8f0067c.mp3",
+   "slow": "b1_1.u01/e950ac15f0bc1cc5.mp3"
+  },
+  "Huda|Something similar happened to me in Amman.": {
+   "normal": "b1_1.u01/2ce65a5ba250a6d6.mp3",
+   "slow": "b1_1.u01/dc0528ede9df3744.mp3"
+  },
+  "Huda|What I mean is, it was a bad night, but I learned a lot from it.": {
+   "normal": "b1_1.u01/b15cf0b67568e9b4.mp3",
+   "slow": "b1_1.u01/7d8efdb487816bfa.mp3"
+  },
+  "Huda|Yes!": {
+   "normal": "b1_1.u01/8ab252edacf72152.mp3",
+   "slow": "b1_1.u01/41bb34927a1f20a3.mp3"
+  },
+  "I couldn't agree more.": {
+   "normal": "b2_1.u01/c0ac8c1766e5e29c.mp3",
+   "slow": "b2_1.u01/5e66e2ed173e7146.mp3"
+  },
+  "I couldn't believe it!": {
+   "normal": "b1_1.u01/d05be0c73a8c16f0.mp3",
+   "slow": "b1_1.u01/0ca1289de0da95ff.mp3"
+  },
+  "I couldn't believe it.": {
+   "normal": "b1_1.u01/74f67ae1b8f98d70.mp3",
+   "slow": "b1_1.u01/e49008785c53f6a7.mp3"
+  },
+  "I don't understand.": {
+   "normal": "pre_a1.u01/48ef1c3a4e2c470a.mp3",
+   "slow": "pre_a1.u01/798802ac81825ed4.mp3"
+  },
+  "I finish work at ...": {
+   "normal": "a1.u01/faf901515c6c8125.mp3",
+   "slow": "a1.u01/a28ea719163a0512.mp3"
+  },
+  "I finish work at two.": {
+   "normal": "a1.u01/aa9b1236cb78d915.mp3",
+   "slow": "a1.u01/aaf09905bf58430b.mp3"
+  },
+  "I get up at ...": {
+   "normal": "a1.u01/066fc1c7ea101490.mp3",
+   "slow": "a1.u01/7cc915a6ad93a95a.mp3"
+  },
+  "I get up at five thirty.": {
+   "normal": "a1.u01/f36b16c1086dc81c.mp3",
+   "slow": "a1.u01/629d2733a6dd5a61.mp3"
+  },
+  "I get up at seven.": {
+   "normal": "a1.u01/d9992b88f6006178.mp3",
+   "slow": "a1.u01/b0ddccb416e47258.mp3"
+  },
+  "I get up at six o'clock.": {
+   "normal": "a1.u01/4e6221dcfb96b2d9.mp3",
+   "slow": "a1.u01/db1ea991e99e716e.mp3"
+  },
+  "I get up at six. What about you?": {
+   "normal": "a1.u01/ef6e596c850a0e52.mp3",
+   "slow": "a1.u01/69471283ee0c09f2.mp3"
+  },
+  "I get up. Then I pray.": {
+   "normal": "a1.u01/f884f7819b4ef02a.mp3",
+   "slow": "a1.u01/fc6fb18a12d817c2.mp3"
+  },
+  "I go to bed at ...": {
+   "normal": "a1.u01/6d96ce94c38ed7a2.mp3",
+   "slow": "a1.u01/51a7905db3ea8744.mp3"
+  },
+  "I go to bed at eleven.": {
+   "normal": "a1.u01/616ab8392bdf3ad5.mp3",
+   "slow": "a1.u01/518be9d72bd4f4a7.mp3"
+  },
+  "I go to school by bus.": {
+   "normal": "a1.u01/827dae2e153e448c.mp3",
+   "slow": "a1.u01/e882d0b72e3de201.mp3"
+  },
+  "I go to the market on foot.": {
+   "normal": "a1.u01/26eb9a73e665325a.mp3",
+   "slow": "a1.u01/6b241b974d8c5b7b.mp3"
+  },
+  "I go to work at eight.": {
+   "normal": "a1.u01/aff93169f7d63239.mp3",
+   "slow": "a1.u01/32a97481ec85e7a7.mp3"
+  },
+  "I go to work at seven.": {
+   "normal": "a1.u01/bec31208f884cef2.mp3",
+   "slow": "a1.u01/f3e6a322b8be0149.mp3"
+  },
+  "I go to work on foot.": {
+   "normal": "a1.u01/21723c4cb8ad59b6.mp3",
+   "slow": "a1.u01/708cd30bacdfab02.mp3"
+  },
+  "I go to work.": {
+   "normal": "a1.u01/45c4fd3593f8f0f9.mp3",
+   "slow": "a1.u01/265e08f4ca4c35c0.mp3"
+  },
+  "I got lost in the city. Did that ever happen to you?": {
+   "normal": "b1_1.u01/6198187bd69d6f53.mp3",
+   "slow": "b1_1.u01/d9a463ba7c546141.mp3"
+  },
+  "I have breakfast with my family.": {
+   "normal": "a1.u01/97314884ba0b1de5.mp3",
+   "slow": "a1.u01/4b5855e25a0a5d60.mp3"
+  },
+  "I have breakfast.": {
+   "normal": "a1.u01/648088b6f47af41e.mp3",
+   "slow": "a1.u01/f690c6701dec9cfc.mp3"
+  },
+  "I have breakfast. After that, I go to work.": {
+   "normal": "a1.u01/a1592633a0dafdc0.mp3",
+   "slow": "a1.u01/2feae33fc03d56a7.mp3"
+  },
+  "I have lunch at three.": {
+   "normal": "a1.u01/ba228542fc47722c.mp3",
+   "slow": "a1.u01/127e029723c57a37.mp3"
+  },
+  "I have lunch.": {
+   "normal": "a1.u01/db5f19a49f0125f0.mp3",
+   "slow": "a1.u01/0174fb33b4e6e167.mp3"
+  },
   "I have to go now. It was nice talking to you.": {
    "normal": "a2_1.u01/6ba71098cba20283.mp3",
    "slow": "a2_1.u01/e3971ad0488ff72d.mp3"
@@ -196,6 +852,22 @@
   "I have two brothers and one sister. I'm the oldest.": {
    "normal": "a2_1.u01/ad22add72dd7ea02.mp3",
    "slow": "a2_1.u01/9ebcffd70de6509f.mp3"
+  },
+  "I learned a lot from it.": {
+   "normal": "b1_1.u01/86dd7fb4747e707c.mp3",
+   "slow": "b1_1.u01/e56164176022d105.mp3"
+  },
+  "I like to ...": {
+   "normal": "a1.u01/6f636db51f723b63.mp3",
+   "slow": "a1.u01/e81a46238f42b861.mp3"
+  },
+  "I like to play football with my friends.": {
+   "normal": "a1.u01/90b4e66ddbda48e8.mp3",
+   "slow": "a1.u01/a874b407a3012dbd.mp3"
+  },
+  "I like to read in the evening.": {
+   "normal": "a1.u01/c84dd80fa000fce5.mp3",
+   "slow": "a1.u01/fc47e925db7b4f5a.mp3"
   },
   "I live in ...": {
    "normal": "a2_1.u01/d1b27be3c24ade3c.mp3",
@@ -213,9 +885,33 @@
    "normal": "a2_1.u01/1e5f4a538b781466.mp3",
    "slow": "a2_1.u01/33ab6a50a3509ff7.mp3"
   },
+  "I love breakfast on Friday.": {
+   "normal": "a1.u01/0158ae9472ebdf42.mp3",
+   "slow": "a1.u01/15bc41f74d2835f1.mp3"
+  },
   "I love tea. Me too!": {
    "normal": "a2_1.u01/840ca1f29cf392f7.mp3",
    "slow": "a2_1.u01/383838f5bf4b7257.mp3"
+  },
+  "I never ...": {
+   "normal": "a1.u01/bfa97037c567e555.mp3",
+   "slow": "a1.u01/4b3abb5777ab3b0d.mp3"
+  },
+  "I never drink coffee at night.": {
+   "normal": "a1.u01/0afcfaec625dc29b.mp3",
+   "slow": "a1.u01/99642a1c23d69ca5.mp3"
+  },
+  "I never have breakfast!": {
+   "normal": "a1.u01/c941c05cc07445d6.mp3",
+   "slow": "a1.u01/f57f58912610e21c.mp3"
+  },
+  "I never watch TV.": {
+   "normal": "a1.u01/50d3162a631f1767.mp3",
+   "slow": "a1.u01/b26e2209313fc0f9.mp3"
+  },
+  "I read every day.": {
+   "normal": "a1.u01/c60eba79eef06caf.mp3",
+   "slow": "a1.u01/26f7224d54d90b3b.mp3"
   },
   "I really like ...": {
    "normal": "a2_1.u01/3a61c1c00ece315d.mp3",
@@ -229,9 +925,93 @@
    "normal": "a2_1.u01/5102c90c607463ef.mp3",
    "slow": "a2_1.u01/5b3e357f5561051a.mp3"
   },
+  "I see where you're coming from, but I disagree.": {
+   "normal": "b2_1.u01/605d4240b00466e3.mp3",
+   "slow": "b2_1.u01/5afc9e60861a0dcf.mp3"
+  },
+  "I see where you're coming from, but I'm not sure I agree.": {
+   "normal": "b2_1.u01/2e64f11398f46e2d.mp3",
+   "slow": "b2_1.u01/4d561e94ea49f6a0.mp3"
+  },
+  "I see where you're coming from.": {
+   "normal": "b2_1.u01/7ffce0ca52d77e45.mp3",
+   "slow": "b2_1.u01/d454135c0a41c4b8.mp3"
+  },
+  "I sometimes ...": {
+   "normal": "a1.u01/2c5ec246b169ad55.mp3",
+   "slow": "a1.u01/d94cb5418fdebaaa.mp3"
+  },
+  "I sometimes cook dinner.": {
+   "normal": "a1.u01/c42429c08cb26941.mp3",
+   "slow": "a1.u01/3e7ac5491fcbdedb.mp3"
+  },
+  "I start work at ...": {
+   "normal": "a1.u01/f9e9e4f2e5fc787c.mp3",
+   "slow": "a1.u01/44b9f7a79928c488.mp3"
+  },
+  "I start work at half past eight.": {
+   "normal": "a1.u01/9c7ae9c884eeec71.mp3",
+   "slow": "a1.u01/6193d97e8e2e26c1.mp3"
+  },
+  "I start work at seven thirty, and I finish work at one.": {
+   "normal": "a1.u01/38656c8573ea3c54.mp3",
+   "slow": "a1.u01/978a80de4172cf09.mp3"
+  },
   "I teach maths at a school in this street.": {
    "normal": "a2_1.u01/989ecc11c5776718.mp3",
    "slow": "a2_1.u01/311f6532564ac2d2.mp3"
+  },
+  "I usually ...": {
+   "normal": "a1.u01/72df91a236843c61.mp3",
+   "slow": "a1.u01/f0a6ecba2b716f8e.mp3"
+  },
+  "I usually pray, and then I have breakfast.": {
+   "normal": "a1.u01/f3421808577fb3b3.mp3",
+   "slow": "a1.u01/1a5d313c9564ed29.mp3"
+  },
+  "I usually read, and I sometimes go to the market on foot.": {
+   "normal": "a1.u01/eb7a41a6c01bfede.mp3",
+   "slow": "a1.u01/a9198baad42c78d0.mp3"
+  },
+  "I usually read.": {
+   "normal": "a1.u01/d6a1f7b57f0bfe83.mp3",
+   "slow": "a1.u01/0d6ab9f57ab7662c.mp3"
+  },
+  "I usually walk to work.": {
+   "normal": "a1.u01/714f3195200e2ebf.mp3",
+   "slow": "a1.u01/21da07ef45848fe9.mp3"
+  },
+  "I visit my parents at the weekend.": {
+   "normal": "a1.u01/f83dfb55615b62a6.mp3",
+   "slow": "a1.u01/44cfb070c1316f28.mp3"
+  },
+  "I was about to ...": {
+   "normal": "b1_1.u01/359d12f5a1d0307e.mp3",
+   "slow": "b1_1.u01/e0d073f608745c3b.mp3"
+  },
+  "I was about to leave when he called me.": {
+   "normal": "b1_1.u01/7a9f3fee19490c31.mp3",
+   "slow": "b1_1.u01/d7ea9e023061be78.mp3"
+  },
+  "I was about to take a taxi to the hotel when my phone died.": {
+   "normal": "b1_1.u01/229b0fd9e1a8e16e.mp3",
+   "slow": "b1_1.u01/fefc647f9087b082.mp3"
+  },
+  "I was really nervous.": {
+   "normal": "b1_1.u01/77b6521149d1e966.mp3",
+   "slow": "b1_1.u01/727664e51cb1de70.mp3"
+  },
+  "I was so relieved.": {
+   "normal": "b1_1.u01/a3ae9ed44e07bc0e.mp3",
+   "slow": "b1_1.u01/ccb83fd755b9032a.mp3"
+  },
+  "I was waiting outside the office when, suddenly, the power went off.": {
+   "normal": "b1_1.u01/b6212725b19b2fcb.mp3",
+   "slow": "b1_1.u01/73dbba76872d9aab.mp3"
+  },
+  "I won the prize. I couldn't believe it!": {
+   "normal": "b1_1.u01/5b1b900ccee61620.mp3",
+   "slow": "b1_1.u01/08e24ebecfd0e61c.mp3"
   },
   "I work as a ...": {
    "normal": "a2_1.u01/8b046eb073f882e0.mp3",
@@ -249,9 +1029,49 @@
    "normal": "a2_1.u01/ba9b115c2c44b4a9.mp3",
    "slow": "a2_1.u01/884210720c980109.mp3"
   },
+  "I'd argue that ...": {
+   "normal": "b2_1.u01/3fab476176bf532c.mp3",
+   "slow": "b2_1.u01/207a602c80956293.mp3"
+  },
+  "I'd argue that apps can teach a language better than a classroom.": {
+   "normal": "b2_1.u01/ec6ba3ab01fb3cc1.mp3",
+   "slow": "b2_1.u01/e1507cd61c069ec5.mp3"
+  },
+  "I'd argue that apps can teach a language better than a classroom. Sorry to interrupt, but do you have any evidence for that? I'm fairly certain that daily practice matters more than long classes. On the one hand, a class meets twice a week. On the other hand, an app is with you every day. That's not always the case. Many people download an app and stop after a week. True, but let's look at it another way. If schools used apps for homework, students would practise every day. It's hard to say. A teacher can see when you're lost; an app can't. Well, we'll have to agree to disagree. All things considered, I think a mix is best: a teacher for guidance, and an app for practice.": {
+   "normal": "b2_1.u01/c858741a642602eb.mp3",
+   "slow": "b2_1.u01/41c576336d16e910.mp3"
+  },
+  "I'd argue that offices are still important.": {
+   "normal": "b2_1.u01/f69338936c8c315f.mp3",
+   "slow": "b2_1.u01/cb18ff091c418093.mp3"
+  },
+  "I'll never forget ...": {
+   "normal": "b1_1.u01/8524e0f9923ec740.mp3",
+   "slow": "b1_1.u01/06572ddbf34963f7.mp3"
+  },
+  "I'll never forget my first day at work.": {
+   "normal": "b1_1.u01/876d0e163499b89b.mp3",
+   "slow": "b1_1.u01/7b4d5445265eb70c.mp3"
+  },
+  "I'm ...": {
+   "normal": "pre_a1.u01/0d0fba51de15324a.mp3",
+   "slow": "pre_a1.u01/6fbe26deb87869f3.mp3"
+  },
+  "I'm ... years old.": {
+   "normal": "pre_a1.u01/95407df2d372d519.mp3",
+   "slow": "pre_a1.u01/7d98b9b8ae0ee696.mp3"
+  },
   "I'm Lina.": {
    "normal": "a2_1.u01/2857deb027defb67.mp3",
    "slow": "a2_1.u01/d155df712463b762.mp3"
+  },
+  "I'm Mona.": {
+   "normal": "pre_a1.u01/e1f8e7879cc4acd3.mp3",
+   "slow": "pre_a1.u01/5a7da6186eca431a.mp3"
+  },
+  "I'm Mr Adam.": {
+   "normal": "pre_a1.u01/36d461f8e41fdf92.mp3",
+   "slow": "pre_a1.u01/ffdf2bce4b5f143a.mp3"
   },
   "I'm a student at the university.": {
    "normal": "a2_1.u01/68632ec128975cd0.mp3",
@@ -261,9 +1081,45 @@
    "normal": "a2_1.u01/1dc0fa25d41e2ec6.mp3",
    "slow": "a2_1.u01/f4bf8cbc537a19c1.mp3"
   },
+  "I'm fairly certain that ...": {
+   "normal": "b2_1.u01/8d9a38fc13e1db5d.mp3",
+   "slow": "b2_1.u01/03924545ccdf6ede.mp3"
+  },
+  "I'm fairly certain that daily practice matters more than long classes.": {
+   "normal": "b2_1.u01/6f7d547308e28553.mp3",
+   "slow": "b2_1.u01/332890b1d3027584.mp3"
+  },
+  "I'm fairly certain that productivity goes up.": {
+   "normal": "b2_1.u01/2c3bbf6a6f05800a.mp3",
+   "slow": "b2_1.u01/86016693a1315113.mp3"
+  },
+  "I'm fine, thank you.": {
+   "normal": "pre_a1.u01/2ccb1eaf6c55b416.mp3",
+   "slow": "pre_a1.u01/6f6d9f7416d72a95.mp3"
+  },
+  "I'm fine, thank you. And you?": {
+   "normal": "pre_a1.u01/aed7d419d484cb43.mp3",
+   "slow": "pre_a1.u01/6ac9f3eae63dda2d.mp3"
+  },
+  "I'm fine.": {
+   "normal": "pre_a1.u01/08ffa71b1563f5ac.mp3",
+   "slow": "pre_a1.u01/c40a064c69d9e0ac.mp3"
+  },
+  "I'm fine. And you?": {
+   "normal": "pre_a1.u01/a4559e4401c093f3.mp3",
+   "slow": "pre_a1.u01/10e49ad13328a3a5.mp3"
+  },
+  "I'm forty years old.": {
+   "normal": "pre_a1.u01/e181512697039e7e.mp3",
+   "slow": "pre_a1.u01/edac193ffab25f64.mp3"
+  },
   "I'm from ...": {
-   "normal": "a2_1.u01/3054dc98d8b5cd0f.mp3",
-   "slow": "a2_1.u01/4a8f46ed76de13ce.mp3"
+   "normal": "pre_a1.u01/de358fb3f74f1e7e.mp3",
+   "slow": "pre_a1.u01/9261cf302cf374bc.mp3"
+  },
+  "I'm from Gaza.": {
+   "normal": "pre_a1.u01/2db89900fa906077.mp3",
+   "slow": "pre_a1.u01/02aa6918b104362f.mp3"
   },
   "I'm from Gaza. How about you?": {
    "normal": "a2_1.u01/e0a1cbfb8d644f35.mp3",
@@ -297,6 +1153,14 @@
    "normal": "a2_1.u01/b9bf29b142cb1be2.mp3",
    "slow": "a2_1.u01/c8a937ebb3dcacf7.mp3"
   },
+  "I'm not sure I agree.": {
+   "normal": "b2_1.u01/2edcc8f224c93255.mp3",
+   "slow": "b2_1.u01/07cf47154fc8f2e9.mp3"
+  },
+  "I'm not sure I agree. It depends on the job.": {
+   "normal": "b2_1.u01/83af8287b4ef0d11.mp3",
+   "slow": "b2_1.u01/c63bda61e7ca4b62.mp3"
+  },
   "I'm not very good at ...": {
    "normal": "a2_1.u01/6007ab9e378ebe05.mp3",
    "slow": "a2_1.u01/ec67515f508ec2db.mp3"
@@ -313,6 +1177,34 @@
    "normal": "a2_1.u01/b30a2049c3e5c072.mp3",
    "slow": "a2_1.u01/7c7acdcaf4055583.mp3"
   },
+  "I'm twelve years old.": {
+   "normal": "pre_a1.u01/ce21d63f4b27ca8f.mp3",
+   "slow": "pre_a1.u01/bee9bd906fb0dca2.mp3"
+  },
+  "I'm very busy.": {
+   "normal": "a1.u01/ca43f7c83e422453.mp3",
+   "slow": "a1.u01/1e7ba7a405e91b1a.mp3"
+  },
+  "If everyone ..., ... would ...": {
+   "normal": "b2_1.u01/7d701bbadc5acd3b.mp3",
+   "slow": "b2_1.u01/91593f7ec3388c3a.mp3"
+  },
+  "If everyone worked from home, half of them would lose a day's work every week.": {
+   "normal": "b2_1.u01/905e7ef7cd404212.mp3",
+   "slow": "b2_1.u01/b95171051760f4b8.mp3"
+  },
+  "If everyone worked from home, the roads would be empty.": {
+   "normal": "b2_1.u01/36217cd190421a61.mp3",
+   "slow": "b2_1.u01/df44594b0ecc56ac.mp3"
+  },
+  "If schools used apps for homework, students would practise every day.": {
+   "normal": "b2_1.u01/de48454e86e8ab34.mp3",
+   "slow": "b2_1.u01/76ac527c74e09557.mp3"
+  },
+  "If you were a manager, what would you do?": {
+   "normal": "b2_1.u01/27f5017fc2de82f1.mp3",
+   "slow": "b2_1.u01/c9b967a1b3f2e0b0.mp3"
+  },
   "In my free time, I ...": {
    "normal": "a2_1.u01/e57eca97a5d5fb22.mp3",
    "slow": "a2_1.u01/323175802d186c09.mp3"
@@ -325,25 +1217,209 @@
    "normal": "a2_1.u01/cea214f719befce0.mp3",
    "slow": "a2_1.u01/cff8313b44940041.mp3"
   },
+  "In the end, ...": {
+   "normal": "b1_1.u01/ec78482ffaeedf6c.mp3",
+   "slow": "b1_1.u01/c227b9969c03a45a.mp3"
+  },
+  "In the end, it turned out that they liked me, and I got the job.": {
+   "normal": "b1_1.u01/b8bc0383aff539eb.mp3",
+   "slow": "b1_1.u01/479066c6ed60680d.mp3"
+  },
+  "In the end, it was a great day.": {
+   "normal": "b1_1.u01/33275ba7ec0c2ef1.mp3",
+   "slow": "b1_1.u01/c92c4f0f3d059dd1.mp3"
+  },
+  "In the evening, ...": {
+   "normal": "a1.u01/6bfbb019038d7f22.mp3",
+   "slow": "a1.u01/17fe120b4ea7c889.mp3"
+  },
+  "In the evening, I sometimes cook, and I go to bed at ten.": {
+   "normal": "a1.u01/ff06cc018aab2808.mp3",
+   "slow": "a1.u01/c57742a3daa11022.mp3"
+  },
+  "In the evening, I watch TV.": {
+   "normal": "a1.u01/b96be3339070e6b1.mp3",
+   "slow": "a1.u01/70778b625271b054.mp3"
+  },
+  "In the garden?": {
+   "normal": "b1_1.u01/3a22866fff97113d.mp3",
+   "slow": "b1_1.u01/0cd67827a86c76b4.mp3"
+  },
+  "Interesting. Do you have any evidence for that?": {
+   "normal": "b2_1.u01/4605a4a87fcbef6d.mp3",
+   "slow": "b2_1.u01/3edc45ffd7069e81.mp3"
+  },
+  "Is it the same for every job?": {
+   "normal": "b2_1.u01/debe41494742db29.mp3",
+   "slow": "b2_1.u01/acdb4fa97ccfbbcf.mp3"
+  },
+  "It depends on ...": {
+   "normal": "b2_1.u01/381dbf9e4ac4cb03.mp3",
+   "slow": "b2_1.u01/e7c923ae5e8aee27.mp3"
+  },
+  "It depends on the type of work.": {
+   "normal": "b2_1.u01/56226f90beccd4f9.mp3",
+   "slow": "b2_1.u01/5be4ac6139b2b628.mp3"
+  },
+  "It happened when ...": {
+   "normal": "b1_1.u01/21f29b5a50ec538e.mp3",
+   "slow": "b1_1.u01/eebdc116bea5f0d8.mp3"
+  },
+  "It happened when I was a student.": {
+   "normal": "b1_1.u01/4d9e5599b319beb7.mp3",
+   "slow": "b1_1.u01/1220ad4bc5a97f08.mp3"
+  },
+  "It happened when I was twenty-two.": {
+   "normal": "b1_1.u01/2fadd0e19eff309c.mp3",
+   "slow": "b1_1.u01/3ea29ece572119a1.mp3"
+  },
+  "It takes ... minutes.": {
+   "normal": "a1.u01/71b90711ebe93d7d.mp3",
+   "slow": "a1.u01/c408b64236fcbdbd.mp3"
+  },
+  "It takes forty minutes.": {
+   "normal": "a1.u01/d47ed44d5fefd682.mp3",
+   "slow": "a1.u01/08c986679edde7df.mp3"
+  },
+  "It takes twenty minutes by bus.": {
+   "normal": "a1.u01/c7af44553363be3d.mp3",
+   "slow": "a1.u01/7cb22dfc9bce1748.mp3"
+  },
+  "It takes twenty minutes.": {
+   "normal": "a1.u01/1ba4fa9377f61179.mp3",
+   "slow": "a1.u01/289b6a9a973dcaa0.mp3"
+  },
+  "It turned out that ...": {
+   "normal": "b1_1.u01/3ac294b1325fd961.mp3",
+   "slow": "b1_1.u01/69798fbb9307c9bd.mp3"
+  },
+  "It turned out that the shop was closed.": {
+   "normal": "b1_1.u01/d3b7de8847341489.mp3",
+   "slow": "b1_1.u01/ba9ae63fe7e22de0.mp3"
+  },
+  "It was a strange day, but it was worth it.": {
+   "normal": "b1_1.u01/d618858b8fb6e4c1.mp3",
+   "slow": "b1_1.u01/ca804cd81f62dafa.mp3"
+  },
+  "It was difficult, but I learned a lot from it.": {
+   "normal": "b1_1.u01/a71dfa0b5db6c900.mp3",
+   "slow": "b1_1.u01/83e3ceab3de06879.mp3"
+  },
   "It was nice talking to you.": {
    "normal": "a2_1.u01/2d825d376cc9a4ee.mp3",
    "slow": "a2_1.u01/415c1cb591645c5d.mp3"
+  },
+  "It was the first time I ...": {
+   "normal": "b1_1.u01/c82affcf03f7caa4.mp3",
+   "slow": "b1_1.u01/9f8ea890185c6f33.mp3"
+  },
+  "It was the first time I spoke English with a tourist.": {
+   "normal": "b1_1.u01/30da6731a1d0e343.mp3",
+   "slow": "b1_1.u01/6569cf046a01d502.mp3"
+  },
+  "It was the first time I talked to a manager like a normal person.": {
+   "normal": "b1_1.u01/a67f8bd6fa7d6d54.mp3",
+   "slow": "b1_1.u01/9883837256e7472e.mp3"
+  },
+  "It was worth it.": {
+   "normal": "b1_1.u01/e198b5f4b6858767.mp3",
+   "slow": "b1_1.u01/7443ea118aef8c19.mp3"
+  },
+  "It was, how can I put it, a strange feeling.": {
+   "normal": "b1_1.u01/85e186f71ffdbf41.mp3",
+   "slow": "b1_1.u01/97b7aeec78a6ed7a.mp3"
   },
   "It's Huda.": {
    "normal": "a2_1.u01/0412481d8bc1e04d.mp3",
    "slow": "a2_1.u01/bbecf356e16beb2c.mp3"
   },
+  "It's hard to say.": {
+   "normal": "b2_1.u01/36ebec772552bbbe.mp3",
+   "slow": "b2_1.u01/be23f9f14ebce975.mp3"
+  },
+  "It's worth bearing in mind that ...": {
+   "normal": "b2_1.u01/e5de561a718164c4.mp3",
+   "slow": "b2_1.u01/5f380db73503efe3.mp3"
+  },
+  "It's worth bearing in mind that power cuts are common here.": {
+   "normal": "b2_1.u01/0820ca28c8053838.mp3",
+   "slow": "b2_1.u01/6b17271258bcfacc.mp3"
+  },
+  "Karim|After that, I usually visit my parents.": {
+   "normal": "a1.u01/d695a346ad980b83.mp3",
+   "slow": "a1.u01/f43b693ed917791d.mp3"
+  },
+  "Karim|At the weekend, I get up late, at nine.": {
+   "normal": "a1.u01/0aff0602edf828f5.mp3",
+   "slow": "a1.u01/e6b9268cc7047065.mp3"
+  },
+  "Karim|By bus.": {
+   "normal": "a1.u01/44983898498454b1.mp3",
+   "slow": "a1.u01/d92e5b81b7c6b3fc.mp3"
+  },
+  "Karim|I like to play football with my friends.": {
+   "normal": "a1.u01/90b4e66ddbda48e8.mp3",
+   "slow": "a1.u01/a874b407a3012dbd.mp3"
+  },
+  "Karim|I never watch TV.": {
+   "normal": "a1.u01/50d3162a631f1767.mp3",
+   "slow": "a1.u01/b26e2209313fc0f9.mp3"
+  },
+  "Karim|It takes forty minutes.": {
+   "normal": "a1.u01/d47ed44d5fefd682.mp3",
+   "slow": "a1.u01/08c986679edde7df.mp3"
+  },
+  "Karim|Sorry, can you speak slowly, please?": {
+   "normal": "a1.u01/fd6fe2d67691666a.mp3",
+   "slow": "a1.u01/9666bd7c4ab485ed.mp3"
+  },
+  "Karim|Then I have a big breakfast with my family.": {
+   "normal": "a1.u01/ff074d60f50dccbe.mp3",
+   "slow": "a1.u01/8e0627869c160674.mp3"
+  },
+  "Karim|They live near the sea.": {
+   "normal": "a1.u01/e4a6553000287755.mp3",
+   "slow": "a1.u01/454e665e9d82c246.mp3"
+  },
+  "Karim|What about you?": {
+   "normal": "a1.u01/a78ebfab8d752d7e.mp3",
+   "slow": "a1.u01/022825f7cc530277.mp3"
+  },
   "Let me introduce myself.": {
    "normal": "a2_1.u01/43eb1f6d0828709c.mp3",
    "slow": "a2_1.u01/aa2e87f03d46c35b.mp3"
+  },
+  "Let me think ...": {
+   "normal": "b1_1.u01/59cfc6e1a7e4f953.mp3",
+   "slow": "b1_1.u01/e336e2156545fc38.mp3"
   },
   "Let me think...": {
    "normal": "a2_1.u01/240fae868c22769e.mp3",
    "slow": "a2_1.u01/4db15752f4aea142.mp3"
   },
+  "Let's look at it another way.": {
+   "normal": "b2_1.u01/d282d6610f8bdbb0.mp3",
+   "slow": "b2_1.u01/aeee25b000ffdc1b.mp3"
+  },
+  "Let's look at it another way: what about the children?": {
+   "normal": "b2_1.u01/81d56b9edc48fdc0.mp3",
+   "slow": "b2_1.u01/85c9820a0edfbf95.mp3"
+  },
+  "Lina|A teacher can see when you're lost; an app can't.": {
+   "normal": "b2_1.u01/e4ade6c66f1262f3.mp3",
+   "slow": "b2_1.u01/19f8369395cfb983.mp3"
+  },
+  "Lina|All things considered, I think a mix is best: a teacher for guidance, and an app for practice.": {
+   "normal": "b2_1.u01/8c75df093ba13367.mp3",
+   "slow": "b2_1.u01/cd9a4e877c2db9bf.mp3"
+  },
   "Lina|And you?": {
    "normal": "a2_1.u01/1b0d36a05b2a2615.mp3",
    "slow": "a2_1.u01/5cb1935238c9ee04.mp3"
+  },
+  "Lina|Goodbye, Sara.": {
+   "normal": "pre_a1.u01/2e1e14af7d6e0281.mp3",
+   "slow": "pre_a1.u01/18a2c66c6b5e8f78.mp3"
   },
   "Lina|Great!": {
    "normal": "a2_1.u01/72f0688e2946b163.mp3",
@@ -353,9 +1429,21 @@
    "normal": "a2_1.u01/82330367b43dae5d.mp3",
    "slow": "a2_1.u01/4aa7648659078b66.mp3"
   },
+  "Lina|Hi!": {
+   "normal": "pre_a1.u01/8ccdf2dac19da82f.mp3",
+   "slow": "pre_a1.u01/8648e7c6f518442d.mp3"
+  },
+  "Lina|His name is Ali.": {
+   "normal": "pre_a1.u01/262c833b9cbfa557.mp3",
+   "slow": "pre_a1.u01/c8357893d05e608e.mp3"
+  },
   "Lina|How about you?": {
    "normal": "a2_1.u01/d8b265d49745a9a5.mp3",
    "slow": "a2_1.u01/13fb2c8d81ee4a5d.mp3"
+  },
+  "Lina|How are you?": {
+   "normal": "pre_a1.u01/ef3f92787b5fdc21.mp3",
+   "slow": "pre_a1.u01/fb33b652c7861ae5.mp3"
   },
   "Lina|I work as a nurse at the hospital.": {
    "normal": "a2_1.u01/ba9b115c2c44b4a9.mp3",
@@ -365,6 +1453,10 @@
    "normal": "a2_1.u01/2857deb027defb67.mp3",
    "slow": "a2_1.u01/d155df712463b762.mp3"
   },
+  "Lina|I'm fine.": {
+   "normal": "pre_a1.u01/08ffa71b1563f5ac.mp3",
+   "slow": "pre_a1.u01/c40a064c69d9e0ac.mp3"
+  },
   "Lina|I'm from Nablus, but I live in Gaza now.": {
    "normal": "a2_1.u01/707388b90dafff08.mp3",
    "slow": "a2_1.u01/00d295472db9a401.mp3"
@@ -372,6 +1464,14 @@
   "Lina|It was nice talking to you.": {
    "normal": "a2_1.u01/2d825d376cc9a4ee.mp3",
    "slow": "a2_1.u01/415c1cb591645c5d.mp3"
+  },
+  "Lina|It's hard to say.": {
+   "normal": "b2_1.u01/36ebec772552bbbe.mp3",
+   "slow": "b2_1.u01/be23f9f14ebce975.mp3"
+  },
+  "Lina|Many people download an app and stop after a week.": {
+   "normal": "b2_1.u01/c81fba58e5b5d1a7.mp3",
+   "slow": "b2_1.u01/e62f14e20aff0533.mp3"
   },
   "Lina|Nice to meet you.": {
    "normal": "a2_1.u01/da3c5a3f24aff2b5.mp3",
@@ -381,61 +1481,221 @@
    "normal": "a2_1.u01/ea8cc8f65e01681a.mp3",
    "slow": "a2_1.u01/6cd6d4b39fca8e77.mp3"
   },
+  "Lina|See you tomorrow.": {
+   "normal": "pre_a1.u01/45ec15b587ff5977.mp3",
+   "slow": "pre_a1.u01/09be8a5a44ae4648.mp3"
+  },
   "Lina|See you!": {
    "normal": "a2_1.u01/a1364de6c93a5b7e.mp3",
    "slow": "a2_1.u01/62c6732c8fcab393.mp3"
+  },
+  "Lina|Sorry to interrupt, but do you have any evidence for that?": {
+   "normal": "b2_1.u01/b6623981dde148e1.mp3",
+   "slow": "b2_1.u01/c0ed4a32d9f86187.mp3"
   },
   "Lina|Sorry, my bus is here.": {
    "normal": "a2_1.u01/2e32e7cc03b06016.mp3",
    "slow": "a2_1.u01/34032afa6477ea71.mp3"
   },
+  "Lina|That's not always the case.": {
+   "normal": "b2_1.u01/0a79f9979b6b986b.mp3",
+   "slow": "b2_1.u01/5440d0cedb579319.mp3"
+  },
+  "Lina|This is my brother.": {
+   "normal": "pre_a1.u01/cdad1abab27f043a.mp3",
+   "slow": "pre_a1.u01/a3c782811d479aab.mp3"
+  },
   "Lina|Yes, just around the corner.": {
    "normal": "a2_1.u01/ef9080c431691b95.mp3",
    "slow": "a2_1.u01/278e837b0806acec.mp3"
   },
+  "Luckily, ...": {
+   "normal": "b1_1.u01/378b9198ce97940e.mp3",
+   "slow": "b1_1.u01/68bf5e44a2be6f9a.mp3"
+  },
+  "Luckily, a kind man helped us.": {
+   "normal": "b1_1.u01/f7a794e099976074.mp3",
+   "slow": "b1_1.u01/01bb6e68d29289cb.mp3"
+  },
+  "Luckily, there are always kind people.": {
+   "normal": "b1_1.u01/5081a3e6d3bb55f7.mp3",
+   "slow": "b1_1.u01/732403a5673ff1bd.mp3"
+  },
+  "Many people download an app and stop after a week.": {
+   "normal": "b2_1.u01/c81fba58e5b5d1a7.mp3",
+   "slow": "b2_1.u01/e62f14e20aff0533.mp3"
+  },
+  "Maya|As a result, she was exhausted before she even started.": {
+   "normal": "b2_1.u01/00312dc9eef157b9.mp3",
+   "slow": "b2_1.u01/9fbcbbc426a49cef.mp3"
+  },
+  "Maya|As far as I'm concerned, working from home is the best change of the last ten years.": {
+   "normal": "b2_1.u01/02b61098f45049f7.mp3",
+   "slow": "b2_1.u01/718556f84be3ce42.mp3"
+  },
+  "Maya|For instance, my cousin used to spend two hours on the road.": {
+   "normal": "b2_1.u01/04fb2059dea124fe.mp3",
+   "slow": "b2_1.u01/ff120ca0e0d41b53.mp3"
+  },
+  "Maya|Having said that, it depends on the person.": {
+   "normal": "b2_1.u01/ce80b36706f67a61.mp3",
+   "slow": "b2_1.u01/313dcbf235e17f94.mp3"
+  },
+  "Maya|So what you're saying is the problem is the infrastructure, not the idea.": {
+   "normal": "b2_1.u01/e7388ca62a05a7d1.mp3",
+   "slow": "b2_1.u01/a7233b366a001138.mp3"
+  },
+  "Maya|Some people need the office.": {
+   "normal": "b2_1.u01/6f08fbe24f42b73d.mp3",
+   "slow": "b2_1.u01/90adb5a4798fb2e9.mp3"
+  },
+  "Maya|The main reason is that people save hours every day.": {
+   "normal": "b2_1.u01/1fc93d0c17108779.mp3",
+   "slow": "b2_1.u01/1d41aee0e72bd733.mp3"
+  },
   "Me too!": {
-   "normal": "a2_1.u01/23d8c742354e2989.mp3",
-   "slow": "a2_1.u01/919cf0dd5a633edd.mp3"
+   "normal": "a1.u01/7b2cdd475a1c5a8e.mp3",
+   "slow": "a1.u01/6e207eebd8d9ca27.mp3"
   },
   "Me too.": {
    "normal": "a2_1.u01/9d4808f6c1126078.mp3",
    "slow": "a2_1.u01/c46aa955531ee4b2.mp3"
+  },
+  "Mona|And in the evening?": {
+   "normal": "a1.u01/b1080126a67f0c8b.mp3",
+   "slow": "a1.u01/549bdde4dc06845a.mp3"
+  },
+  "Mona|How do you go there?": {
+   "normal": "a1.u01/978e6cfd07a9622c.mp3",
+   "slow": "a1.u01/1d0882831d14d131.mp3"
+  },
+  "Mona|I love breakfast on Friday.": {
+   "normal": "a1.u01/0158ae9472ebdf42.mp3",
+   "slow": "a1.u01/15bc41f74d2835f1.mp3"
+  },
+  "Mona|I usually read, and I sometimes go to the market on foot.": {
+   "normal": "a1.u01/eb7a41a6c01bfede.mp3",
+   "slow": "a1.u01/a9198baad42c78d0.mp3"
+  },
+  "Mona|I usually read.": {
+   "normal": "a1.u01/d6a1f7b57f0bfe83.mp3",
+   "slow": "a1.u01/0d6ab9f57ab7662c.mp3"
+  },
+  "Mona|Me too!": {
+   "normal": "a1.u01/7b2cdd475a1c5a8e.mp3",
+   "slow": "a1.u01/6e207eebd8d9ca27.mp3"
+  },
+  "Mona|Of course!": {
+   "normal": "a1.u01/b764f7c313f75322.mp3",
+   "slow": "a1.u01/6e1851e6e03765d1.mp3"
+  },
+  "Mona|What do you do at the weekend, Karim?": {
+   "normal": "a1.u01/f1655e5ef0429532.mp3",
+   "slow": "a1.u01/19cfe4484677e718.mp3"
+  },
+  "My best trip? Let me think ...": {
+   "normal": "b1_1.u01/a489ce71447c3643.mp3",
+   "slow": "b1_1.u01/dcf5b74eedfac613.mp3"
   },
   "My favourite food? Let me think... maqluba!": {
    "normal": "a2_1.u01/0596fbce764c6ada.mp3",
    "slow": "a2_1.u01/6653d397be6f8a45.mp3"
   },
   "My name is ...": {
-   "normal": "a2_1.u01/962f32fcf21e1f8b.mp3",
-   "slow": "a2_1.u01/b8b03fdbd2664a69.mp3"
+   "normal": "pre_a1.u01/263b567d1ccd10f7.mp3",
+   "slow": "pre_a1.u01/24632a3b7ab487b5.mp3"
   },
   "My name is Ahmad.": {
-   "normal": "a2_1.u01/6796c66538e12f7d.mp3",
-   "slow": "a2_1.u01/f020e6fe9222f511.mp3"
+   "normal": "pre_a1.u01/df0f4f084e0ffeb4.mp3",
+   "slow": "pre_a1.u01/cb22b97e0a5b2aa1.mp3"
   },
   "My name is Mohammed.": {
    "normal": "a2_1.u01/581146ac28bb379d.mp3",
    "slow": "a2_1.u01/78a087ab72e8b661.mp3"
   },
+  "My name is Omar.": {
+   "normal": "pre_a1.u01/87a9ae854a5e389d.mp3",
+   "slow": "pre_a1.u01/3dd9c5059f5421d8.mp3"
+  },
   "My name is Sami.": {
    "normal": "a2_1.u01/20acb5629228b7aa.mp3",
    "slow": "a2_1.u01/22a75066a5dd4f5d.mp3"
+  },
+  "Nice to meet you too, Lina.": {
+   "normal": "pre_a1.u01/2c634ecb418861fd.mp3",
+   "slow": "pre_a1.u01/2f05a4cccaa049e7.mp3"
   },
   "Nice to meet you too, Sara.": {
    "normal": "a2_1.u01/c49fec3e6fa50c04.mp3",
    "slow": "a2_1.u01/f79fdb6044098e26.mp3"
   },
   "Nice to meet you too.": {
-   "normal": "a2_1.u01/2423106d568d3c6b.mp3",
-   "slow": "a2_1.u01/d862db522a585ac7.mp3"
+   "normal": "pre_a1.u01/b7a85b81ca4e5126.mp3",
+   "slow": "pre_a1.u01/8222b82ac2481a31.mp3"
+  },
+  "Nice to meet you, Omar.": {
+   "normal": "pre_a1.u01/801102f39e947e46.mp3",
+   "slow": "pre_a1.u01/9f93b62bf09558ac.mp3"
   },
   "Nice to meet you.": {
-   "normal": "a2_1.u01/da3c5a3f24aff2b5.mp3",
-   "slow": "a2_1.u01/e0c111918a397631.mp3"
+   "normal": "pre_a1.u01/3db2e77ff1e32cf2.mp3",
+   "slow": "pre_a1.u01/b93576bfaa034cc4.mp3"
+  },
+  "No, what I mean is the bus was late.": {
+   "normal": "b1_1.u01/dfd1079ace3eb83f.mp3",
+   "slow": "b1_1.u01/8b38dd44f10f55c9.mp3"
+  },
+  "No.": {
+   "normal": "pre_a1.u01/47b395936e738511.mp3",
+   "slow": "pre_a1.u01/51070d97e2149741.mp3"
   },
   "Not really.": {
    "normal": "a2_1.u01/3142ba0e675b829b.mp3",
    "slow": "a2_1.u01/d27b1774cf679836.mp3"
+  },
+  "Nour|Do you remember it?": {
+   "normal": "b1_1.u01/bab2f7dbee225e09.mp3",
+   "slow": "b1_1.u01/b15d54fe02b65198.mp3"
+  },
+  "Nour|How did you feel?": {
+   "normal": "b1_1.u01/c113136489156969.mp3",
+   "slow": "b1_1.u01/5f1101e85445e568.mp3"
+  },
+  "Nour|I couldn't believe it!": {
+   "normal": "b1_1.u01/d05be0c73a8c16f0.mp3",
+   "slow": "b1_1.u01/0ca1289de0da95ff.mp3"
+  },
+  "Nour|In the garden?": {
+   "normal": "b1_1.u01/3a22866fff97113d.mp3",
+   "slow": "b1_1.u01/0cd67827a86c76b4.mp3"
+  },
+  "Nour|Oh no!": {
+   "normal": "b1_1.u01/06fa9f73decef417.mp3",
+   "slow": "b1_1.u01/388da092062871ac.mp3"
+  },
+  "Nour|Tell me about your first job interview.": {
+   "normal": "b1_1.u01/287560c2762e5201.mp3",
+   "slow": "b1_1.u01/652da91677bef2cb.mp3"
+  },
+  "Nour|That sounds amazing!": {
+   "normal": "b1_1.u01/06154ab7d80ce0b6.mp3",
+   "slow": "b1_1.u01/b713320dbad5c4ea.mp3"
+  },
+  "Nour|That's terrible.": {
+   "normal": "b1_1.u01/ada28e1d41b97ec2.mp3",
+   "slow": "b1_1.u01/2c30cd6dd266d4c7.mp3"
+  },
+  "Nour|What happened next?": {
+   "normal": "b1_1.u01/dc4adb09dc739280.mp3",
+   "slow": "b1_1.u01/200fac30103f8837.mp3"
+  },
+  "Nour|You must have been so happy.": {
+   "normal": "b1_1.u01/08e03d8dd05ee969.mp3",
+   "slow": "b1_1.u01/75a65abfa90344ef.mp3"
+  },
+  "Now I always carry a small map.": {
+   "normal": "b1_1.u01/9dd2fad11a456faf.mp3",
+   "slow": "b1_1.u01/bf301aef3f327c01.mp3"
   },
   "Now, this is my friend Huda.": {
    "normal": "a2_1.u01/cd3837035668aa2c.mp3",
@@ -445,6 +1705,10 @@
    "normal": "a2_1.u01/0cf2bc1fb9b25a20.mp3",
    "slow": "a2_1.u01/7a0c00981566f6e1.mp3"
   },
+  "O-M-A-R.": {
+   "normal": "pre_a1.u01/217b931564a183c8.mp3",
+   "slow": "pre_a1.u01/0610d887e117e94c.mp3"
+  },
   "OK, see you later!": {
    "normal": "a2_1.u01/3fbda93706ec6bfa.mp3",
    "slow": "a2_1.u01/c82e0d8365b51e17.mp3"
@@ -453,21 +1717,209 @@
    "normal": "a2_1.u01/8cc0a90350bc2bbf.mp3",
    "slow": "a2_1.u01/3a2261bd6cab7f97.mp3"
   },
+  "Of course!": {
+   "normal": "a1.u01/b764f7c313f75322.mp3",
+   "slow": "a1.u01/6e1851e6e03765d1.mp3"
+  },
   "Of course.": {
    "normal": "a2_1.u01/4d25e52d6702782a.mp3",
    "slow": "a2_1.u01/8555617ee1542d5d.mp3"
+  },
+  "Oh no!": {
+   "normal": "b1_1.u01/06fa9f73decef417.mp3",
+   "slow": "b1_1.u01/388da092062871ac.mp3"
+  },
+  "Oh no! That's terrible.": {
+   "normal": "b1_1.u01/0d734e6927af776c.mp3",
+   "slow": "b1_1.u01/d9770aca783baf0b.mp3"
+  },
+  "Oh, I'll never forget it.": {
+   "normal": "b1_1.u01/45da8c7c1bc262b9.mp3",
+   "slow": "b1_1.u01/fb366de15b5e7b24.mp3"
   },
   "Oh, hello!": {
    "normal": "a2_1.u01/ea8cc8f65e01681a.mp3",
    "slow": "a2_1.u01/6cd6d4b39fca8e77.mp3"
   },
+  "Oh, yes!": {
+   "normal": "pre_a1.u01/db37aa0a74dafe7b.mp3",
+   "slow": "pre_a1.u01/89343b8b8b8f0ebc.mp3"
+  },
+  "Omar|And it's worth bearing in mind that power cuts are common here.": {
+   "normal": "b2_1.u01/050c0a11702276fa.mp3",
+   "slow": "b2_1.u01/c1fb775e86ed05c2.mp3"
+  },
+  "Omar|Exactly.": {
+   "normal": "b2_1.u01/6cfdf382e151e0b5.mp3",
+   "slow": "b2_1.u01/16aff3d5c72a2316.mp3"
+  },
+  "Omar|Good morning.": {
+   "normal": "pre_a1.u01/ae8cd5d2dcfbe594.mp3",
+   "slow": "pre_a1.u01/bbb86c8b0341aea2.mp3"
+  },
+  "Omar|I couldn't agree more.": {
+   "normal": "b2_1.u01/5a2fb594326763f2.mp3",
+   "slow": "b2_1.u01/21ee63818517988f.mp3"
+  },
+  "Omar|I see where you're coming from, but I'm not sure I agree.": {
+   "normal": "b2_1.u01/2e64f11398f46e2d.mp3",
+   "slow": "b2_1.u01/4d561e94ea49f6a0.mp3"
+  },
+  "Omar|I'm forty years old.": {
+   "normal": "pre_a1.u01/e181512697039e7e.mp3",
+   "slow": "pre_a1.u01/edac193ffab25f64.mp3"
+  },
+  "Omar|I'm from Gaza.": {
+   "normal": "pre_a1.u01/d72e0d8ff04f2698.mp3",
+   "slow": "pre_a1.u01/f0072bedcd163b32.mp3"
+  },
+  "Omar|If everyone worked from home, half of them would lose a day's work every week.": {
+   "normal": "b2_1.u01/905e7ef7cd404212.mp3",
+   "slow": "b2_1.u01/b95171051760f4b8.mp3"
+  },
+  "Omar|My name is Omar.": {
+   "normal": "pre_a1.u01/87a9ae854a5e389d.mp3",
+   "slow": "pre_a1.u01/3dd9c5059f5421d8.mp3"
+  },
+  "Omar|Nice to meet you too.": {
+   "normal": "pre_a1.u01/1b573040a2531ed3.mp3",
+   "slow": "pre_a1.u01/a85cf227a370af7f.mp3"
+  },
+  "Omar|O-M-A-R.": {
+   "normal": "pre_a1.u01/217b931564a183c8.mp3",
+   "slow": "pre_a1.u01/0610d887e117e94c.mp3"
+  },
+  "Omar|That's a fair point, but the downside is that you never really leave work.": {
+   "normal": "b2_1.u01/cbd23f3037abfaf9.mp3",
+   "slow": "b2_1.u01/5ed51149f5abab58.mp3"
+  },
+  "Omar|The thing is, your kitchen becomes your office.": {
+   "normal": "b2_1.u01/e79731cdc5133109.mp3",
+   "slow": "b2_1.u01/f045311a14f5a859.mp3"
+  },
+  "Omar|To sum up, the idea is good, but the conditions aren't always ready.": {
+   "normal": "b2_1.u01/d1a4ecaceb3c4ac5.mp3",
+   "slow": "b2_1.u01/79017b1898d5a2f0.mp3"
+  },
+  "Omar|What makes you say that?": {
+   "normal": "b2_1.u01/233d3921f4045b0b.mp3",
+   "slow": "b2_1.u01/e096311ce7c6cc36.mp3"
+  },
+  "On Sunday I'm very busy.": {
+   "normal": "a1.u01/5c7d6e44b20f9dae.mp3",
+   "slow": "a1.u01/413c8eb31784add3.mp3"
+  },
+  "On the one hand, ...": {
+   "normal": "b2_1.u01/eac1f2e9a50b6437.mp3",
+   "slow": "b2_1.u01/803684918f95b5b5.mp3"
+  },
+  "On the one hand, a class meets twice a week.": {
+   "normal": "b2_1.u01/7e056efad066125c.mp3",
+   "slow": "b2_1.u01/f48025bcb1bf2c52.mp3"
+  },
+  "On the one hand, it saves money.": {
+   "normal": "b2_1.u01/cdd9f056a14cd0f7.mp3",
+   "slow": "b2_1.u01/1e8da32a09bc6cc8.mp3"
+  },
+  "On the other hand, ...": {
+   "normal": "b2_1.u01/d397ced2f8c3aff3.mp3",
+   "slow": "b2_1.u01/6d6edb23395c8ecc.mp3"
+  },
+  "On the other hand, an app is with you every day.": {
+   "normal": "b2_1.u01/e3a84380017f3afc.mp3",
+   "slow": "b2_1.u01/85bbb6bac551b0ef.mp3"
+  },
+  "On the other hand, it can be lonely.": {
+   "normal": "b2_1.u01/8632ea42a4e7c154.mp3",
+   "slow": "b2_1.u01/66db9bf01d6f8874.mp3"
+  },
+  "Please.": {
+   "normal": "pre_a1.u01/2fa93ad29ab0e524.mp3",
+   "slow": "pre_a1.u01/1d25ebc22d378461.mp3"
+  },
+  "Rami|Did that ever happen to you?": {
+   "normal": "b1_1.u01/d812389f6622ff6d.mp3",
+   "slow": "b1_1.u01/7e569a83eabad97e.mp3"
+  },
+  "Rami|Getting lost in a new city?": {
+   "normal": "b1_1.u01/03d10280c58544f8.mp3",
+   "slow": "b1_1.u01/2bf3aa04e6fc7143.mp3"
+  },
+  "Rami|Luckily, there are always kind people.": {
+   "normal": "b1_1.u01/5081a3e6d3bb55f7.mp3",
+   "slow": "b1_1.u01/732403a5673ff1bd.mp3"
+  },
+  "Rami|Unfortunately, that always happens at the worst time.": {
+   "normal": "b1_1.u01/10e92225556fa5f8.mp3",
+   "slow": "b1_1.u01/a084929d60051dda.mp3"
+  },
+  "Rana|After that, I have lunch with my children.": {
+   "normal": "a1.u01/3322fd9370609d26.mp3",
+   "slow": "a1.u01/8fef1ae4b82d3de5.mp3"
+  },
+  "Rana|Every day?": {
+   "normal": "a1.u01/951997f2698c8cac.mp3",
+   "slow": "a1.u01/7bacb0e61823caa2.mp3"
+  },
+  "Rana|I get up at five thirty.": {
+   "normal": "a1.u01/f36b16c1086dc81c.mp3",
+   "slow": "a1.u01/629d2733a6dd5a61.mp3"
+  },
+  "Rana|I go to work at seven.": {
+   "normal": "a1.u01/bec31208f884cef2.mp3",
+   "slow": "a1.u01/f3e6a322b8be0149.mp3"
+  },
+  "Rana|I start work at seven thirty, and I finish work at one.": {
+   "normal": "a1.u01/38656c8573ea3c54.mp3",
+   "slow": "a1.u01/978a80de4172cf09.mp3"
+  },
+  "Rana|I usually pray, and then I have breakfast.": {
+   "normal": "a1.u01/f3421808577fb3b3.mp3",
+   "slow": "a1.u01/1a5d313c9564ed29.mp3"
+  },
+  "Rana|In the evening, I sometimes cook, and I go to bed at ten.": {
+   "normal": "a1.u01/ff06cc018aab2808.mp3",
+   "slow": "a1.u01/c57742a3daa11022.mp3"
+  },
+  "Rana|It takes twenty minutes by bus.": {
+   "normal": "a1.u01/c7af44553363be3d.mp3",
+   "slow": "a1.u01/7cb22dfc9bce1748.mp3"
+  },
+  "Rana|Really?": {
+   "normal": "a1.u01/40d2d1dfdda92fb9.mp3",
+   "slow": "a1.u01/bd8fbb57742704b5.mp3"
+  },
+  "Rana|What about you?": {
+   "normal": "a1.u01/edfdf18b9f84b88f.mp3",
+   "slow": "a1.u01/914f89b62cc30632.mp3"
+  },
+  "Rana|Yes.": {
+   "normal": "a1.u01/4a2004d4b3169ba6.mp3",
+   "slow": "a1.u01/5a1dcc644665d2a4.mp3"
+  },
   "Really?": {
-   "normal": "a2_1.u01/9f6d45a01ab7b8c5.mp3",
-   "slow": "a2_1.u01/18b9add9b0a87a2d.mp3"
+   "normal": "a1.u01/40d2d1dfdda92fb9.mp3",
+   "slow": "a1.u01/bd8fbb57742704b5.mp3"
+  },
+  "Really? At five o'clock?": {
+   "normal": "a1.u01/98b7f0bccdb03cfa.mp3",
+   "slow": "a1.u01/b3ef9818cef1e0e8.mp3"
+  },
+  "Really? Something similar happened to me.": {
+   "normal": "b1_1.u01/b9d72f63b1825b28.mp3",
+   "slow": "b1_1.u01/5530f7314808e423.mp3"
   },
   "Really? That's interesting.": {
    "normal": "a2_1.u01/239183b26c0a3e2b.mp3",
    "slow": "a2_1.u01/325f150f7abfed34.mp3"
+  },
+  "Really? What makes you say that?": {
+   "normal": "b2_1.u01/f16a9680c9e88458.mp3",
+   "slow": "b2_1.u01/d86f03fecb10aed6.mp3"
+  },
+  "Remote work is cheaper? That's not always the case.": {
+   "normal": "b2_1.u01/ef00c4e2dd2ebc7d.mp3",
+   "slow": "b2_1.u01/d066e56caf01dd0e.mp3"
   },
   "Sami|Do you live near here?": {
    "normal": "a2_1.u01/24c1a4a4d623f135.mp3",
@@ -485,13 +1937,25 @@
    "normal": "a2_1.u01/989ecc11c5776718.mp3",
    "slow": "a2_1.u01/311f6532564ac2d2.mp3"
   },
+  "Sami|I'd argue that apps can teach a language better than a classroom.": {
+   "normal": "b2_1.u01/ec6ba3ab01fb3cc1.mp3",
+   "slow": "b2_1.u01/e1507cd61c069ec5.mp3"
+  },
   "Sami|I'm a teacher.": {
    "normal": "a2_1.u01/1dc0fa25d41e2ec6.mp3",
    "slow": "a2_1.u01/f4bf8cbc537a19c1.mp3"
   },
+  "Sami|I'm fairly certain that daily practice matters more than long classes.": {
+   "normal": "b2_1.u01/6f7d547308e28553.mp3",
+   "slow": "b2_1.u01/332890b1d3027584.mp3"
+  },
   "Sami|I'm originally from Rafah.": {
    "normal": "a2_1.u01/b30a2049c3e5c072.mp3",
    "slow": "a2_1.u01/7c7acdcaf4055583.mp3"
+  },
+  "Sami|If schools used apps for homework, students would practise every day.": {
+   "normal": "b2_1.u01/de48454e86e8ab34.mp3",
+   "slow": "b2_1.u01/76ac527c74e09557.mp3"
   },
   "Sami|Let me introduce myself.": {
    "normal": "a2_1.u01/4e13155b07685b5f.mp3",
@@ -509,6 +1973,14 @@
    "normal": "a2_1.u01/ba359fd7892d7c96.mp3",
    "slow": "a2_1.u01/4bd4970a5918ffad.mp3"
   },
+  "Sami|On the one hand, a class meets twice a week.": {
+   "normal": "b2_1.u01/7e056efad066125c.mp3",
+   "slow": "b2_1.u01/f48025bcb1bf2c52.mp3"
+  },
+  "Sami|On the other hand, an app is with you every day.": {
+   "normal": "b2_1.u01/e3a84380017f3afc.mp3",
+   "slow": "b2_1.u01/85bbb6bac551b0ef.mp3"
+  },
   "Sami|See you later!": {
    "normal": "a2_1.u01/ecb40d58900552e7.mp3",
    "slow": "a2_1.u01/5ec9bfa400d72cc8.mp3"
@@ -516,6 +1988,14 @@
   "Sami|So we're neighbours.": {
    "normal": "a2_1.u01/82d0c4a268fc338f.mp3",
    "slow": "a2_1.u01/1cb882ea7486e71a.mp3"
+  },
+  "Sami|True, but let's look at it another way.": {
+   "normal": "b2_1.u01/4ee255ba54d7adc0.mp3",
+   "slow": "b2_1.u01/0230b6adff6307ac.mp3"
+  },
+  "Sami|Well, we'll have to agree to disagree.": {
+   "normal": "b2_1.u01/3e732ee56109630a.mp3",
+   "slow": "b2_1.u01/41926f7723724ebb.mp3"
   },
   "Sami|What do you do?": {
    "normal": "a2_1.u01/4a94da9f9c36b107.mp3",
@@ -529,6 +2009,30 @@
    "normal": "a2_1.u01/9a45ef8938ed0f34.mp3",
    "slow": "a2_1.u01/8e0fdf72532cb933.mp3"
   },
+  "Sara|Again, please?": {
+   "normal": "pre_a1.u01/8900037df5709f08.mp3",
+   "slow": "pre_a1.u01/116b3ae701d622b3.mp3"
+  },
+  "Sara|And you?": {
+   "normal": "pre_a1.u01/0408320957cab11b.mp3",
+   "slow": "pre_a1.u01/036235794458219e.mp3"
+  },
+  "Sara|Goodbye!": {
+   "normal": "pre_a1.u01/133e4fb34bb967e0.mp3",
+   "slow": "pre_a1.u01/1236675b966ce627.mp3"
+  },
+  "Sara|Hello, Ali.": {
+   "normal": "pre_a1.u01/0242a1a2863b9997.mp3",
+   "slow": "pre_a1.u01/892e45735f2cfd1d.mp3"
+  },
+  "Sara|I'm fine, thank you.": {
+   "normal": "pre_a1.u01/82e8875bdf359319.mp3",
+   "slow": "pre_a1.u01/0001e781c189b83d.mp3"
+  },
+  "Sara|Nice to meet you.": {
+   "normal": "pre_a1.u01/87974c3fff371a8b.mp3",
+   "slow": "pre_a1.u01/264b2c779087344b.mp3"
+  },
   "See you later!": {
    "normal": "a2_1.u01/ecb40d58900552e7.mp3",
    "slow": "a2_1.u01/5ec9bfa400d72cc8.mp3"
@@ -537,21 +2041,85 @@
    "normal": "a2_1.u01/5a6a2926a5b16716.mp3",
    "slow": "a2_1.u01/9f8afd4b6e53c992.mp3"
   },
+  "See you tomorrow!": {
+   "normal": "pre_a1.u01/3789af9f76eb5bf4.mp3",
+   "slow": "pre_a1.u01/d4542621c8ce30e6.mp3"
+  },
+  "See you tomorrow.": {
+   "normal": "pre_a1.u01/45ec15b587ff5977.mp3",
+   "slow": "pre_a1.u01/09be8a5a44ae4648.mp3"
+  },
   "See you!": {
    "normal": "a2_1.u01/a1364de6c93a5b7e.mp3",
    "slow": "a2_1.u01/62c6732c8fcab393.mp3"
+  },
+  "She didn't just give me directions.": {
+   "normal": "b1_1.u01/0fb1135deecdb7c2.mp3",
+   "slow": "b1_1.u01/bbd7b4cd8d850a02.mp3"
+  },
+  "She walked with me all the way.": {
+   "normal": "b1_1.u01/634b921fc8f0067c.mp3",
+   "slow": "b1_1.u01/e950ac15f0bc1cc5.mp3"
   },
   "She's new in our class.": {
    "normal": "a2_1.u01/f28038aeef851c64.mp3",
    "slow": "a2_1.u01/9f559523921cdc2f.mp3"
   },
+  "Should companies let people work from home?": {
+   "normal": "b2_1.u01/62e5fc6c60c9af74.mp3",
+   "slow": "b2_1.u01/12de3507a43a1c62.mp3"
+  },
+  "Should social media be banned for children?": {
+   "normal": "b2_1.u01/bb9188e3a65c757a.mp3",
+   "slow": "b2_1.u01/1d39dbccb2327047.mp3"
+  },
   "So we're neighbours.": {
    "normal": "a2_1.u01/82d0c4a268fc338f.mp3",
    "slow": "a2_1.u01/1cb882ea7486e71a.mp3"
   },
+  "So what you're saying is ...": {
+   "normal": "b2_1.u01/d36c1ca2d0eec516.mp3",
+   "slow": "b2_1.u01/e91ace62a86d7660.mp3"
+  },
+  "So what you're saying is the office is better for teamwork?": {
+   "normal": "b2_1.u01/011dcec9bc40f684.mp3",
+   "slow": "b2_1.u01/f8d576cf23d73d9f.mp3"
+  },
+  "So what you're saying is the problem is the infrastructure, not the idea.": {
+   "normal": "b2_1.u01/e7388ca62a05a7d1.mp3",
+   "slow": "b2_1.u01/a7233b366a001138.mp3"
+  },
   "So, what do you do?": {
    "normal": "a2_1.u01/e1ffbb181b0752fb.mp3",
    "slow": "a2_1.u01/9b5d820d81096fae.mp3"
+  },
+  "Some people need the office.": {
+   "normal": "b2_1.u01/6f08fbe24f42b73d.mp3",
+   "slow": "b2_1.u01/90adb5a4798fb2e9.mp3"
+  },
+  "Some people say the office is dead. What do you think?": {
+   "normal": "b2_1.u01/85287caf4a54c34b.mp3",
+   "slow": "b2_1.u01/c836cac1ad1bdf91.mp3"
+  },
+  "Something similar happened to me in Amman.": {
+   "normal": "b1_1.u01/2ce65a5ba250a6d6.mp3",
+   "slow": "b1_1.u01/dc0528ede9df3744.mp3"
+  },
+  "Something similar happened to me.": {
+   "normal": "b1_1.u01/2dcba1868110ef95.mp3",
+   "slow": "b1_1.u01/295d87d965456034.mp3"
+  },
+  "Sorry to interrupt, but ...": {
+   "normal": "b2_1.u01/e2738190db5c38b9.mp3",
+   "slow": "b2_1.u01/9c90b927a80e3399.mp3"
+  },
+  "Sorry to interrupt, but can I add something?": {
+   "normal": "b2_1.u01/5c5e4fcc315d4c76.mp3",
+   "slow": "b2_1.u01/1ce6c87932fc07a4.mp3"
+  },
+  "Sorry to interrupt, but do you have any evidence for that?": {
+   "normal": "b2_1.u01/b6623981dde148e1.mp3",
+   "slow": "b2_1.u01/c0ed4a32d9f86187.mp3"
   },
   "Sorry, I didn't catch your name.": {
    "normal": "a2_1.u01/9d73524e27fcd01b.mp3",
@@ -561,6 +2129,18 @@
    "normal": "a2_1.u01/3fd0789842426935.mp3",
    "slow": "a2_1.u01/3d5e6517f84fb5cf.mp3"
   },
+  "Sorry, I don't understand.": {
+   "normal": "pre_a1.u01/41c1778e7339e613.mp3",
+   "slow": "pre_a1.u01/a2e7a093d1a7bc1d.mp3"
+  },
+  "Sorry, I don't understand. Again, please.": {
+   "normal": "pre_a1.u01/f4c459f36aaa6fd5.mp3",
+   "slow": "pre_a1.u01/792d7c31ea2d6541.mp3"
+  },
+  "Sorry, can you speak slowly, please?": {
+   "normal": "a1.u01/1b63663889ee7cc6.mp3",
+   "slow": "a1.u01/0574e36c3c5b5c96.mp3"
+  },
   "Sorry, could you say that again, please?": {
    "normal": "a2_1.u01/35f2572c47834899.mp3",
    "slow": "a2_1.u01/bd4d15ab137ec232.mp3"
@@ -568,6 +2148,26 @@
   "Sorry, my bus is here.": {
    "normal": "a2_1.u01/2e32e7cc03b06016.mp3",
    "slow": "a2_1.u01/34032afa6477ea71.mp3"
+  },
+  "Sorry, what's your name again?": {
+   "normal": "pre_a1.u01/3fef4a6f54d02df0.mp3",
+   "slow": "pre_a1.u01/1be0de84f26a780d.mp3"
+  },
+  "Sorry?": {
+   "normal": "pre_a1.u01/5353d94e6a6f520f.mp3",
+   "slow": "pre_a1.u01/b51bf6b87c9e0912.mp3"
+  },
+  "Sorry? Again, please.": {
+   "normal": "pre_a1.u01/01e8c9290a8bc5ca.mp3",
+   "slow": "pre_a1.u01/bd0b97066595dfc7.mp3"
+  },
+  "Suddenly, ...": {
+   "normal": "b1_1.u01/9c508adb0a03346c.mp3",
+   "slow": "b1_1.u01/88eba9850b0315b0.mp3"
+  },
+  "Suddenly, the lights went out.": {
+   "normal": "b1_1.u01/cb02afc5ef8b61b8.mp3",
+   "slow": "b1_1.u01/3865e87a1eaccada.mp3"
   },
   "Teacher|Ahmad, can you start?": {
    "normal": "a2_1.u01/621119ced6acb7e1.mp3",
@@ -585,6 +2185,10 @@
    "normal": "a2_1.u01/9c518b3c8ff45a64.mp3",
    "slow": "a2_1.u01/6121737e67391e4a.mp3"
   },
+  "Teacher|Good morning.": {
+   "normal": "pre_a1.u01/03265871818ef18b.mp3",
+   "slow": "pre_a1.u01/aaa864a47cf4dc46.mp3"
+  },
   "Teacher|Great.": {
    "normal": "a2_1.u01/0f2aa1a10403739d.mp3",
    "slow": "a2_1.u01/274fadc77ac4a0ac.mp3"
@@ -593,9 +2197,25 @@
    "normal": "a2_1.u01/77e78303ca3385e9.mp3",
    "slow": "a2_1.u01/ae00652c49a4a04a.mp3"
   },
+  "Teacher|How do you spell it?": {
+   "normal": "pre_a1.u01/9848d36353ee59de.mp3",
+   "slow": "pre_a1.u01/e73fa687bfa248ba.mp3"
+  },
+  "Teacher|How old are you?": {
+   "normal": "pre_a1.u01/56850ad34210f3b1.mp3",
+   "slow": "pre_a1.u01/98bccbdfd9434969.mp3"
+  },
+  "Teacher|I'm Mr Adam.": {
+   "normal": "pre_a1.u01/36d461f8e41fdf92.mp3",
+   "slow": "pre_a1.u01/ffdf2bce4b5f143a.mp3"
+  },
   "Teacher|Me too.": {
    "normal": "a2_1.u01/b54f26dc64a33fd5.mp3",
    "slow": "a2_1.u01/823a70fb5153bc96.mp3"
+  },
+  "Teacher|Nice to meet you, Omar.": {
+   "normal": "pre_a1.u01/801102f39e947e46.mp3",
+   "slow": "pre_a1.u01/9f93b62bf09558ac.mp3"
   },
   "Teacher|Now, this is my friend Huda.": {
    "normal": "a2_1.u01/cd3837035668aa2c.mp3",
@@ -613,6 +2233,10 @@
    "normal": "a2_1.u01/5c4cd3eebb52ad9e.mp3",
    "slow": "a2_1.u01/336125df910ba18e.mp3"
   },
+  "Teacher|Thank you.": {
+   "normal": "pre_a1.u01/3c0752a34305ca15.mp3",
+   "slow": "pre_a1.u01/6fb65ca71f39d718.mp3"
+  },
   "Teacher|Today we're going to talk about ourselves.": {
    "normal": "a2_1.u01/6a40dd63a38f1208.mp3",
    "slow": "a2_1.u01/d772c39df7a46c57.mp3"
@@ -625,25 +2249,165 @@
    "normal": "a2_1.u01/d5b216ee466c86c3.mp3",
    "slow": "a2_1.u01/21d4c6582fd59c84.mp3"
   },
+  "Teacher|What's your name?": {
+   "normal": "pre_a1.u01/590ac9e1a6c45346.mp3",
+   "slow": "pre_a1.u01/3f2e3557434b4200.mp3"
+  },
+  "Teacher|Where are you from, Omar?": {
+   "normal": "pre_a1.u01/50fccd153e7efe1b.mp3",
+   "slow": "pre_a1.u01/4c3506881df90113.mp3"
+  },
+  "Tell me about a day you will never forget.": {
+   "normal": "b1_1.u01/77d250eb054913ee.mp3",
+   "slow": "b1_1.u01/ea5295d48a94ae4f.mp3"
+  },
+  "Tell me about a mistake you made.": {
+   "normal": "b1_1.u01/3aa0391271d3e9f1.mp3",
+   "slow": "b1_1.u01/d82534a47717d24d.mp3"
+  },
+  "Tell me about a trip you enjoyed.": {
+   "normal": "b1_1.u01/0a2e69306bdaa0c0.mp3",
+   "slow": "b1_1.u01/4244a782ffff5032.mp3"
+  },
   "Tell me about your family.": {
    "normal": "a2_1.u01/e3b24ff099268539.mp3",
    "slow": "a2_1.u01/065eef35c2368cc8.mp3"
+  },
+  "Tell me about your first job interview.": {
+   "normal": "b1_1.u01/287560c2762e5201.mp3",
+   "slow": "b1_1.u01/652da91677bef2cb.mp3"
+  },
+  "Tell me about your first job interview. Do you remember it? Oh, I'll never forget it. It happened when I was twenty-two. At first, I was really nervous. I was waiting outside the office when, suddenly, the power went off. Oh no! That's terrible. What happened next? Let me think ... We waited in the dark for a while. Then the manager came out with a phone light and said, 'Let's do the interview in the garden.' In the garden? I couldn't believe it! How did you feel? To be honest, I felt better outside. It was the first time I talked to a manager like a normal person. In the end, it turned out that they liked me, and I got the job. That sounds amazing! You must have been so happy. I was so relieved. It was a strange day, but it was worth it.": {
+   "normal": "b1_1.u01/7e0b5e01fc9a8735.mp3",
+   "slow": "b1_1.u01/ca9eaf6422caf659.mp3"
+  },
+  "Tell me about your morning.": {
+   "normal": "a1.u01/1dc3d7366fed4396.mp3",
+   "slow": "a1.u01/2c622e50ba2e4220.mp3"
   },
   "Tell me about your work.": {
    "normal": "a2_1.u01/dcbb5f182c5e8630.mp3",
    "slow": "a2_1.u01/dcdcb06659b7d2d0.mp3"
   },
+  "Thank you!": {
+   "normal": "pre_a1.u01/5b2e842fc1eed833.mp3",
+   "slow": "pre_a1.u01/224c2f8a0b43b8a7.mp3"
+  },
+  "Thank you! You're welcome.": {
+   "normal": "pre_a1.u01/eb06ccd19ea7bcbd.mp3",
+   "slow": "pre_a1.u01/43ec0c0e14764334.mp3"
+  },
   "Thank you, Ahmad.": {
    "normal": "a2_1.u01/5c4cd3eebb52ad9e.mp3",
    "slow": "a2_1.u01/336125df910ba18e.mp3"
+  },
+  "Thank you.": {
+   "normal": "pre_a1.u01/adef71dd1e4f5066.mp3",
+   "slow": "pre_a1.u01/33e09fc65f3053ae.mp3"
   },
   "Thanks for your help. Have a nice day.": {
    "normal": "a2_1.u01/bd923dda4dc23561.mp3",
    "slow": "a2_1.u01/0d9d06cc690f00ac.mp3"
   },
+  "That sounds amazing!": {
+   "normal": "b1_1.u01/06154ab7d80ce0b6.mp3",
+   "slow": "b1_1.u01/b713320dbad5c4ea.mp3"
+  },
+  "That's a fair point, but ...": {
+   "normal": "b2_1.u01/9f6b4691806da339.mp3",
+   "slow": "b2_1.u01/4969265d79cd8f0c.mp3"
+  },
+  "That's a fair point, but not everyone has a quiet home.": {
+   "normal": "b2_1.u01/40680f18aa8899ec.mp3",
+   "slow": "b2_1.u01/4237cbf5a3e89b8d.mp3"
+  },
+  "That's a fair point, but the downside is that you never really leave work.": {
+   "normal": "b2_1.u01/cbd23f3037abfaf9.mp3",
+   "slow": "b2_1.u01/5ed51149f5abab58.mp3"
+  },
+  "That's early!": {
+   "normal": "a1.u01/7dd1376faa1ccd62.mp3",
+   "slow": "a1.u01/593bf630e61007c5.mp3"
+  },
   "That's interesting.": {
    "normal": "a2_1.u01/fdef7112d0c78b6b.mp3",
    "slow": "a2_1.u01/49700560fb760fa5.mp3"
+  },
+  "That's not always the case, is it?": {
+   "normal": "b2_1.u01/68e0e711d6c99390.mp3",
+   "slow": "b2_1.u01/ec40d3a3f9c0df89.mp3"
+  },
+  "That's not always the case.": {
+   "normal": "b2_1.u01/0a79f9979b6b986b.mp3",
+   "slow": "b2_1.u01/5440d0cedb579319.mp3"
+  },
+  "That's terrible.": {
+   "normal": "b1_1.u01/ada28e1d41b97ec2.mp3",
+   "slow": "b1_1.u01/2c30cd6dd266d4c7.mp3"
+  },
+  "The downside is that ...": {
+   "normal": "b2_1.u01/f1700aec1dbc4b20.mp3",
+   "slow": "b2_1.u01/145d58915f94552d.mp3"
+  },
+  "The downside is that you never really leave work.": {
+   "normal": "b2_1.u01/e4b24d2bb79b4674.mp3",
+   "slow": "b2_1.u01/2270fd5408617725.mp3"
+  },
+  "The main reason is that ...": {
+   "normal": "b2_1.u01/ed0391d957cf428d.mp3",
+   "slow": "b2_1.u01/2ad8e016fd8e6412.mp3"
+  },
+  "The main reason is that people need contact.": {
+   "normal": "b2_1.u01/bc9ab918655183e8.mp3",
+   "slow": "b2_1.u01/5835301522222aa6.mp3"
+  },
+  "The main reason is that people save hours every day.": {
+   "normal": "b2_1.u01/1fc93d0c17108779.mp3",
+   "slow": "b2_1.u01/1d41aee0e72bd733.mp3"
+  },
+  "The road was long, but it was worth it.": {
+   "normal": "b1_1.u01/49834eaf60bf32e0.mp3",
+   "slow": "b1_1.u01/76b11c8a79e3d9ce.mp3"
+  },
+  "The thing is, ...": {
+   "normal": "b2_1.u01/c29c97cbfeaa4566.mp3",
+   "slow": "b2_1.u01/03d5257af7ea26ba.mp3"
+  },
+  "The thing is, not everyone has good internet.": {
+   "normal": "b2_1.u01/f781cb9a53fdf468.mp3",
+   "slow": "b2_1.u01/b517379aec9290fe.mp3"
+  },
+  "The thing is, your kitchen becomes your office.": {
+   "normal": "b2_1.u01/e79731cdc5133109.mp3",
+   "slow": "b2_1.u01/f045311a14f5a859.mp3"
+  },
+  "Then ...": {
+   "normal": "a1.u01/a4d14017bfff5500.mp3",
+   "slow": "a1.u01/1ab95ffe5d84f8fa.mp3"
+  },
+  "Then I have a big breakfast with my family.": {
+   "normal": "a1.u01/ff074d60f50dccbe.mp3",
+   "slow": "a1.u01/8e0627869c160674.mp3"
+  },
+  "Then the manager came out with a phone light and said, 'Let's do the interview in the garden.'": {
+   "normal": "b1_1.u01/c1d6ad3a81da690b.mp3",
+   "slow": "b1_1.u01/72126c4e414d261c.mp3"
+  },
+  "They live near the sea.": {
+   "normal": "a1.u01/e4a6553000287755.mp3",
+   "slow": "a1.u01/454e665e9d82c246.mp3"
+  },
+  "This is my ...": {
+   "normal": "pre_a1.u01/429ef1091a7f031a.mp3",
+   "slow": "pre_a1.u01/895deab0cedc845e.mp3"
+  },
+  "This is my brother, Khaled.": {
+   "normal": "pre_a1.u01/ce0ad0f96db46759.mp3",
+   "slow": "pre_a1.u01/7c14edabb098ff4a.mp3"
+  },
+  "This is my brother.": {
+   "normal": "pre_a1.u01/cdad1abab27f043a.mp3",
+   "slow": "pre_a1.u01/a3c782811d479aab.mp3"
   },
   "This is my friend ...": {
    "normal": "a2_1.u01/196b7ea5ff16c4d2.mp3",
@@ -653,9 +2417,85 @@
    "normal": "a2_1.u01/7313f8136b394442.mp3",
    "slow": "a2_1.u01/103e13af421b72c7.mp3"
   },
+  "To be honest, ...": {
+   "normal": "b1_1.u01/ce720ff18bfc37af.mp3",
+   "slow": "b1_1.u01/8cc750d770838bf2.mp3"
+  },
+  "To be honest, I felt better outside.": {
+   "normal": "b1_1.u01/d437df17619e6bfb.mp3",
+   "slow": "b1_1.u01/8ed9ea8b9b4d2b02.mp3"
+  },
+  "To be honest, I was a bit scared.": {
+   "normal": "b1_1.u01/98e7d2039122b384.mp3",
+   "slow": "b1_1.u01/04b94ab0ae732bd7.mp3"
+  },
+  "To sum up, ...": {
+   "normal": "b2_1.u01/5d6d834401cf8a2f.mp3",
+   "slow": "b2_1.u01/bdc8a6c9fd1237e3.mp3"
+  },
+  "To sum up, both sides have a point.": {
+   "normal": "b2_1.u01/a06cdc4d1b5b5656.mp3",
+   "slow": "b2_1.u01/b6b83050853cf4f4.mp3"
+  },
+  "To sum up, the idea is good, but the conditions aren't always ready.": {
+   "normal": "b2_1.u01/d1a4ecaceb3c4ac5.mp3",
+   "slow": "b2_1.u01/79017b1898d5a2f0.mp3"
+  },
   "Today we're going to talk about ourselves.": {
    "normal": "a2_1.u01/6a40dd63a38f1208.mp3",
    "slow": "a2_1.u01/d772c39df7a46c57.mp3"
+  },
+  "True, but let's look at it another way.": {
+   "normal": "b2_1.u01/4ee255ba54d7adc0.mp3",
+   "slow": "b2_1.u01/0230b6adff6307ac.mp3"
+  },
+  "Unfortunately, ...": {
+   "normal": "b1_1.u01/59f5925b5340c985.mp3",
+   "slow": "b1_1.u01/70df6a6bbc3c45b1.mp3"
+  },
+  "Unfortunately, it started to rain.": {
+   "normal": "b1_1.u01/fc08a4216e37b996.mp3",
+   "slow": "b1_1.u01/46c28d6656603f84.mp3"
+  },
+  "Unfortunately, that always happens at the worst time.": {
+   "normal": "b1_1.u01/10e92225556fa5f8.mp3",
+   "slow": "b1_1.u01/a084929d60051dda.mp3"
+  },
+  "Was it worth it?": {
+   "normal": "b1_1.u01/d79e07e825cd7467.mp3",
+   "slow": "b1_1.u01/4b65cd50b5040d88.mp3"
+  },
+  "Water, please.": {
+   "normal": "pre_a1.u01/e0c47291f1eb8d64.mp3",
+   "slow": "pre_a1.u01/3c048a9a0d82cd99.mp3"
+  },
+  "We waited in the dark for a while.": {
+   "normal": "b1_1.u01/4184d2c67e7f8ad5.mp3",
+   "slow": "b1_1.u01/2258cfc1e94c3ce6.mp3"
+  },
+  "We'll have to agree to disagree.": {
+   "normal": "b2_1.u01/8cff15476fac3563.mp3",
+   "slow": "b2_1.u01/708271813e45cae3.mp3"
+  },
+  "Well, we'll have to agree to disagree.": {
+   "normal": "b2_1.u01/3e732ee56109630a.mp3",
+   "slow": "b2_1.u01/41926f7723724ebb.mp3"
+  },
+  "Were you nervous?": {
+   "normal": "b1_1.u01/52a3912b3b9dc00b.mp3",
+   "slow": "b1_1.u01/f1d8fb876b42fd4c.mp3"
+  },
+  "What I mean is ...": {
+   "normal": "b1_1.u01/c579b6729fbdc539.mp3",
+   "slow": "b1_1.u01/410ce67e58777555.mp3"
+  },
+  "What I mean is, it was a bad night, but I learned a lot from it.": {
+   "normal": "b1_1.u01/b15cf0b67568e9b4.mp3",
+   "slow": "b1_1.u01/7d8efdb487816bfa.mp3"
+  },
+  "What about you?": {
+   "normal": "a1.u01/edfdf18b9f84b88f.mp3",
+   "slow": "a1.u01/914f89b62cc30632.mp3"
   },
   "What about your family, Huda?": {
    "normal": "a2_1.u01/d9a9d545c19e3367.mp3",
@@ -673,9 +2513,41 @@
    "normal": "a2_1.u01/9581b34e339e5c55.mp3",
    "slow": "a2_1.u01/8965bd25f46f6720.mp3"
   },
+  "What are the advantages and disadvantages of remote work?": {
+   "normal": "b2_1.u01/3da7b613cdcdcaf6.mp3",
+   "slow": "b2_1.u01/803618683866b3a8.mp3"
+  },
   "What are you not very good at?": {
    "normal": "a2_1.u01/52e18a5987b50027.mp3",
    "slow": "a2_1.u01/1d8529f7623081c7.mp3"
+  },
+  "What did you learn from it?": {
+   "normal": "b1_1.u01/d1d20cfbfbf9a2a1.mp3",
+   "slow": "b1_1.u01/c39f4a6f78390a90.mp3"
+  },
+  "What do you do after work?": {
+   "normal": "a1.u01/81de43b84bdb911f.mp3",
+   "slow": "a1.u01/c9535abe5c54b140.mp3"
+  },
+  "What do you do at the weekend, Karim?": {
+   "normal": "a1.u01/f1655e5ef0429532.mp3",
+   "slow": "a1.u01/19cfe4484677e718.mp3"
+  },
+  "What do you do at the weekend, Karim? At the weekend, I get up late, at nine. Then I have a big breakfast with my family. Me too! I love breakfast on Friday. After that, I usually visit my parents. They live near the sea. How do you go there? By bus. It takes forty minutes. And in the evening? I like to play football with my friends. I never watch TV. What about you? I usually read, and I sometimes go to the market on foot. Sorry, can you speak slowly, please? Of course! I usually read.": {
+   "normal": "a1.u01/3fc04c010cb9d018.mp3",
+   "slow": "a1.u01/4d5a4493d69dbf27.mp3"
+  },
+  "What do you do at the weekend?": {
+   "normal": "a1.u01/1c5a35b6b665219f.mp3",
+   "slow": "a1.u01/7c9e1085583b7784.mp3"
+  },
+  "What do you do in the evening?": {
+   "normal": "a1.u01/4fc3f8c049d280d0.mp3",
+   "slow": "a1.u01/a308fa6405321a50.mp3"
+  },
+  "What do you do in the morning?": {
+   "normal": "a1.u01/05616e6478d8b36a.mp3",
+   "slow": "a1.u01/1aa12c5130d47eee.mp3"
   },
   "What do you do in your free time?": {
    "normal": "a2_1.u01/19916e380707aa22.mp3",
@@ -693,21 +2565,109 @@
    "normal": "a2_1.u01/7a3b68eea05dea14.mp3",
    "slow": "a2_1.u01/b4c1a5a0f40565ac.mp3"
   },
+  "What do you like to do in the evening?": {
+   "normal": "a1.u01/741975cf889a4260.mp3",
+   "slow": "a1.u01/d09d1abc2485b9ca.mp3"
+  },
+  "What do you never do?": {
+   "normal": "a1.u01/4006356ea7522f80.mp3",
+   "slow": "a1.u01/946bdfb4bbf7ba1b.mp3"
+  },
+  "What do you usually eat for lunch?": {
+   "normal": "a1.u01/db7d90b24ec99f0c.mp3",
+   "slow": "a1.u01/e2075035562b3bec.mp3"
+  },
+  "What happened in the end?": {
+   "normal": "b1_1.u01/616b64e2da1b2e7a.mp3",
+   "slow": "b1_1.u01/4a06460c9537302a.mp3"
+  },
+  "What happened next?": {
+   "normal": "b1_1.u01/dc4adb09dc739280.mp3",
+   "slow": "b1_1.u01/200fac30103f8837.mp3"
+  },
+  "What makes you say that?": {
+   "normal": "b2_1.u01/06f2767e7ab0667a.mp3",
+   "slow": "b2_1.u01/4bc40783dce8756d.mp3"
+  },
+  "What time do you ...?": {
+   "normal": "a1.u01/e8fd252a5dba1dfe.mp3",
+   "slow": "a1.u01/45634ff1daa9a540.mp3"
+  },
+  "What time do you finish work?": {
+   "normal": "a1.u01/ea992894650b22ad.mp3",
+   "slow": "a1.u01/695e16cf8ae166bf.mp3"
+  },
+  "What time do you get up?": {
+   "normal": "a1.u01/8137f58be855f069.mp3",
+   "slow": "a1.u01/062914b0767b5cef.mp3"
+  },
+  "What time do you go to bed?": {
+   "normal": "a1.u01/30e3cf740262375f.mp3",
+   "slow": "a1.u01/73b56b76da18cb64.mp3"
+  },
+  "What time do you start work?": {
+   "normal": "a1.u01/77f0e5c8e5efa6e9.mp3",
+   "slow": "a1.u01/52c02444cc80d156.mp3"
+  },
+  "What was the best moment?": {
+   "normal": "b1_1.u01/32fc4dde8e7eba6a.mp3",
+   "slow": "b1_1.u01/bb748255fe705610.mp3"
+  },
+  "What were you doing when you heard some good news?": {
+   "normal": "b1_1.u01/2383bb0f9c1fcaef.mp3",
+   "slow": "b1_1.u01/64aa5fe85ed32d95.mp3"
+  },
+  "What would happen if everyone worked from home?": {
+   "normal": "b2_1.u01/e3c15816299282ce.mp3",
+   "slow": "b2_1.u01/d22a8c715502426e.mp3"
+  },
+  "What would you change in schools?": {
+   "normal": "b2_1.u01/e2a542bffbd6baaf.mp3",
+   "slow": "b2_1.u01/0c3ffd0ef0e24e13.mp3"
+  },
+  "What would you do differently?": {
+   "normal": "b1_1.u01/a33ef08c001a106c.mp3",
+   "slow": "b1_1.u01/76e86849aa00e7c9.mp3"
+  },
+  "What's the downside of your opinion?": {
+   "normal": "b2_1.u01/a6433d1ab29bd4ab.mp3",
+   "slow": "b2_1.u01/aebbc79392f126f5.mp3"
+  },
+  "What's the main reason for your opinion?": {
+   "normal": "b2_1.u01/daacb2fac291f91b.mp3",
+   "slow": "b2_1.u01/d51f033008c073ae.mp3"
+  },
   "What's your favourite food?": {
    "normal": "a2_1.u01/0b817b0bdc62fc76.mp3",
    "slow": "a2_1.u01/a38ec9bddc55e097.mp3"
   },
   "What's your name?": {
-   "normal": "a2_1.u01/1274227136d90306.mp3",
-   "slow": "a2_1.u01/39930ab849e62bb9.mp3"
+   "normal": "pre_a1.u01/9dc0822e3ac062e9.mp3",
+   "slow": "pre_a1.u01/56d76dc94f7d3aca.mp3"
+  },
+  "What's your name? Spell it, please.": {
+   "normal": "pre_a1.u01/a462783d98f67740.mp3",
+   "slow": "pre_a1.u01/eaf16320cfbff944.mp3"
+  },
+  "When I found my passport, I was so relieved.": {
+   "normal": "b1_1.u01/3d9ebe95276dd588.mp3",
+   "slow": "b1_1.u01/c8e112de87b8b765.mp3"
+  },
+  "Where are you from, Ali?": {
+   "normal": "pre_a1.u01/1608bd5defbc23f1.mp3",
+   "slow": "pre_a1.u01/430d400f02c2fd6e.mp3"
   },
   "Where are you from, Lina?": {
    "normal": "a2_1.u01/2d222bdaa77daf8f.mp3",
    "slow": "a2_1.u01/187f9e4cea74252c.mp3"
   },
+  "Where are you from, Omar?": {
+   "normal": "pre_a1.u01/50fccd153e7efe1b.mp3",
+   "slow": "pre_a1.u01/4c3506881df90113.mp3"
+  },
   "Where are you from?": {
-   "normal": "a2_1.u01/c008e51a13a17a18.mp3",
-   "slow": "a2_1.u01/0770dd72fa65e789.mp3"
+   "normal": "pre_a1.u01/7256b10edf8a98a9.mp3",
+   "slow": "pre_a1.u01/89ed827a50345be4.mp3"
   },
   "Where are you originally from?": {
    "normal": "a2_1.u01/b17a80d4f3165af0.mp3",
@@ -717,6 +2677,18 @@
    "normal": "a2_1.u01/33380a238961b858.mp3",
    "slow": "a2_1.u01/fe3d08c6428a9034.mp3"
   },
+  "Which is better: a high salary or free time?": {
+   "normal": "b2_1.u01/b5e1a1fb1a369193.mp3",
+   "slow": "b2_1.u01/1e8227b03222e2bc.mp3"
+  },
+  "Who helped you?": {
+   "normal": "b1_1.u01/96e5a3980748b66d.mp3",
+   "slow": "b1_1.u01/521906e1279d6e54.mp3"
+  },
+  "Who is this? Is this your brother?": {
+   "normal": "pre_a1.u01/0718a4dfcc1026db.mp3",
+   "slow": "pre_a1.u01/3bb5797749af5a0d.mp3"
+  },
   "Who is your best friend?": {
    "normal": "a2_1.u01/9e1e89954764c2bf.mp3",
    "slow": "a2_1.u01/3622f63fec172b11.mp3"
@@ -725,9 +2697,49 @@
    "normal": "a2_1.u01/218a4518636e5611.mp3",
    "slow": "a2_1.u01/095c8d6c281a772c.mp3"
   },
+  "Will it last? It's hard to say.": {
+   "normal": "b2_1.u01/3d4b898c60705770.mp3",
+   "slow": "b2_1.u01/a6b6305c8a2a0f9a.mp3"
+  },
+  "Would you go there again? Why?": {
+   "normal": "b1_1.u01/55935aae7cacdb27.mp3",
+   "slow": "b1_1.u01/c2b001263982763e.mp3"
+  },
+  "Wow! What happened next?": {
+   "normal": "b1_1.u01/224640882919218d.mp3",
+   "slow": "b1_1.u01/928f3f3d0e58ee5d.mp3"
+  },
+  "Yes!": {
+   "normal": "b1_1.u01/8ab252edacf72152.mp3",
+   "slow": "b1_1.u01/41bb34927a1f20a3.mp3"
+  },
+  "Yes, every day.": {
+   "normal": "a1.u01/161628105b6e325f.mp3",
+   "slow": "a1.u01/4188fa2398138e1d.mp3"
+  },
   "Yes, just around the corner.": {
    "normal": "a2_1.u01/ef9080c431691b95.mp3",
    "slow": "a2_1.u01/278e837b0806acec.mp3"
+  },
+  "Yes.": {
+   "normal": "pre_a1.u01/745e83db425721ea.mp3",
+   "slow": "pre_a1.u01/352d44d0160ec131.mp3"
+  },
+  "You get up at five? That's early!": {
+   "normal": "a1.u01/5867f5dbca02ec66.mp3",
+   "slow": "a1.u01/81c2e82cbf6a86fd.mp3"
+  },
+  "You lost your bag? Oh no! That's terrible.": {
+   "normal": "b1_1.u01/cb34c67dae3ff9e0.mp3",
+   "slow": "b1_1.u01/c89dcf14f170510d.mp3"
+  },
+  "You must have been ...": {
+   "normal": "b1_1.u01/1bb3db7cf71336f4.mp3",
+   "slow": "b1_1.u01/73132bcecd17774e.mp3"
+  },
+  "You must have been so happy.": {
+   "normal": "b1_1.u01/08e03d8dd05ee969.mp3",
+   "slow": "b1_1.u01/75a65abfa90344ef.mp3"
   },
   "You speak three languages? Really? That's interesting.": {
    "normal": "a2_1.u01/87a5f42e898031ab.mp3",
@@ -736,9 +2748,71 @@
   "You too.": {
    "normal": "a2_1.u01/9a45ef8938ed0f34.mp3",
    "slow": "a2_1.u01/8e0fdf72532cb933.mp3"
+  },
+  "You travelled to Jordan? That sounds amazing!": {
+   "normal": "b1_1.u01/1d935f7dec830880.mp3",
+   "slow": "b1_1.u01/9097c95b418e5b74.mp3"
+  },
+  "You waited five hours? You must have been tired.": {
+   "normal": "b1_1.u01/1316bb2a1369cc33.mp3",
+   "slow": "b1_1.u01/d7f8971de3c74cf0.mp3"
+  },
+  "You're welcome.": {
+   "normal": "pre_a1.u01/9594cf1874692ded.mp3",
+   "slow": "pre_a1.u01/e9f367d56caac012.mp3"
+  },
+  "Your name is Hiba? How do you spell it?": {
+   "normal": "pre_a1.u01/f630fe5ceac41394.mp3",
+   "slow": "pre_a1.u01/2de9d0837376160b.mp3"
+  },
+  "at the weekend": {
+   "normal": "a1.u01/923c513f84dd0768.mp3",
+   "slow": "a1.u01/1775428f3337d5d9.mp3"
+  },
+  "by bus": {
+   "normal": "a1.u01/530e035f8170922e.mp3",
+   "slow": "a1.u01/5b90e51a74eca3c3.mp3"
+  },
+  "every day": {
+   "normal": "a1.u01/a46eeffea8dbbf7a.mp3",
+   "slow": "a1.u01/b6fc03e012f810ce.mp3"
+  },
+  "on foot": {
+   "normal": "a1.u01/9f0a0eb4d69abdb0.mp3",
+   "slow": "a1.u01/2d27e0f7aa909195.mp3"
   }
  },
  "measuredWpm": {
+  "Adam|I was waiting outside the office when, suddenly, the power went off.": {
+   "stage": "B1.1",
+   "normal": 135.3,
+   "slow": 105.3
+  },
+  "Adam|In the end, it turned out that they liked me, and I got the job.": {
+   "stage": "B1.1",
+   "normal": 135.5,
+   "slow": 105.6
+  },
+  "Adam|It was a strange day, but it was worth it.": {
+   "stage": "B1.1",
+   "normal": 136.1,
+   "slow": 106.2
+  },
+  "Adam|It was the first time I talked to a manager like a normal person.": {
+   "stage": "B1.1",
+   "normal": 136.4,
+   "slow": 106.2
+  },
+  "Adam|Then the manager came out with a phone light and said, 'Let's do the interview in the garden.'": {
+   "stage": "B1.1",
+   "normal": 135.4,
+   "slow": 105.4
+  },
+  "Adam|We waited in the dark for a while.": {
+   "stage": "B1.1",
+   "normal": 136.4,
+   "slow": 106.2
+  },
   "Ahmad|I really like cooking too, but I'm not very good at it!": {
    "stage": "A2.1",
    "normal": 115.6,
@@ -754,10 +2828,50 @@
    "normal": 115.6,
    "slow": 90.6
   },
+  "Are you from Egypt? No, I'm from Gaza.": {
+   "stage": "Pre-A1",
+   "normal": 86.0,
+   "slow": 70.7
+  },
+  "As a result, companies save a lot of money.": {
+   "stage": "B2.1",
+   "normal": 155.6,
+   "slow": 120.8
+  },
+  "As far as I'm concerned, remote work is the future.": {
+   "stage": "B2.1",
+   "normal": 157.1,
+   "slow": 120.7
+  },
+  "As far as I'm concerned, working from home is the best change of the last ten years. I see where you're coming from, but I'm not sure I agree. What makes you say that? The main reason is that people save hours every day. For instance, my cousin used to spend two hours on the road. As a result, she was exhausted before she even started. That's a fair point, but the downside is that you never really leave work. The thing is, your kitchen becomes your office. Having said that, it depends on the person. Some people need the office. Exactly. And it's worth bearing in mind that power cuts are common here. If everyone worked from home, half of them would lose a day's work every week. So what you're saying is the problem is the infrastructure, not the idea. I couldn't agree more. To sum up, the idea is good, but the conditions aren't always ready.": {
+   "stage": "B2.1",
+   "normal": 157.0,
+   "slow": 119.9
+  },
+  "Describe your first day at work or university.": {
+   "stage": "B1.1",
+   "normal": 131.1,
+   "slow": 105.5
+  },
+  "Did something surprising happen to you this year?": {
+   "stage": "B1.1",
+   "normal": 136.4,
+   "slow": 106.0
+  },
+  "Did that ever happen to you? Getting lost in a new city? Yes! Something similar happened to me in Amman. I was about to take a taxi to the hotel when my phone died. Unfortunately, that always happens at the worst time. Exactly. At first, I walked in the wrong direction for an hour. After a while, I asked a woman for help. How can I put it? She didn't just give me directions. She walked with me all the way. Luckily, there are always kind people. Anyway, I arrived at midnight, tired but happy. What I mean is, it was a bad night, but I learned a lot from it. Now I always carry a small map.": {
+   "stage": "B1.1",
+   "normal": 141.9,
+   "slow": 109.5
+  },
   "Do you live near here, or do you take the bus?": {
    "stage": "A2.1",
    "normal": 115.8,
    "slow": 90.9
+  },
+  "For instance, my brother works from Gaza for a company in Dubai.": {
+   "stage": "B2.1",
+   "normal": 169.0,
+   "slow": 120.0
   },
   "Good evening, everyone. Today we're going to talk about ourselves. Ahmad, can you start? OK. Let me think... My name is Ahmad. I'm married with three children. I work as a driver. Thank you, Ahmad. What do you like doing? In my free time, I play football with my friends. I really like cooking too, but I'm not very good at it! Ha! Me too. And why are you here? I'm learning English because I want a better job. Great. Now, this is my friend Huda. She's new in our class. Hello, everyone. I'm a student at the university. I have two brothers and one sister. Sorry, I didn't catch your name. It's Huda. How do you spell that? H-U-D-A. What about your family, Huda? Does your family speak English at home? Could you say that again, please? Of course. Does your family speak English at home? Not really. But my father speaks it at work. He works in a hotel. Really? That's interesting.": {
    "stage": "A2.1",
@@ -768,6 +2882,76 @@
    "stage": "A2.1",
    "normal": 111.7,
    "slow": 87.9
+  },
+  "Good morning. I'm Mr Adam. Good morning. What's your name? My name is Omar. How do you spell it? O-M-A-R. Thank you. Where are you from, Omar? I'm from Gaza. How old are you? I'm forty years old. Nice to meet you, Omar. Nice to meet you too.": {
+   "stage": "Pre-A1",
+   "normal": 91.4,
+   "slow": 76.0
+  },
+  "Having said that, some people work better at home.": {
+   "stage": "B2.1",
+   "normal": 150.4,
+   "slow": 120.3
+  },
+  "Hi Rana. What time do you get up? I get up at five thirty. I usually pray, and then I have breakfast. Five thirty? That's early! Yes. I go to work at seven. It takes twenty minutes by bus. What time do you start work? I start work at seven thirty, and I finish work at one. After that, I have lunch with my children. And in the evening? In the evening, I sometimes cook, and I go to bed at ten. What about you? I get up at seven. I never have breakfast! I go to work on foot. Really? Every day? Yes, every day. I'm very busy.": {
+   "stage": "A1",
+   "normal": 102.0,
+   "slow": 82.1
+  },
+  "Hi! How are you? I'm fine, thank you. And you? I'm fine. This is my brother. His name is Ali. Hello, Ali. Nice to meet you. Sorry? I don't understand. Nice to meet you. Again, please? Oh, yes! Nice to meet you too. Goodbye, Sara. See you tomorrow. Goodbye!": {
+   "stage": "Pre-A1",
+   "normal": 74.7,
+   "slow": 62.0
+  },
+  "How did you feel when you heard the news?": {
+   "stage": "B1.1",
+   "normal": 136.0,
+   "slow": 106.1
+  },
+  "How do you go to work? By bus?": {
+   "stage": "A1",
+   "normal": 101.9,
+   "slow": 81.5
+  },
+  "Huda|After a while, I asked a woman for help.": {
+   "stage": "B1.1",
+   "normal": 135.3,
+   "slow": 105.5
+  },
+  "Huda|Anyway, I arrived at midnight, tired but happy.": {
+   "stage": "B1.1",
+   "normal": 139.1,
+   "slow": 105.5
+  },
+  "Huda|At first, I walked in the wrong direction for an hour.": {
+   "stage": "B1.1",
+   "normal": 135.5,
+   "slow": 105.3
+  },
+  "Huda|I was about to take a taxi to the hotel when my phone died.": {
+   "stage": "B1.1",
+   "normal": 135.5,
+   "slow": 105.5
+  },
+  "Huda|What I mean is, it was a bad night, but I learned a lot from it.": {
+   "stage": "B1.1",
+   "normal": 135.4,
+   "slow": 105.7
+  },
+  "I get up at six. What about you?": {
+   "stage": "A1",
+   "normal": 101.7,
+   "slow": 81.1
+  },
+  "I got lost in the city. Did that ever happen to you?": {
+   "stage": "B1.1",
+   "normal": 135.3,
+   "slow": 105.6
+  },
+  "I have breakfast. After that, I go to work.": {
+   "stage": "A1",
+   "normal": 100.4,
+   "slow": 80.5
   },
   "I have to go now. It was nice talking to you.": {
    "stage": "A2.1",
@@ -784,15 +2968,120 @@
    "normal": 115.4,
    "slow": 90.5
   },
+  "I see where you're coming from, but I disagree.": {
+   "stage": "B2.1",
+   "normal": 156.1,
+   "slow": 120.8
+  },
+  "I was about to leave when he called me.": {
+   "stage": "B1.1",
+   "normal": 136.4,
+   "slow": 106.1
+  },
+  "I won the prize. I couldn't believe it!": {
+   "stage": "B1.1",
+   "normal": 135.2,
+   "slow": 105.5
+  },
+  "I'd argue that apps can teach a language better than a classroom. Sorry to interrupt, but do you have any evidence for that? I'm fairly certain that daily practice matters more than long classes. On the one hand, a class meets twice a week. On the other hand, an app is with you every day. That's not always the case. Many people download an app and stop after a week. True, but let's look at it another way. If schools used apps for homework, students would practise every day. It's hard to say. A teacher can see when you're lost; an app can't. Well, we'll have to agree to disagree. All things considered, I think a mix is best: a teacher for guidance, and an app for practice.": {
+   "stage": "B2.1",
+   "normal": 156.9,
+   "slow": 120.7
+  },
+  "I'll never forget my first day at work.": {
+   "stage": "B1.1",
+   "normal": 135.2,
+   "slow": 105.7
+  },
   "I'm learning English because I want to travel.": {
    "stage": "A2.1",
    "normal": 115.4,
    "slow": 90.4
   },
+  "I'm not sure I agree. It depends on the job.": {
+   "stage": "B2.1",
+   "normal": 155.4,
+   "slow": 120.2
+  },
+  "If everyone worked from home, the roads would be empty.": {
+   "stage": "B2.1",
+   "normal": 163.5,
+   "slow": 120.2
+  },
+  "If you were a manager, what would you do?": {
+   "stage": "B2.1",
+   "normal": 156.5,
+   "slow": 121.3
+  },
   "In my free time, I read and play with my kids.": {
    "stage": "A2.1",
    "normal": 115.4,
    "slow": 90.5
+  },
+  "In the end, it was a great day.": {
+   "stage": "B1.1",
+   "normal": 136.4,
+   "slow": 106.4
+  },
+  "Interesting. Do you have any evidence for that?": {
+   "stage": "B2.1",
+   "normal": 149.5,
+   "slow": 120.3
+  },
+  "It turned out that the shop was closed.": {
+   "stage": "B1.1",
+   "normal": 135.6,
+   "slow": 106.0
+  },
+  "It was difficult, but I learned a lot from it.": {
+   "stage": "B1.1",
+   "normal": 135.4,
+   "slow": 105.6
+  },
+  "It was the first time I spoke English with a tourist.": {
+   "stage": "B1.1",
+   "normal": 135.5,
+   "slow": 105.8
+  },
+  "It was, how can I put it, a strange feeling.": {
+   "stage": "B1.1",
+   "normal": 135.4,
+   "slow": 105.4
+  },
+  "It's worth bearing in mind that power cuts are common here.": {
+   "stage": "B2.1",
+   "normal": 153.5,
+   "slow": 120.4
+  },
+  "Karim|At the weekend, I get up late, at nine.": {
+   "stage": "A1",
+   "normal": 100.9,
+   "slow": 80.8
+  },
+  "Karim|I like to play football with my friends.": {
+   "stage": "A1",
+   "normal": 100.8,
+   "slow": 80.9
+  },
+  "Karim|Then I have a big breakfast with my family.": {
+   "stage": "A1",
+   "normal": 101.3,
+   "slow": 81.0
+  },
+  "Let's look at it another way: what about the children?": {
+   "stage": "B2.1",
+   "normal": 156.7,
+   "slow": 120.5
+  },
+  "Lina|A teacher can see when you're lost; an app can't.": {
+   "stage": "B2.1",
+   "normal": 155.0,
+   "slow": 120.5
+  },
+  "Lina|All things considered, I think a mix is best: a teacher for guidance, and an app for practice.": {
+   "stage": "B2.1",
+   "normal": 155.8,
+   "slow": 120.1
   },
   "Lina|I work as a nurse at the hospital.": {
    "stage": "A2.1",
@@ -804,6 +3093,126 @@
    "normal": 115.4,
    "slow": 90.5
   },
+  "Lina|Many people download an app and stop after a week.": {
+   "stage": "B2.1",
+   "normal": 157.5,
+   "slow": 120.7
+  },
+  "Lina|Sorry to interrupt, but do you have any evidence for that?": {
+   "stage": "B2.1",
+   "normal": 155.3,
+   "slow": 120.4
+  },
+  "Maya|As a result, she was exhausted before she even started.": {
+   "stage": "B2.1",
+   "normal": 167.1,
+   "slow": 120.2
+  },
+  "Maya|As far as I'm concerned, working from home is the best change of the last ten years.": {
+   "stage": "B2.1",
+   "normal": 158.4,
+   "slow": 120.1
+  },
+  "Maya|For instance, my cousin used to spend two hours on the road.": {
+   "stage": "B2.1",
+   "normal": 155.2,
+   "slow": 120.8
+  },
+  "Maya|Having said that, it depends on the person.": {
+   "stage": "B2.1",
+   "normal": 175.2,
+   "slow": 120.3
+  },
+  "Maya|So what you're saying is the problem is the infrastructure, not the idea.": {
+   "stage": "B2.1",
+   "normal": 156.0,
+   "slow": 120.2
+  },
+  "Maya|The main reason is that people save hours every day.": {
+   "stage": "B2.1",
+   "normal": 174.9,
+   "slow": 120.0
+  },
+  "Mona|I usually read, and I sometimes go to the market on foot.": {
+   "stage": "A1",
+   "normal": 100.6,
+   "slow": 80.4
+  },
+  "Mona|What do you do at the weekend, Karim?": {
+   "stage": "A1",
+   "normal": 101.3,
+   "slow": 81.4
+  },
+  "No, what I mean is the bus was late.": {
+   "stage": "B1.1",
+   "normal": 135.7,
+   "slow": 105.7
+  },
+  "Omar|And it's worth bearing in mind that power cuts are common here.": {
+   "stage": "B2.1",
+   "normal": 156.9,
+   "slow": 121.4
+  },
+  "Omar|I see where you're coming from, but I'm not sure I agree.": {
+   "stage": "B2.1",
+   "normal": 155.5,
+   "slow": 120.8
+  },
+  "Omar|If everyone worked from home, half of them would lose a day's work every week.": {
+   "stage": "B2.1",
+   "normal": 153.1,
+   "slow": 120.5
+  },
+  "Omar|That's a fair point, but the downside is that you never really leave work.": {
+   "stage": "B2.1",
+   "normal": 157.3,
+   "slow": 120.5
+  },
+  "Omar|The thing is, your kitchen becomes your office.": {
+   "stage": "B2.1",
+   "normal": 150.5,
+   "slow": 120.3
+  },
+  "Omar|To sum up, the idea is good, but the conditions aren't always ready.": {
+   "stage": "B2.1",
+   "normal": 152.6,
+   "slow": 120.2
+  },
+  "On the other hand, it can be lonely.": {
+   "stage": "B2.1",
+   "normal": 156.4,
+   "slow": 121.5
+  },
+  "Rami|Unfortunately, that always happens at the worst time.": {
+   "stage": "B1.1",
+   "normal": 142.9,
+   "slow": 102.8
+  },
+  "Rana|After that, I have lunch with my children.": {
+   "stage": "A1",
+   "normal": 100.4,
+   "slow": 80.4
+  },
+  "Rana|I start work at seven thirty, and I finish work at one.": {
+   "stage": "A1",
+   "normal": 100.1,
+   "slow": 80.6
+  },
+  "Rana|I usually pray, and then I have breakfast.": {
+   "stage": "A1",
+   "normal": 100.4,
+   "slow": 80.5
+  },
+  "Rana|In the evening, I sometimes cook, and I go to bed at ten.": {
+   "stage": "A1",
+   "normal": 100.4,
+   "slow": 80.5
+  },
+  "Remote work is cheaper? That's not always the case.": {
+   "stage": "B2.1",
+   "normal": 170.9,
+   "slow": 120.3
+  },
   "Sami|I live in the building across the street.": {
    "stage": "A2.1",
    "normal": 115.7,
@@ -814,15 +3223,105 @@
    "normal": 116.1,
    "slow": 91.4
   },
+  "Sami|I'd argue that apps can teach a language better than a classroom.": {
+   "stage": "B2.1",
+   "normal": 159.3,
+   "slow": 122.4
+  },
+  "Sami|I'm fairly certain that daily practice matters more than long classes.": {
+   "stage": "B2.1",
+   "normal": 150.3,
+   "slow": 113.8
+  },
+  "Sami|If schools used apps for homework, students would practise every day.": {
+   "stage": "B2.1",
+   "normal": 151.0,
+   "slow": 116.8
+  },
+  "Sami|On the one hand, a class meets twice a week.": {
+   "stage": "B2.1",
+   "normal": 155.8,
+   "slow": 120.2
+  },
+  "Sami|On the other hand, an app is with you every day.": {
+   "stage": "B2.1",
+   "normal": 157.1,
+   "slow": 121.8
+  },
+  "Sami|True, but let's look at it another way.": {
+   "stage": "B2.1",
+   "normal": 157.9,
+   "slow": 122.4
+  },
+  "So what you're saying is the office is better for teamwork?": {
+   "stage": "B2.1",
+   "normal": 155.3,
+   "slow": 120.0
+  },
+  "Some people say the office is dead. What do you think?": {
+   "stage": "B2.1",
+   "normal": 156.0,
+   "slow": 120.7
+  },
+  "Sorry to interrupt, but can I add something?": {
+   "stage": "B2.1",
+   "normal": 151.4,
+   "slow": 120.6
+  },
   "Sorry, I didn't catch your name. Is it Huda?": {
    "stage": "A2.1",
    "normal": 115.4,
    "slow": 90.6
   },
+  "Tell me about a day you will never forget.": {
+   "stage": "B1.1",
+   "normal": 136.4,
+   "slow": 106.1
+  },
+  "Tell me about your first job interview. Do you remember it? Oh, I'll never forget it. It happened when I was twenty-two. At first, I was really nervous. I was waiting outside the office when, suddenly, the power went off. Oh no! That's terrible. What happened next? Let me think ... We waited in the dark for a while. Then the manager came out with a phone light and said, 'Let's do the interview in the garden.' In the garden? I couldn't believe it! How did you feel? To be honest, I felt better outside. It was the first time I talked to a manager like a normal person. In the end, it turned out that they liked me, and I got the job. That sounds amazing! You must have been so happy. I was so relieved. It was a strange day, but it was worth it.": {
+   "stage": "B1.1",
+   "normal": 137.9,
+   "slow": 107.6
+  },
   "Thanks for your help. Have a nice day.": {
    "stage": "A2.1",
    "normal": 115.9,
    "slow": 90.7
+  },
+  "That's a fair point, but not everyone has a quiet home.": {
+   "stage": "B2.1",
+   "normal": 154.9,
+   "slow": 120.2
+  },
+  "The downside is that you never really leave work.": {
+   "stage": "B2.1",
+   "normal": 155.2,
+   "slow": 120.5
+  },
+  "The main reason is that people need contact.": {
+   "stage": "B2.1",
+   "normal": 172.0,
+   "slow": 120.0
+  },
+  "The road was long, but it was worth it.": {
+   "stage": "B1.1",
+   "normal": 135.7,
+   "slow": 105.7
+  },
+  "The thing is, not everyone has good internet.": {
+   "stage": "B2.1",
+   "normal": 170.2,
+   "slow": 120.3
+  },
+  "To be honest, I was a bit scared.": {
+   "stage": "B1.1",
+   "normal": 136.0,
+   "slow": 106.0
+  },
+  "To sum up, both sides have a point.": {
+   "stage": "B2.1",
+   "normal": 155.3,
+   "slow": 120.6
   },
   "What about your family? Are they here too?": {
    "stage": "A2.1",
@@ -834,6 +3333,16 @@
    "normal": 116.2,
    "slow": 91.3
   },
+  "What are the advantages and disadvantages of remote work?": {
+   "stage": "B2.1",
+   "normal": 159.8,
+   "slow": 118.9
+  },
+  "What do you do at the weekend, Karim? At the weekend, I get up late, at nine. Then I have a big breakfast with my family. Me too! I love breakfast on Friday. After that, I usually visit my parents. They live near the sea. How do you go there? By bus. It takes forty minutes. And in the evening? I like to play football with my friends. I never watch TV. What about you? I usually read, and I sometimes go to the market on foot. Sorry, can you speak slowly, please? Of course! I usually read.": {
+   "stage": "A1",
+   "normal": 99.2,
+   "slow": 79.6
+  },
   "What do you do in your free time?": {
    "stage": "A2.1",
    "normal": 116.5,
@@ -843,6 +3352,46 @@
    "stage": "A2.1",
    "normal": 116.5,
    "slow": 91.4
+  },
+  "What do you like to do in the evening?": {
+   "stage": "A1",
+   "normal": 101.3,
+   "slow": 81.1
+  },
+  "What were you doing when you heard some good news?": {
+   "stage": "B1.1",
+   "normal": 135.4,
+   "slow": 105.6
+  },
+  "What would happen if everyone worked from home?": {
+   "stage": "B2.1",
+   "normal": 155.3,
+   "slow": 120.6
+  },
+  "When I found my passport, I was so relieved.": {
+   "stage": "B1.1",
+   "normal": 135.3,
+   "slow": 106.1
+  },
+  "Which is better: a high salary or free time?": {
+   "stage": "B2.1",
+   "normal": 155.2,
+   "slow": 120.5
+  },
+  "You lost your bag? Oh no! That's terrible.": {
+   "stage": "B1.1",
+   "normal": 135.2,
+   "slow": 105.3
+  },
+  "You waited five hours? You must have been tired.": {
+   "stage": "B1.1",
+   "normal": 135.7,
+   "slow": 106.1
+  },
+  "Your name is Hiba? How do you spell it?": {
+   "stage": "Pre-A1",
+   "normal": 85.6,
+   "slow": 70.7
   }
  }
 }
