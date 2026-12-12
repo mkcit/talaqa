@@ -1,5 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
+
+import '../audio/audio_packs_screen.dart';
 import 'package:session_engine/session_engine.dart';
 
 import '../../core/audio/audio_providers.dart';
@@ -46,6 +48,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     try {
       evaluation = await ref.read(evaluationDepsProvider.future);
     } catch (_) {}
+    String? chosen;
     await navigator.push(MaterialPageRoute<void>(
       builder: (_) => PlacementScreen(
         config: config,
@@ -53,7 +56,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
         onStartAt: (code) async {
           final id = nearestAvailable(code, await ref.read(availableStagesProvider.future));
           if (id != null) await selectStage(ref, id);
-          return id;
+          return chosen = id;
         },
         audio: audio,
         evaluation: evaluation,
@@ -61,6 +64,11 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     ));
     ref.invalidate(placementResultProvider);
     ref.invalidate(openEvaluationsCountProvider);
+    // المرحلة المقترحة اختيرت: يُعرض تنزيل صوتها إن لم يكن منزّلاً.
+    if (chosen case final id? when context.mounted) {
+      final code = (await ref.read(availableStagesProvider.future)).firstWhere((s) => s.id == id).code;
+      if (context.mounted) await offerStagePack(context, ref, id, code);
+    }
   }
 
   Future<void> _open(BuildContext context, WidgetRef ref, HomeState h, SessionMode mode) async {

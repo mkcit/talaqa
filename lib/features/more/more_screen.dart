@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/audio/audio_providers.dart';
 import '../../core/providers.dart';
+import '../audio/audio_packs_screen.dart';
 import '../audio/speed_control.dart';
 import '../stages/stage_picker.dart';
 
@@ -26,6 +27,15 @@ class MoreScreen extends ConsumerWidget {
             trailing: const Icon(Icons.chevron_left_rounded),
             onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const StagePickerScreen())),
           ),
+          // على الويب يُجلب كل مقطع عند تشغيله، فلا حزم تُدار.
+          if (ref.watch(audioPackStoreProvider).value case final store? when !store.streams)
+            ListTile(
+              leading: const Icon(Icons.download_for_offline_outlined),
+              title: const Text(S.audioPacks),
+              subtitle: const Text(S.audioPacksSubtitle),
+              trailing: const Icon(Icons.chevron_left_rounded),
+              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const AudioPacksScreen())),
+            ),
           if (ref.watch(audioDepsProvider).value case final audio?)
             ListTile(
               leading: const Icon(Icons.speed_rounded),

@@ -1,5 +1,32 @@
 {
  "engine": "kokoro-v1.0",
+ "packs": {
+  "a1": {
+   "files": 1638,
+   "bytes": 50415678,
+   "version": "ee4c6598ac98"
+  },
+  "a2_1": {
+   "files": 1688,
+   "bytes": 49393896,
+   "version": "1f6a57a60023"
+  },
+  "b1_1": {
+   "files": 1594,
+   "bytes": 45331986,
+   "version": "61673f67d744"
+  },
+  "b2_1": {
+   "files": 1604,
+   "bytes": 42301428,
+   "version": "a4a15bac77a7"
+  },
+  "pre_a1": {
+   "files": 1516,
+   "bytes": 44316876,
+   "version": "bba88ebdfde2"
+  }
+ },
  "items": {
   "(Later)": {
    "normal": "b2_1.u07/511504afe7f58c18.mp3",

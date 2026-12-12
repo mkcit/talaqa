@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../providers.dart';
 import 'audio_config.dart';
+import 'audio_packs.dart';
 import 'audio_services.dart';
 import 'device_audio.dart';
 import 'recognizer_stub.dart' if (dart.library.js_interop) 'recognizer_web.dart';
@@ -33,6 +34,17 @@ final speechManifestProvider = FutureProvider<SpeechManifest>((ref) async {
   } catch (_) {
     return SpeechManifest.empty;
   }
+});
+
+/// مكان المقاطع: الموقع على الويب، وحزم المراحل المنزّلة في التطبيق المثبّت.
+final audioPackStoreProvider = FutureProvider<AudioPackStore>((ref) async =>
+    createAudioPackStore(await ref.watch(audioConfigProvider.future)));
+
+/// حالة حزمة صوت مرحلة؛ null إن لم يكن لها صوت مولَّد.
+final packStateProvider = FutureProvider.family<({AudioPack pack, PackState state})?, String>((ref, stageId) async {
+  final pack = (await ref.watch(speechManifestProvider.future)).packs[stageId];
+  if (pack == null) return null;
+  return (pack: pack, state: await (await ref.watch(audioPackStoreProvider.future)).state(pack));
 });
 
 /// كل ما تحتاجه الخطوات الصوتية. يُمرَّر إلى الشاشات كما يُمرَّر MemoryDeps،
@@ -98,6 +110,7 @@ final audioDepsProvider = FutureProvider<AudioDeps>((ref) async {
   final profile = await ref.watch(speechProfileProvider.future);
   final speaker = ClipSpeaker(
     manifest: await ref.watch(speechManifestProvider.future),
+    packs: await ref.watch(audioPackStoreProvider.future),
     fallback: DeviceSpeaker(config, profile, rate),
     config: config,
     rate: rate,

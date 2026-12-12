@@ -28,6 +28,16 @@ jobs:
           cache: true
       - name: بناء الويب
         run: flutter build web --release --no-web-resources-cdn --no-wasm-dry-run --base-href /talaqa/
+      - name: نشر المقاطع وحزم المراحل
+        # الويب يجلب كل مقطع من audio/ عند تشغيله، والتطبيق المثبّت ينزّل packs/<المرحلة>.zip مرة واحدة.
+        run: |
+          mkdir -p build/web/audio build/web/packs
+          cd assets/audio
+          cp -r */ ../../build/web/audio/
+          for sid in $(ls -d */ | sed 's|\.u[0-9]*/$||' | sort -u); do
+            zip -0 -q -r "../../build/web/packs/$sid.zip" $sid.u*/ -i '*.mp3'
+          done
+          ls -la ../../build/web/packs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build/web

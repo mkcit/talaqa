@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/providers.dart';
 import '../../core/ui/strings.dart';
+import '../audio/audio_packs_screen.dart';
 
 /// مراتب المراحل للمقارنة، من الأسهل إلى الأصعب.
 const stageOrder = ['Pre-A1', 'A1', 'A2.1', 'A2.2', 'B1.1', 'B1.2', 'B2.1', 'B2.2', 'C1'];
@@ -46,6 +47,7 @@ class StagePickerScreen extends ConsumerWidget {
                 messenger
                   ..hideCurrentSnackBar()
                   ..showSnackBar(SnackBar(content: Text(S.stageChanged(code))));
+                if (context.mounted) await offerStagePack(context, ref, id, code);
               },
               child: Column(children: [
                 for (final s in stages)

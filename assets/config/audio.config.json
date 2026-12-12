@@ -59,6 +59,11 @@
     "Shelley"
   ],
   "deviceVoiceWpm": 175,
+  "remote": {
+    "baseUrl": "https://mkcit.github.io/talaqa/",
+    "clipsDir": "audio/",
+    "packsDir": "packs/"
+  },
   "rate": {
     "min": 0.75,
     "max": 1.75,

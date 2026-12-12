@@ -15,6 +15,9 @@ class AudioConfig {
     required this.rateStep,
     required this.rateDefault,
     required this.rateSampleText,
+    this.remoteBaseUrl = 'https://mkcit.github.io/talaqa/',
+    this.clipsDir = 'audio/',
+    this.packsDir = 'packs/',
   });
 
   final int sampleRate;
@@ -42,6 +45,11 @@ class AudioConfig {
   final double rateDefault;
   final String rateSampleText;
 
+  /// مكان المقاطع على الموقع: ملفات مفردة للويب، وحزمة لكل مرحلة للتطبيق المثبّت.
+  final String remoteBaseUrl;
+  final String clipsDir;
+  final String packsDir;
+
   factory AudioConfig.fromJson(Map<String, dynamic> j) {
     T need<T>(String k) {
       final v = j[k];
@@ -64,6 +72,9 @@ class AudioConfig {
       rateStep: (need<Map<String, dynamic>>('rate')['step'] as num).toDouble(),
       rateDefault: (need<Map<String, dynamic>>('rate')['default'] as num).toDouble(),
       rateSampleText: need<Map<String, dynamic>>('rate')['sampleText'] as String,
+      remoteBaseUrl: need<Map<String, dynamic>>('remote')['baseUrl'] as String,
+      clipsDir: need<Map<String, dynamic>>('remote')['clipsDir'] as String,
+      packsDir: need<Map<String, dynamic>>('remote')['packsDir'] as String,
     );
   }
 }

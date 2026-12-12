@@ -8,6 +8,7 @@ import 'package:record/record.dart';
 
 import 'audio_config.dart';
 import 'audio_services.dart';
+import 'audio_packs.dart';
 import 'speech_manifest.dart';
 import 'speech_rate.dart';
 import 'voice_choice.dart';
@@ -110,8 +111,9 @@ class DeviceRecorder implements Recorder {
 
 /// يشغّل المقطع العصبي الجاهز إن وُجد للنص، وإلا يقرؤه بصوت الجهاز.
 class ClipSpeaker implements Speaker {
-  ClipSpeaker({required this.manifest, required this.fallback, required this.config, required this.rate});
+  ClipSpeaker({required this.manifest, required this.packs, required this.fallback, required this.config, required this.rate});
   final SpeechManifest manifest;
+  final AudioPackStore packs;
   final Speaker fallback;
   final AudioConfig config;
   final SpeechRate rate;
@@ -121,7 +123,9 @@ class ClipSpeaker implements Speaker {
   @override
   Future<void> speak(String text, {bool slow = false}) async {
     final file = manifest.fileFor(text, slow: slow);
-    if (file == null) return fallback.speak(text, slow: slow);
+    // بلا مقطع جاهز، أو حزمة المرحلة لم تُنزَّل بعد: صوت الجهاز.
+    final source = file == null ? null : await packs.sourceFor(file);
+    if (source == null) return fallback.speak(text, slow: slow);
     await stop();
     final done = _playing = Completer<void>();
     final subs = [
@@ -132,7 +136,7 @@ class ClipSpeaker implements Speaker {
     ];
     try {
       // الملف بسرعة المرحلة (عادية أو بطيئة)، ثم يُضرب في سرعة المتعلم مع حفظ طبقة الصوت.
-      await _player.play(AssetSource('audio/$file'));
+      await _player.play(source);
       if (rate.value != 1.0) await _player.setPlaybackRate(rate.value);
       await done.future;
     } catch (_) {

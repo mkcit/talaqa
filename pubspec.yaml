@@ -36,6 +36,7 @@ dependencies:
   flutter_tts: ^4.2.5
   audioplayers: ^6.8.1
   url_launcher: ^6.3.3
+  archive: ^4.7.1
 
 dev_dependencies:
   flutter_test:
@@ -58,48 +59,8 @@ flutter:
     - assets/content/b1_1/
     - assets/content/b2_1/
     - assets/prompts/
-    # المقاطع العصبية الجاهزة: مجلد لكل وحدة (المجلدات هنا لا تُقرأ بما تحتها).
-    - assets/audio/
-    - assets/audio/a2_1.u01/
-    - assets/audio/a2_1.u02/
-    - assets/audio/a2_1.u03/
-    - assets/audio/a2_1.u04/
-    - assets/audio/a2_1.u05/
-    - assets/audio/a2_1.u06/
-    - assets/audio/a2_1.u07/
-    - assets/audio/a2_1.u08/
-    - assets/audio/pre_a1.u01/
-    - assets/audio/pre_a1.u02/
-    - assets/audio/pre_a1.u03/
-    - assets/audio/pre_a1.u04/
-    - assets/audio/pre_a1.u05/
-    - assets/audio/pre_a1.u06/
-    - assets/audio/pre_a1.u07/
-    - assets/audio/pre_a1.u08/
-    - assets/audio/a1.u01/
-    - assets/audio/a1.u02/
-    - assets/audio/a1.u03/
-    - assets/audio/a1.u04/
-    - assets/audio/a1.u05/
-    - assets/audio/a1.u06/
-    - assets/audio/a1.u07/
-    - assets/audio/a1.u08/
-    - assets/audio/b1_1.u01/
-    - assets/audio/b1_1.u02/
-    - assets/audio/b1_1.u03/
-    - assets/audio/b1_1.u04/
-    - assets/audio/b1_1.u05/
-    - assets/audio/b1_1.u06/
-    - assets/audio/b1_1.u07/
-    - assets/audio/b1_1.u08/
-    - assets/audio/b2_1.u01/
-    - assets/audio/b2_1.u02/
-    - assets/audio/b2_1.u03/
-    - assets/audio/b2_1.u04/
-    - assets/audio/b2_1.u05/
-    - assets/audio/b2_1.u06/
-    - assets/audio/b2_1.u07/
-    - assets/audio/b2_1.u08/
+    # فهرس المقاطع فقط؛ المقاطع نفسها تُجلب من الموقع (الويب) أو تُنزَّل حزمةً لكل مرحلة (التطبيق المثبّت).
+    - assets/audio/manifest.json
 
   # خط عربي مضمّن (IBM Plex Sans Arabic، رخصة OFL) حتى تظهر العربية بالشكل
   # نفسه على كل الأنظمة ودون إنترنت، ومنها المتصفح على الآيفون.

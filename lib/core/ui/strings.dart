@@ -253,6 +253,31 @@ abstract final class S {
   static const stageTitle = 'المرحلة';
   static const stagePickerHint = 'اختر المرحلة التي تتعلم منها. تقدمك في كل مرحلة محفوظ، ويمكنك التنقل بينها متى شئت.';
   static String stageChanged(String code) => 'انتقلت إلى المرحلة $code.';
+
+  // حزم الصوت
+  static const audioPacks = 'صوت المراحل';
+  static const audioPacksSubtitle = 'تنزيل صوت كل مرحلة ليعمل دون إنترنت';
+  static const audioPacksHint =
+      'صوت كل مرحلة يُنزَّل مرة واحدة ثم يعمل دون إنترنت. قبل تنزيله تُقرأ الجمل بصوت الجهاز.';
+  static String packSize(int bytes) => '${(bytes / 1048576).round()} ميغابايت';
+  static const packInstalled = 'منزَّل';
+  static const packOutdated = 'يوجد تحديث';
+  static const packMissing = 'غير منزَّل';
+  static const packDownload = 'تنزيل';
+  static const packUpdate = 'تحديث';
+  static const packRemove = 'حذف';
+  static const packCancel = 'إلغاء';
+  static const packLater = 'لاحقاً';
+  static String packAskTitle(String code) => 'صوت المرحلة $code';
+  static String packAskBody(int bytes) =>
+      'صوت هذه المرحلة غير منزَّل بعد (${packSize(bytes)}). نزّله الآن ليعمل الصوت الطبيعي دون إنترنت؟';
+  static String packProgress(int got, int? total) => total == null
+      ? 'جارٍ التنزيل: ${packSize(got)}'
+      : 'جارٍ التنزيل: ${packSize(got)} من ${packSize(total)}';
+  static const packExtracting = 'جارٍ التجهيز…';
+  static const packDone = 'اكتمل تنزيل الصوت.';
+  static const packFailed = 'تعذّر التنزيل. تأكد من الاتصال وحاول مرة أخرى.';
+  static const packRemoved = 'حُذف صوت المرحلة.';
   static String startAtStage(String code) => 'ابدأ من المرحلة $code';
   static const stageUnitsNote = 'الوحدة الأولى من كل مرحلة جاهزة الآن، وتُضاف الوحدات الباقية تباعاً.';
 }

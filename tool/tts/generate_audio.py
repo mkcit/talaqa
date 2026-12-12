@@ -153,7 +153,18 @@ def main(catalog_path, model_dir, out_dir):
                 p = os.path.normpath(os.path.join(root, f))
                 if (f.endswith(".mp3") or f.endswith(".mp3.json")) and p not in kept:
                     os.remove(p)
-    manifest = {"engine": voices["engine"], "items": dict(sorted(items.items())),
+    # حزمة صوت لكل مرحلة تُنزَّل عند اختيارها: حجمها وعدد ملفاتها وبصمتها (لمعرفة الحزمة القديمة).
+    packs = {}
+    for p in sorted(x for x in kept if x.endswith(".mp3") and not x.startswith(os.path.join(HERE, "measure"))):
+        rel = os.path.relpath(p, out_dir)
+        sid = rel.split(".u", 1)[0]
+        pk = packs.setdefault(sid, {"files": 0, "bytes": 0, "sig": hashlib.sha1()})
+        pk["files"] += 1
+        pk["bytes"] += os.path.getsize(p)
+        pk["sig"].update(rel.encode())
+    for pk in packs.values():
+        pk["version"] = pk.pop("sig").hexdigest()[:12]
+    manifest = {"engine": voices["engine"], "packs": packs, "items": dict(sorted(items.items())),
                 "measuredWpm": dict(sorted(measured.items()))}
     with open(os.path.join(out_dir, "manifest.json"), "w", encoding="utf-8") as fh:
         json.dump(manifest, fh, ensure_ascii=False, indent=1)
