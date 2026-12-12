@@ -88,6 +88,28 @@ void main() {
     expect(find.text(S.repeat), findsOneWidget, reason: 'الزر يصير «كرّر»');
   });
 
+  testWidgets('زر السرعة بجانب «استمع»: منزلق، وكلمات في الدقيقة، وتجربة، وعودة', (tester) async {
+    final a = FakeAudio();
+    await _host(tester, _step(stepOf('a2_1.u01.l1', StepType.shadowing), a.deps));
+    expect(find.text('×1'), findsWidgets);
+    await tester.tap(find.byKey(const ValueKey('speed-button')).first);
+    await tester.pumpAndSettle();
+    expect(find.text(S.speedValue('1', 115)), findsOneWidget);
+    await a.rate.set(1.4);
+    await tester.pumpAndSettle();
+    expect(find.text(S.speedValue('1.4', 161)), findsOneWidget);
+    expect(find.text('×1.4'), findsWidgets, reason: 'الأزرار تتحدث فوراً');
+    await tester.tap(find.text(S.tryIt));
+    expect(a.speaker.spoken.last.$1, audioConfig.rateSampleText);
+    await tester.drag(find.byKey(const ValueKey('speed-slider')), const Offset(-400, 0));
+    await tester.pumpAndSettle();
+    expect(a.rate.value, audioConfig.rateMin, reason: 'السحب يساراً يبطئ');
+    await tester.tap(find.text(S.stageSpeed));
+    await tester.pumpAndSettle();
+    expect(a.rate.value, 1.0);
+    expect(a.savedRates.last, 1.0);
+  });
+
   testWidgets('المحاكاة بلا محرك تعرّف: يُحفظ التسجيل بلا مؤشر وتظهر ملاحظة', (tester) async {
     final a = FakeAudio(recognizer: FakeRecognizer(available: false));
     await _host(tester, _step(stepOf('a2_1.u01.l1', StepType.shadowing), a.deps));

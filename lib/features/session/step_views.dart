@@ -8,6 +8,7 @@ import '../../core/ui/strings.dart';
 import 'package:assessment_engine/assessment_engine.dart' show AlignmentResult, alignWords;
 import '../../core/audio/audio_providers.dart';
 import '../../core/audio/audio_services.dart';
+import '../audio/speed_control.dart';
 import '../audio/take_button.dart';
 
 part 'audio_steps.dart';

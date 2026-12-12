@@ -229,4 +229,14 @@ abstract final class S {
   static const done = 'تم';
   static const takePlacement = 'اضغط لإجراء اختبار تحديد المستوى';
   static String placementStage(String s) => 'تقدير البداية: $s';
+
+  // ─── سرعة الصوت ───
+  static const speechSpeed = 'سرعة الصوت';
+  static const speechSpeedSubtitle = 'لكل الأصوات: النصوص والمحاكاة والأسئلة والبطاقات';
+  static String speedValue(String x, int wpm) => '×$x · نحو $wpm كلمة في الدقيقة';
+  static const speedStageNote = 'السرعة ×1 هي سرعة مرحلتك. «ببطء» يبقى أبطأ من اختيارك دائماً.';
+  static const tryIt = 'جرّب';
+  static const stageSpeed = 'سرعة المرحلة';
+  static const slower = 'أبطأ';
+  static const faster = 'أسرع';
 }

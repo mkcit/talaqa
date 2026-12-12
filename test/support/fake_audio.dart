@@ -6,6 +6,7 @@ import 'package:talaqa/core/audio/audio_config.dart';
 import 'package:talaqa/core/audio/audio_providers.dart';
 import 'package:talaqa/core/audio/audio_services.dart';
 import 'package:talaqa/core/audio/recording_store.dart';
+import 'package:talaqa/core/audio/speech_rate.dart';
 
 final audioConfig =
     AudioConfig.fromJson(jsonDecode(File('assets/config/audio.config.json').readAsStringSync()) as Map<String, dynamic>);
@@ -107,7 +108,16 @@ class FakeAudio {
   final FakeRecognizer recognizer;
   final FakeRecorder recorder;
   final store = FakeRecordingStore();
+  final savedRates = <double>[];
+  late final rate = SpeechRate(1.0, min: audioConfig.rateMin, max: audioConfig.rateMax, step: audioConfig.rateStep, save: (v) async => savedRates.add(v));
 
-  AudioDeps get deps =>
-      AudioDeps(config: audioConfig, speaker: speaker, recorder: recorder, recognizer: recognizer, store: store);
+  AudioDeps get deps => AudioDeps(
+        config: audioConfig,
+        speaker: speaker,
+        recorder: recorder,
+        recognizer: recognizer,
+        store: store,
+        rate: rate,
+        profile: const SpeechProfile(stageCode: 'A2.1', wpm: 115, slowWpm: 90),
+      );
 }

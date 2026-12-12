@@ -10,6 +10,11 @@ class AudioConfig {
     required this.stopGraceMs,
     required this.voiceHints,
     required this.excludedVoices,
+    required this.rateMin,
+    required this.rateMax,
+    required this.rateStep,
+    required this.rateDefault,
+    required this.rateSampleText,
   });
 
   final int sampleRate;
@@ -30,6 +35,13 @@ class AudioConfig {
   final List<String> voiceHints;
   final List<String> excludedVoices;
 
+  /// حدود سرعة الصوت التي يختارها المتعلم (مضاعِف لسرعة المرحلة)، وجملة التجربة.
+  final double rateMin;
+  final double rateMax;
+  final double rateStep;
+  final double rateDefault;
+  final String rateSampleText;
+
   factory AudioConfig.fromJson(Map<String, dynamic> j) {
     T need<T>(String k) {
       final v = j[k];
@@ -47,6 +59,11 @@ class AudioConfig {
       stopGraceMs: need<int>('stopGraceMs'),
       voiceHints: [for (final x in need<List<dynamic>>('voiceHints')) x as String],
       excludedVoices: [for (final x in need<List<dynamic>>('excludedVoices')) x as String],
+      rateMin: (need<Map<String, dynamic>>('rate')['min'] as num).toDouble(),
+      rateMax: (need<Map<String, dynamic>>('rate')['max'] as num).toDouble(),
+      rateStep: (need<Map<String, dynamic>>('rate')['step'] as num).toDouble(),
+      rateDefault: (need<Map<String, dynamic>>('rate')['default'] as num).toDouble(),
+      rateSampleText: need<Map<String, dynamic>>('rate')['sampleText'] as String,
     );
   }
 }

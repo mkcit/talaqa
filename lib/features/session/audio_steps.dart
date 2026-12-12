@@ -19,6 +19,7 @@ class _ListenButtons extends StatelessWidget {
           icon: const Icon(Icons.slow_motion_video_rounded),
           label: const Text(S.listenSlow),
         ),
+        SpeedButton(audio: audio),
       ]);
 }
 

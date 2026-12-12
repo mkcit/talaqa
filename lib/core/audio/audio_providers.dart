@@ -9,6 +9,8 @@ import 'device_audio.dart';
 import 'recognizer_stub.dart' if (dart.library.js_interop) 'recognizer_web.dart';
 import 'recording_store.dart';
 import 'speech_manifest.dart';
+import 'speech_rate.dart';
+import '../db/database.dart';
 
 abstract final class AudioAssets {
   static const config = 'assets/config/audio.config.json';
@@ -42,13 +44,41 @@ class AudioDeps {
     required this.recorder,
     required this.recognizer,
     required this.store,
+    required this.rate,
+    required this.profile,
   });
   final AudioConfig config;
   final Speaker speaker;
   final Recorder recorder;
   final Recognizer recognizer;
   final RecordingStore store;
+
+  /// سرعة الصوت التي اختارها المتعلم.
+  final SpeechRate rate;
+
+  /// سرعة المرحلة، لعرض السرعة بالكلمات في الدقيقة.
+  final SpeechProfile profile;
 }
+
+abstract final class SettingKeys {
+  static const speechRate = 'speechRate';
+}
+
+/// سرعة الصوت المحفوظة في إعدادات الجهاز.
+final speechRateProvider = FutureProvider<SpeechRate>((ref) async {
+  final config = await ref.watch(audioConfigProvider.future);
+  final db = ref.watch(databaseProvider);
+  final row = await (db.select(db.appSettings)..where((s) => s.key.equals(SettingKeys.speechRate))).getSingleOrNull();
+  return SpeechRate(
+    double.tryParse(row?.value ?? '') ?? config.rateDefault,
+    min: config.rateMin,
+    max: config.rateMax,
+    step: config.rateStep,
+    save: (v) => db.into(db.appSettings).insertOnConflictUpdate(
+          AppSettingsCompanion.insert(key: SettingKeys.speechRate, value: v.toString()),
+        ),
+  );
+});
 
 final audioConfigProvider = FutureProvider<AudioConfig>((ref) async {
   final text = await ref.read(assetReaderProvider)(AudioAssets.config);
@@ -64,10 +94,13 @@ final recordingStoreProvider = FutureProvider<RecordingStore>((ref) async {
 
 final audioDepsProvider = FutureProvider<AudioDeps>((ref) async {
   final config = await ref.watch(audioConfigProvider.future);
+  final rate = await ref.watch(speechRateProvider.future);
+  final profile = await ref.watch(speechProfileProvider.future);
   final speaker = ClipSpeaker(
     manifest: await ref.watch(speechManifestProvider.future),
-    fallback: DeviceSpeaker(config, await ref.watch(speechProfileProvider.future)),
+    fallback: DeviceSpeaker(config, profile, rate),
     config: config,
+    rate: rate,
   );
   final recorder = DeviceRecorder(config);
   ref.onDispose(() {
@@ -80,5 +113,7 @@ final audioDepsProvider = FutureProvider<AudioDeps>((ref) async {
     recorder: recorder,
     recognizer: createPlatformRecognizer(),
     store: await ref.watch(recordingStoreProvider.future),
+    rate: rate,
+    profile: profile,
   );
 });

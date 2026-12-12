@@ -9,14 +9,16 @@ import 'package:record/record.dart';
 import 'audio_config.dart';
 import 'audio_services.dart';
 import 'speech_manifest.dart';
+import 'speech_rate.dart';
 import 'voice_choice.dart';
 
 /// صوت الجهاز عبر flutter_tts. سرعة «عادي» تختلف بين المنصات:
 /// على iOS نصف المقياس هو السرعة الطبيعية، وعلى غيره 1.0.
 class DeviceSpeaker implements Speaker {
-  DeviceSpeaker(this._config, this._profile);
+  DeviceSpeaker(this._config, this._profile, this._rate);
   final AudioConfig _config;
   final SpeechProfile _profile;
+  final SpeechRate _rate;
   final _tts = FlutterTts();
   bool _ready = false;
 
@@ -55,7 +57,8 @@ class DeviceSpeaker implements Speaker {
   Future<void> speak(String text, {bool slow = false}) async {
     await _init();
     await _tts.stop();
-    await _tts.setSpeechRate(_normal * _profile.deviceRate(_config.deviceVoiceWpm, slow: slow));
+    final r = (_profile.deviceRate(_config.deviceVoiceWpm, slow: slow) * _rate.value).clamp(0.4, 1.6);
+    await _tts.setSpeechRate(_normal * r);
     await _tts.speak(text);
   }
 
@@ -107,10 +110,11 @@ class DeviceRecorder implements Recorder {
 
 /// يشغّل المقطع العصبي الجاهز إن وُجد للنص، وإلا يقرؤه بصوت الجهاز.
 class ClipSpeaker implements Speaker {
-  ClipSpeaker({required this.manifest, required this.fallback, required this.config});
+  ClipSpeaker({required this.manifest, required this.fallback, required this.config, required this.rate});
   final SpeechManifest manifest;
   final Speaker fallback;
   final AudioConfig config;
+  final SpeechRate rate;
   final _player = AudioPlayer();
   Completer<void>? _playing;
 
@@ -127,8 +131,9 @@ class ClipSpeaker implements Speaker {
       }),
     ];
     try {
-      // السرعة في الملف نفسه (عادية أو بطيئة حسب المرحلة)، فلا نغيّر سرعة التشغيل.
+      // الملف بسرعة المرحلة (عادية أو بطيئة)، ثم يُضرب في سرعة المتعلم مع حفظ طبقة الصوت.
       await _player.play(AssetSource('audio/$file'));
+      if (rate.value != 1.0) await _player.setPlaybackRate(rate.value);
       await done.future;
     } catch (_) {
       // إن تعذّر تشغيل الملف (تنسيق أو شبكة) لا نترك المتعلم بلا صوت.

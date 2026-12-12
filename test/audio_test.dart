@@ -9,6 +9,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:talaqa/core/audio/audio_config.dart';
 import 'package:talaqa/core/audio/audio_services.dart';
 import 'package:talaqa/core/audio/recording_store.dart';
+import 'package:talaqa/core/audio/speech_rate.dart';
 import 'package:talaqa/core/audio/take_controller.dart';
 import 'package:talaqa/core/audio/wav.dart';
 import 'package:talaqa/core/db/database.dart';
@@ -57,6 +58,25 @@ void main() {
       final j = _read('assets/config/audio.config.json');
       expect(() => AudioConfig.fromJson({...j}..remove('sampleRate')), throwsFormatException);
       expect(() => AudioConfig.fromJson({...j, 'ttsLang': 3}), throwsFormatException);
+    });
+  });
+
+  group('سرعة الصوت', () {
+    test('ضمن الحدود وبخطوات ثابتة، وتُحفظ، وتُترجم إلى كلمات في الدقيقة', () async {
+      final saved = <double>[];
+      final r = SpeechRate(1.0, min: audioConfig.rateMin, max: audioConfig.rateMax, step: audioConfig.rateStep, save: (v) async => saved.add(v));
+      await r.set(1.33);
+      expect(r.value, 1.35);
+      await r.set(9);
+      expect(r.value, audioConfig.rateMax);
+      await r.set(0.1);
+      expect(r.value, audioConfig.rateMin);
+      expect(saved, [1.35, audioConfig.rateMax, audioConfig.rateMin]);
+      await r.set(1.4);
+      expect(r.wpm(115), 161);
+      expect(SpeechRate(double.nan, min: 0.75, max: 1.75, step: 0.05, save: (_) async {}).value, 1.0);
+      expect(audioConfig.rateDefault, 1.0);
+      expect(audioConfig.rateSampleText, isNotEmpty);
     });
   });
 
