@@ -9,6 +9,7 @@ import '../../core/audio/audio_providers.dart';
 import '../../core/audio/audio_services.dart';
 import '../evaluation/evaluation_providers.dart';
 import '../evaluation/evaluation_store.dart';
+import '../evaluation/pending_screen.dart' show openClaudeApp;
 import '../../core/ui/strings.dart';
 import '../memory/memory_providers.dart';
 import '../memory/review_view.dart';
@@ -33,6 +34,7 @@ class SessionScreen extends StatefulWidget {
     required this.memory,
     this.audio,
     this.evaluation,
+    this.openClaude = openClaudeApp,
   });
 
   final SessionStore store;
@@ -48,6 +50,9 @@ class SessionScreen extends StatefulWidget {
 
   /// طابور التقييم؛ فارغ إن لم يتوفر (المحادثة والمهمة تُحفظان دون تقييم).
   final EvaluationDeps? evaluation;
+
+  /// يفتح Claude بعد نسخ التعليمات. يُستبدل في الاختبارات.
+  final Future<void> Function() openClaude;
 
   @override
   State<SessionScreen> createState() => _SessionScreenState();
@@ -193,6 +198,7 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
     ScaffoldMessenger.of(context)
       ..hideCurrentSnackBar()
       ..showSnackBar(SnackBar(content: Text(ok ? S.copied : S.failed)));
+    if (ok) await widget.openClaude();
   }
 
   @override

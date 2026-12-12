@@ -12,22 +12,23 @@ import 'evaluation_providers.dart';
 import 'evaluation_store.dart';
 import 'report_view.dart';
 
+/// يفتح محادثة جديدة في تطبيق Claude (أو موقعه إن لم يكن مثبتاً).
+Future<void> openClaudeApp() async {
+  try {
+    await launchUrl(Uri.parse('https://claude.ai/new'), mode: LaunchMode.externalApplication);
+  } catch (_) {}
+}
+
 /// «التقييمات المعلّقة» (FR-44، FR-45): نسخ الطلب المجمّع إلى Claude، ثم لصق
 /// رده والتحقق منه وحفظه، وعرض التقارير.
 class PendingEvaluationsScreen extends ConsumerStatefulWidget {
-  const PendingEvaluationsScreen({super.key, this.openClaude = _launchClaude, this.readClipboardOnResume = !kIsWeb});
+  const PendingEvaluationsScreen({super.key, this.openClaude = openClaudeApp, this.readClipboardOnResume = !kIsWeb});
 
   /// يفتح تطبيق Claude أو موقعه. يُستبدل في الاختبارات.
   final Future<void> Function() openClaude;
 
   /// على الويب يطلب المتصفح إذناً لكل قراءة من الحافظة، فلا نقرؤها وحدنا.
   final bool readClipboardOnResume;
-
-  static Future<void> _launchClaude() async {
-    try {
-      await launchUrl(Uri.parse('https://claude.ai/new'), mode: LaunchMode.externalApplication);
-    } catch (_) {}
-  }
 
   @override
   ConsumerState<PendingEvaluationsScreen> createState() => _PendingEvaluationsScreenState();

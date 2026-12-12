@@ -355,8 +355,9 @@ class _ConversationStepState extends State<_ConversationStep> {
   }
 
   Future<void> _save() async {
-    if (_text.text.trim().isEmpty) return;
-    await widget.onPasted!(scenario, _text.text.trim());
+    final t = extractTranscript(_text.text);
+    if (t.isEmpty) return;
+    await widget.onPasted!(scenario, t);
     if (mounted) setState(() => _saved = true);
   }
 
@@ -377,10 +378,18 @@ class _ConversationStepState extends State<_ConversationStep> {
         FilledButton.icon(
           style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(56)),
           onPressed: () => widget.onCopy(scenario),
-          icon: const Icon(Icons.copy_rounded),
+          icon: const Icon(Icons.record_voice_over_rounded),
           label: const Text(S.copyPartner),
         ),
         const SizedBox(height: 12),
+        _Panel(children: [
+          Text(S.voiceHowTitle, style: Theme.of(context).textTheme.titleSmall),
+          for (final (i, step) in S.voiceSteps.indexed)
+            Row(crossAxisAlignment: CrossAxisAlignment.start, spacing: 8, children: [
+              CircleAvatar(radius: 11, child: Text('${i + 1}', style: const TextStyle(fontSize: 12))),
+              Expanded(child: Text(step)),
+            ]),
+        ]),
         if (widget.onPasted != null)
           _Panel(children: [
             Text(S.pasteConversation, style: Theme.of(context).textTheme.titleSmall),
@@ -398,7 +407,17 @@ class _ConversationStepState extends State<_ConversationStep> {
             if (_saved)
               const _Note(icon: Icons.check_circle_outline, text: S.conversationQueued)
             else
-              FilledButton.tonal(onPressed: _save, child: const Text(S.saveForEvaluation)),
+              Row(spacing: 8, children: [
+                OutlinedButton.icon(
+                  onPressed: () async {
+                    final t = (await Clipboard.getData(Clipboard.kTextPlain))?.text;
+                    if (t != null) setState(() => _text.text = extractTranscript(t));
+                  },
+                  icon: const Icon(Icons.content_paste_rounded),
+                  label: const Text(S.evalPasteFromClipboard),
+                ),
+                Expanded(child: FilledButton.tonal(onPressed: _save, child: const Text(S.saveForEvaluation))),
+              ]),
           ]),
       ]);
 }
@@ -472,4 +491,10 @@ Future<bool> copyToClipboard(String text) async {
   } catch (_) {
     return false;
   }
+}
+
+/// نص المحادثة من رد Claude: ما داخل كتلة الكود إن وُجدت، وإلا النص كما هو.
+String extractTranscript(String pasted) {
+  final fence = RegExp(r'```[a-zA-Z]*\s*([\s\S]*?)```').firstMatch(pasted);
+  return (fence?.group(1) ?? pasted).trim();
 }

@@ -46,6 +46,7 @@ Future<FakeSessionStore> _pump(WidgetTester tester, {int lesson = 0, SessionMode
       config: config,
       partnerTemplate: template,
       memory: MemoryDeps(store: cardStore, config: memoryConfig, scheduler: MemoryScheduler(memoryConfig, fuzz: false)),
+      openClaude: () async => claudeOpened++,
     ),
   ));
   await tester.pump();
@@ -56,6 +57,8 @@ Future<void> _next(WidgetTester tester) async {
   await tester.tap(find.byType(FilledButton).last);
   await tester.pumpAndSettle();
 }
+
+var claudeOpened = 0;
 
 void main() {
   testWidgets('الخطوة الأولى بمؤقتها، والوقت ينقص كل ثانية', (tester) async {
@@ -163,6 +166,8 @@ void main() {
     expect(copied, contains('لا يتجاوز 20 كلمة'));
     expect(store.types, contains(SessionEvents.partnerPromptCopied));
     expect(find.text(S.copied), findsOneWidget);
+    expect(claudeOpened, 1, reason: 'يُفتح Claude بعد النسخ');
+    expect(copied, contains('Ready'), reason: 'تعليمات وضع الصوت');
   });
 
   testWidgets('جلسة الحد الأدنى: خطوتان، ولا تنقل إلى الدرس التالي', (tester) async {

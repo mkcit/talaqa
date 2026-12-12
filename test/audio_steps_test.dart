@@ -67,6 +67,11 @@ Future<void> _recordOnce(WidgetTester tester, {int index = 0}) async {
 }
 
 void main() {
+  test('نص المحادثة من رد Claude', () {
+    expect(extractTranscript('```text\nMe: hi\nYou: hey\n```'), 'Me: hi\nYou: hey');
+    expect(extractTranscript('  Me: hi  '), 'Me: hi');
+  });
+
   testWidgets('المحاكاة: الكلمات تُلوَّن بما سُمع، والوضوح يُحفظ مؤشراً', (tester) async {
     final a = FakeAudio(recognizer: FakeRecognizer(heard: 'good morning let me introduce myself'));
     await _host(tester, _step(stepOf('a2_1.u01.l1', StepType.shadowing), a.deps));
@@ -167,10 +172,12 @@ void main() {
     await _host(tester, _step(stepOf('a2_1.u01.l1', StepType.freeConversation), null, onPasted: (s, t) async => pasted.add(t)));
     final field = find.byKey(const ValueKey('conversation-paste'));
     await tester.ensureVisible(field);
-    await tester.enterText(field, '  Me: hi\nClaude: hello  ');
+    await tester.enterText(field, 'Here it is:\n```\nMe: hi\nYou: hello\n```\nGood job!');
+    expect(find.text(S.voiceHowTitle), findsOneWidget);
+    expect(find.text(S.voiceSteps[2]), findsOneWidget);
     await tester.tap(find.text(S.saveForEvaluation));
     await tester.pumpAndSettle();
-    expect(pasted, ['Me: hi\nClaude: hello']);
+    expect(pasted, ['Me: hi\nYou: hello'], reason: 'يؤخذ ما داخل كتلة الكود فقط');
     expect(find.text(S.conversationQueued), findsOneWidget);
   });
 

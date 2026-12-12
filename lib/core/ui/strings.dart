@@ -46,7 +46,7 @@ abstract final class S {
   static const shadowingHint = 'كرر كل جملة بصوت عالٍ مع الصوت في الوقت نفسه.';
   static const guidedHint = 'أجب عن كل سؤال بصوت عالٍ مستخدماً عبارات اليوم.';
   static const conversationGoal = 'هدفك في هذا الموقف';
-  static const copyPartner = 'انسخ نص الشريك وافتح Claude';
+  static const copyPartner = 'انسخ التعليمات وافتح Claude';
   static const copied = 'نُسخ النص. افتح تطبيق Claude والصقه، ثم تحدث بالصوت أو بالكتابة.';
   static const fluencyHint = 'قل القصة نفسها ثلاث مرات: في 4 دقائق، ثم 3، ثم 2. ستلاحظ أنك تسرع في كل مرة.';
   static String fluencyRound(int n, int m) => 'المحاولة $n: $m دقائق';
@@ -239,4 +239,14 @@ abstract final class S {
   static const stageSpeed = 'سرعة المرحلة';
   static const slower = 'أبطأ';
   static const faster = 'أسرع';
+
+  // ─── المحادثة الصوتية مع Claude ───
+  static const voiceHowTitle = 'تحدّث مع Claude بصوته';
+  static const voiceSteps = [
+    'اضغط الزر أعلاه: تُنسخ تعليمات الموقف ويُفتح Claude.',
+    'في محادثة جديدة الصق التعليمات وأرسلها، وسيرد بكلمة Ready.',
+    'اضغط زر الصوت في المحادثة نفسها وتكلّم بالإنجليزية، فيرد عليك Claude بصوته.',
+    'عند الانتهاء أغلق وضع الصوت واكتب: النص — فيكتب Claude المحادثة كاملة.',
+    'انسخ كتلة الكود، وعد إلى هنا والصقها للتقييم.',
+  ];
 }
