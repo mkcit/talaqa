@@ -39,6 +39,16 @@ class SessionCursor {
     return SessionCursor(stepIndex: stepIndex + 1, stepElapsedSec: 0, totalElapsedSec: total);
   }
 
+  /// الرجوع إلى الخطوة السابقة. الوقت الذي قضاه في الخطوة الحالية يُضاف إلى المجموع،
+  /// والخطوة السابقة تبدأ وقتها من جديد.
+  SessionCursor previous() {
+    if (isComplete) throw StateError('الجلسة انتهت');
+    if (stepIndex == 0) return this;
+    return SessionCursor(stepIndex: stepIndex - 1, stepElapsedSec: 0, totalElapsedSec: totalElapsedSec + stepElapsedSec);
+  }
+
+  bool get isFirstStep => stepIndex == 0;
+
   bool isLastStep(SessionPlan plan) => stepIndex == plan.steps.length - 1;
 
   /// الوقت المقترح المتبقي للخطوة الحالية؛ سالب إذا تجاوزه المتعلم.

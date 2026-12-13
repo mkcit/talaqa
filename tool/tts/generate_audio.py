@@ -35,7 +35,8 @@ CALIBRATION_TEXT = (
     "cook dinner, read a little and call my brother. On Fridays we visit our parents together."
 )
 MEASURE_MIN_WORDS = 8  # الجمل الأقصر لا تُقاس سرعتها بثقة
-KOKORO_MIN_SPEED = 0.7  # أبطأ من هذا يفقد النموذج طبيعيته
+KOKORO_MIN_SPEED = 0.68  # أبطأ من هذا يفقد النموذج طبيعيته
+KOKORO_MAX_SPEED = 1.15
 
 
 def words(text):
@@ -78,27 +79,23 @@ def main(catalog_path, model_dir, out_dir):
             json.dump(calibration, open(cal_path, "w"), indent=1, sort_keys=True)
         return calibration[key]
 
-    def stretch(samples, tempo):
-        """يبطّئ الكلام دون تغيير طبقة الصوت (rubberband، مع حفظ صفات الحنجرة)."""
-        with tempfile.TemporaryDirectory() as d:
-            src, dst = os.path.join(d, "a.wav"), os.path.join(d, "b.wav")
-            sf.write(src, samples, SR)
-            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-af",
-                            f"rubberband=tempo={tempo:.4f}:formant=preserved:pitchq=quality", dst], check=True)
-            out, _ = sf.read(dst, dtype="float32")
-        return trim(out)
-
     def line_at(text, voice, target_wpm):
-        # النموذج يبقى طبيعياً حتى KOKORO_MIN_SPEED؛ ما دون ذلك يُكمَل بالتمطيط.
-        speed = min(1.6, max(KOKORO_MIN_SPEED, target_wpm / base_wpm(voice)))
+        # بالسرعة الطبيعية للنموذج فقط: لا تمطيط ولا وقفات داخل الجملة (كلاهما كسر الصوت).
+        # الجملة الطويلة تُقاس وتُعدَّل سرعتها مرتين أو ثلاثاً، والقصيرة تُقدَّر من معايرة الصوت.
+        speed = min(KOKORO_MAX_SPEED, max(KOKORO_MIN_SPEED, target_wpm / base_wpm(voice)))
         s = synth(text, voice, speed)
         n = words(text)
-        # الجمل القصيرة تُقدَّر بسرعة الصوت؛ الطويلة تُقاس فعلاً.
-        got = n * 60 / (len(s) / SR) if n >= MEASURE_MIN_WORDS else base_wpm(voice) * speed
-        if got > target_wpm * 1.03:
-            s = stretch(s, target_wpm / got)
-        elif n >= MEASURE_MIN_WORDS and got < target_wpm * 0.96 and speed < 1.6:
-            s = synth(text, voice, min(1.6, speed * target_wpm / got))
+        if n < MEASURE_MIN_WORDS:
+            return s
+        for _ in range(3):
+            got = n * 60 / (len(s) / SR)
+            if abs(got - target_wpm) <= target_wpm * 0.03:
+                break
+            nxt = min(KOKORO_MAX_SPEED, max(KOKORO_MIN_SPEED, speed * target_wpm / got))
+            if abs(nxt - speed) < 0.01:
+                break
+            speed = nxt
+            s = synth(text, voice, speed)
         return s
 
     items, measured, kept = {}, {}, set()
@@ -107,7 +104,7 @@ def main(catalog_path, model_dir, out_dir):
         lines = item["lines"]
         entry, wpm = {}, {}
         for variant, target in (("normal", prof["wpm"]), ("slow", prof["slowWpm"])):
-            sig = "\n".join([voices["engine"], item["stageCode"], variant, json.dumps(prof, sort_keys=True)]
+            sig = "\n".join([voices["engine"], "natural-v2", item["stageCode"], variant, json.dumps(prof, sort_keys=True)]
                             + [f'{voice_of(l["speaker"])}|{l["text"]}' for l in lines])
             rel = f'{item["unitId"]}/{hashlib.sha1(sig.encode()).hexdigest()[:16]}.mp3'
             path = os.path.join(out_dir, rel)

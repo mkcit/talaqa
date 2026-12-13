@@ -82,6 +82,9 @@ class _IoPackStore implements AudioPackStore {
   }
 
   @override
+  Future<void> prefetch(Iterable<String> relativePaths) async {}
+
+  @override
   Future<Source?> sourceFor(String relativePath) async {
     final f = File(p.join((await _dir()).path, relativePath));
     return await f.exists() ? DeviceFileSource(f.path) : null;

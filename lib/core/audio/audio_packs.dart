@@ -25,6 +25,9 @@ abstract class AudioPackStore {
 
   Future<void> remove(AudioPack pack);
 
+  /// يجلب مقاطع الوحدة مسبقاً حتى لا ينتظر المتعلم عند كل جملة (للويب؛ في التطبيق المثبّت هي محلية أصلاً).
+  Future<void> prefetch(Iterable<String> relativePaths);
+
   /// المصدر القابل للتشغيل لملف من الفهرس، أو null إن لم يكن متاحاً بعد (فيُقرأ بصوت الجهاز).
   Future<Source?> sourceFor(String relativePath);
 }

@@ -35,6 +35,7 @@ abstract final class S {
   // مشغّل الجلسة
   static const closeSession = 'إغلاق الجلسة والعودة لاحقاً';
   static const next = 'التالي';
+  static const previous = 'السابق';
   static const finishSession = 'أنهِ الجلسة';
   static const timeUp = 'انتهى الوقت المقترح لهذه الخطوة. أكمل براحتك أو انتقل للتالية.';
   static const showTranscript = 'إظهار النص';

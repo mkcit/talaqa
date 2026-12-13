@@ -72,6 +72,8 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
+    // مقاطع الوحدة تُجلب في الخلفية من البداية، فلا يتأخر الصوت عند كل جملة.
+    if (widget.audio case final a?) unawaited(a.prefetchUnit(widget.unit.id));
     _timer = Timer.periodic(const Duration(seconds: 1), (_) => _tick());
   }
 
@@ -112,8 +114,14 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
           if (text.isNotEmpty) await widget.store.recordPersonalSentence(_id, id, text);
           final chunk = widget.unit.chunk(id);
           if (chunk != null) {
-            cards.addAll(cardsForNoticedChunk(chunk,
-                unitId: widget.unit.id, personalSentence: text.isEmpty ? null : text, now: now));
+            cards.addAll(
+              cardsForNoticedChunk(
+                chunk,
+                unitId: widget.unit.id,
+                personalSentence: text.isEmpty ? null : text,
+                now: now,
+              ),
+            );
           }
         }
         await widget.memory.store.addCards(cards);
@@ -128,11 +136,14 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
     }
   }
 
+  /// الخطوات التي حُفظ ناتجها، حتى لا تتكرر البطاقات إذا رجع المتعلم ثم تقدّم مرة أخرى.
+  final _savedSteps = <int>{};
+
   Future<void> _next() async {
     if (_busy) return;
     setState(() => _busy = true);
     try {
-      await _saveStepOutput();
+      if (_savedSteps.add(_cursor.stepIndex)) await _saveStepOutput();
       final next = await widget.store.advance(_id, widget.plan, _cursor);
       _sinceCheckpoint = 0;
       if (mounted) setState(() => _cursor = next);
@@ -141,8 +152,19 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
     }
   }
 
+  /// الخطوة السابقة؛ ما كتبه المتعلم يبقى في المسودات.
+  Future<void> _previous() async {
+    if (_busy || _cursor.isFirstStep) return;
+    await widget.audio?.speaker.stop();
+    final prev = _cursor.previous();
+    await widget.store.checkpoint(_id, prev);
+    _sinceCheckpoint = 0;
+    if (mounted) setState(() => _cursor = prev);
+  }
+
   String _rubricText(Rubric r) =>
-      [for (final c in r.criteria) '${c.nameAr}: ${c.levels.entries.map((e) => '${e.key}=${e.value}').join('، ')}'].join('\n');
+      [for (final c in r.criteria) '${c.nameAr}: ${c.levels.entries.map((e) => '${e.key}=${e.value}').join('، ')}']
+          .join('\n');
 
   Future<void> _queueConversation(Scenario scenario, String transcript) async {
     final e = widget.evaluation!;
@@ -151,36 +173,41 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
       contextId: '${widget.unit.id}/${scenario.id}',
       take: Take(durationSec: 0, transcript: transcript, engine: 'paste'),
     );
-    await e.store.enqueue(EvalRequest(
-      recordingId: id,
-      unitId: widget.unit.id,
-      contextType: 'conversation',
-      stageCode: widget.stageCode,
-      taskPrompt: '${scenario.settingAr}\n${scenario.learnerGoalAr}',
-      targetChunks: [for (final c in scenario.targetChunkIds) ?widget.unit.chunk(c)?.textEn],
-      rubric: 'محادثة حرة: قدّر التفاعل والدقة والطلاقة والثروة والتماسك من أدوار المتعلم وحده (لا أدوار الشريك).',
-      transcript: transcript,
-    ));
+    await e.store.enqueue(
+      EvalRequest(
+        recordingId: id,
+        unitId: widget.unit.id,
+        contextType: 'conversation',
+        stageCode: widget.stageCode,
+        taskPrompt: '${scenario.settingAr}\n${scenario.learnerGoalAr}',
+        targetChunks: [for (final c in scenario.targetChunkIds) ?widget.unit.chunk(c)?.textEn],
+        rubric: 'محادثة حرة: قدّر التفاعل والدقة والطلاقة والثروة والتماسك من أدوار المتعلم وحده (لا أدوار الشريك).',
+        transcript: transcript,
+      ),
+    );
   }
 
   Future<void> _queueFinalTask(String recordingId, Take take) async {
     final task = widget.unit.finalTask;
-    await widget.evaluation!.store.enqueue(EvalRequest(
-      recordingId: recordingId,
-      unitId: widget.unit.id,
-      contextType: 'task',
-      stageCode: widget.stageCode,
-      taskPrompt: task.promptEn,
-      targetChunks: [for (final c in widget.unit.chunks.take(12)) c.textEn],
-      rubric: _rubricText(task.rubric),
-      transcript: take.transcript!,
-      durationSec: take.durationSec,
-    ));
+    await widget.evaluation!.store.enqueue(
+      EvalRequest(
+        recordingId: recordingId,
+        unitId: widget.unit.id,
+        contextType: 'task',
+        stageCode: widget.stageCode,
+        taskPrompt: task.promptEn,
+        targetChunks: [for (final c in widget.unit.chunks.take(12)) c.textEn],
+        rubric: _rubricText(task.rubric),
+        transcript: take.transcript!,
+        durationSec: take.durationSec,
+      ),
+    );
   }
 
   Future<String> _addChunk(Chunk chunk) async {
-    final added = await widget.memory.store
-        .addCards([cardForTappedChunk(chunk, unitId: widget.unit.id, now: DateTime.now().toUtc())]);
+    final added = await widget.memory.store.addCards([
+      cardForTappedChunk(chunk, unitId: widget.unit.id, now: DateTime.now().toUtc()),
+    ]);
     return added > 0 ? S.addedToCards : S.alreadyInCards;
   }
 
@@ -212,101 +239,138 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
         ? S.finishSession
         : '${S.next}: ${steps[_cursor.stepIndex + 1].type.labelAr}';
 
-    return Scaffold(
-      appBar: AppBar(
-        leading: IconButton(
-          tooltip: S.closeSession,
-          icon: const Icon(Icons.close),
-          onPressed: () => Navigator.of(context).pop(),
-        ),
-        title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text('${widget.plan.mode == SessionMode.minimum ? SessionMode.minimum.labelAr : widget.lesson.titleAr} · ${_step.type.labelAr}',
-              style: theme.textTheme.titleMedium),
-          Text(S.stepOf(_cursor.stepIndex + 1, steps.length), style: theme.textTheme.bodySmall),
-        ]),
-        actions: [
-          Padding(
-            padding: const EdgeInsetsDirectional.only(end: 16),
-            child: Directionality(
-              textDirection: TextDirection.ltr,
-              child: Text(formatClock(remaining),
+    return PopScope(
+      canPop: _cursor.isFirstStep,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _previous();
+      },
+      child: Scaffold(
+        appBar: AppBar(
+          leading: IconButton(
+            tooltip: S.closeSession,
+            icon: const Icon(Icons.close),
+            onPressed: () => Navigator.of(context).pop(),
+          ),
+          title: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                '${widget.plan.mode == SessionMode.minimum ? SessionMode.minimum.labelAr : widget.lesson.titleAr} · ${_step.type.labelAr}',
+                style: theme.textTheme.titleMedium,
+              ),
+              Text(S.stepOf(_cursor.stepIndex + 1, steps.length), style: theme.textTheme.bodySmall),
+            ],
+          ),
+          actions: [
+            Padding(
+              padding: const EdgeInsetsDirectional.only(end: 16),
+              child: Directionality(
+                textDirection: TextDirection.ltr,
+                child: Text(
+                  formatClock(remaining),
                   style: theme.textTheme.titleMedium?.copyWith(
                     fontFeatures: const [FontFeature.tabularFigures()],
                     color: overtime ? theme.colorScheme.tertiary : theme.colorScheme.primary,
-                  )),
+                  ),
+                ),
+              ),
             ),
-          ),
-        ],
-        bottom: PreferredSize(
-          preferredSize: const Size.fromHeight(10),
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(16, 0, 16, 6),
-            child: Row(spacing: 4, children: [
-              for (var i = 0; i < steps.length; i++)
-                Expanded(
-                  child: Container(
-                    height: 6,
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(3),
-                      color: i < _cursor.stepIndex
-                          ? theme.colorScheme.primary
-                          : i == _cursor.stepIndex
+          ],
+          bottom: PreferredSize(
+            preferredSize: const Size.fromHeight(10),
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 6),
+              child: Row(
+                spacing: 4,
+                children: [
+                  for (var i = 0; i < steps.length; i++)
+                    Expanded(
+                      child: Container(
+                        height: 6,
+                        decoration: BoxDecoration(
+                          borderRadius: BorderRadius.circular(3),
+                          color: i < _cursor.stepIndex
+                              ? theme.colorScheme.primary
+                              : i == _cursor.stepIndex
                               ? theme.colorScheme.primary.withValues(alpha: 0.45)
                               : theme.colorScheme.surfaceContainerHighest,
+                        ),
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ),
+        ),
+        body: SafeArea(
+          child: Column(
+            children: [
+              Expanded(
+                child: Center(
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 720),
+                    child: ListView(
+                      padding: const EdgeInsets.all(16),
+                      children: [
+                        if (overtime)
+                          Padding(
+                            padding: const EdgeInsets.only(bottom: 12),
+                            child: Text(S.timeUp, style: TextStyle(color: theme.colorScheme.tertiary)),
+                          ),
+                        StepView(
+                          key: ValueKey(_cursor.stepIndex),
+                          step: _step,
+                          unit: widget.unit,
+                          drafts: _drafts,
+                          onCopyPartner: _copyPartner,
+                          onMood: (_) {},
+                          buildWarmup: () => ReviewSessionView(
+                            deps: widget.memory,
+                            audio: widget.audio,
+                            stageCode: widget.stageCode,
+                            limit: _step.minutes * Duration.secondsPerMinute ~/ widget.config.reviewSecondsPerCard,
+                          ),
+                          onAddChunk: _addChunk,
+                          audio: widget.audio,
+                          contextPrefix: '${widget.unit.id}/${widget.lesson.id}',
+                          onConversationPasted: widget.evaluation == null ? null : _queueConversation,
+                          onFinalTaskTake: widget.evaluation == null ? null : _queueFinalTask,
+                        ),
+                      ],
                     ),
                   ),
                 ),
-            ]),
+              ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 720),
+                  child: Row(
+                    children: [
+                      if (!_cursor.isFirstStep) ...[
+                        OutlinedButton.icon(
+                          style: OutlinedButton.styleFrom(minimumSize: const Size(0, 56)),
+                          onPressed: _busy ? null : _previous,
+                          // arrow_back تنقلب تلقائياً في الواجهة العربية فتشير إلى اليمين.
+                          icon: const Icon(Icons.arrow_back_rounded),
+                          label: const Text(S.previous, style: TextStyle(fontSize: 17)),
+                        ),
+                        const SizedBox(width: 12),
+                      ],
+                      Expanded(
+                        child: FilledButton(
+                          style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(56)),
+                          onPressed: _busy ? null : _next,
+                          child: Text(nextLabel, style: const TextStyle(fontSize: 17)),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ],
           ),
         ),
-      ),
-      body: SafeArea(
-        child: Column(children: [
-          Expanded(
-            child: Center(
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 720),
-                child: ListView(padding: const EdgeInsets.all(16), children: [
-                  if (overtime)
-                    Padding(
-                      padding: const EdgeInsets.only(bottom: 12),
-                      child: Text(S.timeUp, style: TextStyle(color: theme.colorScheme.tertiary)),
-                    ),
-                  StepView(
-                    key: ValueKey(_cursor.stepIndex),
-                    step: _step,
-                    unit: widget.unit,
-                    drafts: _drafts,
-                    onCopyPartner: _copyPartner,
-                    onMood: (_) {},
-                    buildWarmup: () => ReviewSessionView(
-                      deps: widget.memory,
-                      audio: widget.audio,
-                      stageCode: widget.stageCode,
-                      limit: _step.minutes * Duration.secondsPerMinute ~/ widget.config.reviewSecondsPerCard,
-                    ),
-                    onAddChunk: _addChunk,
-                    audio: widget.audio,
-                    contextPrefix: '${widget.unit.id}/${widget.lesson.id}',
-                    onConversationPasted: widget.evaluation == null ? null : _queueConversation,
-                    onFinalTaskTake: widget.evaluation == null ? null : _queueFinalTask,
-                  ),
-                ]),
-              ),
-            ),
-          ),
-          Padding(
-            padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: 720),
-              child: FilledButton(
-                style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(56)),
-                onPressed: _busy ? null : _next,
-                child: Text(nextLabel, style: const TextStyle(fontSize: 17)),
-              ),
-            ),
-          ),
-        ]),
       ),
     );
   }
@@ -327,22 +391,26 @@ class _DoneView extends StatelessWidget {
         child: Center(
           child: Padding(
             padding: const EdgeInsets.all(24),
-            child: Column(mainAxisSize: MainAxisSize.min, spacing: 12, children: [
-              Icon(Icons.check_circle_rounded, size: 72, color: theme.colorScheme.primary),
-              Text(S.sessionDone, style: theme.textTheme.headlineMedium),
-              Text(
-                plan.mode == SessionMode.minimum ? S.sessionDoneMinimum : S.sessionDoneLesson(lesson.titleAr),
-                textAlign: TextAlign.center,
-                style: theme.textTheme.titleMedium,
-              ),
-              Text(S.sessionDuration(minutes)),
-              const SizedBox(height: 12),
-              FilledButton(
-                style: FilledButton.styleFrom(minimumSize: const Size(240, 52)),
-                onPressed: () => Navigator.of(context).pop(),
-                child: const Text(S.backHome),
-              ),
-            ]),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              spacing: 12,
+              children: [
+                Icon(Icons.check_circle_rounded, size: 72, color: theme.colorScheme.primary),
+                Text(S.sessionDone, style: theme.textTheme.headlineMedium),
+                Text(
+                  plan.mode == SessionMode.minimum ? S.sessionDoneMinimum : S.sessionDoneLesson(lesson.titleAr),
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.titleMedium,
+                ),
+                Text(S.sessionDuration(minutes)),
+                const SizedBox(height: 12),
+                FilledButton(
+                  style: FilledButton.styleFrom(minimumSize: const Size(240, 52)),
+                  onPressed: () => Navigator.of(context).pop(),
+                  child: const Text(S.backHome),
+                ),
+              ],
+            ),
           ),
         ),
       ),

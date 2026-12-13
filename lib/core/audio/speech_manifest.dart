@@ -56,6 +56,17 @@ class SpeechManifest {
     );
   }
 
+  /// ملفات وحدة واحدة: العادية أولاً لأنها تُشغَّل أكثر، ثم البطيئة.
+  List<String> filesOfUnit(String unitId) {
+    final prefix = '$unitId/';
+    final normal = <String>{}, slow = <String>{};
+    for (final c in items.values) {
+      if (c.normal.startsWith(prefix)) normal.add(c.normal);
+      if (c.slow.startsWith(prefix)) slow.add(c.slow);
+    }
+    return [...normal, ...slow];
+  }
+
   ClipFiles? clipsFor(String text, {String? speaker}) =>
       (speaker == null ? null : items[speechKey(text, speaker: speaker)]) ?? items[speechKey(text)];
 

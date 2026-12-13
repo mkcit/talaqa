@@ -58,7 +58,13 @@ class AudioDeps {
     required this.store,
     required this.rate,
     required this.profile,
+    this.prefetchUnit = _noPrefetch,
   });
+
+  static Future<void> _noPrefetch(String unitId) async {}
+
+  /// يجلب مقاطع الوحدة مسبقاً عند بدء الجلسة (على الويب).
+  final Future<void> Function(String unitId) prefetchUnit;
   final AudioConfig config;
   final Speaker speaker;
   final Recorder recorder;
@@ -73,7 +79,8 @@ class AudioDeps {
 }
 
 abstract final class SettingKeys {
-  static const speechRate = 'speechRate';
+  // v2: بعد تحويل المقاطع إلى السرعة الطبيعية يبدأ المضاعِف من جديد، فالقيمة القديمة كانت لتعويض بطء مصطنع.
+  static const speechRate = 'speechRate.v2';
 }
 
 /// سرعة الصوت المحفوظة في إعدادات الجهاز.
@@ -108,9 +115,11 @@ final audioDepsProvider = FutureProvider<AudioDeps>((ref) async {
   final config = await ref.watch(audioConfigProvider.future);
   final rate = await ref.watch(speechRateProvider.future);
   final profile = await ref.watch(speechProfileProvider.future);
+  final manifest = await ref.watch(speechManifestProvider.future);
+  final packs = await ref.watch(audioPackStoreProvider.future);
   final speaker = ClipSpeaker(
-    manifest: await ref.watch(speechManifestProvider.future),
-    packs: await ref.watch(audioPackStoreProvider.future),
+    manifest: manifest,
+    packs: packs,
     fallback: DeviceSpeaker(config, profile, rate),
     config: config,
     rate: rate,
@@ -128,5 +137,6 @@ final audioDepsProvider = FutureProvider<AudioDeps>((ref) async {
     store: await ref.watch(recordingStoreProvider.future),
     rate: rate,
     profile: profile,
+    prefetchUnit: (unitId) => packs.prefetch(manifest.filesOfUnit(unitId)),
   );
 });
