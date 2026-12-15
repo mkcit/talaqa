@@ -1,0 +1,7 @@
+{
+  "_doc": "التذكير اليومي حدث متكرر في تقويم الجهاز. سير عمل الويب يولّد ملف .ics لكل وقت كل stepMinutes دقيقة في dir، والتطبيق يفتح الملف المطابق للوقت المختار. baseUrl للتطبيق المثبّت؛ الويب يستعمل عنوان صفحته.",
+  "baseUrl": "https://mkcit.github.io/talaqa/",
+  "dir": "reminders/",
+  "stepMinutes": 15,
+  "durationMinutes": 20
+}

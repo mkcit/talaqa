@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../audio/audio_packs_screen.dart';
+import '../streak/streak.dart';
 import 'package:session_engine/session_engine.dart';
 
 import '../../core/audio/audio_providers.dart';
@@ -190,7 +191,14 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                 },
                 onTap: () => _openPlacement(context, ref),
               ),
-              const _InfoCard(icon: Icons.local_fire_department_outlined, title: S.streakTitle, value: '0'),
+              _InfoCard(
+                icon: Icons.local_fire_department_outlined,
+                title: S.streakTitle,
+                value: switch (ref.watch(streakProvider).value) {
+                  final st? => S.streakValue(st.current, st.best, st.activeToday),
+                  null => S.loading,
+                },
+              ),
               _InfoCard(
                 icon: Icons.style_outlined,
                 title: S.dueReviews,

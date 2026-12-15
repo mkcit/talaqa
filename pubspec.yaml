@@ -38,6 +38,7 @@ dependencies:
   url_launcher: ^6.3.3
   archive: ^4.7.1
   web: ^1.1.2
+  file_picker: ^13.6.3
 
 dev_dependencies:
   flutter_test:

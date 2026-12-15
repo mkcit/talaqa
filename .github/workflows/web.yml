@@ -38,6 +38,8 @@ jobs:
             zip -0 -q -r "../../build/web/packs/$sid.zip" $sid.u*/ -i '*.mp3'
           done
           ls -la ../../build/web/packs
+      - name: ملفات التذكير اليومي
+        run: python3 tool/reminders/make_ics.py build/web/reminders
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build/web

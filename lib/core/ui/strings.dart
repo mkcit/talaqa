@@ -15,6 +15,17 @@ abstract final class S {
   static const levelCardTitle = 'مستواك الحالي';
   static const levelUnknown = 'يُحدَّد بعد اختبار تحديد المستوى';
   static const streakTitle = 'سلسلة الأيام';
+  static String streakValue(int current, int best, bool today) => switch ((current, today)) {
+        (0, _) => 'ابدأ اليوم: خطوة واحدة من جلسة تكفي',
+        (_, false) => '${_days(current)} · تعلّم اليوم لتستمر',
+        _ => '${_days(current)} · الأفضل ${_days(best)}',
+      };
+  static String _days(int n) => switch (n) {
+        1 => 'يوم واحد',
+        2 => 'يومان',
+        >= 3 && <= 10 => '$n أيام',
+        _ => '$n يوماً',
+      };
   static const dueReviews = 'مراجعات مستحقة';
   static const pendingEvaluations = 'تقييمات معلّقة';
   static const comingInPhase1 = 'تعمل في المرحلة 1';
@@ -254,6 +265,67 @@ abstract final class S {
   static const stageTitle = 'المرحلة';
   static const stagePickerHint = 'اختر المرحلة التي تتعلم منها. تقدمك في كل مرحلة محفوظ، ويمكنك التنقل بينها متى شئت.';
   static String stageChanged(String code) => 'انتقلت إلى المرحلة $code.';
+
+  // التثبيت
+  static const installTitle = 'ثبّت التطبيق';
+  static const installSubtitle = 'ليفتح كتطبيق مستقل ولا تضيع بياناتك';
+  static const installWhy =
+      'ثبّت «طلاقة» على الشاشة الرئيسية: يفتح كتطبيق مستقل، ويحفظ تقدّمك. على الآيفون يحذف سفاري بيانات المواقع غير المثبّتة إذا لم تُفتح أسبوعاً.';
+  static const installIphone = 'على الآيفون (سفاري)';
+  static const installIphoneSteps = [
+    'افتح الرابط في سفاري (ليس من داخل واتساب أو تطبيق آخر).',
+    'اضغط زر المشاركة (المربع والسهم للأعلى) أسفل الشاشة.',
+    'اختر «إضافة إلى الشاشة الرئيسية»، ثم «إضافة».',
+    'افتح «طلاقة» من الأيقونة الجديدة دائماً، لا من سفاري.',
+  ];
+  static const installWindows = 'على اللابتوب (Edge أو Chrome)';
+  static const installWindowsSteps = [
+    'افتح الرابط في Edge أو Chrome.',
+    'في Edge: القائمة ⋯ ثم «التطبيقات» ثم «تثبيت هذا الموقع كتطبيق». في Chrome: أيقونة التثبيت في آخر شريط العنوان.',
+    'اضغط «تثبيت»، فتظهر «طلاقة» في قائمة ابدأ وعلى سطح المكتب.',
+  ];
+  static const installSync =
+      'كل جهاز يحفظ تقدّمه وحده. للانتقال بين الآيفون واللابتوب استعمل «نسخة احتياطية» من «المزيد».';
+
+  // النسخ الاحتياطي
+  static const backupTitle = 'نسخة احتياطية';
+  static const backupSubtitle = 'احفظ تقدّمك أو انقله بين الآيفون واللابتوب';
+  static const backupIntro =
+      'يُحفظ تقدّمك كله في ملف واحد: الجلسات والبطاقات والتقييمات ونصوص تسجيلاتك (دون الصوت المسجَّل).';
+  static const backupNever = 'لم تحفظ نسخة بعد.';
+  static String backupLast(String when) => 'آخر نسخة: $when';
+  static const backupSave = 'حفظ نسخة احتياطية';
+  static const restoreFromFile = 'استعادة من ملف';
+  static const backupSaved = 'حُفظت النسخة.';
+  static const backupFailed = 'تعذّر حفظ النسخة.';
+  static const backupNotValid = 'تعذّرت قراءة الملف.';
+  static const restoreConfirmTitle = 'استبدال بيانات هذا الجهاز؟';
+  static String restoreConfirmBody(String when, int sessions, int cards) =>
+      'النسخة من $when. فيها: $sessions جلسة مكتملة، و$cards بطاقة مراجعة.\n\nستحل محل كل بيانات هذا الجهاز، ولا يمكن التراجع. إن كان على هذا الجهاز تقدّم لم تنقله بعد فاحفظ نسخة منه أولاً.';
+  static const restoreConfirm = 'استبدال';
+  static const restoreFailed = 'تعذّرت الاستعادة، ولم يتغير شيء.';
+  static const restoreReopen = 'اكتملت الاستعادة. أغلق التطبيق وافتحه من جديد.';
+  static const backupHowTitle = 'للانتقال بين الآيفون واللابتوب:';
+  static const backupHowSteps = [
+    'على الجهاز الذي تعلّمت عليه آخر مرة: «حفظ نسخة احتياطية». على الآيفون اختر «حفظ في الملفات» أو أرسلها لنفسك بواتساب أو تيليجرام.',
+    'على الجهاز الآخر: «استعادة من ملف» واختر الملف نفسه.',
+    'تعلّم على جهاز واحد في كل مرة، وانقل النسخة كلما بدّلت الجهاز.',
+  ];
+
+  // التذكير اليومي
+  static const reminderTitle = 'تذكير يومي';
+  static const reminderSubtitle = 'موعد ثابت للجلسة في تقويم جهازك';
+  static const reminderIntro =
+      'يُضاف موعد يومي متكرر إلى تقويم جهازك، فيرن تنبيه في الوقت الذي تختاره حتى لو كان التطبيق مغلقاً.';
+  static String reminderCurrent(String t) => 'أضفت تذكيراً للساعة $t.';
+  static String reminderAt(String t) => 'الوقت: $t';
+  static const reminderAdd = 'أضف إلى التقويم';
+  static const reminderFailed = 'تعذّر فتح التقويم.';
+  static const reminderSteps = [
+    'على الآيفون يفتح سفاري الموعد: اضغط «إضافة الكل» أو «إضافة إلى التقويم».',
+    'على اللابتوب يُنزَّل ملف: افتحه فيُضاف إلى تقويم ويندوز أو Outlook.',
+    'لتغيير الوقت: احذف الموعد القديم «طلاقة: جلسة الإنجليزية» من التقويم، ثم أضف الجديد من هنا.',
+  ];
 
   // حزم الصوت
   static const audioPacks = 'صوت المراحل';
