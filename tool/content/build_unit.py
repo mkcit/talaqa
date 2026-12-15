@@ -164,7 +164,7 @@ def build_unit(sid, n, st, u):
     ]
     tk = u["task"]
     return {
-        "schemaVersion": 1, "id": uid, "stageId": sid, "order": 1, "topic_ar": u["topic_ar"], "goals_ar": u["goals_ar"],
+        "schemaVersion": 1, "id": uid, "stageId": sid, "order": n, "topic_ar": u["topic_ar"], "goals_ar": u["goals_ar"],
         "patterns": [
             {"id": f"{uid}.p{i}", "name_ar": n, "formula": f, "explanation_ar": e, "examples": ex}
             for i, (n, f, e, ex) in enumerate(u["patterns"], 1)

@@ -1,31 +1,24 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../audio/audio_packs_screen.dart';
-import '../streak/streak.dart';
 import 'package:session_engine/session_engine.dart';
 
 import '../../core/audio/audio_providers.dart';
 import '../evaluation/evaluation_providers.dart';
-import '../evaluation/pending_screen.dart';
-import '../placement/placement_providers.dart';
-import '../placement/placement_screen.dart';
-import '../stages/stage_picker.dart';
-import '../../core/providers.dart';
 import '../../core/ui/strings.dart';
 import '../session/session_providers.dart';
 import '../session/session_screen.dart';
 
-/// الشاشة الرئيسية تجيب عن سؤال واحد: ماذا أفعل اليوم؟
-/// زر واحد كبير، وكل ما عداه ثانوي.
-class HomeScreen extends ConsumerStatefulWidget {
-  const HomeScreen({super.key});
+/// شاشة المستوى: تُفتح من دائرته، وتجيب عن سؤال واحد: ما درس اليوم؟
+/// زر واحد كبير، وتحته وحدات المستوى ودروسها.
+class LevelScreen extends ConsumerStatefulWidget {
+  const LevelScreen({super.key});
 
   @override
-  ConsumerState<HomeScreen> createState() => _HomeScreenState();
+  ConsumerState<LevelScreen> createState() => _LevelScreenState();
 }
 
-class _HomeScreenState extends ConsumerState<HomeScreen> {
+class _LevelScreenState extends ConsumerState<LevelScreen> {
   static const _maxContentWidth = 640.0;
 
   @override
@@ -35,41 +28,6 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) ref.invalidate(reviewCountsProvider);
     });
-  }
-
-  Future<void> _openPlacement(BuildContext context, WidgetRef ref) async {
-    final navigator = Navigator.of(context);
-    final config = await ref.read(placementConfigProvider.future);
-    final learner = await ref.read(learnerIdProvider.future);
-    AudioDeps? audio;
-    EvaluationDeps? evaluation;
-    try {
-      audio = await ref.read(audioDepsProvider.future);
-    } catch (_) {}
-    try {
-      evaluation = await ref.read(evaluationDepsProvider.future);
-    } catch (_) {}
-    String? chosen;
-    await navigator.push(MaterialPageRoute<void>(
-      builder: (_) => PlacementScreen(
-        config: config,
-        onComplete: (r) => ref.read(eventLogProvider).append(learnerId: learner, type: PlacementEvents.completed, payload: r),
-        onStartAt: (code) async {
-          final id = nearestAvailable(code, await ref.read(availableStagesProvider.future));
-          if (id != null) await selectStage(ref, id);
-          return chosen = id;
-        },
-        audio: audio,
-        evaluation: evaluation,
-      ),
-    ));
-    ref.invalidate(placementResultProvider);
-    ref.invalidate(openEvaluationsCountProvider);
-    // المرحلة المقترحة اختيرت: يُعرض تنزيل صوتها إن لم يكن منزّلاً.
-    if (chosen case final id? when context.mounted) {
-      final code = (await ref.read(availableStagesProvider.future)).firstWhere((s) => s.id == id).code;
-      if (context.mounted) await offerStagePack(context, ref, id, code);
-    }
   }
 
   Future<void> _open(BuildContext context, WidgetRef ref, HomeState h, SessionMode mode) async {
@@ -127,7 +85,6 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final state = ref.watch(homeStateProvider);
-    final counts = ref.watch(reviewCountsProvider).value;
     final h = state.value;
 
     final next = h?.next;
@@ -157,7 +114,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     final minimumMinutes = h?.config.minimumSteps.fold(0, (a, s) => a + s.minutes);
 
     return Scaffold(
-      appBar: AppBar(title: const Text(S.appName)),
+      appBar: AppBar(title: Text(h == null ? '' : S.levelTitle(h.stageCode))),
       body: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: _maxContentWidth),
@@ -182,62 +139,39 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                 label: Text(minimumMinutes == null ? S.minimumSession : '${SessionMode.minimum.labelAr} · ${S.minutes(minimumMinutes)}'),
               ),
               const SizedBox(height: 24),
-              _InfoCard(
-                icon: Icons.school_outlined,
-                title: S.levelCardTitle,
-                value: switch (ref.watch(placementResultProvider).value) {
-                  {'stage': final String s} => S.placementStage(s),
-                  _ => S.takePlacement,
-                },
-                onTap: () => _openPlacement(context, ref),
-              ),
-              _InfoCard(
-                icon: Icons.local_fire_department_outlined,
-                title: S.streakTitle,
-                value: switch (ref.watch(streakProvider).value) {
-                  final st? => S.streakValue(st.current, st.best, st.activeToday),
-                  null => S.loading,
-                },
-              ),
-              _InfoCard(
-                icon: Icons.style_outlined,
-                title: S.dueReviews,
-                value: counts == null ? S.loading : S.reviewCounts(counts.due, counts.newToday),
-              ),
-              _InfoCard(
-                icon: Icons.content_paste_outlined,
-                title: S.pendingEvaluations,
-                value: '${ref.watch(openEvaluationsCountProvider).value ?? 0}',
-                onTap: () async {
-                  await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const PendingEvaluationsScreen()));
-                  ref.invalidate(openEvaluationsCountProvider);
-                  ref.invalidate(reviewCountsProvider);
-                },
-              ),
+              if (h != null) ...[
+                Text(S.levelUnits, style: theme.textTheme.titleMedium),
+                const SizedBox(height: 8),
+                for (final u in h.content.units)
+                  Card(
+                    child: ExpansionTile(
+                      // الوحدة الحالية مفتوحة، والباقي مطوي.
+                      initiallyExpanded: u.id == (resume?.unit.id ?? next?.unit.id),
+                      title: Text(S.unitTitle(u.order, u.topicAr)),
+                      subtitle: Text(S.lessonsDone(
+                          u.lessons.where((l) => h.completed.contains(l.id)).length, u.lessons.length)),
+                      children: [
+                        for (final (i, l) in u.lessons.indexed)
+                          ListTile(
+                            dense: true,
+                            leading: Icon(
+                              h.completed.contains(l.id)
+                                  ? Icons.check_circle_rounded
+                                  : l.id == (resume?.lesson.id ?? next?.lesson.id)
+                                      ? Icons.play_circle_outline_rounded
+                                      : Icons.radio_button_unchecked_rounded,
+                              color: h.completed.contains(l.id) ? theme.colorScheme.primary : null,
+                            ),
+                            title: Text('${i + 1}. ${l.titleAr}'),
+                          ),
+                      ],
+                    ),
+                  ),
+              ],
             ],
           ),
         ),
       ),
     );
   }
-}
-
-class _InfoCard extends StatelessWidget {
-  const _InfoCard({required this.icon, required this.title, required this.value, this.onTap});
-
-  final IconData icon;
-  final String title;
-  final String value;
-  final VoidCallback? onTap;
-
-  @override
-  Widget build(BuildContext context) => Card(
-        child: ListTile(
-          leading: Icon(icon),
-          title: Text(title),
-          subtitle: Text(value),
-          trailing: onTap == null ? null : const Icon(Icons.chevron_left_rounded),
-          onTap: onTap,
-        ),
-      );
 }

@@ -45,6 +45,7 @@ class HomeState {
     required this.next,
     required this.resumable,
     required this.memory,
+    this.completed = const {},
   });
 
   final ContentStatus content;
@@ -54,6 +55,9 @@ class HomeState {
   final NextLesson? next;
   final ResumableSession? resumable;
   final MemoryDeps memory;
+
+  /// الدروس المكتملة بجلسة كاملة (معرّفاتها تبدأ بمعرّف المرحلة).
+  final Set<String> completed;
 
   String get stageCode => content.stage?.code ?? '';
 }
@@ -77,6 +81,7 @@ final homeStateProvider = FutureProvider<HomeState>((ref) async {
   }
 
   final stage = content.stage;
+  final completed = await store.completedLessonIds();
   return HomeState(
     content: content,
     config: config,
@@ -84,9 +89,10 @@ final homeStateProvider = FutureProvider<HomeState>((ref) async {
     store: store,
     next: stage == null
         ? null
-        : nextLesson(stage: stage, units: units, completedLessonIds: await store.completedLessonIds()),
+        : nextLesson(stage: stage, units: units, completedLessonIds: completed),
     resumable: resumable,
     memory: memory,
+    completed: completed,
   );
 });
 

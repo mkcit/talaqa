@@ -2,7 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/ui/strings.dart';
 import '../../core/ui/theme.dart';
-import '../home/home_screen.dart';
+import '../home/levels_screen.dart';
 import '../memory/review_screen.dart';
 import '../more/more_screen.dart';
 import '../progress/progress_screen.dart';
@@ -20,14 +20,14 @@ class _AdaptiveShellState extends State<AdaptiveShell> {
   int _index = 0;
 
   static const _items = [
-    (icon: Icons.today_outlined, selected: Icons.today, label: S.navToday),
+    (icon: Icons.home_outlined, selected: Icons.home_rounded, label: S.navToday),
     (icon: Icons.style_outlined, selected: Icons.style, label: S.navReview),
     (icon: Icons.insights_outlined, selected: Icons.insights, label: S.navProgress),
     (icon: Icons.more_horiz, selected: Icons.more_horiz, label: S.navMore),
   ];
 
   Widget _page(int i) => switch (i) {
-        0 => const HomeScreen(),
+        0 => const LevelsScreen(),
         1 => const ReviewScreen(),
         2 => const ProgressScreen(),
         _ => const MoreScreen(),

@@ -4,7 +4,7 @@ abstract final class S {
   static const appName = 'طلاقة';
 
   // التنقل
-  static const navToday = 'اليوم';
+  static const navToday = 'الرئيسية';
   static const navReview = 'المراجعة';
   static const navProgress = 'التقدم';
   static const navMore = 'المزيد';
@@ -265,6 +265,18 @@ abstract final class S {
   static const stageTitle = 'المرحلة';
   static const stagePickerHint = 'اختر المرحلة التي تتعلم منها. تقدمك في كل مرحلة محفوظ، ويمكنك التنقل بينها متى شئت.';
   static String stageChanged(String code) => 'انتقلت إلى المرحلة $code.';
+
+  // المستويات
+  static const testYourLevel = 'اختبر\nمستواك';
+  static const testYourLevelHint = 'لا تعرف من أين تبدأ؟ اختبر مستواك أولاً، أو اختر مستوى من الدوائر.';
+  static String yourLevelIs(String code) => 'نتيجة اختبارك: $code · اضغط الدائرة لتعيد الاختبار';
+  static const levelCurrent = 'تتعلّمه الآن';
+  static const levelSuggested = 'مقترح لك';
+  static const comingSoon = 'قريباً';
+  static const levelUnits = 'وحدات المستوى';
+  static String levelTitle(String code) => 'المستوى $code';
+  static String unitTitle(int order, String topic) => 'الوحدة $order: $topic';
+  static String lessonsDone(int done, int total) => '$done من $total دروس مكتملة';
 
   // التثبيت
   static const installTitle = 'ثبّت التطبيق';

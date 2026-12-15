@@ -1,0 +1,275 @@
+import 'dart:convert';
+
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../../core/audio/audio_providers.dart';
+import '../../core/providers.dart';
+import '../../core/ui/strings.dart';
+import '../audio/audio_packs_screen.dart';
+import '../evaluation/evaluation_providers.dart';
+import '../evaluation/pending_screen.dart';
+import '../placement/placement_providers.dart';
+import '../placement/placement_screen.dart';
+import '../session/session_providers.dart';
+import '../stages/stage_picker.dart';
+import '../streak/streak.dart';
+import 'home_screen.dart';
+
+/// المستويات كما يعرفها المتعلم. A2 وB1 وB2 تقابل أول مرحلة مكتوبة منها (A2.1، B1.1، B2.1)؛
+/// والمستوى بلا مرحلة مكتوبة يظهر «قريباً».
+const _levels = [
+  (label: 'Pre A1', code: 'Pre-A1', nameAr: 'البداية'),
+  (label: 'A1', code: 'A1', nameAr: 'مبتدئ'),
+  (label: 'A2', code: 'A2', nameAr: 'أساسي'),
+  (label: 'B1', code: 'B1', nameAr: 'متوسط'),
+  (label: 'B2', code: 'B2', nameAr: 'فوق المتوسط'),
+  (label: 'C1', code: 'C1', nameAr: 'متقدم'),
+  (label: 'C2', code: 'C2', nameAr: 'متمكّن'),
+];
+
+/// تقدّم كل مرحلة: الدروس المكتملة من مجموع دروس وحداتها المكتوبة.
+final levelProgressProvider = FutureProvider<Map<String, ({int done, int total})>>((ref) async {
+  ref.watch(homeStateProvider); // يُعاد الحساب بعد كل جلسة.
+  final stages = await ref.watch(availableStagesProvider.future);
+  final completed = await (await ref.watch(sessionStoreProvider.future)).completedLessonIds();
+  final read = ref.read(assetReaderProvider);
+  return {
+    for (final s in stages)
+      s.id: (
+        done: completed.where((l) => l.startsWith('${s.id}.')).length,
+        // كل وحدة ست دروس (المولّد والوحدة الأولى اليدوية).
+        total: ((jsonDecode(await read(AssetPaths.stageFile(s.id))) as Map)['units'] as List)
+                .where((u) => (u as Map)['file'] != null)
+                .length *
+            6,
+      ),
+  };
+});
+
+/// الشاشة الأولى: دائرة «اختبر مستواك»، ثم دائرة لكل مستوى.
+class LevelsScreen extends ConsumerStatefulWidget {
+  const LevelsScreen({super.key});
+
+  @override
+  ConsumerState<LevelsScreen> createState() => _LevelsScreenState();
+}
+
+class _LevelsScreenState extends ConsumerState<LevelsScreen> {
+  String? _stageFor(String code, List<({String id, String code, String titleAr, double levelMin})> stages) =>
+      stages.where((s) => s.code == code || s.code.startsWith('$code.')).firstOrNull?.id;
+
+  Future<void> _openLevel(String id, String code) async {
+    if (ref.read(currentStageIdProvider).value != id) await selectStage(ref, id);
+    if (!mounted) return;
+    await offerStagePack(context, ref, id, code);
+    if (!mounted) return;
+    await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const LevelScreen()));
+    ref.invalidate(levelProgressProvider);
+    ref.invalidate(reviewCountsProvider);
+  }
+
+  Future<void> _openPlacement() async {
+    final navigator = Navigator.of(context);
+    final config = await ref.read(placementConfigProvider.future);
+    final learner = await ref.read(learnerIdProvider.future);
+    AudioDeps? audio;
+    EvaluationDeps? evaluation;
+    try {
+      audio = await ref.read(audioDepsProvider.future);
+    } catch (_) {}
+    try {
+      evaluation = await ref.read(evaluationDepsProvider.future);
+    } catch (_) {}
+    String? chosen;
+    await navigator.push(MaterialPageRoute<void>(
+      builder: (_) => PlacementScreen(
+        config: config,
+        onComplete: (r) => ref.read(eventLogProvider).append(learnerId: learner, type: PlacementEvents.completed, payload: r),
+        onStartAt: (code) async => chosen = nearestAvailable(code, await ref.read(availableStagesProvider.future)),
+        audio: audio,
+        evaluation: evaluation,
+      ),
+    ));
+    ref.invalidate(placementResultProvider);
+    ref.invalidate(openEvaluationsCountProvider);
+    // «ابدأ من المرحلة» في النتيجة: يفتح المستوى المقترح مباشرة.
+    if (chosen case final id?) {
+      final code = (await ref.read(availableStagesProvider.future)).firstWhere((s) => s.id == id).code;
+      await _openLevel(id, code);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final stages = ref.watch(availableStagesProvider).value ?? const [];
+    final progress = ref.watch(levelProgressProvider).value ?? const {};
+    final current = ref.watch(currentStageIdProvider).value;
+    final placed = switch (ref.watch(placementResultProvider).value) {
+      {'stage': final String s} => s,
+      _ => null,
+    };
+    final suggested = placed == null ? null : nearestAvailable(placed, stages);
+    final streak = ref.watch(streakProvider).value;
+    final pending = ref.watch(openEvaluationsCountProvider).value ?? 0;
+
+    return Scaffold(
+      appBar: AppBar(title: const Text(S.appName)),
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 640),
+          child: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 24), children: [
+            if (streak != null)
+              Row(mainAxisAlignment: MainAxisAlignment.center, spacing: 6, children: [
+                Icon(Icons.local_fire_department_rounded, color: theme.colorScheme.tertiary),
+                Flexible(child: Text(S.streakValue(streak.current, streak.best, streak.activeToday))),
+              ]),
+            const SizedBox(height: 20),
+            Center(
+              child: _Circle(
+                size: 150,
+                filled: true,
+                onTap: _openPlacement,
+                child: Column(mainAxisSize: MainAxisSize.min, spacing: 6, children: [
+                  Icon(Icons.quiz_rounded, size: 40, color: theme.colorScheme.onPrimary),
+                  Text(S.testYourLevel,
+                      textAlign: TextAlign.center,
+                      style: theme.textTheme.titleMedium
+                          ?.copyWith(color: theme.colorScheme.onPrimary, fontWeight: FontWeight.w700)),
+                ]),
+              ),
+            ),
+            const SizedBox(height: 8),
+            Text(placed == null ? S.testYourLevelHint : S.yourLevelIs(placed),
+                textAlign: TextAlign.center, style: theme.textTheme.bodyMedium),
+            const SizedBox(height: 28),
+            Wrap(alignment: WrapAlignment.center, spacing: 18, runSpacing: 22, children: [
+              for (final lv in _levels)
+                if (_stageFor(lv.code, stages) case final id?)
+                  _LevelCircle(
+                    label: lv.label,
+                    nameAr: lv.nameAr,
+                    progress: switch (progress[id]) {
+                      (done: final d, total: final t) when t > 0 => d / t,
+                      _ => 0,
+                    },
+                    note: id == current
+                        ? S.levelCurrent
+                        : id == suggested
+                            ? S.levelSuggested
+                            : null,
+                    highlighted: id == current,
+                    onTap: () => _openLevel(id, stages.firstWhere((s) => s.id == id).code),
+                  )
+                else
+                  _LevelCircle(label: lv.label, nameAr: lv.nameAr, progress: null, note: S.comingSoon),
+            ]),
+            if (pending > 0) ...[
+              const SizedBox(height: 28),
+              Card(
+                child: ListTile(
+                  leading: const Icon(Icons.content_paste_outlined),
+                  title: const Text(S.pendingEvaluations),
+                  subtitle: Text('$pending'),
+                  trailing: const Icon(Icons.chevron_left_rounded),
+                  onTap: () async {
+                    await Navigator.of(context)
+                        .push(MaterialPageRoute<void>(builder: (_) => const PendingEvaluationsScreen()));
+                    ref.invalidate(openEvaluationsCountProvider);
+                  },
+                ),
+              ),
+            ],
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
+class _Circle extends StatelessWidget {
+  const _Circle({required this.size, required this.child, this.onTap, this.filled = false, this.highlighted = false});
+  final double size;
+  final Widget child;
+  final VoidCallback? onTap;
+  final bool filled;
+  final bool highlighted;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = Theme.of(context).colorScheme;
+    return Material(
+      shape: const CircleBorder(),
+      color: filled
+          ? c.primary
+          : onTap == null
+              ? c.surfaceContainerHighest.withValues(alpha: 0.5)
+              : highlighted
+                  ? c.primaryContainer
+                  : c.surfaceContainerLow,
+      elevation: filled ? 3 : 1,
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(onTap: onTap, child: SizedBox.square(dimension: size, child: Center(child: child))),
+    );
+  }
+}
+
+/// دائرة مستوى: حلقة التقدّم حولها، والرمز في وسطها، والاسم العربي تحتها.
+class _LevelCircle extends StatelessWidget {
+  const _LevelCircle({
+    required this.label,
+    required this.nameAr,
+    required this.progress,
+    this.note,
+    this.highlighted = false,
+    this.onTap,
+  });
+  final String label;
+  final String nameAr;
+  final double? progress;
+  final String? note;
+  final bool highlighted;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final enabled = onTap != null;
+    return SizedBox(
+      width: 100,
+      child: Column(mainAxisSize: MainAxisSize.min, spacing: 6, children: [
+        Stack(alignment: Alignment.center, children: [
+          _Circle(
+            size: 92,
+            highlighted: highlighted,
+            onTap: onTap,
+            child: Text(label,
+                textDirection: TextDirection.ltr,
+                style: theme.textTheme.titleLarge?.copyWith(
+                  fontWeight: FontWeight.w800,
+                  color: enabled ? theme.colorScheme.primary : theme.disabledColor,
+                )),
+          ),
+          if (progress != null)
+            IgnorePointer(
+              child: SizedBox.square(
+                dimension: 100,
+                child: CircularProgressIndicator(
+                  value: progress,
+                  strokeWidth: 5,
+                  backgroundColor: theme.colorScheme.outlineVariant.withValues(alpha: 0.5),
+                ),
+              ),
+            ),
+        ]),
+        Text(nameAr, style: theme.textTheme.bodyMedium, textAlign: TextAlign.center),
+        if (note != null)
+          Text(note!,
+              textAlign: TextAlign.center,
+              style: theme.textTheme.labelSmall?.copyWith(
+                  color: enabled ? theme.colorScheme.primary : theme.disabledColor, fontWeight: FontWeight.w700)),
+      ]),
+    );
+  }
+}
