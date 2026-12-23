@@ -68,6 +68,26 @@ class Pattern {
   final List<String> examples;
 }
 
+/// سؤال فهم بعد الاستماع: خيارات وإجابة واحدة صحيحة.
+class ComprehensionQuestion {
+  const ComprehensionQuestion({required this.question, required this.options, required this.answer});
+
+  factory ComprehensionQuestion.fromJson(Map<String, dynamic> j) => ComprehensionQuestion(
+        question: j['q'] as String,
+        options: _strings(j['options']),
+        answer: j['answer'] as int,
+      );
+
+  final String question;
+  final List<String> options;
+
+  /// رقم الخيار الصحيح من 0.
+  final int answer;
+}
+
+/// عبارة من وحدة سابقة تعود في محادثة لاحقة (تدوير)، منسوخة بنصها حتى تبقى الوحدة مستقلة.
+typedef RecycledChunk = ({String textEn, String meaningAr});
+
 /// نص صوتي للمدخل المفهوم والمحاكاة.
 class InputText {
   const InputText({
@@ -77,6 +97,7 @@ class InputText {
     required this.durationSec,
     required this.transcript,
     required this.targetChunkIds,
+    this.questions = const [],
   });
 
   factory InputText.fromJson(Map<String, dynamic> j) => InputText(
@@ -86,6 +107,7 @@ class InputText {
         durationSec: j['durationSec'] as int,
         transcript: j['transcript'] as String,
         targetChunkIds: _strings(j['targetChunkIds']),
+        questions: _objects(j['questions'], ComprehensionQuestion.fromJson),
       );
 
   final String id;
@@ -94,6 +116,9 @@ class InputText {
   final int durationSec;
   final String transcript;
   final List<String> targetChunkIds;
+
+  /// أسئلة الفهم بعد الاستماع.
+  final List<ComprehensionQuestion> questions;
 
   /// قائمة كلمات النص تُشتق منه، فلا تُحفظ نسخة قد تختلف عنه.
   Set<String> get wordList => wordSet(transcript);
@@ -107,6 +132,7 @@ class Scenario {
     required this.learnerGoalAr,
     required this.targetChunkIds,
     required this.maxTurns,
+    this.recycled = const [],
   });
 
   factory Scenario.fromJson(Map<String, dynamic> j) => Scenario(
@@ -116,6 +142,10 @@ class Scenario {
         learnerGoalAr: j['learnerGoal_ar'] as String,
         targetChunkIds: _strings(j['targetChunkIds']),
         maxTurns: j['maxTurns'] as int,
+        recycled: [
+          for (final r in (j['recycled'] as List<dynamic>? ?? const []))
+            (textEn: (r as Map)['text_en'] as String, meaningAr: r['meaning_ar'] as String),
+        ],
       );
 
   final String id;
@@ -124,6 +154,9 @@ class Scenario {
   final String learnerGoalAr;
   final List<String> targetChunkIds;
   final int maxTurns;
+
+  /// عبارات من وحدات سابقة يُطلب استعمالها في المحادثة.
+  final List<RecycledChunk> recycled;
 }
 
 class LessonStep {
@@ -247,6 +280,7 @@ class Unit {
     required this.scenarios,
     required this.lessons,
     required this.finalTask,
+    this.noteAr,
   });
 
   factory Unit.fromJson(Map<String, dynamic> j) => Unit(
@@ -261,6 +295,7 @@ class Unit {
         scenarios: _objects(j['scenarios'], Scenario.fromJson),
         lessons: _objects(j['lessons'], Lesson.fromJson),
         finalTask: Task.fromJson(j['finalTask'] as Map<String, dynamic>),
+        noteAr: j['note_ar'] as String?,
       );
 
   final String id;
@@ -274,6 +309,11 @@ class Unit {
   final List<Scenario> scenarios;
   final List<Lesson> lessons;
   final Task finalTask;
+
+  /// تنبيه للمتعلم العربي: خطأ شائع بسبب الفرق بين العربية والإنجليزية.
+  final String? noteAr;
+
+  Pattern? pattern(String id) => patterns.where((p) => p.id == id).firstOrNull;
 
   Chunk? chunk(String id) {
     for (final c in chunks) {

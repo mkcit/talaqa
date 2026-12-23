@@ -366,7 +366,7 @@
       "title_ar": "الهوايات",
       "audio": "audio/a1/u07/t1.opus",
       "durationSec": 68,
-      "transcript": "Ali: What do you do in your free time, Nour?\nNour: I enjoy reading, and I love drawing. I'm good at drawing faces.\nAli: That sounds fun! How often do you draw?\nNour: Almost every day. It helps me relax. I love it since I was a child. How about you?\nAli: I play football twice a week. I'm not very good at it, but I love it.\nNour: I'd like to try football!\nAli: Really? We play on Friday. Do you want to join us?\nNour: I'd love to! But I don't have much free time.",
+      "transcript": "Ali: What do you do in your free time, Nour?\nNour: I enjoy reading, and I love drawing. I'm good at drawing faces.\nAli: That sounds fun! How often do you draw?\nNour: Almost every day. It helps me relax. I started when I was a child. How about you?\nAli: I play football twice a week. I'm not very good at it, but I love it.\nNour: I'd like to try football!\nAli: Really? We play on Friday. Do you want to join us?\nNour: I'd love to! But I don't have much free time.",
       "targetChunkIds": [
         "a1.u07.c01",
         "a1.u07.c02",
@@ -375,7 +375,6 @@
         "a1.u07.c05",
         "a1.u07.c06",
         "a1.u07.c07",
-        "a1.u07.c08",
         "a1.u07.c09",
         "a1.u07.c10",
         "a1.u07.c11",
@@ -383,6 +382,35 @@
         "a1.u07.c23",
         "a1.u07.c24",
         "a1.u07.c25"
+      ],
+      "questions": [
+        {
+          "q": "ما الذي تجيد نور رسمه؟",
+          "options": [
+            "Faces",
+            "Houses",
+            "Animals"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "كم مرة يلعب علي كرة القدم؟",
+          "options": [
+            "Every day",
+            "Once a month",
+            "Twice a week"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "متى يلعبون؟",
+          "options": [
+            "On Friday",
+            "On Sunday",
+            "On Saturday"
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -401,6 +429,35 @@
         "a1.u07.c19",
         "a1.u07.c20",
         "a1.u07.c21"
+      ],
+      "questions": [
+        {
+          "q": "عند من أقام آدم؟",
+          "options": [
+            "In a hotel",
+            "His friend",
+            "His uncle"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "ماذا فعلوا كل صباح؟",
+          "options": [
+            "Visited the market",
+            "Swam in the sea",
+            "Cooked"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "ماذا فعلت منى في الصيف؟",
+          "options": [
+            "She worked.",
+            "She travelled.",
+            "She stayed at home and read."
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -418,7 +475,21 @@
         "a1.u07.c09",
         "a1.u07.c11"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Is it far?",
+          "meaning_ar": "هل هو بعيد؟"
+        },
+        {
+          "text_en": "It's good quality.",
+          "meaning_ar": "جودته جيدة."
+        },
+        {
+          "text_en": "It's more expensive.",
+          "meaning_ar": "إنه أغلى."
+        }
+      ]
     },
     {
       "id": "a1.u07.s2",
@@ -434,7 +505,21 @@
         "a1.u07.c18",
         "a1.u07.c19"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "It's cheaper than ...",
+          "meaning_ar": "إنه أرخص من ..."
+        },
+        {
+          "text_en": "Where can I pay?",
+          "meaning_ar": "أين يمكنني الدفع؟"
+        },
+        {
+          "text_en": "What about seventy?",
+          "meaning_ar": "ما رأيك بسبعين؟"
+        }
+      ]
     },
     {
       "id": "a1.u07.s3",
@@ -449,7 +534,21 @@
         "a1.u07.c05",
         "a1.u07.c10"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "How much is this?",
+          "meaning_ar": "كم سعر هذا؟"
+        },
+        {
+          "text_en": "Could you say that again?",
+          "meaning_ar": "هل يمكنك أن تعيد ذلك؟"
+        },
+        {
+          "text_en": "What a beautiful day!",
+          "meaning_ar": "يا له من يوم جميل!"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -461,11 +560,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u07.t1"
         },
         {
@@ -478,6 +577,11 @@
             "a1.u07.c04",
             "a1.u07.c05"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u07.p1"
         },
         {
           "type": "shadowing",
@@ -495,7 +599,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u07.s1"
         },
         {
@@ -525,9 +629,9 @@
           "refs": [
             "a1.u07.c06",
             "a1.u07.c07",
-            "a1.u07.c08",
             "a1.u07.c09",
-            "a1.u07.c10"
+            "a1.u07.c10",
+            "a1.u07.c11"
           ]
         },
         {
@@ -563,23 +667,28 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u07.t2"
         },
         {
           "type": "noticing",
           "minutes": 5,
           "refs": [
-            "a1.u07.c11",
             "a1.u07.c22",
             "a1.u07.c23",
             "a1.u07.c24",
-            "a1.u07.c25"
+            "a1.u07.c25",
+            "a1.u07.c12"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u07.p2"
         },
         {
           "type": "shadowing",
@@ -597,7 +706,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u07.s2"
         },
         {
@@ -625,11 +734,11 @@
           "type": "noticing",
           "minutes": 5,
           "refs": [
-            "a1.u07.c12",
             "a1.u07.c13",
             "a1.u07.c14",
             "a1.u07.c16",
-            "a1.u07.c17"
+            "a1.u07.c17",
+            "a1.u07.c18"
           ]
         },
         {
@@ -716,10 +825,10 @@
           "type": "noticing",
           "minutes": 5,
           "refs": [
-            "a1.u07.c18",
             "a1.u07.c19",
             "a1.u07.c20",
             "a1.u07.c21",
+            "a1.u07.c08",
             "a1.u07.c15"
           ]
         },
@@ -796,5 +905,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "بعد like وenjoy وlove يأتي الفعل بـ ing: I enjoy reading (لا I enjoy read). وللعطلة الماضية الفعل في الماضي، وكثير منه شاذ: go → went، swim → swam، have → had."
 }

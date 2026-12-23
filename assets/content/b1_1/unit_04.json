@@ -380,6 +380,35 @@
         "b1_1.u04.c16",
         "b1_1.u04.c17",
         "b1_1.u04.c21"
+      ],
+      "questions": [
+        {
+          "q": "What is the main cause of the problem?",
+          "options": [
+            "Old computers",
+            "The students switch them off.",
+            "The generator can't handle all the computers."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why doesn't Rana like Hassan's first idea?",
+          "options": [
+            "It's too expensive.",
+            "The classes are big.",
+            "Ten computers are too many."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How will they try to pay for the battery?",
+          "options": [
+            "By asking the parents' council",
+            "Hassan will pay.",
+            "From the school budget"
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -394,6 +423,35 @@
         "b1_1.u04.c22",
         "b1_1.u04.c24",
         "b1_1.u04.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why does Ali work late?",
+          "options": [
+            "He enjoys it.",
+            "His workshop opens late.",
+            "Because of his orders"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What two things does Ali agree to do?",
+          "options": [
+            "Work only at weekends",
+            "Close the workshop and work at home",
+            "Stop at nine and move the loud machine"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What lesson does Ali learn?",
+          "options": [
+            "Talk to the neighbours first.",
+            "Don't work at night.",
+            "Buy quieter machines."
+          ],
+          "answer": 0
+        }
       ]
     }
   ],
@@ -412,7 +470,21 @@
         "b1_1.u04.c12",
         "b1_1.u04.c13"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "To be honest, ...",
+          "meaning_ar": "بصراحة، ..."
+        },
+        {
+          "text_en": "Something similar happened to me.",
+          "meaning_ar": "حدث معي شيء مشابه."
+        },
+        {
+          "text_en": "I couldn't believe it.",
+          "meaning_ar": "لم أصدّق ذلك."
+        }
+      ]
     },
     {
       "id": "b1_1.u04.s2",
@@ -428,7 +500,21 @@
         "b1_1.u04.c24",
         "b1_1.u04.c16"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "It's worth visiting.",
+          "meaning_ar": "يستحق الزيارة."
+        },
+        {
+          "text_en": "Luckily, ...",
+          "meaning_ar": "لحسن الحظ، ..."
+        },
+        {
+          "text_en": "Let me think ...",
+          "meaning_ar": "دعني أفكر ..."
+        }
+      ]
     },
     {
       "id": "b1_1.u04.s3",
@@ -444,7 +530,21 @@
         "b1_1.u04.c23",
         "b1_1.u04.c25"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Luckily, ...",
+          "meaning_ar": "لحسن الحظ، ..."
+        },
+        {
+          "text_en": "Make sure you ...",
+          "meaning_ar": "تأكد أن ..."
+        },
+        {
+          "text_en": "That's why ...",
+          "meaning_ar": "لهذا السبب ..."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -456,11 +556,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u04.t1"
         },
         {
@@ -473,6 +573,11 @@
             "b1_1.u04.c06",
             "b1_1.u04.c07"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u04.p1"
         },
         {
           "type": "shadowing",
@@ -490,7 +595,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u04.s1"
         },
         {
@@ -558,11 +663,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u04.t2"
         },
         {
@@ -575,6 +680,11 @@
             "b1_1.u04.c11",
             "b1_1.u04.c22"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u04.p2"
         },
         {
           "type": "shadowing",
@@ -592,7 +702,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u04.s2"
         },
         {
@@ -791,5 +901,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "في الشرط الأول لا نضع will في جملة if: If we buy a battery, we'll keep working (لا If we will buy). العربية تقول «إذا سنشتري»، فانتبه."
 }

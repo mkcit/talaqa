@@ -380,6 +380,35 @@
         "b2_1.u04.c14",
         "b2_1.u04.c21",
         "b2_1.u04.c23"
+      ],
+      "questions": [
+        {
+          "q": "According to Mona, what causes most air pollution?",
+          "options": [
+            "Factories",
+            "Generators, because of the power cuts",
+            "Cars"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What should happen first?",
+          "options": [
+            "Plant trees",
+            "Collect rubbish regularly",
+            "Install solar panels"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Mona answer the question of cost?",
+          "options": [
+            "The government will pay.",
+            "It's free.",
+            "Solar panels pay for themselves in a few years."
+          ],
+          "answer": 2
+        }
       ]
     },
     {
@@ -397,6 +426,35 @@
         "b2_1.u04.c19",
         "b2_1.u04.c24",
         "b2_1.u04.c25"
+      ],
+      "questions": [
+        {
+          "q": "What is Rami proposing?",
+          "options": [
+            "Closing a street",
+            "Building a new school",
+            "Planting trees on empty land behind the school"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does he say 'I'm not asking for a miracle'?",
+          "options": [
+            "He has no plan.",
+            "The plan is small and realistic.",
+            "The plan is very expensive."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why must they start this month?",
+          "options": [
+            "Before the elections",
+            "Before the school year",
+            "Before summer"
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -415,7 +473,21 @@
         "b2_1.u04.c12",
         "b2_1.u04.c14"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "I take your point, but ...",
+          "meaning_ar": "أتفهم وجهة نظرك، لكن ..."
+        },
+        {
+          "text_en": "I'm in favour of ..., but ...",
+          "meaning_ar": "أؤيد ... لكن ..."
+        },
+        {
+          "text_en": "In other words, ...",
+          "meaning_ar": "بعبارة أخرى، ..."
+        }
+      ]
     },
     {
       "id": "b2_1.u04.s2",
@@ -431,7 +503,21 @@
         "b2_1.u04.c16",
         "b2_1.u04.c18"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "is bound to",
+          "meaning_ar": "لا بد أن"
+        },
+        {
+          "text_en": "From my experience, ...",
+          "meaning_ar": "من تجربتي، ..."
+        },
+        {
+          "text_en": "Do you have any evidence for that?",
+          "meaning_ar": "هل لديك دليل على ذلك؟"
+        }
+      ]
     },
     {
       "id": "b2_1.u04.s3",
@@ -447,7 +533,21 @@
         "b2_1.u04.c24",
         "b2_1.u04.c25"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "What it boils down to is ...",
+          "meaning_ar": "خلاصة الأمر هي ..."
+        },
+        {
+          "text_en": "I'm not sure I agree.",
+          "meaning_ar": "لست متأكداً أنني أوافق."
+        },
+        {
+          "text_en": "The downside is that ...",
+          "meaning_ar": "العيب هو أن ..."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -459,11 +559,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u04.t1"
         },
         {
@@ -476,6 +576,11 @@
             "b2_1.u04.c06",
             "b2_1.u04.c07"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_1.u04.p1"
         },
         {
           "type": "shadowing",
@@ -493,7 +598,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u04.s1"
         },
         {
@@ -561,11 +666,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u04.t2"
         },
         {
@@ -578,6 +683,11 @@
             "b2_1.u04.c13",
             "b2_1.u04.c16"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_1.u04.p2"
         },
         {
           "type": "shadowing",
@@ -595,7 +705,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u04.s2"
         },
         {
@@ -794,5 +904,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "بعد It's essential that يأتي الفعل بلا s: It's essential that the city act now. وللسبب والنتيجة استعمل leads to / is caused by / contributes to بدل because المتكررة."
 }

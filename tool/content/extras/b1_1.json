@@ -1,0 +1,125 @@
+{
+  "_doc": "B1: أسئلة بالإنجليزية فيها استنتاج وسبب، لا تذكّر الحقائق فقط.",
+  "units": {
+    "b1_1.u01": {
+      "note_ar": "في القصة: الماضي المستمر للخلفية التي كانت تجري، والماضي البسيط للحدث الذي قطعها: I was waiting when the power went off. العربية تقول «كنت أنتظر حين انقطعت» فانتبه أن «كنت + فعل» تصير was + ing.",
+      "questions": {
+        "b1_1.u01.t1": [
+          {"q": "What was Adam doing when the power went off?", "options": ["He was talking to the manager.", "He was waiting outside the office.", "He was walking in the garden."], "answer": 1},
+          {"q": "Why did Adam feel better in the garden?", "options": ["It was cooler outside.", "It felt like talking to a normal person, not a formal interview.", "His friend was there."], "answer": 1},
+          {"q": "What was the result of the interview?", "options": ["He got the job.", "They called him again later.", "He didn't get the job."], "answer": 0}
+        ],
+        "b1_1.u01.t2": [
+          {"q": "What happened just before Huda took a taxi?", "options": ["She lost her bag.", "Her phone died.", "The taxi driver left."], "answer": 1},
+          {"q": "What was special about the woman who helped her?", "options": ["She gave her a map.", "She walked with her all the way.", "She called a taxi for her."], "answer": 1},
+          {"q": "What does Huda do differently now?", "options": ["She always carries a small map.", "She never travels alone.", "She charges her phone twice a day."], "answer": 0}
+        ]
+      }
+    },
+    "b1_1.u02": {
+      "note_ar": "للخبرة بلا وقت محدد نستعمل المضارع التام: Have you ever worked abroad? ومع زمن محدد نعود للماضي البسيط: I graduated in 2008 (لا I have graduated in 2008). وbecause يتبعها جملة، وbecause of يتبعها اسم.",
+      "questions": {
+        "b1_1.u02.t1": [
+          {"q": "Why did Hassan leave the company?", "options": ["The pay was low.", "He missed working with people.", "The company closed."], "answer": 1},
+          {"q": "What is Hassan thinking of doing?", "options": ["Studying medicine", "Building apps", "Moving abroad"], "answer": 1},
+          {"q": "How does Hassan feel about a career change?", "options": ["He has decided to change.", "He is torn between stability and a new challenge.", "He thinks it's too late."], "answer": 1}
+        ],
+        "b1_1.u02.t2": [
+          {"q": "Why was Karim weak in English at school?", "options": ["Because of the grammar and his fear of mistakes", "He had a bad teacher.", "He didn't go to school often."], "answer": 0},
+          {"q": "What is still hard for Karim?", "options": ["Speaking", "Listening", "Writing"], "answer": 2},
+          {"q": "What would Karim do differently if he could start again?", "options": ["Study more grammar", "Speak more and worry less", "Take a course abroad"], "answer": 1}
+        ]
+      }
+    },
+    "b1_1.u03": {
+      "note_ar": "الماضي التام had + الفعل الثالث لحدث سبق حدثاً ماضياً آخر: When we arrived, the sun had already gone down. ومع الصفات القوية (amazing, exhausted) نستعمل absolutely لا very.",
+      "questions": {
+        "b1_1.u03.t1": [
+          {"q": "Why did Nour arrive late?", "options": ["They left late.", "The bus was delayed for hours at the border.", "They got lost."], "answer": 1},
+          {"q": "What problem did they have at the hotel?", "options": ["It was full of noise.", "The hotel had lost their booking.", "It was too expensive."], "answer": 1},
+          {"q": "How does Nour feel about the trip overall?", "options": ["The problems spoiled it.", "It was amazing; the problems didn't matter.", "She will never go back."], "answer": 1}
+        ],
+        "b1_1.u03.t2": [
+          {"q": "What does 'off the beaten track' mean here?", "options": ["Places most tourists don't visit", "Places near the airport", "Very expensive places"], "answer": 0},
+          {"q": "Why did Omar miss a bus last year?", "options": ["He woke up late.", "The station had changed.", "He didn't book."], "answer": 1},
+          {"q": "What is Omar's advice about summer?", "options": ["Don't travel in summer.", "Book early.", "Stay in big hotels."], "answer": 1}
+        ]
+      }
+    },
+    "b1_1.u04": {
+      "note_ar": "في الشرط الأول لا نضع will في جملة if: If we buy a battery, we'll keep working (لا If we will buy). العربية تقول «إذا سنشتري»، فانتبه.",
+      "questions": {
+        "b1_1.u04.t1": [
+          {"q": "What is the main cause of the problem?", "options": ["Old computers", "The generator can't handle all the computers.", "The students switch them off."], "answer": 1},
+          {"q": "Why doesn't Rana like Hassan's first idea?", "options": ["The classes are big.", "It's too expensive.", "Ten computers are too many."], "answer": 0},
+          {"q": "How will they try to pay for the battery?", "options": ["From the school budget", "By asking the parents' council", "Hassan will pay."], "answer": 1}
+        ],
+        "b1_1.u04.t2": [
+          {"q": "Why does Ali work late?", "options": ["He enjoys it.", "Because of his orders", "His workshop opens late."], "answer": 1},
+          {"q": "What two things does Ali agree to do?", "options": ["Stop at nine and move the loud machine", "Close the workshop and work at home", "Work only at weekends"], "answer": 0},
+          {"q": "What lesson does Ali learn?", "options": ["Talk to the neighbours first.", "Buy quieter machines.", "Don't work at night."], "answer": 0}
+        ]
+      }
+    },
+    "b1_1.u05": {
+      "note_ar": "probably بعد will وقبل won't: I'll probably go، I probably won't go. وللخطة المقررة نستعمل going to، ولقرار في لحظته will: I'm going to talk to my wife tonight.",
+      "questions": {
+        "b1_1.u05.t1": [
+          {"q": "What is Sami's long-term goal?", "options": ["To get a better job", "To have his own software company", "To teach programming"], "answer": 1},
+          {"q": "What is he sure he will do this year?", "options": ["Leave his job", "Finish his programming course", "Build ten apps"], "answer": 1},
+          {"q": "Why isn't Sami worried if his plan fails?", "options": ["He has savings.", "He will still have the skills.", "His family will help."], "answer": 1}
+        ],
+        "b1_1.u05.t2": [
+          {"q": "What are Omar's two obstacles?", "options": ["Money and his family's opinion", "Time and health", "A shop and a licence"], "answer": 0},
+          {"q": "What does Huda suggest?", "options": ["Borrow money", "Sell from home first", "Wait a few years"], "answer": 1},
+          {"q": "What is Omar's next step?", "options": ["Open the bakery next week", "Talk to his wife tonight", "Quit his job"], "answer": 1}
+        ]
+      }
+    },
+    "b1_1.u06": {
+      "note_ar": "used to + فعل لعادة انتهت: I used to drink five cups. وbe used to + ing لما صار مألوفاً: I'm used to walking. لا تخلط بينهما.",
+      "questions": {
+        "b1_1.u06.t1": [
+          {"q": "How was Karim last year?", "options": ["Healthy and active", "Stressed out and tired", "Ill in hospital"], "answer": 1},
+          {"q": "Which of these has Karim given up?", "options": ["Coffee", "Fizzy drinks", "Bread"], "answer": 1},
+          {"q": "How does he find time to walk?", "options": ["He walks to work.", "He walks after dinner with his wife.", "He walks at lunchtime."], "answer": 1}
+        ],
+        "b1_1.u06.t2": [
+          {"q": "Does Nour agree with Ali's cousin?", "options": ["Yes, completely", "No; whole bread is good for you", "She isn't sure."], "answer": 1},
+          {"q": "What does Ali find difficult?", "options": ["Sleeping enough", "Exercising every day with three kids", "Eating less sugar"], "answer": 1},
+          {"q": "What does Nour suggest?", "options": ["Joining a gym", "Playing football with his kids", "Waking up earlier"], "answer": 1}
+        ]
+      }
+    },
+    "b1_1.u07": {
+      "note_ar": "المبني للمجهول = is/are أو was/were + الفعل الثالث: The answers are marked automatically، My account was hacked. لا تقل My account hacked. وalthough تربط في جملة واحدة، ولا نضع بعدها but.",
+      "questions": {
+        "b1_1.u07.t1": [
+          {"q": "What does Hassan mainly use the app for?", "options": ["Attendance", "Quizzes", "Messages to parents"], "answer": 1},
+          {"q": "How are the answers marked?", "options": ["By the teacher", "Automatically", "By the students"], "answer": 1},
+          {"q": "What advantage does Hassan mention?", "options": ["It's free.", "Students get results immediately.", "It works offline."], "answer": 1}
+        ],
+        "b1_1.u07.t2": [
+          {"q": "What is Sara's main concern about phones?", "options": ["Cost", "Privacy", "Eyesight"], "answer": 1},
+          {"q": "What happened to her last year?", "options": ["She lost her phone.", "Her account was hacked.", "She stopped using social media."], "answer": 1},
+          {"q": "What does Sara think children need?", "options": ["No phones at all", "Clear rules at home", "Their own phones early"], "answer": 1}
+        ]
+      }
+    },
+    "b1_1.u08": {
+      "note_ar": "للعادة في الماضي البعيد نستعمل would أيضاً: My grandmother would make ka'ak. وwhereas تقارن بين حالتين: Weddings are smaller, whereas costs are higher.",
+      "questions": {
+        "b1_1.u08.t1": [
+          {"q": "How long does Eid last, according to Sami?", "options": ["One day", "Three days", "A week"], "answer": 1},
+          {"q": "What is 'eidiyya'?", "options": ["A special sweet", "Money given to children", "A family visit"], "answer": 1},
+          {"q": "What does Sami think is a shame?", "options": ["That people buy ka'ak instead of making it", "That Eid is short", "That children get money"], "answer": 0}
+        ],
+        "b1_1.u08.t2": [
+          {"q": "How have weddings changed?", "options": ["Bigger and cheaper", "Smaller but more expensive", "The same as before"], "answer": 1},
+          {"q": "What is the henna night?", "options": ["The groom's party", "The bride's night with her family and friends", "A party after the wedding"], "answer": 1},
+          {"q": "What does Adam's culture have?", "options": ["A henna night", "A party before the wedding, but no henna", "No celebration before the wedding"], "answer": 1}
+        ]
+      }
+    }
+  }
+}

@@ -196,5 +196,9 @@ def build_stage(sid, st, written):
 
 
 if __name__ == "__main__":
+    import enrich  # بجانب هذا الملف
     for sid in sys.argv[1:]:
         build(sid)
+    # الأسئلة والتنبيهات وخطوة القاعدة والتدوير تُضاف بعد التوليد، بترتيب المستويات.
+    for sid in [s for s in enrich.STAGES if s in sys.argv[1:]]:
+        enrich.enrich(sid)

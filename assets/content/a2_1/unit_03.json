@@ -381,6 +381,35 @@
         "a2_1.u03.c20",
         "a2_1.u03.c23",
         "a2_1.u03.c24"
+      ],
+      "questions": [
+        {
+          "q": "How long has Hassan worked at the school?",
+          "options": [
+            "Twelve years",
+            "Twenty years",
+            "Two years"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the best part of his job?",
+          "options": [
+            "The holidays",
+            "The meetings",
+            "Working with the students"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the worst part?",
+          "options": [
+            "When the power goes off in a lesson",
+            "Getting up early",
+            "Fridays"
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -399,6 +428,35 @@
         "a2_1.u03.c18",
         "a2_1.u03.c19",
         "a2_1.u03.c21"
+      ],
+      "questions": [
+        {
+          "q": "Since when has Mona worked at the bank?",
+          "options": [
+            "2009",
+            "2019",
+            "2016"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When does she work long hours?",
+          "options": [
+            "At the end of the month",
+            "On Fridays",
+            "In summer"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What would she like in the future?",
+          "options": [
+            "A new bank",
+            "To stop working",
+            "To work part-time"
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -417,7 +475,21 @@
         "a2_1.u03.c09",
         "a2_1.u03.c24"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'd like to see a doctor.",
+          "meaning_ar": "أود رؤية طبيب."
+        },
+        {
+          "text_en": "Take this medicine.",
+          "meaning_ar": "خذ هذا الدواء."
+        },
+        {
+          "text_en": "It was nice talking to you.",
+          "meaning_ar": "سُررت بالحديث معك."
+        }
+      ]
     },
     {
       "id": "a2_1.u03.s2",
@@ -432,7 +504,21 @@
         "a2_1.u03.c25",
         "a2_1.u03.c11"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Really? That's interesting.",
+          "meaning_ar": "حقاً؟ هذا مثير للاهتمام."
+        },
+        {
+          "text_en": "What's the matter?",
+          "meaning_ar": "ما المشكلة؟"
+        },
+        {
+          "text_en": "It was nice talking to you.",
+          "meaning_ar": "سُررت بالحديث معك."
+        }
+      ]
     },
     {
       "id": "a2_1.u03.s3",
@@ -448,7 +534,21 @@
         "a2_1.u03.c12",
         "a2_1.u03.c13"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "What about your family?",
+          "meaning_ar": "وماذا عن عائلتك؟"
+        },
+        {
+          "text_en": "Take this medicine.",
+          "meaning_ar": "خذ هذا الدواء."
+        },
+        {
+          "text_en": "I hope you feel better.",
+          "meaning_ar": "أتمنى أن تتحسن."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -460,11 +560,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u03.t1"
         },
         {
@@ -477,6 +577,11 @@
             "a2_1.u03.c06",
             "a2_1.u03.c07"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u03.p1"
         },
         {
           "type": "shadowing",
@@ -494,7 +599,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u03.s1"
         },
         {
@@ -562,11 +667,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u03.t2"
         },
         {
@@ -579,6 +684,11 @@
             "a2_1.u03.c05",
             "a2_1.u03.c10"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u03.p2"
         },
         {
           "type": "shadowing",
@@ -596,7 +706,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u03.s2"
         },
         {
@@ -795,5 +905,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "للمدة نستعمل have + الفعل الثالث مع for أو since: I've worked here for twelve years. لا تقل I work here since twelve years كما في «أعمل هنا منذ 12 سنة». for للمدة، وsince لنقطة البداية."
 }

@@ -378,6 +378,35 @@
         "b1_1.u08.c12",
         "b1_1.u08.c13",
         "b1_1.u08.c18"
+      ],
+      "questions": [
+        {
+          "q": "How long does Eid last, according to Sami?",
+          "options": [
+            "One day",
+            "Three days",
+            "A week"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is 'eidiyya'?",
+          "options": [
+            "A family visit",
+            "Money given to children",
+            "A special sweet"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Sami think is a shame?",
+          "options": [
+            "That people buy ka'ak instead of making it",
+            "That children get money",
+            "That Eid is short"
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -394,6 +423,35 @@
         "b1_1.u08.c22",
         "b1_1.u08.c23",
         "b1_1.u08.c25"
+      ],
+      "questions": [
+        {
+          "q": "How have weddings changed?",
+          "options": [
+            "The same as before",
+            "Smaller but more expensive",
+            "Bigger and cheaper"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the henna night?",
+          "options": [
+            "The groom's party",
+            "A party after the wedding",
+            "The bride's night with her family and friends"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Adam's culture have?",
+          "options": [
+            "A henna night",
+            "A party before the wedding, but no henna",
+            "No celebration before the wedding"
+          ],
+          "answer": 1
+        }
       ]
     }
   ],
@@ -412,7 +470,21 @@
         "b1_1.u08.c06",
         "b1_1.u08.c23"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Things don't always go to plan.",
+          "meaning_ar": "الأمور لا تسير دائماً حسب الخطة."
+        },
+        {
+          "text_en": "It has changed the way we ...",
+          "meaning_ar": "غيّر طريقة ..."
+        },
+        {
+          "text_en": "Studies show that ...",
+          "meaning_ar": "تُظهر الدراسات أن ..."
+        }
+      ]
     },
     {
       "id": "b1_1.u08.s2",
@@ -427,7 +499,21 @@
         "b1_1.u08.c22",
         "b1_1.u08.c20"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'm not so sure about that.",
+          "meaning_ar": "لست متأكداً من ذلك."
+        },
+        {
+          "text_en": "Things don't always go to plan.",
+          "meaning_ar": "الأمور لا تسير دائماً حسب الخطة."
+        },
+        {
+          "text_en": "What made you change?",
+          "meaning_ar": "ما الذي جعلك تتغير؟"
+        }
+      ]
     },
     {
       "id": "b1_1.u08.s3",
@@ -443,7 +529,21 @@
         "b1_1.u08.c25",
         "b1_1.u08.c17"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "You ought to ...",
+          "meaning_ar": "ينبغي أن ..."
+        },
+        {
+          "text_en": "I couldn't agree more.",
+          "meaning_ar": "أتفق تماماً."
+        },
+        {
+          "text_en": "as long as ...",
+          "meaning_ar": "ما دام ..."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -455,11 +555,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u08.t1"
         },
         {
@@ -472,6 +572,11 @@
             "b1_1.u08.c05",
             "b1_1.u08.c06"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u08.p1"
         },
         {
           "type": "shadowing",
@@ -489,7 +594,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u08.s1"
         },
         {
@@ -557,11 +662,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u08.t2"
         },
         {
@@ -574,6 +679,11 @@
             "b1_1.u08.c17",
             "b1_1.u08.c22"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u08.p2"
         },
         {
           "type": "shadowing",
@@ -591,7 +701,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u08.s2"
         },
         {
@@ -790,5 +900,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "للعادة في الماضي البعيد نستعمل would أيضاً: My grandmother would make ka'ak. وwhereas تقارن بين حالتين: Weddings are smaller, whereas costs are higher."
 }

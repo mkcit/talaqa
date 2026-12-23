@@ -377,6 +377,35 @@
         "pre_a1.u07.c16",
         "pre_a1.u07.c17",
         "pre_a1.u07.c18"
+      ],
+      "questions": [
+        {
+          "q": "كم الساعة؟",
+          "options": [
+            "التاسعة",
+            "الثامنة والنصف",
+            "الحادية عشرة"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "متى يبدأ درس علي؟",
+          "options": [
+            "الساعة 8:30",
+            "الساعة 11:00",
+            "الساعة 9:00"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "كيف سيذهب علي؟",
+          "options": [
+            "بالحافلة",
+            "سيراً على الأقدام",
+            "بالسيارة"
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -395,6 +424,35 @@
         "pre_a1.u07.c22",
         "pre_a1.u07.c23",
         "pre_a1.u07.c25"
+      ],
+      "questions": [
+        {
+          "q": "لماذا نور مشغولة يوم الجمعة؟",
+          "options": [
+            "عندها عمل",
+            "تزور أهلها",
+            "تدرس"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "متى سيدرسان الإنجليزية؟",
+          "options": [
+            "الأحد",
+            "الجمعة صباحاً",
+            "السبت مساءً"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "في أي ساعة؟",
+          "options": [
+            "الخامسة",
+            "السادسة",
+            "السابعة"
+          ],
+          "answer": 1
+        }
       ]
     }
   ],
@@ -412,7 +470,21 @@
         "pre_a1.u07.c15",
         "pre_a1.u07.c17"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "How many rooms?",
+          "meaning_ar": "كم غرفة؟"
+        },
+        {
+          "text_en": "No, there isn't.",
+          "meaning_ar": "لا، لا يوجد."
+        },
+        {
+          "text_en": "With sugar?",
+          "meaning_ar": "بالسكر؟"
+        }
+      ]
     },
     {
       "id": "pre_a1.u07.s2",
@@ -427,7 +499,21 @@
         "pre_a1.u07.c20",
         "pre_a1.u07.c25"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "It's small but nice.",
+          "meaning_ar": "إنه صغير لكنه جميل."
+        },
+        {
+          "text_en": "Please sit down.",
+          "meaning_ar": "تفضّل بالجلوس."
+        },
+        {
+          "text_en": "Is that a new ...?",
+          "meaning_ar": "هل هذا ... جديد؟"
+        }
+      ]
     },
     {
       "id": "pre_a1.u07.s3",
@@ -442,7 +528,21 @@
         "pre_a1.u07.c08",
         "pre_a1.u07.c19"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "No, there isn't.",
+          "meaning_ar": "لا، لا يوجد."
+        },
+        {
+          "text_en": "It's very nice.",
+          "meaning_ar": "إنه جميل جداً."
+        },
+        {
+          "text_en": "Welcome to my home.",
+          "meaning_ar": "أهلاً بك في بيتي."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -454,11 +554,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u07.t1"
         },
         {
@@ -471,6 +571,11 @@
             "pre_a1.u07.c04",
             "pre_a1.u07.c06"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u07.p1"
         },
         {
           "type": "shadowing",
@@ -488,7 +593,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u07.s1"
         },
         {
@@ -556,11 +661,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u07.t2"
         },
         {
@@ -573,6 +678,11 @@
             "pre_a1.u07.c20",
             "pre_a1.u07.c21"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u07.p2"
         },
         {
           "type": "shadowing",
@@ -590,7 +700,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u07.s2"
         },
         {
@@ -789,5 +899,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "مع الساعة نستعمل at، ومع الأيام on: at six o'clock، on Friday. ونقول half past eight للثامنة والنصف (حرفياً: نصف بعد الثامنة)."
 }

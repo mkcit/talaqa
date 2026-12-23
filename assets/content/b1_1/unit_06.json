@@ -382,6 +382,35 @@
         "b1_1.u06.c23",
         "b1_1.u06.c24",
         "b1_1.u06.c25"
+      ],
+      "questions": [
+        {
+          "q": "How was Karim last year?",
+          "options": [
+            "Ill in hospital",
+            "Healthy and active",
+            "Stressed out and tired"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which of these has Karim given up?",
+          "options": [
+            "Fizzy drinks",
+            "Bread",
+            "Coffee"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does he find time to walk?",
+          "options": [
+            "He walks after dinner with his wife.",
+            "He walks to work.",
+            "He walks at lunchtime."
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -400,6 +429,35 @@
         "b1_1.u06.c18",
         "b1_1.u06.c19",
         "b1_1.u06.c20"
+      ],
+      "questions": [
+        {
+          "q": "Does Nour agree with Ali's cousin?",
+          "options": [
+            "She isn't sure.",
+            "No; whole bread is good for you",
+            "Yes, completely"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Ali find difficult?",
+          "options": [
+            "Exercising every day with three kids",
+            "Eating less sugar",
+            "Sleeping enough"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Nour suggest?",
+          "options": [
+            "Playing football with his kids",
+            "Waking up earlier",
+            "Joining a gym"
+          ],
+          "answer": 0
+        }
       ]
     }
   ],
@@ -418,7 +476,21 @@
         "b1_1.u06.c22",
         "b1_1.u06.c24"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Did anything go wrong?",
+          "meaning_ar": "هل حدث أي خطأ؟"
+        },
+        {
+          "text_en": "I'd like to book ...",
+          "meaning_ar": "أود أن أحجز ..."
+        },
+        {
+          "text_en": "If I were you, I'd ...",
+          "meaning_ar": "لو كنت مكانك لـ ..."
+        }
+      ]
     },
     {
       "id": "b1_1.u06.s2",
@@ -434,7 +506,21 @@
         "b1_1.u06.c14",
         "b1_1.u06.c25"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Lesson learned.",
+          "meaning_ar": "درس تعلمناه."
+        },
+        {
+          "text_en": "What if we ...?",
+          "meaning_ar": "ماذا لو ...؟"
+        },
+        {
+          "text_en": "Let's go with ...",
+          "meaning_ar": "لنعتمد ..."
+        }
+      ]
     },
     {
       "id": "b1_1.u06.s3",
@@ -450,7 +536,21 @@
         "b1_1.u06.c15",
         "b1_1.u06.c21"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "It's worth visiting.",
+          "meaning_ar": "يستحق الزيارة."
+        },
+        {
+          "text_en": "It depends on ...",
+          "meaning_ar": "يعتمد على ..."
+        },
+        {
+          "text_en": "Why don't we ...?",
+          "meaning_ar": "لماذا لا ...؟"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -462,11 +562,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u06.t1"
         },
         {
@@ -479,6 +579,11 @@
             "b1_1.u06.c04",
             "b1_1.u06.c05"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u06.p1"
         },
         {
           "type": "shadowing",
@@ -496,7 +601,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u06.s1"
         },
         {
@@ -564,11 +669,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u06.t2"
         },
         {
@@ -581,6 +686,11 @@
             "b1_1.u06.c25",
             "b1_1.u06.c07"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u06.p2"
         },
         {
           "type": "shadowing",
@@ -598,7 +708,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u06.s2"
         },
         {
@@ -797,5 +907,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "used to + فعل لعادة انتهت: I used to drink five cups. وbe used to + ing لما صار مألوفاً: I'm used to walking. لا تخلط بينهما."
 }

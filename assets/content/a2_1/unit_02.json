@@ -375,6 +375,35 @@
         "a2_1.u02.c11",
         "a2_1.u02.c24",
         "a2_1.u02.c25"
+      ],
+      "questions": [
+        {
+          "q": "Who is Sami very close to?",
+          "options": [
+            "His brother Karim",
+            "His father",
+            "His youngest sister, Huda"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why doesn't Sami see Karim often?",
+          "options": [
+            "Karim is studying medicine.",
+            "They don't get on.",
+            "Karim is working in Qatar."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who does Sami look like?",
+          "options": [
+            "His father",
+            "His mother",
+            "His brother"
+          ],
+          "answer": 1
+        }
       ]
     },
     {
@@ -388,6 +417,35 @@
         "a2_1.u02.c15",
         "a2_1.u02.c20",
         "a2_1.u02.c21"
+      ],
+      "questions": [
+        {
+          "q": "Where does Omar's family meet on Fridays?",
+          "options": [
+            "At the beach",
+            "At a restaurant",
+            "At his parents' house"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why is this Friday special?",
+          "options": [
+            "It's Omar's birthday.",
+            "They are planning a wedding.",
+            "His cousin is visiting from abroad."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Rana's family like?",
+          "options": [
+            "Big and noisy",
+            "Small; they don't meet very often",
+            "They live abroad."
+          ],
+          "answer": 1
+        }
       ]
     }
   ],
@@ -406,7 +464,21 @@
         "a2_1.u02.c10",
         "a2_1.u02.c11"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "You shouldn't ...",
+          "meaning_ar": "لا يجب أن ..."
+        },
+        {
+          "text_en": "See you later.",
+          "meaning_ar": "أراك لاحقاً."
+        },
+        {
+          "text_en": "What did you do there?",
+          "meaning_ar": "ماذا فعلت هناك؟"
+        }
+      ]
     },
     {
       "id": "a2_1.u02.s2",
@@ -421,7 +493,21 @@
         "a2_1.u02.c24",
         "a2_1.u02.c25"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'd love to!",
+          "meaning_ar": "بكل سرور!"
+        },
+        {
+          "text_en": "Me too.",
+          "meaning_ar": "وأنا أيضاً."
+        },
+        {
+          "text_en": "Where are you from?",
+          "meaning_ar": "من أين أنت؟"
+        }
+      ]
     },
     {
       "id": "a2_1.u02.s3",
@@ -437,7 +523,21 @@
         "a2_1.u02.c22",
         "a2_1.u02.c23"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I love ...",
+          "meaning_ar": "أحب جداً ..."
+        },
+        {
+          "text_en": "See you later.",
+          "meaning_ar": "أراك لاحقاً."
+        },
+        {
+          "text_en": "It was boring.",
+          "meaning_ar": "كان مملاً."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -449,11 +549,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u02.t1"
         },
         {
@@ -466,6 +566,11 @@
             "a2_1.u02.c10",
             "a2_1.u02.c11"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u02.p1"
         },
         {
           "type": "shadowing",
@@ -483,7 +588,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u02.s1"
         },
         {
@@ -551,11 +656,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u02.t2"
         },
         {
@@ -568,6 +673,11 @@
             "a2_1.u02.c07",
             "a2_1.u02.c08"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u02.p2"
         },
         {
           "type": "shadowing",
@@ -585,7 +695,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u02.s2"
         },
         {
@@ -784,5 +894,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "العربية تستعمل المضارع للعادة ولما يحدث الآن معاً («يدرس»)، والإنجليزية تفرّق: He studies (عادة) وHe is studying (الآن أو هذه الفترة). وللمقارنة بين اثنين نقول older than، لا more old."
 }

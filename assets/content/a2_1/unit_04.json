@@ -386,6 +386,35 @@
         "a2_1.u04.c23",
         "a2_1.u04.c24",
         "a2_1.u04.c25"
+      ],
+      "questions": [
+        {
+          "q": "What is the first thing Nour does in the morning?",
+          "options": [
+            "She makes coffee.",
+            "She drives to work.",
+            "She prays."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does she do after she gets home?",
+          "options": [
+            "She goes to the gym.",
+            "She has a nap.",
+            "She cooks."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How often does she work at night?",
+          "options": [
+            "Once a week",
+            "Never",
+            "Every night"
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -401,6 +430,35 @@
         "a2_1.u04.c15",
         "a2_1.u04.c16",
         "a2_1.u04.c20"
+      ],
+      "questions": [
+        {
+          "q": "How often does Karim visit his grandparents?",
+          "options": [
+            "Once a month",
+            "Every other week",
+            "Every week"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When does he go to the gym?",
+          "options": [
+            "Saturday and Tuesday",
+            "Friday and Monday",
+            "Every day"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does he do before going to bed?",
+          "options": [
+            "Reads a little",
+            "Plays games",
+            "Watches a film"
+          ],
+          "answer": 0
+        }
       ]
     }
   ],
@@ -419,7 +477,21 @@
         "a2_1.u04.c06",
         "a2_1.u04.c17"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Let me think...",
+          "meaning_ar": "دعني أفكر..."
+        },
+        {
+          "text_en": "Family is very important to me.",
+          "meaning_ar": "العائلة مهمة جداً لي."
+        },
+        {
+          "text_en": "What about your family?",
+          "meaning_ar": "وماذا عن عائلتك؟"
+        }
+      ]
     },
     {
       "id": "a2_1.u04.s2",
@@ -435,7 +507,21 @@
         "a2_1.u04.c20",
         "a2_1.u04.c25"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I really like ...",
+          "meaning_ar": "أحب ... كثيراً."
+        },
+        {
+          "text_en": "What do you like doing?",
+          "meaning_ar": "ماذا تحب أن تفعل؟"
+        },
+        {
+          "text_en": "How do you spell that?",
+          "meaning_ar": "كيف تتهجّى ذلك؟"
+        }
+      ]
     },
     {
       "id": "a2_1.u04.s3",
@@ -450,7 +536,21 @@
         "a2_1.u04.c24",
         "a2_1.u04.c23"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "At the moment, ...",
+          "meaning_ar": "في الوقت الحالي، ..."
+        },
+        {
+          "text_en": "Really? That's interesting.",
+          "meaning_ar": "حقاً؟ هذا مثير للاهتمام."
+        },
+        {
+          "text_en": "Do you live near here?",
+          "meaning_ar": "هل تسكن قريباً من هنا؟"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -462,11 +562,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u04.t1"
         },
         {
@@ -479,6 +579,11 @@
             "a2_1.u04.c04",
             "a2_1.u04.c05"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u04.p1"
         },
         {
           "type": "shadowing",
@@ -496,7 +601,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u04.s1"
         },
         {
@@ -564,11 +669,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u04.t2"
         },
         {
@@ -581,6 +686,11 @@
             "a2_1.u04.c21",
             "a2_1.u04.c22"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u04.p2"
         },
         {
           "type": "shadowing",
@@ -598,7 +708,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u04.s2"
         },
         {
@@ -797,5 +907,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "بعد before وafter يأتي الفعل بـ ing: after having breakfast، before going to bed. وظروف التكرار تأتي قبل الفعل الأساسي وبعد am/is/are: I usually get up، I'm always in a hurry."
 }

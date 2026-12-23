@@ -377,6 +377,35 @@
         "a1.u06.c18",
         "a1.u06.c22",
         "a1.u06.c23"
+      ],
+      "questions": [
+        {
+          "q": "كيف الطقس اليوم؟",
+          "options": [
+            "Very hot",
+            "Cold and rainy",
+            "Sunny and not windy"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "ما الفصل المفضل عند هدى؟",
+          "options": [
+            "Winter",
+            "Summer",
+            "Spring"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "لماذا نصحت بأخذ مظلة؟",
+          "options": [
+            "There are clouds; maybe it will rain.",
+            "It's windy.",
+            "It's very hot."
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -395,6 +424,35 @@
         "a1.u06.c17",
         "a1.u06.c21",
         "a1.u06.c25"
+      ],
+      "questions": [
+        {
+          "q": "في أي شهر تمطر كثيراً في غزة؟",
+          "options": [
+            "January",
+            "June",
+            "March"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "ما خطة سارة للأيام الممطرة؟",
+          "options": [
+            "Go to the beach",
+            "Visit friends",
+            "Stay at home, drink tea and read"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "لماذا يحب عمر الشتاء؟",
+          "options": [
+            "It's warm.",
+            "He doesn't work.",
+            "He loves the rain."
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -412,7 +470,21 @@
         "a1.u06.c23",
         "a1.u06.c24"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Excuse me!",
+          "meaning_ar": "لو سمحت!"
+        },
+        {
+          "text_en": "Anything to drink?",
+          "meaning_ar": "هل تريد أن تشرب شيئاً؟"
+        },
+        {
+          "text_en": "Something for dessert?",
+          "meaning_ar": "شيء للحلوى؟"
+        }
+      ]
     },
     {
       "id": "a1.u06.s2",
@@ -428,7 +500,21 @@
         "a1.u06.c15",
         "a1.u06.c20"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "It's cheaper than ...",
+          "meaning_ar": "إنه أرخص من ..."
+        },
+        {
+          "text_en": "Could I have ...?",
+          "meaning_ar": "هل يمكنني الحصول على ...؟"
+        },
+        {
+          "text_en": "What size are you?",
+          "meaning_ar": "ما مقاسك؟"
+        }
+      ]
     },
     {
       "id": "a1.u06.s3",
@@ -443,7 +529,21 @@
         "a1.u06.c16",
         "a1.u06.c19"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "How much are these?",
+          "meaning_ar": "كم سعر هذه؟"
+        },
+        {
+          "text_en": "Could you say that again?",
+          "meaning_ar": "هل يمكنك أن تعيد ذلك؟"
+        },
+        {
+          "text_en": "Could I have ...?",
+          "meaning_ar": "هل يمكنني الحصول على ...؟"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -455,11 +555,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u06.t1"
         },
         {
@@ -472,6 +572,11 @@
             "a1.u06.c13",
             "a1.u06.c14"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u06.p1"
         },
         {
           "type": "shadowing",
@@ -489,7 +594,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u06.s1"
         },
         {
@@ -557,11 +662,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u06.t2"
         },
         {
@@ -574,6 +679,11 @@
             "a1.u06.c15",
             "a1.u06.c17"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u06.p2"
         },
         {
           "type": "shadowing",
@@ -591,7 +701,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u06.s2"
         },
         {
@@ -790,5 +900,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "في الطقس لا بد من فاعل: It's hot، It's raining (لا Is hot كما في «حار»). وللخطة نستعمل am/is/are going to + فعل: I'm going to stay at home."
 }

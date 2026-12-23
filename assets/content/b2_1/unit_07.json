@@ -376,6 +376,35 @@
         "b2_1.u07.c12",
         "b2_1.u07.c13",
         "b2_1.u07.c16"
+      ],
+      "questions": [
+        {
+          "q": "Why is Omar sure Karim didn't forget?",
+          "options": [
+            "Karim said he would come.",
+            "He reminded him the day before.",
+            "Karim wrote it down."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Rana advise?",
+          "options": [
+            "Stop talking to Karim",
+            "Call him and say how it felt, without blaming him",
+            "Wait for Karim to call"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was the real reason Karim missed it?",
+          "options": [
+            "He was angry with Omar.",
+            "His father was in hospital.",
+            "He was travelling."
+          ],
+          "answer": 1
+        }
       ]
     },
     {
@@ -392,6 +421,35 @@
         "b2_1.u07.c23",
         "b2_1.u07.c24",
         "b2_1.u07.c25"
+      ],
+      "questions": [
+        {
+          "q": "What does Sara praise first?",
+          "options": [
+            "Ali's voice",
+            "How clear his slides were",
+            "His timing"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the problem with Ali's presentation?",
+          "options": [
+            "It was too long.",
+            "It had no examples.",
+            "It was too fast."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Ali react to the feedback?",
+          "options": [
+            "He accepts it and agrees to practise with a timer.",
+            "He gets angry.",
+            "He ignores it."
+          ],
+          "answer": 0
+        }
       ]
     }
   ],
@@ -410,7 +468,21 @@
         "b2_1.u07.c16",
         "b2_1.u07.c03"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "take it with a pinch of salt",
+          "meaning_ar": "يتعامل معه بحذر"
+        },
+        {
+          "text_en": "What struck me was ...",
+          "meaning_ar": "ما لفت انتباهي هو ..."
+        },
+        {
+          "text_en": "It all adds up.",
+          "meaning_ar": "كل شيء يتراكم."
+        }
+      ]
     },
     {
       "id": "b2_1.u07.s2",
@@ -426,7 +498,21 @@
         "b2_1.u07.c24",
         "b2_1.u07.c25"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "The evidence is clear: ...",
+          "meaning_ar": "الأدلة واضحة: ..."
+        },
+        {
+          "text_en": "The top priority should be ...",
+          "meaning_ar": "يجب أن تكون الأولوية القصوى ..."
+        },
+        {
+          "text_en": "How do you get by?",
+          "meaning_ar": "كيف تتدبر أمورك؟"
+        }
+      ]
     },
     {
       "id": "b2_1.u07.s3",
@@ -442,7 +528,21 @@
         "b2_1.u07.c23",
         "b2_1.u07.c22"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "Where did you hear that?",
+          "meaning_ar": "من أين سمعت ذلك؟"
+        },
+        {
+          "text_en": "If you ask me, ...",
+          "meaning_ar": "إن سألتني، ..."
+        },
+        {
+          "text_en": "How do you get by?",
+          "meaning_ar": "كيف تتدبر أمورك؟"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -454,11 +554,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u07.t1"
         },
         {
@@ -471,6 +571,11 @@
             "b2_1.u07.c09",
             "b2_1.u07.c10"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_1.u07.p1"
         },
         {
           "type": "shadowing",
@@ -488,7 +593,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u07.s1"
         },
         {
@@ -556,11 +661,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u07.t2"
         },
         {
@@ -573,6 +678,11 @@
             "b2_1.u07.c25",
             "b2_1.u07.c01"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_1.u07.p2"
         },
         {
           "type": "shadowing",
@@ -590,7 +700,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u07.s2"
         },
         {
@@ -789,5 +899,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "للاستنتاج عن الماضي: must have (متأكد)، might have (ربما)، can't have (مستحيل) + الفعل الثالث: He must have had a reason. ولتلطيف النقد استعمل I was wondering if / It might be worth بدل الأمر المباشر."
 }

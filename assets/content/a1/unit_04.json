@@ -378,6 +378,35 @@
         "a1.u04.c20",
         "a1.u04.c21",
         "a1.u04.c22"
+      ],
+      "questions": [
+        {
+          "q": "ما مشكلة الجاكيت الأولى؟",
+          "options": [
+            "It was too small.",
+            "It was too expensive.",
+            "It was too big."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "أي لون اشترى حسن؟",
+          "options": [
+            "Black",
+            "Blue",
+            "Grey"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "كم سعرها؟",
+          "options": [
+            "100 shekels",
+            "120 shekels",
+            "112 shekels"
+          ],
+          "answer": 1
+        }
       ]
     },
     {
@@ -393,6 +422,35 @@
         "a1.u04.c16",
         "a1.u04.c17",
         "a1.u04.c24"
+      ],
+      "questions": [
+        {
+          "q": "كم كان السعر الأول للصندل؟",
+          "options": [
+            "Eighty",
+            "Seventy",
+            "Sixty"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "بكم اشترته رنا في النهاية؟",
+          "options": [
+            "Seventy-five",
+            "Seventy",
+            "Sixty"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "متى يمكنها تبديله؟",
+          "options": [
+            "Within a week, with the receipt",
+            "Any time",
+            "She can't change them."
+          ],
+          "answer": 0
+        }
       ]
     }
   ],
@@ -411,7 +469,21 @@
         "a1.u04.c08",
         "a1.u04.c18"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Are you ready to order?",
+          "meaning_ar": "هل أنت مستعد للطلب؟"
+        },
+        {
+          "text_en": "Enjoy your meal!",
+          "meaning_ar": "بالهناء والشفاء!"
+        },
+        {
+          "text_en": "What's he like?",
+          "meaning_ar": "كيف هو (طباعه)؟"
+        }
+      ]
     },
     {
       "id": "a1.u04.s2",
@@ -427,7 +499,21 @@
         "a1.u04.c17",
         "a1.u04.c19"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Enjoy your meal!",
+          "meaning_ar": "بالهناء والشفاء!"
+        },
+        {
+          "text_en": "A table for two, please.",
+          "meaning_ar": "طاولة لشخصين، من فضلك."
+        },
+        {
+          "text_en": "What do you recommend?",
+          "meaning_ar": "ماذا تنصح؟"
+        }
+      ]
     },
     {
       "id": "a1.u04.s3",
@@ -442,7 +528,21 @@
         "a1.u04.c18",
         "a1.u04.c21"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Anything to drink?",
+          "meaning_ar": "هل تريد أن تشرب شيئاً؟"
+        },
+        {
+          "text_en": "Then ...",
+          "meaning_ar": "ثم ..."
+        },
+        {
+          "text_en": "Excuse me!",
+          "meaning_ar": "لو سمحت!"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -454,11 +554,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u04.t1"
         },
         {
@@ -471,6 +571,11 @@
             "a1.u04.c06",
             "a1.u04.c07"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u04.p1"
         },
         {
           "type": "shadowing",
@@ -488,7 +593,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u04.s1"
         },
         {
@@ -556,11 +661,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u04.t2"
         },
         {
@@ -573,6 +678,11 @@
             "a1.u04.c16",
             "a1.u04.c17"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u04.p2"
         },
         {
           "type": "shadowing",
@@ -590,7 +700,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u04.s2"
         },
         {
@@ -789,5 +899,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "المقارنة بـ than لا from: cheaper than (أرخص من). ومع الكلمات الطويلة نستعمل more: more expensive than، ولا نجمعهما: لا تقل more cheaper."
 }

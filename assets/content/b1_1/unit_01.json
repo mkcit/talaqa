@@ -406,7 +406,7 @@
       "title_ar": "المقابلة الأولى",
       "audio": "audio/b1_1/u01/t1.opus",
       "durationSec": 95,
-      "transcript": "Nour: Tell me about your first job interview. Do you remember it?\nAdam: Oh, I'll never forget it. It happened when I was twenty-two. At first, I was really nervous. I was waiting outside the office when, suddenly, the power went off.\nNour: Oh no! That's terrible. What happened next?\nAdam: Let me think ... We waited in the dark for a while. Then the manager came out with a phone light and said, 'Let's do the interview in the garden.'\nNour: In the garden? I couldn't believe it! How did you feel?\nAdam: To be honest, I felt better outside. It was the first time I talked to a manager like a normal person. In the end, it turned out that they liked me, and I got the job.\nNour: That sounds amazing! You must have been so happy.\nAdam: I was so relieved. It was a strange day, but it was worth it.",
+      "transcript": "Nour: Tell me about your first job interview. Do you remember it?\nAdam: Oh, I'll never forget it. It happened when I was twenty-two. At first, I was really nervous. I was waiting outside the office when, suddenly, the power went off.\nNour: Oh no! That's terrible. What happened next?\nAdam: Let me think ... We waited in the dark for a while. Then the manager came out with a phone light and said, 'Let's do the interview in the garden.'\nNour: In the garden? I couldn't believe it! How did you feel?\nAdam: To be honest, I felt better outside. It was the first time I'd talked to a manager like a normal person. In the end, it turned out that they liked me, and I got the job.\nNour: That sounds amazing! You must have been so happy.\nAdam: I was so relieved. It was a strange day, but it was worth it.",
       "targetChunkIds": [
         "b1_1.u01.c01",
         "b1_1.u01.c02",
@@ -422,10 +422,38 @@
         "b1_1.u01.c13",
         "b1_1.u01.c14",
         "b1_1.u01.c17",
-        "b1_1.u01.c18",
         "b1_1.u01.c24",
         "b1_1.u01.c27",
         "b1_1.u01.c28"
+      ],
+      "questions": [
+        {
+          "q": "What was Adam doing when the power went off?",
+          "options": [
+            "He was walking in the garden.",
+            "He was waiting outside the office.",
+            "He was talking to the manager."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why did Adam feel better in the garden?",
+          "options": [
+            "His friend was there.",
+            "It felt like talking to a normal person, not a formal interview.",
+            "It was cooler outside."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was the result of the interview?",
+          "options": [
+            "He got the job.",
+            "They called him again later.",
+            "He didn't get the job."
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -446,6 +474,35 @@
         "b1_1.u01.c23",
         "b1_1.u01.c25",
         "b1_1.u01.c26"
+      ],
+      "questions": [
+        {
+          "q": "What happened just before Huda took a taxi?",
+          "options": [
+            "The taxi driver left.",
+            "Her phone died.",
+            "She lost her bag."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was special about the woman who helped her?",
+          "options": [
+            "She gave her a map.",
+            "She called a taxi for her.",
+            "She walked with her all the way."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Huda do differently now?",
+          "options": [
+            "She never travels alone.",
+            "She charges her phone twice a day.",
+            "She always carries a small map."
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -464,7 +521,21 @@
         "b1_1.u01.c07",
         "b1_1.u01.c14"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'll take it.",
+          "meaning_ar": "سآخذه."
+        },
+        {
+          "text_en": "I'll think about it.",
+          "meaning_ar": "سأفكر في الأمر."
+        },
+        {
+          "text_en": "Is there a discount?",
+          "meaning_ar": "هل يوجد خصم؟"
+        }
+      ]
     },
     {
       "id": "b1_1.u01.s2",
@@ -480,7 +551,21 @@
         "b1_1.u01.c25",
         "b1_1.u01.c23"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "It's your turn.",
+          "meaning_ar": "إنه دورك."
+        },
+        {
+          "text_en": "Can you do a better price?",
+          "meaning_ar": "هل يمكن أن تخفض السعر؟"
+        },
+        {
+          "text_en": "What's wrong with it?",
+          "meaning_ar": "ما مشكلته؟"
+        }
+      ]
     },
     {
       "id": "b1_1.u01.s3",
@@ -495,7 +580,21 @@
         "b1_1.u01.c22",
         "b1_1.u01.c28"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I can't stand ...",
+          "meaning_ar": "لا أطيق ..."
+        },
+        {
+          "text_en": "What's wrong with it?",
+          "meaning_ar": "ما مشكلته؟"
+        },
+        {
+          "text_en": "Can you do a better price?",
+          "meaning_ar": "هل يمكن أن تخفض السعر؟"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -507,11 +606,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u01.t1"
         },
         {
@@ -524,6 +623,11 @@
             "b1_1.u01.c04",
             "b1_1.u01.c06"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u01.p1"
         },
         {
           "type": "shadowing",
@@ -541,7 +645,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u01.s1"
         },
         {
@@ -609,11 +713,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u01.t2"
         },
         {
@@ -624,8 +728,13 @@
             "b1_1.u01.c13",
             "b1_1.u01.c14",
             "b1_1.u01.c17",
-            "b1_1.u01.c18"
+            "b1_1.u01.c24"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u01.p2"
         },
         {
           "type": "shadowing",
@@ -643,7 +752,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u01.s2"
         },
         {
@@ -671,11 +780,11 @@
           "type": "noticing",
           "minutes": 5,
           "refs": [
-            "b1_1.u01.c24",
             "b1_1.u01.c27",
             "b1_1.u01.c28",
             "b1_1.u01.c05",
-            "b1_1.u01.c15"
+            "b1_1.u01.c15",
+            "b1_1.u01.c16"
           ]
         },
         {
@@ -762,11 +871,11 @@
           "type": "noticing",
           "minutes": 5,
           "refs": [
-            "b1_1.u01.c16",
             "b1_1.u01.c19",
             "b1_1.u01.c20",
             "b1_1.u01.c21",
-            "b1_1.u01.c22"
+            "b1_1.u01.c22",
+            "b1_1.u01.c23"
           ]
         },
         {
@@ -842,5 +951,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "في القصة: الماضي المستمر للخلفية التي كانت تجري، والماضي البسيط للحدث الذي قطعها: I was waiting when the power went off. العربية تقول «كنت أنتظر حين انقطعت» فانتبه أن «كنت + فعل» تصير was + ing."
 }

@@ -30,6 +30,7 @@ ValidationReport validateUnit(Map<String, dynamic> json, ContentRules rules) {
 
   // الأنماط
   final patterns = v.list(json, 'patterns', 'unit');
+  final patternIds = {for (final p in patterns) if (p is Map && p['id'] is String) p['id'] as String};
   v.count(patterns.length, rules.patternsPerUnit, rules.patternsPerUnit, 'unit.patterns');
   for (final (i, p) in patterns.indexed) {
     final path = 'patterns[$i]';
@@ -79,6 +80,18 @@ ValidationReport validateUnit(Map<String, dynamic> json, ContentRules rules) {
       if (transcript != null && !textContainsChunk(transcript, chunkText[ref]!)) {
         v.error('$path.targetChunkIds', 'العبارة "${chunkText[ref]}" غير موجودة في النص');
       }
+    }
+    // أسئلة الفهم: خياران على الأقل، والإجابة رقم خيار موجود.
+    final qs = m['questions'] is List ? m['questions'] as List : const <dynamic>[];
+    for (final (k, q) in qs.indexed) {
+      final qp = '$path.questions[$k]';
+      final qm = v.obj(q, qp);
+      if (qm == null) continue;
+      v.str(qm, 'q', qp);
+      final opts = qm['options'];
+      if (opts is! List || opts.length < 2) v.error('$qp.options', 'خياران على الأقل');
+      final a = qm['answer'];
+      if (a is! int || opts is! List || a < 0 || a >= opts.length) v.error('$qp.answer', 'رقم الإجابة خارج الخيارات');
     }
   }
 
@@ -147,6 +160,8 @@ ValidationReport validateUnit(Map<String, dynamic> json, ContentRules rules) {
           v.strings(step, 'prompts', sp, english: true);
         case StepType.fluency432:
           v.str(step, 'prompt', sp, english: true);
+        case StepType.grammar:
+          v.ref(step, 'ref', patternIds, sp);
         case StepType.srsWarmup || StepType.reflection:
           break;
       }

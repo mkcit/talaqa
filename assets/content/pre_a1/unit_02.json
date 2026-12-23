@@ -390,6 +390,35 @@
         "pre_a1.u02.c11",
         "pre_a1.u02.c14",
         "pre_a1.u02.c23"
+      ],
+      "questions": [
+        {
+          "q": "ماذا طلبت سارة من عمر حين قال رقمه؟",
+          "options": [
+            "أن يرسله برسالة",
+            "أن يتكلم ببطء",
+            "أن يكتبه"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "كم عمر عمر؟",
+          "options": [
+            "34",
+            "43",
+            "24"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "كم عمر سارة؟",
+          "options": [
+            "19",
+            "29",
+            "39"
+          ],
+          "answer": 1
+        }
       ]
     },
     {
@@ -412,6 +441,35 @@
         "pre_a1.u02.c24",
         "pre_a1.u02.c25",
         "pre_a1.u02.c26"
+      ],
+      "questions": [
+        {
+          "q": "كم أخاً وأختاً عند علي؟",
+          "options": [
+            "أخ واحد وأخت واحدة",
+            "ثلاثة إخوة وأختان",
+            "أخوان وثلاث أخوات"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "متى عيد ميلاد علي؟",
+          "options": [
+            "في مايو",
+            "في مارس",
+            "في أبريل"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "كم عمر لينا؟",
+          "options": [
+            "12",
+            "20",
+            "18"
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -429,7 +487,21 @@
         "pre_a1.u02.c09",
         "pre_a1.u02.c10"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "No.",
+          "meaning_ar": "لا."
+        },
+        {
+          "text_en": "Goodbye.",
+          "meaning_ar": "مع السلامة."
+        },
+        {
+          "text_en": "Nice to meet you too.",
+          "meaning_ar": "وأنا سعيد بلقائك أيضاً."
+        }
+      ]
     },
     {
       "id": "pre_a1.u02.s2",
@@ -444,7 +516,21 @@
         "pre_a1.u02.c04",
         "pre_a1.u02.c05"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "Nice to meet you too.",
+          "meaning_ar": "وأنا سعيد بلقائك أيضاً."
+        },
+        {
+          "text_en": "Nice to meet you.",
+          "meaning_ar": "سعيد بلقائك."
+        },
+        {
+          "text_en": "And you?",
+          "meaning_ar": "وأنت؟"
+        }
+      ]
     },
     {
       "id": "pre_a1.u02.s3",
@@ -459,7 +545,21 @@
         "pre_a1.u02.c23",
         "pre_a1.u02.c25"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "Yes.",
+          "meaning_ar": "نعم."
+        },
+        {
+          "text_en": "Goodbye.",
+          "meaning_ar": "مع السلامة."
+        },
+        {
+          "text_en": "Sorry?",
+          "meaning_ar": "عفواً؟ (لم أسمع)"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -471,11 +571,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u02.t1"
         },
         {
@@ -488,6 +588,11 @@
             "pre_a1.u02.c07",
             "pre_a1.u02.c09"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u02.p1"
         },
         {
           "type": "shadowing",
@@ -505,7 +610,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u02.s1"
         },
         {
@@ -573,11 +678,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u02.t2"
         },
         {
@@ -590,6 +695,11 @@
             "pre_a1.u02.c20",
             "pre_a1.u02.c21"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u02.p2"
         },
         {
           "type": "shadowing",
@@ -607,7 +717,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u02.s2"
         },
         {
@@ -806,5 +916,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "العمر في الإنجليزية بفعل be لا بفعل «يملك»: I am 34 (years old). لا تقل: I have 34 years. وانتبه إلى أن teen (مثل fourteen) غير ty (مثل forty): الضغط في الأولى على آخرها."
 }

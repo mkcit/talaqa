@@ -380,6 +380,35 @@
         "a1.u05.c20",
         "a1.u05.c21",
         "a1.u05.c23"
+      ],
+      "questions": [
+        {
+          "q": "أين يتجه كريم عند الإشارة الضوئية؟",
+          "options": [
+            "Left",
+            "Right",
+            "Straight on"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "بجانب ماذا الصيدلية؟",
+          "options": [
+            "The mosque",
+            "The bank",
+            "The bakery"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "كم تبعد سيراً؟",
+          "options": [
+            "An hour",
+            "Two minutes",
+            "About ten minutes"
+          ],
+          "answer": 2
+        }
       ]
     },
     {
@@ -402,6 +431,35 @@
         "a1.u05.c22",
         "a1.u05.c24",
         "a1.u05.c25"
+      ],
+      "questions": [
+        {
+          "q": "لماذا لم يساعدها الرجل الأول؟",
+          "options": [
+            "He didn't speak English.",
+            "He was busy.",
+            "He was not from there."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "أين مكتب البريد؟",
+          "options": [
+            "Between the bank and the school",
+            "Next to the bus station",
+            "Opposite the mosque"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "بماذا نصحها الرجل العجوز أولاً؟",
+          "options": [
+            "To take a taxi",
+            "To take the bus",
+            "To walk"
+          ],
+          "answer": 0
+        }
       ]
     }
   ],
@@ -419,7 +477,21 @@
         "a1.u05.c21",
         "a1.u05.c23"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "That's nice.",
+          "meaning_ar": "هذا جميل."
+        },
+        {
+          "text_en": "a glass of juice",
+          "meaning_ar": "كأس عصير"
+        },
+        {
+          "text_en": "How much are these?",
+          "meaning_ar": "كم سعر هذه؟"
+        }
+      ]
     },
     {
       "id": "a1.u05.s2",
@@ -435,7 +507,21 @@
         "a1.u05.c10",
         "a1.u05.c15"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Is there a discount?",
+          "meaning_ar": "هل يوجد خصم؟"
+        },
+        {
+          "text_en": "Keep the change.",
+          "meaning_ar": "احتفظ بالباقي."
+        },
+        {
+          "text_en": "What's in it?",
+          "meaning_ar": "ما مكوناته؟"
+        }
+      ]
     },
     {
       "id": "a1.u05.s3",
@@ -450,7 +536,21 @@
         "a1.u05.c20",
         "a1.u05.c14"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "It was delicious.",
+          "meaning_ar": "كان لذيذاً."
+        },
+        {
+          "text_en": "What about seventy?",
+          "meaning_ar": "ما رأيك بسبعين؟"
+        },
+        {
+          "text_en": "It's cheaper than ...",
+          "meaning_ar": "إنه أرخص من ..."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -462,11 +562,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u05.t1"
         },
         {
@@ -479,6 +579,11 @@
             "a1.u05.c07",
             "a1.u05.c09"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u05.p1"
         },
         {
           "type": "shadowing",
@@ -496,7 +601,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u05.s1"
         },
         {
@@ -564,11 +669,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u05.t2"
         },
         {
@@ -581,6 +686,11 @@
             "a1.u05.c03",
             "a1.u05.c06"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u05.p2"
         },
         {
           "type": "shadowing",
@@ -598,7 +708,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u05.s2"
         },
         {
@@ -797,5 +907,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "فعل الأمر في الإنجليزية بلا ضمير: Turn left، Go straight on (لا You turn left في الإرشادات). وopposite تعني «مقابل»، وnext to «بجانب»، وbetween «بين»."
 }

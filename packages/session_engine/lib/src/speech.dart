@@ -71,6 +71,12 @@ List<SpeechItem> speechCatalog(Unit unit) {
       add(speechKey(e), [SpokenLine(e)], 'example');
     }
   }
+  // أمثلة القاعدة في خطوة «افهم القاعدة».
+  for (final p in unit.patterns) {
+    for (final e in p.examples) {
+      add(speechKey(e), [SpokenLine(e)], 'example');
+    }
+  }
   for (final l in unit.lessons) {
     for (final s in l.steps) {
       for (final p in s.prompts) {

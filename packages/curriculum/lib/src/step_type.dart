@@ -4,6 +4,7 @@ enum StepType {
   srsWarmup('srs_warmup', 'راجع عبارات سابقة'),
   comprehensibleInput('comprehensible_input', 'استمع وافهم'),
   noticing('noticing', 'تعلّم العبارات'),
+  grammar('grammar', 'افهم القاعدة'),
   shadowing('shadowing', 'ردّد بعد المتحدث'),
   guidedProduction('guided_production', 'أجب بصوتك'),
   freeConversation('free_conversation', 'محادثة'),

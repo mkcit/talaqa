@@ -383,6 +383,35 @@
         "a1.u08.c19",
         "a1.u08.c20",
         "a1.u08.c25"
+      ],
+      "questions": [
+        {
+          "q": "منذ متى يشعر كريم بالمرض؟",
+          "options": [
+            "Since this morning",
+            "Since last week",
+            "Since yesterday"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "ما مرضه؟",
+          "options": [
+            "A broken arm",
+            "A cold",
+            "Nothing"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "كم مرة يأخذ الدواء؟",
+          "options": [
+            "Before bed",
+            "Once a day",
+            "Three times a day, after meals"
+          ],
+          "answer": 2
+        }
       ]
     },
     {
@@ -398,6 +427,35 @@
         "a1.u08.c17",
         "a1.u08.c23",
         "a1.u08.c24"
+      ],
+      "questions": [
+        {
+          "q": "لماذا يؤلم ظهر حسن؟",
+          "options": [
+            "He slept badly.",
+            "He carried boxes all day.",
+            "He played football."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "متى موعده عند الطبيب؟",
+          "options": [
+            "At four o'clock",
+            "At two o'clock",
+            "Tomorrow"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "كيف حاله يوم الخميس؟",
+          "options": [
+            "Worse",
+            "Much better",
+            "The same"
+          ],
+          "answer": 1
+        }
       ]
     }
   ],
@@ -415,7 +473,21 @@
         "a1.u08.c21",
         "a1.u08.c25"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "What did you do there?",
+          "meaning_ar": "ماذا فعلت هناك؟"
+        },
+        {
+          "text_en": "Wear a jacket.",
+          "meaning_ar": "البس سترة."
+        },
+        {
+          "text_en": "How hot does it get?",
+          "meaning_ar": "إلى أي حد يصبح الجو حاراً؟"
+        }
+      ]
     },
     {
       "id": "a1.u08.s2",
@@ -430,7 +502,21 @@
         "a1.u08.c22",
         "a1.u08.c23"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Sorry, I'm not from here.",
+          "meaning_ar": "آسف، لست من هنا."
+        },
+        {
+          "text_en": "What's the weather like?",
+          "meaning_ar": "كيف الطقس؟"
+        },
+        {
+          "text_en": "Take a taxi.",
+          "meaning_ar": "خذ سيارة أجرة."
+        }
+      ]
     },
     {
       "id": "a1.u08.s3",
@@ -445,7 +531,21 @@
         "a1.u08.c09",
         "a1.u08.c12"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "How do I get to ...?",
+          "meaning_ar": "كيف أصل إلى ...؟"
+        },
+        {
+          "text_en": "Excuse me, where is ...?",
+          "meaning_ar": "لو سمحت، أين ...؟"
+        },
+        {
+          "text_en": "My favourite season is ...",
+          "meaning_ar": "فصلي المفضل هو ..."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -457,11 +557,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u08.t1"
         },
         {
@@ -474,6 +574,11 @@
             "a1.u08.c08",
             "a1.u08.c09"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u08.p1"
         },
         {
           "type": "shadowing",
@@ -491,7 +596,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u08.s1"
         },
         {
@@ -559,11 +664,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u08.t2"
         },
         {
@@ -576,6 +681,11 @@
             "a1.u08.c20",
             "a1.u08.c25"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u08.p2"
         },
         {
           "type": "shadowing",
@@ -593,7 +703,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u08.s2"
         },
         {
@@ -792,5 +902,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "للألم نقول I've got a headache أو My back hurts، لا My head is pain. وبعد should يأتي الفعل بلا to: You should rest (لا should to rest)."
 }

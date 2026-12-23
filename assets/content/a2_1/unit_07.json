@@ -379,6 +379,35 @@
         "a2_1.u07.c23",
         "a2_1.u07.c24",
         "a2_1.u07.c25"
+      ],
+      "questions": [
+        {
+          "q": "Where is the lamp?",
+          "options": [
+            "Next to the TV",
+            "In the corner",
+            "On the balcony"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What needs fixing?",
+          "options": [
+            "The kitchen window",
+            "The balcony door",
+            "The sofa"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What would Rami like to change?",
+          "options": [
+            "Buy a new sofa",
+            "Paint the kitchen white",
+            "Move house"
+          ],
+          "answer": 1
+        }
       ]
     },
     {
@@ -395,6 +424,35 @@
         "a2_1.u07.c19",
         "a2_1.u07.c21",
         "a2_1.u07.c22"
+      ],
+      "questions": [
+        {
+          "q": "Who does the cooking in Ali's family?",
+          "options": [
+            "Ali",
+            "The children",
+            "His wife"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do the children argue about?",
+          "options": [
+            "Their beds",
+            "The TV",
+            "Whose turn it is to take out the rubbish"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What job can't Ali stand?",
+          "options": [
+            "Ironing",
+            "Cooking",
+            "Washing the dishes"
+          ],
+          "answer": 0
+        }
       ]
     }
   ],
@@ -413,7 +471,21 @@
         "a2_1.u07.c08",
         "a2_1.u07.c12"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "How often do you ...?",
+          "meaning_ar": "كم مرة ...؟"
+        },
+        {
+          "text_en": "Could I have a receipt?",
+          "meaning_ar": "هل يمكن أن آخذ إيصالاً؟"
+        },
+        {
+          "text_en": "It depends.",
+          "meaning_ar": "يعتمد على الظروف."
+        }
+      ]
     },
     {
       "id": "a2_1.u07.s2",
@@ -429,7 +501,21 @@
         "a2_1.u07.c21",
         "a2_1.u07.c22"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Finally, ...",
+          "meaning_ar": "أخيراً، ..."
+        },
+        {
+          "text_en": "Is there a discount?",
+          "meaning_ar": "هل يوجد خصم؟"
+        },
+        {
+          "text_en": "What size are you?",
+          "meaning_ar": "ما مقاسك؟"
+        }
+      ]
     },
     {
       "id": "a2_1.u07.s3",
@@ -444,7 +530,21 @@
         "a2_1.u07.c24",
         "a2_1.u07.c10"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Can I try it on?",
+          "meaning_ar": "هل يمكنني قياسه؟"
+        },
+        {
+          "text_en": "I'll think about it.",
+          "meaning_ar": "سأفكر في الأمر."
+        },
+        {
+          "text_en": "Then ...",
+          "meaning_ar": "ثم ..."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -456,11 +556,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u07.t1"
         },
         {
@@ -473,6 +573,11 @@
             "a2_1.u07.c06",
             "a2_1.u07.c07"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u07.p1"
         },
         {
           "type": "shadowing",
@@ -490,7 +595,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u07.s1"
         },
         {
@@ -558,11 +663,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u07.t2"
         },
         {
@@ -575,6 +680,11 @@
             "a2_1.u07.c17",
             "a2_1.u07.c18"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u07.p2"
         },
         {
           "type": "shadowing",
@@ -592,7 +702,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u07.s2"
         },
         {
@@ -791,5 +901,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "أعمال البيت تُحفظ مع فعلها: do the dishes، do the laundry، make the bed، take out the rubbish. ولا تترجم «يعمل» دائماً إلى make: لا نقول make the dishes."
 }

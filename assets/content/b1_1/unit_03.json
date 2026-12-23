@@ -378,6 +378,35 @@
         "b1_1.u03.c21",
         "b1_1.u03.c22",
         "b1_1.u03.c24"
+      ],
+      "questions": [
+        {
+          "q": "Why did Nour arrive late?",
+          "options": [
+            "The bus was delayed for hours at the border.",
+            "They got lost.",
+            "They left late."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What problem did they have at the hotel?",
+          "options": [
+            "The hotel had lost their booking.",
+            "It was full of noise.",
+            "It was too expensive."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Nour feel about the trip overall?",
+          "options": [
+            "She will never go back.",
+            "It was amazing; the problems didn't matter.",
+            "The problems spoiled it."
+          ],
+          "answer": 1
+        }
       ]
     },
     {
@@ -393,6 +422,35 @@
         "b1_1.u03.c18",
         "b1_1.u03.c19",
         "b1_1.u03.c25"
+      ],
+      "questions": [
+        {
+          "q": "What does 'off the beaten track' mean here?",
+          "options": [
+            "Places near the airport",
+            "Places most tourists don't visit",
+            "Very expensive places"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why did Omar miss a bus last year?",
+          "options": [
+            "The station had changed.",
+            "He woke up late.",
+            "He didn't book."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Omar's advice about summer?",
+          "options": [
+            "Stay in big hotels.",
+            "Don't travel in summer.",
+            "Book early."
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -411,7 +469,21 @@
         "b1_1.u03.c22",
         "b1_1.u03.c24"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "That's why ...",
+          "meaning_ar": "لهذا السبب ..."
+        },
+        {
+          "text_en": "I need to cancel.",
+          "meaning_ar": "أحتاج إلى الإلغاء."
+        },
+        {
+          "text_en": "How about ...?",
+          "meaning_ar": "ما رأيك في ...؟"
+        }
+      ]
     },
     {
       "id": "b1_1.u03.s2",
@@ -426,7 +498,21 @@
         "b1_1.u03.c14",
         "b1_1.u03.c08"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I couldn't believe it.",
+          "meaning_ar": "لم أصدّق ذلك."
+        },
+        {
+          "text_en": "because of ...",
+          "meaning_ar": "بسبب ..."
+        },
+        {
+          "text_en": "In my opinion, ...",
+          "meaning_ar": "في رأيي، ..."
+        }
+      ]
     },
     {
       "id": "b1_1.u03.s3",
@@ -441,7 +527,21 @@
         "b1_1.u03.c19",
         "b1_1.u03.c20"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "It was worth it.",
+          "meaning_ar": "كان يستحق ذلك."
+        },
+        {
+          "text_en": "Are you free on ...?",
+          "meaning_ar": "هل أنت متفرغ يوم ...؟"
+        },
+        {
+          "text_en": "I'm busy then.",
+          "meaning_ar": "أنا مشغول وقتها."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -453,11 +553,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u03.t1"
         },
         {
@@ -470,6 +570,11 @@
             "b1_1.u03.c06",
             "b1_1.u03.c07"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u03.p1"
         },
         {
           "type": "shadowing",
@@ -487,7 +592,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u03.s1"
         },
         {
@@ -555,11 +660,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u03.t2"
         },
         {
@@ -572,6 +677,11 @@
             "b1_1.u03.c19",
             "b1_1.u03.c25"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u03.p2"
         },
         {
           "type": "shadowing",
@@ -589,7 +699,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u03.s2"
         },
         {
@@ -788,5 +898,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "الماضي التام had + الفعل الثالث لحدث سبق حدثاً ماضياً آخر: When we arrived, the sun had already gone down. ومع الصفات القوية (amazing, exhausted) نستعمل absolutely لا very."
 }

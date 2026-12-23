@@ -374,6 +374,35 @@
         "a2_1.u06.c12",
         "a2_1.u06.c14",
         "a2_1.u06.c17"
+      ],
+      "questions": [
+        {
+          "q": "Who is the jacket for?",
+          "options": [
+            "Her son",
+            "Her husband",
+            "Huda"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is the smaller jacket?",
+          "options": [
+            "Fifty shekels",
+            "Ninety shekels",
+            "Sixty shekels"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What deal does the shopkeeper offer?",
+          "options": [
+            "Two for ninety",
+            "Ten per cent off",
+            "A free bag"
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -387,6 +416,35 @@
         "a2_1.u06.c20",
         "a2_1.u06.c21",
         "a2_1.u06.c22"
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with the kettle?",
+          "options": [
+            "It's too small.",
+            "It's the wrong colour.",
+            "It doesn't work."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much more does Ahmad pay?",
+          "options": [
+            "Ten shekels",
+            "Nothing",
+            "Eighty shekels"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does he ask for at the end?",
+          "options": [
+            "His money back",
+            "A new receipt",
+            "A bag"
+          ],
+          "answer": 1
+        }
       ]
     }
   ],
@@ -405,7 +463,21 @@
         "a2_1.u06.c13",
         "a2_1.u06.c15"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'd like to change jobs.",
+          "meaning_ar": "أود تغيير عملي."
+        },
+        {
+          "text_en": "After that, ...",
+          "meaning_ar": "بعد ذلك، ..."
+        },
+        {
+          "text_en": "I'll have the ...",
+          "meaning_ar": "سآخذ ..."
+        }
+      ]
     },
     {
       "id": "a2_1.u06.s2",
@@ -420,7 +492,21 @@
         "a2_1.u06.c22",
         "a2_1.u06.c17"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "How many ... are there?",
+          "meaning_ar": "كم ... يوجد؟"
+        },
+        {
+          "text_en": "What do you recommend?",
+          "meaning_ar": "بماذا تنصح؟"
+        },
+        {
+          "text_en": "I'm not a big fan of ...",
+          "meaning_ar": "لست من محبي ..."
+        }
+      ]
     },
     {
       "id": "a2_1.u06.s3",
@@ -435,7 +521,21 @@
         "a2_1.u06.c09",
         "a2_1.u06.c25"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'm full, thank you.",
+          "meaning_ar": "شبعت، شكراً."
+        },
+        {
+          "text_en": "Finally, ...",
+          "meaning_ar": "أخيراً، ..."
+        },
+        {
+          "text_en": "I'll have the ...",
+          "meaning_ar": "سآخذ ..."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -447,11 +547,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u06.t1"
         },
         {
@@ -464,6 +564,11 @@
             "a2_1.u06.c12",
             "a2_1.u06.c14"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u06.p1"
         },
         {
           "type": "shadowing",
@@ -481,7 +586,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u06.s1"
         },
         {
@@ -549,11 +654,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u06.t2"
         },
         {
@@ -566,6 +671,11 @@
             "a2_1.u06.c05",
             "a2_1.u06.c06"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u06.p2"
         },
         {
           "type": "shadowing",
@@ -583,7 +693,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u06.s2"
         },
         {
@@ -782,5 +892,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "too تعني «أكثر من اللازم» (مشكلة): It's too big. وenough تأتي بعد الصفة: big enough. ولطلب مهذب في المتجر استعمل Could I ...? أو Can I ...? لا I want."
 }

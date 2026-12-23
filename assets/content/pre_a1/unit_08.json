@@ -381,6 +381,35 @@
         "pre_a1.u08.c21",
         "pre_a1.u08.c22",
         "pre_a1.u08.c24"
+      ],
+      "questions": [
+        {
+          "q": "كم سعر كيلو الطماطم؟",
+          "options": [
+            "15 شيكلاً",
+            "7 شيكلات",
+            "5 شيكلات"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "ماذا اشترت رنا أيضاً؟",
+          "options": [
+            "زجاجة ماء",
+            "خبزاً",
+            "حليباً"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "كم دفعت في المجموع؟",
+          "options": [
+            "7 شيكلات",
+            "5 شيكلات",
+            "10 شيكلات"
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -405,6 +434,35 @@
         "pre_a1.u08.c17",
         "pre_a1.u08.c20",
         "pre_a1.u08.c25"
+      ],
+      "questions": [
+        {
+          "q": "لمن الحقيبة التي يبحث عنها عمر؟",
+          "options": [
+            "لابنه",
+            "لنفسه",
+            "لزوجته"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "ما مشكلة الحقيبة الزرقاء؟",
+          "options": [
+            "صغيرة",
+            "مكسورة",
+            "غالية"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "كيف دفع عمر؟",
+          "options": [
+            "نقداً",
+            "لم يدفع",
+            "بالبطاقة"
+          ],
+          "answer": 0
+        }
       ]
     }
   ],
@@ -422,7 +480,21 @@
         "pre_a1.u08.c19",
         "pre_a1.u08.c21"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "OK, no problem.",
+          "meaning_ar": "حسناً، لا مشكلة."
+        },
+        {
+          "text_en": "Yes, there is.",
+          "meaning_ar": "نعم، يوجد."
+        },
+        {
+          "text_en": "What time is it?",
+          "meaning_ar": "كم الساعة؟"
+        }
+      ]
     },
     {
       "id": "pre_a1.u08.s2",
@@ -437,7 +509,21 @@
         "pre_a1.u08.c25",
         "pre_a1.u08.c09"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "Thank you, that was nice.",
+          "meaning_ar": "شكراً، كان لطيفاً."
+        },
+        {
+          "text_en": "Please sit down.",
+          "meaning_ar": "تفضّل بالجلوس."
+        },
+        {
+          "text_en": "Let's eat!",
+          "meaning_ar": "لنأكل!"
+        }
+      ]
     },
     {
       "id": "pre_a1.u08.s3",
@@ -452,7 +538,21 @@
         "pre_a1.u08.c21",
         "pre_a1.u08.c22"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "It's small but nice.",
+          "meaning_ar": "إنه صغير لكنه جميل."
+        },
+        {
+          "text_en": "Please sit down.",
+          "meaning_ar": "تفضّل بالجلوس."
+        },
+        {
+          "text_en": "It's delicious!",
+          "meaning_ar": "إنه لذيذ!"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -464,11 +564,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u08.t1"
         },
         {
@@ -481,6 +581,11 @@
             "pre_a1.u08.c05",
             "pre_a1.u08.c08"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u08.p1"
         },
         {
           "type": "shadowing",
@@ -498,7 +603,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u08.s1"
         },
         {
@@ -566,11 +671,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u08.t2"
         },
         {
@@ -583,6 +688,11 @@
             "pre_a1.u08.c02",
             "pre_a1.u08.c06"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u08.p2"
         },
         {
           "type": "shadowing",
@@ -600,7 +710,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u08.s2"
         },
         {
@@ -799,5 +909,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "للسعر نقول How much is it? للمفرد وHow much are they? للجمع. وthree، thanks تُنطق بطرف اللسان بين الأسنان (ث) لا سين ولا تاء."
 }

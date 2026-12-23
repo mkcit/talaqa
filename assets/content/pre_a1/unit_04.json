@@ -380,6 +380,35 @@
         "pre_a1.u04.c17",
         "pre_a1.u04.c18",
         "pre_a1.u04.c19"
+      ],
+      "questions": [
+        {
+          "q": "أين هاتف عمر؟",
+          "options": [
+            "تحت الكتاب",
+            "على الطاولة",
+            "في الحقيبة"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "أين مفاتيحه؟",
+          "options": [
+            "على الطاولة",
+            "في الحقيبة",
+            "في السيارة"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "لمن القلم الأحمر؟",
+          "options": [
+            "لعمر",
+            "لسارة",
+            "للمعلم"
+          ],
+          "answer": 1
+        }
       ]
     },
     {
@@ -402,6 +431,35 @@
         "pre_a1.u04.c23",
         "pre_a1.u04.c24",
         "pre_a1.u04.c25"
+      ],
+      "questions": [
+        {
+          "q": "ما لون حقيبة نور الجديدة؟",
+          "options": [
+            "أسود",
+            "أزرق",
+            "أخضر غامق"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "كيف حقيبتها القديمة؟",
+          "options": [
+            "صغيرة",
+            "كبيرة",
+            "جديدة"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "أين المظلة؟",
+          "options": [
+            "في المطبخ",
+            "على الحقيبة",
+            "تحت الكتاب"
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -420,7 +478,21 @@
         "pre_a1.u04.c10",
         "pre_a1.u04.c19"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "Let me count.",
+          "meaning_ar": "دعني أعد."
+        },
+        {
+          "text_en": "No, I'm not.",
+          "meaning_ar": "لا."
+        },
+        {
+          "text_en": "Thank you.",
+          "meaning_ar": "شكراً."
+        }
+      ]
     },
     {
       "id": "pre_a1.u04.s2",
@@ -436,7 +508,21 @@
         "pre_a1.u04.c21",
         "pre_a1.u04.c24"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "Sorry?",
+          "meaning_ar": "عفواً؟ (لم أسمع)"
+        },
+        {
+          "text_en": "Good morning.",
+          "meaning_ar": "صباح الخير."
+        },
+        {
+          "text_en": "How old is he?",
+          "meaning_ar": "كم عمره؟"
+        }
+      ]
     },
     {
       "id": "pre_a1.u04.s3",
@@ -451,7 +537,21 @@
         "pre_a1.u04.c17",
         "pre_a1.u04.c18"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "Thank you.",
+          "meaning_ar": "شكراً."
+        },
+        {
+          "text_en": "Hi!",
+          "meaning_ar": "أهلاً!"
+        },
+        {
+          "text_en": "No, I'm not.",
+          "meaning_ar": "لا."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -463,11 +563,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u04.t1"
         },
         {
@@ -480,6 +580,11 @@
             "pre_a1.u04.c09",
             "pre_a1.u04.c10"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u04.p1"
         },
         {
           "type": "shadowing",
@@ -497,7 +602,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u04.s1"
         },
         {
@@ -565,11 +670,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u04.t2"
         },
         {
@@ -582,6 +687,11 @@
             "pre_a1.u04.c04",
             "pre_a1.u04.c07"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u04.p2"
         },
         {
           "type": "shadowing",
@@ -599,7 +709,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u04.s2"
         },
         {
@@ -798,5 +908,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "الصفة في الإنجليزية قبل الاسم وعكس العربية: a red pen (قلم أحمر)، a big bag. ولا تُجمع الصفة: two red pens لا two reds pens."
 }

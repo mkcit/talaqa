@@ -1,0 +1,125 @@
+{
+  "_doc": "B2: أسئلة عن موقف المتحدث والاستنتاج ومعنى العبارة في سياقها.",
+  "units": {
+    "b2_1.u01": {
+      "note_ar": "في الشرط الثاني (الافتراض) الفعل في الماضي بعد if وwould في النتيجة: If everyone worked from home, they would lose work. العربية تقول «لو يعمل»، فلا تقل If everyone work. وللتنازل استعمل Having said that أو Even so بدل but المتكررة.",
+      "questions": {
+        "b2_1.u01.t1": [
+          {"q": "What is Omar's main objection to working from home?", "options": ["It costs more.", "You never really leave work.", "People are lazy at home."], "answer": 1},
+          {"q": "Why does Omar mention power cuts?", "options": ["To show the local conditions aren't ready", "To complain about his electricity bill", "To change the subject"], "answer": 0},
+          {"q": "How does the conversation end?", "options": ["They strongly disagree.", "They agree the idea is good but conditions aren't ready.", "Maya changes her mind completely."], "answer": 1}
+        ],
+        "b2_1.u01.t2": [
+          {"q": "What is Sami's main argument for apps?", "options": ["They're free.", "Daily practice matters more than long classes.", "Teachers are expensive."], "answer": 1},
+          {"q": "What does Lina say an app can't do?", "options": ["Give homework", "See when a learner is lost", "Play audio"], "answer": 1},
+          {"q": "What does 'we'll have to agree to disagree' mean?", "options": ["They accept that they have different opinions.", "They will discuss it again tomorrow.", "Lina is right."], "answer": 0}
+        ]
+      }
+    },
+    "b2_1.u02": {
+      "note_ar": "المستقبل التام will have + الفعل الثالث لما سيكتمل قبل وقت: By 2035, jobs will have changed. وللاحتمال الدقيق استعمل is bound to / is likely to / is unlikely to بدل maybe المتكررة.",
+      "questions": {
+        "b2_1.u02.t1": [
+          {"q": "What does Karim predict about offices by 2035?", "options": ["They will disappear.", "They will be used mainly for meetings.", "Everyone will return to them."], "answer": 1},
+          {"q": "What, according to Lina, decides whether remote work is possible?", "options": ["The type of job", "The salary", "The person's age"], "answer": 0},
+          {"q": "How certain is Lina that offices will disappear?", "options": ["Very certain", "She thinks it's unlikely.", "She has no opinion."], "answer": 1}
+        ],
+        "b2_1.u02.t2": [
+          {"q": "What is Nour's view on AI and jobs?", "options": ["All jobs will disappear.", "Some jobs will go, but new ones will appear.", "Nothing will change."], "answer": 1},
+          {"q": "How will teaching change, according to Nour?", "options": ["Teachers will be replaced.", "Teachers will use AI every day.", "Teaching will move online only."], "answer": 1},
+          {"q": "Who does Nour say is bound to struggle?", "options": ["Young workers", "Those who refuse to reskill", "Office workers"], "answer": 1}
+        ]
+      }
+    },
+    "b2_1.u03": {
+      "note_ar": "الشرط الثالث لماضٍ لم يحدث: If we had recorded the lessons, students could have watched them. لا تقل If we recorded ... they would watch، فهذه عن الحاضر. وprovided that / as long as تضع شرطاً لموافقتك.",
+      "questions": {
+        "b2_1.u03.t1": [
+          {"q": "What was the biggest problem in online teaching?", "options": ["Students were bored.", "The digital divide: no power or internet", "Teachers didn't want to teach."], "answer": 1},
+          {"q": "What does Hassan regret?", "options": ["Not recording lessons and not training teachers first", "Teaching online at all", "Using too much technology"], "answer": 0},
+          {"q": "What does 'a means to an end' suggest about technology?", "options": ["It is the goal itself.", "It is a tool, not the goal.", "It is useless."], "answer": 1}
+        ],
+        "b2_1.u03.t2": [
+          {"q": "What condition does Adam set for AI in homework?", "options": ["Only for maths", "Students must do the thinking themselves.", "Only with a teacher present"], "answer": 1},
+          {"q": "What is Adam still unsure about?", "options": ["Whether AI improves critical thinking or replaces it", "Whether AI is expensive", "Whether students like it"], "answer": 0},
+          {"q": "Why does Adam compare AI to calculators?", "options": ["Both are cheap.", "He expects AI to become a normal tool.", "Both are banned in exams."], "answer": 1}
+        ]
+      }
+    },
+    "b2_1.u04": {
+      "note_ar": "بعد It's essential that يأتي الفعل بلا s: It's essential that the city act now. وللسبب والنتيجة استعمل leads to / is caused by / contributes to بدل because المتكررة.",
+      "questions": {
+        "b2_1.u04.t1": [
+          {"q": "According to Mona, what causes most air pollution?", "options": ["Cars", "Generators, because of the power cuts", "Factories"], "answer": 1},
+          {"q": "What should happen first?", "options": ["Install solar panels", "Collect rubbish regularly", "Plant trees"], "answer": 1},
+          {"q": "How does Mona answer the question of cost?", "options": ["The government will pay.", "Solar panels pay for themselves in a few years.", "It's free."], "answer": 1}
+        ],
+        "b2_1.u04.t2": [
+          {"q": "What is Rami proposing?", "options": ["Building a new school", "Planting trees on empty land behind the school", "Closing a street"], "answer": 1},
+          {"q": "Why does he say 'I'm not asking for a miracle'?", "options": ["The plan is small and realistic.", "He has no plan.", "The plan is very expensive."], "answer": 0},
+          {"q": "Why must they start this month?", "options": ["Before summer", "Before the school year", "Before the elections"], "answer": 0}
+        ]
+      }
+    },
+    "b2_1.u05": {
+      "note_ar": "في الكلام المنقول يرجع الزمن خطوة: He said 'the bread is fresh' → He said (that) the bread was fresh. وأفعال النقل تحمل موقفاً: claimed (ادّعى)، denied (نفى)، admitted (اعترف).",
+      "questions": {
+        "b2_1.u05.t1": [
+          {"q": "What did the bakery owner admit?", "options": ["That the bread was old", "That one batch had burned", "That he made the video"], "answer": 1},
+          {"q": "Why is Sami suspicious of the video?", "options": ["It's anonymous and shows no date.", "It's too long.", "It's from a famous account."], "answer": 0},
+          {"q": "What does 'take it with a pinch of salt' mean?", "options": ["Believe it completely", "Don't fully believe it", "Share it quickly"], "answer": 1}
+        ],
+        "b2_1.u05.t2": [
+          {"q": "What is an 'echo chamber', in Lina's words?", "options": ["Following only people who agree with us", "Watching too much TV", "Reading only the news"], "answer": 0},
+          {"q": "Which part of Lina's statement is her opinion?", "options": ["That most young people get news from social media", "That this is bad", "Both parts"], "answer": 1},
+          {"q": "Which sources does Lina trust?", "options": ["The most popular ones", "Those that name their sources and correct mistakes", "TV channels only"], "answer": 1}
+        ]
+      }
+    },
+    "b2_1.u06": {
+      "note_ar": "لوصف التغير: الفعل + ظرف (has risen sharply) أو اسم + صفة (a sharp rise). وللنسبة: twice as much as، three times more expensive. وthe more ..., the more ... لأمرين يتغيران معاً.",
+      "questions": {
+        "b2_1.u06.t1": [
+          {"q": "How much of Nour's budget is food now?", "options": ["About a quarter", "About half", "Almost all"], "answer": 1},
+          {"q": "What has happened to salaries?", "options": ["They have doubled.", "They have stayed the same.", "They have fallen slightly."], "answer": 1},
+          {"q": "What 'vicious circle' does Karim describe?", "options": ["Higher prices, less buying, shops close", "More work, less sleep", "Lower prices, more debt"], "answer": 0}
+        ],
+        "b2_1.u06.t2": [
+          {"q": "What correction does Ahmad make?", "options": ["The 500 shekels is for the house, not the shop.", "He has already bought the panels.", "He doesn't pay for generator power."], "answer": 0},
+          {"q": "What risk does Mona point out?", "options": ["Panels break easily.", "Paying back the loan if sales fall", "Prices of panels will drop."], "answer": 1},
+          {"q": "What does Mona finally recommend?", "options": ["Borrow the whole amount now", "Start with two panels and add more later", "Don't buy panels at all"], "answer": 1}
+        ]
+      }
+    },
+    "b2_1.u07": {
+      "note_ar": "للاستنتاج عن الماضي: must have (متأكد)، might have (ربما)، can't have (مستحيل) + الفعل الثالث: He must have had a reason. ولتلطيف النقد استعمل I was wondering if / It might be worth بدل الأمر المباشر.",
+      "questions": {
+        "b2_1.u07.t1": [
+          {"q": "Why is Omar sure Karim didn't forget?", "options": ["He reminded him the day before.", "Karim wrote it down.", "Karim said he would come."], "answer": 0},
+          {"q": "What does Rana advise?", "options": ["Stop talking to Karim", "Call him and say how it felt, without blaming him", "Wait for Karim to call"], "answer": 1},
+          {"q": "What was the real reason Karim missed it?", "options": ["He was travelling.", "His father was in hospital.", "He was angry with Omar."], "answer": 1}
+        ],
+        "b2_1.u07.t2": [
+          {"q": "What does Sara praise first?", "options": ["Ali's voice", "How clear his slides were", "His timing"], "answer": 1},
+          {"q": "What is the problem with Ali's presentation?", "options": ["It was too long.", "It had no examples.", "It was too fast."], "answer": 0},
+          {"q": "How does Ali react to the feedback?", "options": ["He gets angry.", "He accepts it and agrees to practise with a timer.", "He ignores it."], "answer": 1}
+        ]
+      }
+    },
+    "b2_1.u08": {
+      "note_ar": "العرض المشروط بالشرط الثاني يبدو مرناً غير ملزم: If you could order for three months, we could lower the price. والرفض المهذب: I'm afraid that's not something we can ... بدل No المباشرة.",
+      "questions": {
+        "b2_1.u08.t1": [
+          {"q": "What did Huda ask for in return for a three-month order?", "options": ["Free delivery", "Delivery every Sunday", "A lower price only"], "answer": 1},
+          {"q": "What is the final price?", "options": ["2,000", "1,800", "1,700"], "answer": 2},
+          {"q": "Why does Huda recap at the end?", "options": ["To make sure both sides agree on the details", "Because she forgot", "To change the deal"], "answer": 0}
+        ],
+        "b2_1.u08.t2": [
+          {"q": "Why has Karim been opening late?", "options": ["He oversleeps.", "He takes his mother to the clinic.", "He has another job."], "answer": 1},
+          {"q": "What arrangement do they agree on?", "options": ["Adam opens on clinic days; Karim closes every day.", "Karim works only in the evenings.", "They close the shop in the mornings."], "answer": 0},
+          {"q": "What does Adam ask for 'next time'?", "options": ["A doctor's note", "That Karim just tells him", "That Karim finds a replacement"], "answer": 1}
+        ]
+      }
+    }
+  }
+}

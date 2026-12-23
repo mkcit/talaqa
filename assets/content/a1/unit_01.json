@@ -430,6 +430,35 @@
         "a1.u01.c23",
         "a1.u01.c25",
         "a1.u01.c26"
+      ],
+      "questions": [
+        {
+          "q": "متى تستيقظ رنا؟",
+          "options": [
+            "At 5:30",
+            "At 7:30",
+            "At 7:00"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "كيف تذهب رنا إلى العمل؟",
+          "options": [
+            "By bus",
+            "On foot",
+            "By car"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "ماذا قال حسن عن الفطور؟",
+          "options": [
+            "He has breakfast at work.",
+            "He always has breakfast.",
+            "He never has breakfast."
+          ],
+          "answer": 2
+        }
       ]
     },
     {
@@ -453,6 +482,35 @@
         "a1.u01.c24",
         "a1.u01.c27",
         "a1.u01.c28"
+      ],
+      "questions": [
+        {
+          "q": "متى يستيقظ كريم في عطلة الأسبوع؟",
+          "options": [
+            "At seven",
+            "At ten",
+            "At nine"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "أين يسكن والدا كريم؟",
+          "options": [
+            "Near the market",
+            "Near the sea",
+            "In the city centre"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "ماذا لا يفعل كريم أبداً؟",
+          "options": [
+            "Watch TV",
+            "Read",
+            "Play football"
+          ],
+          "answer": 0
+        }
       ]
     }
   ],
@@ -471,7 +529,21 @@
         "a1.u01.c16",
         "a1.u01.c23"
       ],
-      "maxTurns": 8
+      "maxTurns": 8,
+      "recycled": [
+        {
+          "text_en": "Is there a ...?",
+          "meaning_ar": "هل يوجد ...؟"
+        },
+        {
+          "text_en": "No, there isn't.",
+          "meaning_ar": "لا، لا يوجد."
+        },
+        {
+          "text_en": "Where is the ...?",
+          "meaning_ar": "أين ...؟"
+        }
+      ]
     },
     {
       "id": "a1.u01.s2",
@@ -486,7 +558,21 @@
         "a1.u01.c24",
         "a1.u01.c28"
       ],
-      "maxTurns": 8
+      "maxTurns": 8,
+      "recycled": [
+        {
+          "text_en": "Here you are.",
+          "meaning_ar": "تفضّل."
+        },
+        {
+          "text_en": "Can I pay by card?",
+          "meaning_ar": "هل يمكنني الدفع بالبطاقة؟"
+        },
+        {
+          "text_en": "How many rooms?",
+          "meaning_ar": "كم غرفة؟"
+        }
+      ]
     },
     {
       "id": "a1.u01.s3",
@@ -501,7 +587,21 @@
         "a1.u01.c27",
         "a1.u01.c25"
       ],
-      "maxTurns": 8
+      "maxTurns": 8,
+      "recycled": [
+        {
+          "text_en": "How many rooms?",
+          "meaning_ar": "كم غرفة؟"
+        },
+        {
+          "text_en": "Can I see it?",
+          "meaning_ar": "هل يمكنني رؤيته؟"
+        },
+        {
+          "text_en": "Thank you very much.",
+          "meaning_ar": "شكراً جزيلاً."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -513,11 +613,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u01.t1"
         },
         {
@@ -530,6 +630,11 @@
             "a1.u01.c04",
             "a1.u01.c05"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u01.p1"
         },
         {
           "type": "shadowing",
@@ -547,7 +652,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u01.s1"
         },
         {
@@ -615,11 +720,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u01.t2"
         },
         {
@@ -632,6 +737,11 @@
             "a1.u01.c16",
             "a1.u01.c17"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u01.p2"
         },
         {
           "type": "shadowing",
@@ -649,7 +759,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u01.s2"
         },
         {
@@ -848,5 +958,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "مع he وshe وit يأخذ الفعل s في المضارع البسيط: She gets up، He works. في العربية يتغير أول الفعل (يعمل/تعمل)، أما هنا فآخره. وكلمات التكرار (always, usually, never) تأتي قبل الفعل: I usually pray."
 }

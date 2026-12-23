@@ -379,6 +379,35 @@
         "a2_1.u08.c14",
         "a2_1.u08.c23",
         "a2_1.u08.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why can't Lina meet on Thursday?",
+          "options": [
+            "She's ill.",
+            "She's meeting her manager and visiting her mother.",
+            "She's travelling."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time do they agree on?",
+          "options": [
+            "Eleven o'clock",
+            "Twelve o'clock",
+            "Ten o'clock"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where are they going to meet?",
+          "options": [
+            "At Lina's office",
+            "At the school",
+            "At the café next to the school"
+          ],
+          "answer": 2
+        }
       ]
     },
     {
@@ -396,6 +425,35 @@
         "a2_1.u08.c18",
         "a2_1.u08.c19",
         "a2_1.u08.c20"
+      ],
+      "questions": [
+        {
+          "q": "Why does Omar call the clinic?",
+          "options": [
+            "To cancel and move his appointment",
+            "To make a first appointment",
+            "To ask about medicine"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When is his new appointment?",
+          "options": [
+            "Monday at four",
+            "Tomorrow at nine",
+            "Tuesday at ten"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why was Omar late?",
+          "options": [
+            "He forgot.",
+            "His bus didn't come.",
+            "The traffic was terrible."
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -414,7 +472,21 @@
         "a2_1.u08.c09",
         "a2_1.u08.c23"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'd rather have ...",
+          "meaning_ar": "أفضّل أن آخذ ..."
+        },
+        {
+          "text_en": "My favourite dish is ...",
+          "meaning_ar": "طبقي المفضل ..."
+        },
+        {
+          "text_en": "I'm full, thank you.",
+          "meaning_ar": "شبعت، شكراً."
+        }
+      ]
     },
     {
       "id": "a2_1.u08.s2",
@@ -430,7 +502,21 @@
         "a2_1.u08.c11",
         "a2_1.u08.c16"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I prefer ... to ...",
+          "meaning_ar": "أفضّل ... على ..."
+        },
+        {
+          "text_en": "I'll think about it.",
+          "meaning_ar": "سأفكر في الأمر."
+        },
+        {
+          "text_en": "It's a bit too spicy.",
+          "meaning_ar": "إنه حار قليلاً أكثر من اللازم."
+        }
+      ]
     },
     {
       "id": "a2_1.u08.s3",
@@ -445,7 +531,21 @@
         "a2_1.u08.c12",
         "a2_1.u08.c22"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "It's your turn.",
+          "meaning_ar": "إنه دورك."
+        },
+        {
+          "text_en": "Do you have it in ...?",
+          "meaning_ar": "هل يوجد منه بـ ...؟"
+        },
+        {
+          "text_en": "How many ... are there?",
+          "meaning_ar": "كم ... يوجد؟"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -457,11 +557,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u08.t1"
         },
         {
@@ -474,6 +574,11 @@
             "a2_1.u08.c05",
             "a2_1.u08.c06"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u08.p1"
         },
         {
           "type": "shadowing",
@@ -491,7 +596,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u08.s1"
         },
         {
@@ -559,11 +664,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u08.t2"
         },
         {
@@ -576,6 +681,11 @@
             "a2_1.u08.c17",
             "a2_1.u08.c18"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u08.p2"
         },
         {
           "type": "shadowing",
@@ -593,7 +703,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u08.s2"
         },
         {
@@ -792,5 +902,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "لموعد مرتب نستعمل المضارع المستمر: I'm meeting my manager on Thursday، وليس will. وبعد How about يأتي الفعل بـ ing: How about meeting on Friday?"
 }

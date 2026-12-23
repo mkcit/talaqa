@@ -195,7 +195,10 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
         contextType: 'conversation',
         stageCode: widget.stageCode,
         taskPrompt: '${scenario.settingAr}\n${scenario.learnerGoalAr}',
-        targetChunks: [for (final c in scenario.targetChunkIds) ?widget.unit.chunk(c)?.textEn],
+        targetChunks: [
+          for (final c in scenario.targetChunkIds) ?widget.unit.chunk(c)?.textEn,
+          for (final r in scenario.recycled) r.textEn,
+        ],
         rubric: 'محادثة حرة: قدّر التفاعل والدقة والطلاقة والثروة والتماسك من أدوار المتعلم وحده (لا أدوار الشريك).',
         transcript: transcript,
       ),
@@ -344,6 +347,8 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
                             onEmpty: _skipEmptyStep,
                           ),
                           onAddChunk: _addChunk,
+                          onComprehension: (textId, i, correct) =>
+                              widget.store.recordComprehension(_id, textId, i, correct),
                           audio: widget.audio,
                           contextPrefix: '${widget.unit.id}/${widget.lesson.id}',
                           onConversationPasted: widget.evaluation == null ? null : _queueConversation,

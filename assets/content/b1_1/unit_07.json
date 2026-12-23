@@ -380,6 +380,35 @@
         "b1_1.u07.c21",
         "b1_1.u07.c22",
         "b1_1.u07.c23"
+      ],
+      "questions": [
+        {
+          "q": "What does Hassan mainly use the app for?",
+          "options": [
+            "Attendance",
+            "Messages to parents",
+            "Quizzes"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How are the answers marked?",
+          "options": [
+            "Automatically",
+            "By the teacher",
+            "By the students"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What advantage does Hassan mention?",
+          "options": [
+            "It's free.",
+            "Students get results immediately.",
+            "It works offline."
+          ],
+          "answer": 1
+        }
       ]
     },
     {
@@ -398,6 +427,35 @@
         "b1_1.u07.c17",
         "b1_1.u07.c24",
         "b1_1.u07.c25"
+      ],
+      "questions": [
+        {
+          "q": "What is Sara's main concern about phones?",
+          "options": [
+            "Privacy",
+            "Eyesight",
+            "Cost"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What happened to her last year?",
+          "options": [
+            "She stopped using social media.",
+            "Her account was hacked.",
+            "She lost her phone."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Sara think children need?",
+          "options": [
+            "Their own phones early",
+            "No phones at all",
+            "Clear rules at home"
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -416,7 +474,21 @@
         "b1_1.u07.c22",
         "b1_1.u07.c23"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'm not sure that would work.",
+          "meaning_ar": "لست متأكداً أن ذلك سينجح."
+        },
+        {
+          "text_en": "Lesson learned.",
+          "meaning_ar": "درس تعلمناه."
+        },
+        {
+          "text_en": "How do you manage to ...?",
+          "meaning_ar": "كيف تتمكن من ...؟"
+        }
+      ]
     },
     {
       "id": "b1_1.u07.s2",
@@ -432,7 +504,21 @@
         "b1_1.u07.c25",
         "b1_1.u07.c24"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "The good thing about that is ...",
+          "meaning_ar": "الجميل في ذلك أن ..."
+        },
+        {
+          "text_en": "So you mean ...?",
+          "meaning_ar": "تقصد أن ...؟"
+        },
+        {
+          "text_en": "What made you change?",
+          "meaning_ar": "ما الذي جعلك تتغير؟"
+        }
+      ]
     },
     {
       "id": "b1_1.u07.s3",
@@ -447,7 +533,21 @@
         "b1_1.u07.c01",
         "b1_1.u07.c04"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Well, to be honest, ...",
+          "meaning_ar": "حسناً، بصراحة، ..."
+        },
+        {
+          "text_en": "It's easier said than done.",
+          "meaning_ar": "القول أسهل من الفعل."
+        },
+        {
+          "text_en": "I doubt ...",
+          "meaning_ar": "أشك أن ..."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -459,11 +559,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u07.t1"
         },
         {
@@ -476,6 +576,11 @@
             "b1_1.u07.c06",
             "b1_1.u07.c07"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u07.p1"
         },
         {
           "type": "shadowing",
@@ -493,7 +598,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u07.s1"
         },
         {
@@ -561,11 +666,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u07.t2"
         },
         {
@@ -578,6 +683,11 @@
             "b1_1.u07.c02",
             "b1_1.u07.c14"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u07.p2"
         },
         {
           "type": "shadowing",
@@ -595,7 +705,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u07.s2"
         },
         {
@@ -794,5 +904,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "المبني للمجهول = is/are أو was/were + الفعل الثالث: The answers are marked automatically، My account was hacked. لا تقل My account hacked. وalthough تربط في جملة واحدة، ولا نضع بعدها but."
 }

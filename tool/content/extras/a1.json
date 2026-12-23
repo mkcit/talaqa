@@ -1,0 +1,125 @@
+{
+  "_doc": "A1: السؤال بالعربية والخيارات بالإنجليزية القصيرة، فيتدرب المتعلم على قراءة الإجابة دون أن يعيقه فهم السؤال.",
+  "units": {
+    "a1.u01": {
+      "note_ar": "مع he وshe وit يأخذ الفعل s في المضارع البسيط: She gets up، He works. في العربية يتغير أول الفعل (يعمل/تعمل)، أما هنا فآخره. وكلمات التكرار (always, usually, never) تأتي قبل الفعل: I usually pray.",
+      "questions": {
+        "a1.u01.t1": [
+          {"q": "متى تستيقظ رنا؟", "options": ["At 5:30", "At 7:00", "At 7:30"], "answer": 0},
+          {"q": "كيف تذهب رنا إلى العمل؟", "options": ["On foot", "By bus", "By car"], "answer": 1},
+          {"q": "ماذا قال حسن عن الفطور؟", "options": ["He always has breakfast.", "He never has breakfast.", "He has breakfast at work."], "answer": 1}
+        ],
+        "a1.u01.t2": [
+          {"q": "متى يستيقظ كريم في عطلة الأسبوع؟", "options": ["At seven", "At nine", "At ten"], "answer": 1},
+          {"q": "أين يسكن والدا كريم؟", "options": ["Near the sea", "Near the market", "In the city centre"], "answer": 0},
+          {"q": "ماذا لا يفعل كريم أبداً؟", "options": ["Play football", "Read", "Watch TV"], "answer": 2}
+        ]
+      }
+    },
+    "a1.u02": {
+      "note_ar": "لا تضع ضميراً بعد الاسم كما في العربية «أخي هو طويل»: قل My brother is tall لا My brother he is tall. وللشعر والعيون نستعمل has got: She has got long hair.",
+      "questions": {
+        "a1.u02.t1": [
+          {"q": "أين تعرّف آدم على كريم؟", "options": ["At work", "At school", "At the hospital"], "answer": 1},
+          {"q": "ما عمل كريم؟", "options": ["A teacher", "A nurse", "A driver"], "answer": 1},
+          {"q": "كيف شعر كريم؟", "options": ["Short and black", "Long and brown", "Short and brown"], "answer": 0}
+        ],
+        "a1.u02.t2": [
+          {"q": "أين تسكن هدى الآن؟", "options": ["In Gaza", "In Cairo", "In Amman"], "answer": 1},
+          {"q": "ماذا لا تحب هدى؟", "options": ["Reading", "Cooking", "Television"], "answer": 2},
+          {"q": "كيف تتواصل لينا مع أختها؟", "options": ["They meet every week.", "They talk every day on the phone.", "They write letters."], "answer": 1}
+        ]
+      }
+    },
+    "a1.u03": {
+      "note_ar": "في العربية «أريد» عادية، أما I want في المطعم فتبدو فظة. قل I'd like ... أو Can/Could I have ...? وsome مع الإثبات والطلب، وany مع النفي والسؤال: We don't have any kunafa.",
+      "questions": {
+        "a1.u03.t1": [
+          {"q": "بماذا نصح النادل؟", "options": ["Fish and rice", "The soup and the grilled chicken", "Pizza"], "answer": 1},
+          {"q": "كيف تريد نور الدجاج؟", "options": ["Spicy", "Without onions", "With rice"], "answer": 1},
+          {"q": "ماذا تشرب نور؟", "options": ["Water", "Tea", "Orange juice"], "answer": 2}
+        ],
+        "a1.u03.t2": [
+          {"q": "لماذا لم يأخذ آدم الكنافة؟", "options": ["He was full.", "They didn't have any.", "It was expensive."], "answer": 1},
+          {"q": "كم كان الحساب؟", "options": ["Ninety shekels", "A hundred shekels", "Nineteen shekels"], "answer": 0},
+          {"q": "هل الخدمة محسوبة في الحساب؟", "options": ["Yes", "No", "They don't know"], "answer": 0}
+        ]
+      }
+    },
+    "a1.u04": {
+      "note_ar": "المقارنة بـ than لا from: cheaper than (أرخص من). ومع الكلمات الطويلة نستعمل more: more expensive than، ولا نجمعهما: لا تقل more cheaper.",
+      "questions": {
+        "a1.u04.t1": [
+          {"q": "ما مشكلة الجاكيت الأولى؟", "options": ["It was too big.", "It was too small.", "It was too expensive."], "answer": 0},
+          {"q": "أي لون اشترى حسن؟", "options": ["Black", "Blue", "Grey"], "answer": 1},
+          {"q": "كم سعرها؟", "options": ["100 shekels", "120 shekels", "112 shekels"], "answer": 1}
+        ],
+        "a1.u04.t2": [
+          {"q": "كم كان السعر الأول للصندل؟", "options": ["Sixty", "Seventy", "Eighty"], "answer": 2},
+          {"q": "بكم اشترته رنا في النهاية؟", "options": ["Sixty", "Seventy", "Seventy-five"], "answer": 1},
+          {"q": "متى يمكنها تبديله؟", "options": ["Within a week, with the receipt", "Any time", "She can't change them."], "answer": 0}
+        ]
+      }
+    },
+    "a1.u05": {
+      "note_ar": "فعل الأمر في الإنجليزية بلا ضمير: Turn left، Go straight on (لا You turn left في الإرشادات). وopposite تعني «مقابل»، وnext to «بجانب»، وbetween «بين».",
+      "questions": {
+        "a1.u05.t1": [
+          {"q": "أين يتجه كريم عند الإشارة الضوئية؟", "options": ["Right", "Left", "Straight on"], "answer": 1},
+          {"q": "بجانب ماذا الصيدلية؟", "options": ["The bakery", "The mosque", "The bank"], "answer": 0},
+          {"q": "كم تبعد سيراً؟", "options": ["Two minutes", "About ten minutes", "An hour"], "answer": 1}
+        ],
+        "a1.u05.t2": [
+          {"q": "لماذا لم يساعدها الرجل الأول؟", "options": ["He was busy.", "He was not from there.", "He didn't speak English."], "answer": 1},
+          {"q": "أين مكتب البريد؟", "options": ["Between the bank and the school", "Next to the bus station", "Opposite the mosque"], "answer": 0},
+          {"q": "بماذا نصحها الرجل العجوز أولاً؟", "options": ["To walk", "To take a taxi", "To take the bus"], "answer": 1}
+        ]
+      }
+    },
+    "a1.u06": {
+      "note_ar": "في الطقس لا بد من فاعل: It's hot، It's raining (لا Is hot كما في «حار»). وللخطة نستعمل am/is/are going to + فعل: I'm going to stay at home.",
+      "questions": {
+        "a1.u06.t1": [
+          {"q": "كيف الطقس اليوم؟", "options": ["Sunny and not windy", "Cold and rainy", "Very hot"], "answer": 0},
+          {"q": "ما الفصل المفضل عند هدى؟", "options": ["Summer", "Winter", "Spring"], "answer": 2},
+          {"q": "لماذا نصحت بأخذ مظلة؟", "options": ["It's very hot.", "There are clouds; maybe it will rain.", "It's windy."], "answer": 1}
+        ],
+        "a1.u06.t2": [
+          {"q": "في أي شهر تمطر كثيراً في غزة؟", "options": ["January", "June", "March"], "answer": 0},
+          {"q": "ما خطة سارة للأيام الممطرة؟", "options": ["Go to the beach", "Stay at home, drink tea and read", "Visit friends"], "answer": 1},
+          {"q": "لماذا يحب عمر الشتاء؟", "options": ["He loves the rain.", "It's warm.", "He doesn't work."], "answer": 0}
+        ]
+      }
+    },
+    "a1.u07": {
+      "note_ar": "بعد like وenjoy وlove يأتي الفعل بـ ing: I enjoy reading (لا I enjoy read). وللعطلة الماضية الفعل في الماضي، وكثير منه شاذ: go → went، swim → swam، have → had.",
+      "questions": {
+        "a1.u07.t1": [
+          {"q": "ما الذي تجيد نور رسمه؟", "options": ["Faces", "Animals", "Houses"], "answer": 0},
+          {"q": "كم مرة يلعب علي كرة القدم؟", "options": ["Every day", "Twice a week", "Once a month"], "answer": 1},
+          {"q": "متى يلعبون؟", "options": ["On Friday", "On Saturday", "On Sunday"], "answer": 0}
+        ],
+        "a1.u07.t2": [
+          {"q": "عند من أقام آدم؟", "options": ["His uncle", "His friend", "In a hotel"], "answer": 0},
+          {"q": "ماذا فعلوا كل صباح؟", "options": ["Visited the market", "Swam in the sea", "Cooked"], "answer": 1},
+          {"q": "ماذا فعلت منى في الصيف؟", "options": ["She travelled.", "She stayed at home and read.", "She worked."], "answer": 1}
+        ]
+      }
+    },
+    "a1.u08": {
+      "note_ar": "للألم نقول I've got a headache أو My back hurts، لا My head is pain. وبعد should يأتي الفعل بلا to: You should rest (لا should to rest).",
+      "questions": {
+        "a1.u08.t1": [
+          {"q": "منذ متى يشعر كريم بالمرض؟", "options": ["Since yesterday", "Since last week", "Since this morning"], "answer": 0},
+          {"q": "ما مرضه؟", "options": ["A cold", "A broken arm", "Nothing"], "answer": 0},
+          {"q": "كم مرة يأخذ الدواء؟", "options": ["Once a day", "Three times a day, after meals", "Before bed"], "answer": 1}
+        ],
+        "a1.u08.t2": [
+          {"q": "لماذا يؤلم ظهر حسن؟", "options": ["He played football.", "He carried boxes all day.", "He slept badly."], "answer": 1},
+          {"q": "متى موعده عند الطبيب؟", "options": ["At two o'clock", "At four o'clock", "Tomorrow"], "answer": 1},
+          {"q": "كيف حاله يوم الخميس؟", "options": ["Worse", "The same", "Much better"], "answer": 2}
+        ]
+      }
+    }
+  }
+}

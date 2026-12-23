@@ -381,6 +381,35 @@
         "pre_a1.u03.c22",
         "pre_a1.u03.c23",
         "pre_a1.u03.c25"
+      ],
+      "questions": [
+        {
+          "q": "ما عمل والد حسن؟",
+          "options": [
+            "معلم",
+            "طبيب",
+            "سائق"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "ما اسم أم حسن؟",
+          "options": [
+            "رنا",
+            "نور",
+            "هدى"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "كيف تصف رنا عائلة حسن؟",
+          "options": [
+            "صغيرة",
+            "سعيدة",
+            "كبيرة"
+          ],
+          "answer": 2
+        }
       ]
     },
     {
@@ -403,6 +432,35 @@
         "pre_a1.u03.c18",
         "pre_a1.u03.c20",
         "pre_a1.u03.c24"
+      ],
+      "questions": [
+        {
+          "q": "كم ولداً عند سامي؟",
+          "options": [
+            "ولد واحد",
+            "ثلاثة أولاد",
+            "ولدان: ابن وابنة"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "كم عمر ابنته سارة؟",
+          "options": [
+            "4",
+            "6",
+            "14"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "مع من يعيش والدا سامي؟",
+          "options": [
+            "وحدهما",
+            "مع سامي",
+            "مع جدته في غزة"
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -420,7 +478,21 @@
         "pre_a1.u03.c21",
         "pre_a1.u03.c22"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "Slowly, please.",
+          "meaning_ar": "ببطء من فضلك."
+        },
+        {
+          "text_en": "I don't understand.",
+          "meaning_ar": "لا أفهم."
+        },
+        {
+          "text_en": "Thank you.",
+          "meaning_ar": "شكراً."
+        }
+      ]
     },
     {
       "id": "pre_a1.u03.s2",
@@ -436,7 +508,21 @@
         "pre_a1.u03.c10",
         "pre_a1.u03.c24"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "You're welcome.",
+          "meaning_ar": "عفواً."
+        },
+        {
+          "text_en": "You're young!",
+          "meaning_ar": "أنت صغير!"
+        },
+        {
+          "text_en": "What's your phone number?",
+          "meaning_ar": "ما رقم هاتفك؟"
+        }
+      ]
     },
     {
       "id": "pre_a1.u03.s3",
@@ -451,7 +537,21 @@
         "pre_a1.u03.c23",
         "pre_a1.u03.c25"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "Happy birthday!",
+          "meaning_ar": "عيد ميلاد سعيد!"
+        },
+        {
+          "text_en": "How many?",
+          "meaning_ar": "كم عدد؟"
+        },
+        {
+          "text_en": "Is that right?",
+          "meaning_ar": "هل هذا صحيح؟"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -463,11 +563,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u03.t1"
         },
         {
@@ -480,6 +580,11 @@
             "pre_a1.u03.c05",
             "pre_a1.u03.c06"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u03.p1"
         },
         {
           "type": "shadowing",
@@ -497,7 +602,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u03.s1"
         },
         {
@@ -565,11 +670,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u03.t2"
         },
         {
@@ -582,6 +687,11 @@
             "pre_a1.u03.c02",
             "pre_a1.u03.c07"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u03.p2"
         },
         {
           "type": "shadowing",
@@ -599,7 +709,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u03.s2"
         },
         {
@@ -798,5 +908,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "his للمذكر وher للمؤنث حسب صاحب الشيء لا حسب الشيء: عمر وأمه = his mother، لينا وأبوها = her father. وفي العربية الضمير متصل بالاسم، أما في الإنجليزية فيأتي قبله: my father."
 }

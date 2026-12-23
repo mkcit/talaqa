@@ -380,6 +380,35 @@
         "pre_a1.u06.c17",
         "pre_a1.u06.c24",
         "pre_a1.u06.c25"
+      ],
+      "questions": [
+        {
+          "q": "أين تسكن رنا؟",
+          "options": [
+            "مع أهلها",
+            "في بيت فيه حديقة",
+            "في شقة قرب البحر"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "كم غرفة نوم في شقتها؟",
+          "options": [
+            "واحدة",
+            "اثنتان",
+            "ثلاث"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "ماذا تفعل على الشرفة كل صباح؟",
+          "options": [
+            "تقرأ",
+            "تشرب الشاي",
+            "تدرس"
+          ],
+          "answer": 1
+        }
       ]
     },
     {
@@ -400,6 +429,35 @@
         "pre_a1.u06.c21",
         "pre_a1.u06.c22",
         "pre_a1.u06.c23"
+      ],
+      "questions": [
+        {
+          "q": "أين المطبخ؟",
+          "options": [
+            "في الطابق العلوي",
+            "بجانب الحمام",
+            "بجانب غرفة الجلوس"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "من في المطبخ؟",
+          "options": [
+            "منى",
+            "ابن حسن",
+            "زوجة حسن"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "أين الحمام؟",
+          "options": [
+            "أمام الباب",
+            "بجانب غرفة النوم على اليسار",
+            "بجانب المطبخ على اليمين"
+          ],
+          "answer": 1
+        }
       ]
     }
   ],
@@ -417,7 +475,21 @@
         "pre_a1.u06.c14",
         "pre_a1.u06.c25"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "What colour is it?",
+          "meaning_ar": "ما لونه؟"
+        },
+        {
+          "text_en": "Is that a new ...?",
+          "meaning_ar": "هل هذا ... جديد؟"
+        },
+        {
+          "text_en": "I like ...",
+          "meaning_ar": "أحب ..."
+        }
+      ]
     },
     {
       "id": "pre_a1.u06.s2",
@@ -433,7 +505,21 @@
         "pre_a1.u06.c09",
         "pre_a1.u06.c11"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "I'd like ...",
+          "meaning_ar": "أريد ..."
+        },
+        {
+          "text_en": "Are you married?",
+          "meaning_ar": "هل أنت متزوج؟"
+        },
+        {
+          "text_en": "No sugar, thanks.",
+          "meaning_ar": "بدون سكر، شكراً."
+        }
+      ]
     },
     {
       "id": "pre_a1.u06.s3",
@@ -449,7 +535,21 @@
         "pre_a1.u06.c23",
         "pre_a1.u06.c24"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "No, I'm not.",
+          "meaning_ar": "لا."
+        },
+        {
+          "text_en": "What colour is it?",
+          "meaning_ar": "ما لونه؟"
+        },
+        {
+          "text_en": "No sugar, thanks.",
+          "meaning_ar": "بدون سكر، شكراً."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -461,11 +561,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u06.t1"
         },
         {
@@ -478,6 +578,11 @@
             "pre_a1.u06.c06",
             "pre_a1.u06.c07"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u06.p1"
         },
         {
           "type": "shadowing",
@@ -495,7 +600,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u06.s1"
         },
         {
@@ -563,11 +668,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u06.t2"
         },
         {
@@ -580,6 +685,11 @@
             "pre_a1.u06.c09",
             "pre_a1.u06.c10"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u06.p2"
         },
         {
           "type": "shadowing",
@@ -597,7 +707,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u06.s2"
         },
         {
@@ -796,5 +906,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "«يوجد» في الإنجليزية There is للمفرد وThere are للجمع: There is a kitchen، There are two bedrooms. والسؤال بقلب الترتيب: Is there a garden?"
 }

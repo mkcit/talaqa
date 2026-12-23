@@ -378,6 +378,35 @@
         "pre_a1.u05.c18",
         "pre_a1.u05.c19",
         "pre_a1.u05.c20"
+      ],
+      "questions": [
+        {
+          "q": "كيف تريد سارة الشاي؟",
+          "options": [
+            "بالحليب",
+            "بسكر",
+            "بلا سكر"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "ماذا طلبت سارة أيضاً؟",
+          "options": [
+            "ماء",
+            "شطيرة",
+            "قهوة"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "كم دفعت؟",
+          "options": [
+            "50 شيكلاً",
+            "15 شيكلاً",
+            "5 شيكلات"
+          ],
+          "answer": 1
+        }
       ]
     },
     {
@@ -400,6 +429,35 @@
         "pre_a1.u05.c22",
         "pre_a1.u05.c23",
         "pre_a1.u05.c24"
+      ],
+      "questions": [
+        {
+          "q": "ماذا تأكل لينا عادة في الفطور؟",
+          "options": [
+            "السمك",
+            "الفلافل",
+            "الأرز والدجاج"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "ماذا تشرب لينا؟",
+          "options": [
+            "الشاي",
+            "القهوة",
+            "العصير"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "ما الأكلة المفضلة عند علي؟",
+          "options": [
+            "الفلافل",
+            "الأرز والدجاج",
+            "السمك"
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -417,7 +475,21 @@
         "pre_a1.u05.c19",
         "pre_a1.u05.c21"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "What's this?",
+          "meaning_ar": "ما هذا؟"
+        },
+        {
+          "text_en": "Yes, I am.",
+          "meaning_ar": "نعم."
+        },
+        {
+          "text_en": "No, I'm not.",
+          "meaning_ar": "لا."
+        }
+      ]
     },
     {
       "id": "pre_a1.u05.s2",
@@ -432,7 +504,21 @@
         "pre_a1.u05.c07",
         "pre_a1.u05.c13"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "How many?",
+          "meaning_ar": "كم عدد؟"
+        },
+        {
+          "text_en": "What a nice photo!",
+          "meaning_ar": "يا لها من صورة جميلة!"
+        },
+        {
+          "text_en": "Slowly, please.",
+          "meaning_ar": "ببطء من فضلك."
+        }
+      ]
     },
     {
       "id": "pre_a1.u05.s3",
@@ -447,7 +533,21 @@
         "pre_a1.u05.c15",
         "pre_a1.u05.c24"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": [
+        {
+          "text_en": "That's right.",
+          "meaning_ar": "هذا صحيح."
+        },
+        {
+          "text_en": "What's that in English?",
+          "meaning_ar": "ما هذا بالإنجليزية؟"
+        },
+        {
+          "text_en": "You're young!",
+          "meaning_ar": "أنت صغير!"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -459,11 +559,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u05.t1"
         },
         {
@@ -476,6 +576,11 @@
             "pre_a1.u05.c13",
             "pre_a1.u05.c15"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u05.p1"
         },
         {
           "type": "shadowing",
@@ -493,7 +598,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u05.s1"
         },
         {
@@ -561,11 +666,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u05.t2"
         },
         {
@@ -578,6 +683,11 @@
             "pre_a1.u05.c08",
             "pre_a1.u05.c10"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u05.p2"
         },
         {
           "type": "shadowing",
@@ -595,7 +705,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u05.s2"
         },
         {
@@ -794,5 +904,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "حرف p غير موجود في العربية، فلا تنطقه b: please وpen غير bless وBen. أغلق شفتيك ثم أخرج هواءً قوياً بلا صوت. وللطلب المهذب قل Can I have ...? بدل Give me."
 }

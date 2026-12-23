@@ -280,6 +280,17 @@ abstract final class S {
   static const statDays = 'أيام تعلّم';
   static const statBest = 'أطول سلسلة';
   static const statCards = 'عبارات في المراجعة';
+  static const comprehensionTitle = 'هل فهمت؟';
+  static const comprehensionHint = 'أجب بعد أن تستمع. جرّب أولاً دون قراءة النص.';
+  static String comprehensionScore(int right, int total) => '$right من $total';
+  static const comprehensionRetry = 'ليست هذه. استمع مرة أخرى واختر غيرها.';
+  static const arabicNoteTitle = 'تنبيه للمتعلم العربي';
+  static const wordOrderTitle = 'رتّب الكلمات';
+  static const wordOrderHint = 'المس الكلمات بالترتيب الصحيح. المس كلمة في المربع لإرجاعها.';
+  static const wordOrderRight = 'صحيح!';
+  static const wordOrderWrong = 'الترتيب غير صحيح.';
+  static const tryAgain = 'حاول مرة أخرى';
+  static const recycledTitle = 'وعبارات من وحدات سابقة (حاول أن تستعملها):';
   static const emptyStepSkipped = 'لا عبارات للمراجعة اليوم، فانتقلنا إلى الخطوة التالية.';
   static const reviewLoadFailed = 'تعذّر تحميل بطاقات المراجعة. تابع بـ«التالي»، وستعود المراجعة في الجلسة القادمة.';
 

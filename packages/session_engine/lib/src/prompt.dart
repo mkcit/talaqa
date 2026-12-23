@@ -24,6 +24,8 @@ String partnerPrompt({
   final chunks = [
     for (final id in scenario.targetChunkIds)
       if (unit.chunk(id) case final c?) c.textEn,
+    // عبارات من وحدات سابقة: يستدرجها الشريك أيضاً حتى تعود في سياق جديد.
+    for (final r in scenario.recycled) r.textEn,
   ];
   return fillTemplate(template, {
     'persona': scenario.persona,

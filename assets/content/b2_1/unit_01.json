@@ -425,6 +425,35 @@
         "b2_1.u01.c23",
         "b2_1.u01.c26",
         "b2_1.u01.c27"
+      ],
+      "questions": [
+        {
+          "q": "What is Omar's main objection to working from home?",
+          "options": [
+            "It costs more.",
+            "People are lazy at home.",
+            "You never really leave work."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does Omar mention power cuts?",
+          "options": [
+            "To complain about his electricity bill",
+            "To change the subject",
+            "To show the local conditions aren't ready"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does the conversation end?",
+          "options": [
+            "They agree the idea is good but conditions aren't ready.",
+            "They strongly disagree.",
+            "Maya changes her mind completely."
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -445,6 +474,35 @@
         "b2_1.u01.c24",
         "b2_1.u01.c25",
         "b2_1.u01.c28"
+      ],
+      "questions": [
+        {
+          "q": "What is Sami's main argument for apps?",
+          "options": [
+            "Daily practice matters more than long classes.",
+            "They're free.",
+            "Teachers are expensive."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Lina say an app can't do?",
+          "options": [
+            "Play audio",
+            "See when a learner is lost",
+            "Give homework"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does 'we'll have to agree to disagree' mean?",
+          "options": [
+            "They accept that they have different opinions.",
+            "Lina is right.",
+            "They will discuss it again tomorrow."
+          ],
+          "answer": 0
+        }
       ]
     }
   ],
@@ -462,7 +520,21 @@
         "b2_1.u01.c13",
         "b2_1.u01.c21"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "You ought to ...",
+          "meaning_ar": "ينبغي أن ..."
+        },
+        {
+          "text_en": "Does that make sense?",
+          "meaning_ar": "هل هذا واضح؟"
+        },
+        {
+          "text_en": "I'm not so sure about that.",
+          "meaning_ar": "لست متأكداً من ذلك."
+        }
+      ]
     },
     {
       "id": "b2_1.u01.s2",
@@ -477,7 +549,21 @@
         "b2_1.u01.c18",
         "b2_1.u01.c28"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "Although ..., ...",
+          "meaning_ar": "رغم أن ...، ..."
+        },
+        {
+          "text_en": "How should I put it ...",
+          "meaning_ar": "كيف أقولها ..."
+        },
+        {
+          "text_en": "whereas",
+          "meaning_ar": "بينما"
+        }
+      ]
     },
     {
       "id": "b2_1.u01.s3",
@@ -492,7 +578,21 @@
         "b2_1.u01.c22",
         "b2_1.u01.c19"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "It's really handy.",
+          "meaning_ar": "إنه مفيد جداً."
+        },
+        {
+          "text_en": "Small changes make a big difference.",
+          "meaning_ar": "التغييرات الصغيرة تصنع فرقاً كبيراً."
+        },
+        {
+          "text_en": "whereas",
+          "meaning_ar": "بينما"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -504,11 +604,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u01.t1"
         },
         {
@@ -521,6 +621,11 @@
             "b2_1.u01.c07",
             "b2_1.u01.c08"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_1.u01.p1"
         },
         {
           "type": "shadowing",
@@ -538,7 +643,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u01.s1"
         },
         {
@@ -606,11 +711,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u01.t2"
         },
         {
@@ -623,6 +728,11 @@
             "b2_1.u01.c21",
             "b2_1.u01.c23"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_1.u01.p2"
         },
         {
           "type": "shadowing",
@@ -640,7 +750,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u01.s2"
         },
         {
@@ -839,5 +949,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "في الشرط الثاني (الافتراض) الفعل في الماضي بعد if وwould في النتيجة: If everyone worked from home, they would lose work. العربية تقول «لو يعمل»، فلا تقل If everyone work. وللتنازل استعمل Having said that أو Even so بدل but المتكررة."
 }

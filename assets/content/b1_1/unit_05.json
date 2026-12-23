@@ -382,6 +382,35 @@
         "b1_1.u05.c23",
         "b1_1.u05.c24",
         "b1_1.u05.c25"
+      ],
+      "questions": [
+        {
+          "q": "What is Sami's long-term goal?",
+          "options": [
+            "To get a better job",
+            "To have his own software company",
+            "To teach programming"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is he sure he will do this year?",
+          "options": [
+            "Leave his job",
+            "Finish his programming course",
+            "Build ten apps"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why isn't Sami worried if his plan fails?",
+          "options": [
+            "He has savings.",
+            "His family will help.",
+            "He will still have the skills."
+          ],
+          "answer": 2
+        }
       ]
     },
     {
@@ -400,6 +429,35 @@
         "b1_1.u05.c19",
         "b1_1.u05.c20",
         "b1_1.u05.c22"
+      ],
+      "questions": [
+        {
+          "q": "What are Omar's two obstacles?",
+          "options": [
+            "Time and health",
+            "A shop and a licence",
+            "Money and his family's opinion"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Huda suggest?",
+          "options": [
+            "Wait a few years",
+            "Sell from home first",
+            "Borrow money"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Omar's next step?",
+          "options": [
+            "Talk to his wife tonight",
+            "Open the bakery next week",
+            "Quit his job"
+          ],
+          "answer": 0
+        }
       ]
     }
   ],
@@ -418,7 +476,21 @@
         "b1_1.u05.c09",
         "b1_1.u05.c16"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "As a result, ...",
+          "meaning_ar": "ونتيجة لذلك، ..."
+        },
+        {
+          "text_en": "It's never too late to learn.",
+          "meaning_ar": "ليس متأخراً أبداً أن تتعلم."
+        },
+        {
+          "text_en": "That's why ...",
+          "meaning_ar": "لهذا السبب ..."
+        }
+      ]
     },
     {
       "id": "b1_1.u05.s2",
@@ -433,7 +505,21 @@
         "b1_1.u05.c24",
         "b1_1.u05.c15"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "because of ...",
+          "meaning_ar": "بسبب ..."
+        },
+        {
+          "text_en": "That's why ...",
+          "meaning_ar": "لهذا السبب ..."
+        },
+        {
+          "text_en": "Let's go with ...",
+          "meaning_ar": "لنعتمد ..."
+        }
+      ]
     },
     {
       "id": "b1_1.u05.s3",
@@ -449,7 +535,21 @@
         "b1_1.u05.c12",
         "b1_1.u05.c25"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "By the time we arrived, ...",
+          "meaning_ar": "حين وصلنا كان ..."
+        },
+        {
+          "text_en": "I'd suggest ...",
+          "meaning_ar": "أقترح ..."
+        },
+        {
+          "text_en": "Is breakfast included?",
+          "meaning_ar": "هل الفطور مشمول؟"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -461,11 +561,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u05.t1"
         },
         {
@@ -478,6 +578,11 @@
             "b1_1.u05.c06",
             "b1_1.u05.c07"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u05.p1"
         },
         {
           "type": "shadowing",
@@ -495,7 +600,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u05.s1"
         },
         {
@@ -563,11 +668,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u05.t2"
         },
         {
@@ -580,6 +685,11 @@
             "b1_1.u05.c25",
             "b1_1.u05.c09"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u05.p2"
         },
         {
           "type": "shadowing",
@@ -597,7 +707,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u05.s2"
         },
         {
@@ -796,5 +906,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "probably بعد will وقبل won't: I'll probably go، I probably won't go. وللخطة المقررة نستعمل going to، ولقرار في لحظته will: I'm going to talk to my wife tonight."
 }

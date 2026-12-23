@@ -49,6 +49,10 @@ class FakeSessionStore implements SessionStore {
       events.add((SessionEvents.personalSentence, {'chunkId': chunkId, 'text': text}));
 
   @override
+  Future<void> recordComprehension(String sessionId, String textId, int question, bool correct) async =>
+      events.add((SessionEvents.comprehension, {'textId': textId, 'question': question, 'correct': correct}));
+
+  @override
   Future<void> recordReflection(String sessionId,
           {required String whatWorked, required String missingPhrase, required int? mood}) async =>
       events.add((SessionEvents.reflection, {'whatWorked': whatWorked, 'missingPhrase': missingPhrase, 'mood': mood}));

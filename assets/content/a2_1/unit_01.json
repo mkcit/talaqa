@@ -450,6 +450,35 @@
         "a2_1.u01.c27",
         "a2_1.u01.c28",
         "a2_1.u01.c29"
+      ],
+      "questions": [
+        {
+          "q": "Where is Lina originally from?",
+          "options": [
+            "Gaza",
+            "Rafah",
+            "Nablus"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Sami do?",
+          "options": [
+            "He teaches maths.",
+            "He's a nurse.",
+            "He's a driver."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does Lina leave?",
+          "options": [
+            "She is late for work.",
+            "Her bus is here.",
+            "Her phone rings."
+          ],
+          "answer": 1
+        }
       ]
     },
     {
@@ -476,6 +505,35 @@
         "a2_1.u01.c24",
         "a2_1.u01.c25",
         "a2_1.u01.c30"
+      ],
+      "questions": [
+        {
+          "q": "Why is Ahmad learning English?",
+          "options": [
+            "For travel",
+            "He wants a better job.",
+            "His children asked him to."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Huda?",
+          "options": [
+            "A nurse",
+            "A teacher",
+            "A university student"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where does Huda's father use English?",
+          "options": [
+            "At home",
+            "At the university",
+            "At work in a hotel"
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -493,7 +551,21 @@
         "a2_1.u01.c09",
         "a2_1.u01.c27"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "You should rest.",
+          "meaning_ar": "يجب أن ترتاح."
+        },
+        {
+          "text_en": "What's the weather like?",
+          "meaning_ar": "كيف الطقس؟"
+        },
+        {
+          "text_en": "Where did you go on holiday?",
+          "meaning_ar": "أين ذهبت في العطلة؟"
+        }
+      ]
     },
     {
       "id": "a2_1.u01.s2",
@@ -508,7 +580,21 @@
         "a2_1.u01.c14",
         "a2_1.u01.c18"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Is it serious?",
+          "meaning_ar": "هل الأمر خطير؟"
+        },
+        {
+          "text_en": "It was boring.",
+          "meaning_ar": "كان مملاً."
+        },
+        {
+          "text_en": "What's the matter?",
+          "meaning_ar": "ما المشكلة؟"
+        }
+      ]
     },
     {
       "id": "a2_1.u01.s3",
@@ -524,7 +610,21 @@
         "a2_1.u01.c25",
         "a2_1.u01.c30"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'd like to try ...",
+          "meaning_ar": "أود أن أجرّب ..."
+        },
+        {
+          "text_en": "What do you do in your free time?",
+          "meaning_ar": "ماذا تفعل في وقت فراغك؟"
+        },
+        {
+          "text_en": "What's the weather like?",
+          "meaning_ar": "كيف الطقس؟"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -536,11 +636,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u01.t1"
         },
         {
@@ -553,6 +653,11 @@
             "a2_1.u01.c05",
             "a2_1.u01.c06"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u01.p1"
         },
         {
           "type": "shadowing",
@@ -570,7 +675,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u01.s1"
         },
         {
@@ -638,11 +743,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u01.t2"
         },
         {
@@ -655,6 +760,11 @@
             "a2_1.u01.c15",
             "a2_1.u01.c17"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u01.p2"
         },
         {
           "type": "shadowing",
@@ -672,7 +782,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u01.s2"
         },
         {
@@ -871,5 +981,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "في الأسئلة لا بد من فعل مساعد قبل الفاعل: Where do you live? وWhat does she do? لا تقل Where you live? كما نقول «وين ساكن؟». ومع he/she يصير do إلى does والفعل بلا s: Where does he work?"
 }

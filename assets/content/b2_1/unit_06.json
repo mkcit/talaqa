@@ -381,6 +381,35 @@
         "b2_1.u06.c21",
         "b2_1.u06.c22",
         "b2_1.u06.c25"
+      ],
+      "questions": [
+        {
+          "q": "How much of Nour's budget is food now?",
+          "options": [
+            "Almost all",
+            "About a quarter",
+            "About half"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What has happened to salaries?",
+          "options": [
+            "They have stayed the same.",
+            "They have doubled.",
+            "They have fallen slightly."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What 'vicious circle' does Karim describe?",
+          "options": [
+            "Lower prices, more debt",
+            "Higher prices, less buying, shops close",
+            "More work, less sleep"
+          ],
+          "answer": 1
+        }
       ]
     },
     {
@@ -396,6 +425,35 @@
         "b2_1.u06.c17",
         "b2_1.u06.c18",
         "b2_1.u06.c19"
+      ],
+      "questions": [
+        {
+          "q": "What correction does Ahmad make?",
+          "options": [
+            "The 500 shekels is for the house, not the shop.",
+            "He doesn't pay for generator power.",
+            "He has already bought the panels."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What risk does Mona point out?",
+          "options": [
+            "Panels break easily.",
+            "Prices of panels will drop.",
+            "Paying back the loan if sales fall"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Mona finally recommend?",
+          "options": [
+            "Borrow the whole amount now",
+            "Start with two panels and add more later",
+            "Don't buy panels at all"
+          ],
+          "answer": 1
+        }
       ]
     }
   ],
@@ -414,7 +472,21 @@
         "b2_1.u06.c20",
         "b2_1.u06.c21"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "What struck me was ...",
+          "meaning_ar": "ما لفت انتباهي هو ..."
+        },
+        {
+          "text_en": "Let's not forget that ...",
+          "meaning_ar": "لا ننسَ أن ..."
+        },
+        {
+          "text_en": "due to",
+          "meaning_ar": "بسبب"
+        }
+      ]
     },
     {
       "id": "b2_1.u06.s2",
@@ -430,7 +502,21 @@
         "b2_1.u06.c16",
         "b2_1.u06.c19"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "To sum up, ...",
+          "meaning_ar": "باختصار، ..."
+        },
+        {
+          "text_en": "That's a good question; let me think.",
+          "meaning_ar": "سؤال جيد؛ دعني أفكر."
+        },
+        {
+          "text_en": "Where did you hear that?",
+          "meaning_ar": "من أين سمعت ذلك؟"
+        }
+      ]
     },
     {
       "id": "b2_1.u06.s3",
@@ -446,7 +532,21 @@
         "b2_1.u06.c23",
         "b2_1.u06.c22"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "The top priority should be ...",
+          "meaning_ar": "يجب أن تكون الأولوية القصوى ..."
+        },
+        {
+          "text_en": "If I'm honest, ...",
+          "meaning_ar": "إن كنت صريحاً، ..."
+        },
+        {
+          "text_en": "take it with a pinch of salt",
+          "meaning_ar": "يتعامل معه بحذر"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -458,11 +558,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u06.t1"
         },
         {
@@ -475,6 +575,11 @@
             "b2_1.u06.c05",
             "b2_1.u06.c06"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_1.u06.p1"
         },
         {
           "type": "shadowing",
@@ -492,7 +597,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u06.s1"
         },
         {
@@ -560,11 +665,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u06.t2"
         },
         {
@@ -577,6 +682,11 @@
             "b2_1.u06.c07",
             "b2_1.u06.c11"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_1.u06.p2"
         },
         {
           "type": "shadowing",
@@ -594,7 +704,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u06.s2"
         },
         {
@@ -793,5 +903,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "لوصف التغير: الفعل + ظرف (has risen sharply) أو اسم + صفة (a sharp rise). وللنسبة: twice as much as، three times more expensive. وthe more ..., the more ... لأمرين يتغيران معاً."
 }

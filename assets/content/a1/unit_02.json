@@ -379,7 +379,7 @@
       "title_ar": "أعز صديق",
       "audio": "audio/a1/u02/t1.opus",
       "durationSec": 70,
-      "transcript": "Rana: Tell me about your best friend.\nAdam: My best friend is Karim. We met at school, so we are friends for twenty years.\nRana: What does he look like?\nAdam: He's tall, and he has got short black hair. He has got brown eyes, like me.\nRana: What's he like?\nAdam: He's very kind and funny. He always helps people.\nRana: What does he do?\nAdam: He works as a nurse. He lives near me, so we often drink tea together.\nRana: That's nice. Do you talk every day?\nAdam: Yes, we talk every day. I trust him.",
+      "transcript": "Rana: Tell me about your best friend.\nAdam: My best friend is Karim. We met at school twenty years ago.\nRana: What does he look like?\nAdam: He's tall, and he has got short black hair. He has got brown eyes, like me.\nRana: What's he like?\nAdam: He's very kind and funny. He always helps people.\nRana: What does he do?\nAdam: He works as a nurse. He lives near me, so we often drink tea together.\nRana: That's nice. Do you talk every day?\nAdam: Yes, we talk every day. I trust him.",
       "targetChunkIds": [
         "a1.u02.c01",
         "a1.u02.c02",
@@ -396,6 +396,35 @@
         "a1.u02.c23",
         "a1.u02.c24",
         "a1.u02.c25"
+      ],
+      "questions": [
+        {
+          "q": "أين تعرّف آدم على كريم؟",
+          "options": [
+            "At the hospital",
+            "At work",
+            "At school"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "ما عمل كريم؟",
+          "options": [
+            "A nurse",
+            "A driver",
+            "A teacher"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "كيف شعر كريم؟",
+          "options": [
+            "Short and black",
+            "Long and brown",
+            "Short and brown"
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -411,6 +440,35 @@
         "a1.u02.c17",
         "a1.u02.c20",
         "a1.u02.c26"
+      ],
+      "questions": [
+        {
+          "q": "أين تسكن هدى الآن؟",
+          "options": [
+            "In Gaza",
+            "In Cairo",
+            "In Amman"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "ماذا لا تحب هدى؟",
+          "options": [
+            "Reading",
+            "Cooking",
+            "Television"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "كيف تتواصل لينا مع أختها؟",
+          "options": [
+            "They meet every week.",
+            "They talk every day on the phone.",
+            "They write letters."
+          ],
+          "answer": 1
+        }
       ]
     }
   ],
@@ -429,7 +487,21 @@
         "a1.u02.c14",
         "a1.u02.c15"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "How much is it?",
+          "meaning_ar": "كم سعره؟"
+        },
+        {
+          "text_en": "What do you do in the morning?",
+          "meaning_ar": "ماذا تفعل في الصباح؟"
+        },
+        {
+          "text_en": "What time is it?",
+          "meaning_ar": "كم الساعة؟"
+        }
+      ]
     },
     {
       "id": "a1.u02.s2",
@@ -444,7 +516,21 @@
         "a1.u02.c06",
         "a1.u02.c09"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Cash, please.",
+          "meaning_ar": "نقداً من فضلك."
+        },
+        {
+          "text_en": "Can I pay by card?",
+          "meaning_ar": "هل يمكنني الدفع بالبطاقة؟"
+        },
+        {
+          "text_en": "Excuse me.",
+          "meaning_ar": "عفواً / لو سمحت."
+        }
+      ]
     },
     {
       "id": "a1.u02.s3",
@@ -459,7 +545,21 @@
         "a1.u02.c23",
         "a1.u02.c24"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "That's all.",
+          "meaning_ar": "هذا كل شيء."
+        },
+        {
+          "text_en": "Have a nice day!",
+          "meaning_ar": "يوماً سعيداً!"
+        },
+        {
+          "text_en": "a bigger one",
+          "meaning_ar": "واحد أكبر"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -471,11 +571,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u02.t1"
         },
         {
@@ -488,6 +588,11 @@
             "a1.u02.c05",
             "a1.u02.c07"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u02.p1"
         },
         {
           "type": "shadowing",
@@ -505,7 +610,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u02.s1"
         },
         {
@@ -573,11 +678,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u02.t2"
         },
         {
@@ -590,6 +695,11 @@
             "a1.u02.c24",
             "a1.u02.c25"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u02.p2"
         },
         {
           "type": "shadowing",
@@ -607,7 +717,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u02.s2"
         },
         {
@@ -806,5 +916,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "لا تضع ضميراً بعد الاسم كما في العربية «أخي هو طويل»: قل My brother is tall لا My brother he is tall. وللشعر والعيون نستعمل has got: She has got long hair."
 }

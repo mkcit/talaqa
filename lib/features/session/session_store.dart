@@ -13,6 +13,7 @@ abstract final class SessionEvents {
   static const stepCompleted = 'step_completed';
   static const completed = 'session_completed';
   static const personalSentence = 'personal_sentence';
+  static const comprehension = 'comprehension_answered';
   static const reflection = 'reflection';
   static const partnerPromptCopied = 'partner_prompt_copied';
 }
@@ -43,6 +44,9 @@ abstract interface class SessionStore {
   /// يُنهي الخطوة الحالية ويعيد الموضع الجديد؛ بعد آخر خطوة تنتهي الجلسة.
   Future<SessionCursor> advance(String sessionId, SessionPlan plan, SessionCursor cursor);
   Future<void> recordPersonalSentence(String sessionId, String chunkId, String text);
+
+  /// إجابة سؤال فهم بعد الاستماع (أساس قياس الاستماع لاحقاً).
+  Future<void> recordComprehension(String sessionId, String textId, int question, bool correct);
   Future<void> recordReflection(String sessionId,
       {required String whatWorked, required String missingPhrase, required int? mood});
   Future<void> recordPartnerPromptCopied(String sessionId, String scenarioId);
@@ -161,6 +165,15 @@ class DriftSessionStore implements SessionStore {
         'sessionId': sessionId,
         'chunkId': chunkId,
         'text': text,
+      });
+
+  @override
+  Future<void> recordComprehension(String sessionId, String textId, int question, bool correct) =>
+      _log.append(learnerId: _learnerId, type: SessionEvents.comprehension, payload: {
+        'sessionId': sessionId,
+        'textId': textId,
+        'question': question,
+        'correct': correct,
       });
 
   @override

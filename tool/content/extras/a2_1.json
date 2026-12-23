@@ -1,0 +1,125 @@
+{
+  "_doc": "A2: السؤال والخيارات بالإنجليزية البسيطة.",
+  "units": {
+    "a2_1.u01": {
+      "note_ar": "في الأسئلة لا بد من فعل مساعد قبل الفاعل: Where do you live? وWhat does she do? لا تقل Where you live? كما نقول «وين ساكن؟». ومع he/she يصير do إلى does والفعل بلا s: Where does he work?",
+      "questions": {
+        "a2_1.u01.t1": [
+          {"q": "Where is Lina originally from?", "options": ["Rafah", "Nablus", "Gaza"], "answer": 1},
+          {"q": "What does Sami do?", "options": ["He's a nurse.", "He's a driver.", "He teaches maths."], "answer": 2},
+          {"q": "Why does Lina leave?", "options": ["Her bus is here.", "She is late for work.", "Her phone rings."], "answer": 0}
+        ],
+        "a2_1.u01.t2": [
+          {"q": "Why is Ahmad learning English?", "options": ["For travel", "He wants a better job.", "His children asked him to."], "answer": 1},
+          {"q": "What is Huda?", "options": ["A teacher", "A university student", "A nurse"], "answer": 1},
+          {"q": "Where does Huda's father use English?", "options": ["At home", "At the university", "At work in a hotel"], "answer": 2}
+        ]
+      }
+    },
+    "a2_1.u02": {
+      "note_ar": "العربية تستعمل المضارع للعادة ولما يحدث الآن معاً («يدرس»)، والإنجليزية تفرّق: He studies (عادة) وHe is studying (الآن أو هذه الفترة). وللمقارنة بين اثنين نقول older than، لا more old.",
+      "questions": {
+        "a2_1.u02.t1": [
+          {"q": "Who is Sami very close to?", "options": ["His brother Karim", "His youngest sister, Huda", "His father"], "answer": 1},
+          {"q": "Why doesn't Sami see Karim often?", "options": ["Karim is working in Qatar.", "They don't get on.", "Karim is studying medicine."], "answer": 0},
+          {"q": "Who does Sami look like?", "options": ["His father", "His mother", "His brother"], "answer": 1}
+        ],
+        "a2_1.u02.t2": [
+          {"q": "Where does Omar's family meet on Fridays?", "options": ["At a restaurant", "At his parents' house", "At the beach"], "answer": 1},
+          {"q": "Why is this Friday special?", "options": ["It's Omar's birthday.", "They are planning a wedding.", "His cousin is visiting from abroad."], "answer": 1},
+          {"q": "What is Rana's family like?", "options": ["Big and noisy", "Small; they don't meet very often", "They live abroad."], "answer": 1}
+        ]
+      }
+    },
+    "a2_1.u03": {
+      "note_ar": "للمدة نستعمل have + الفعل الثالث مع for أو since: I've worked here for twelve years. لا تقل I work here since twelve years كما في «أعمل هنا منذ 12 سنة». for للمدة، وsince لنقطة البداية.",
+      "questions": {
+        "a2_1.u03.t1": [
+          {"q": "How long has Hassan worked at the school?", "options": ["Two years", "Twelve years", "Twenty years"], "answer": 1},
+          {"q": "What is the best part of his job?", "options": ["The meetings", "Working with the students", "The holidays"], "answer": 1},
+          {"q": "What is the worst part?", "options": ["Getting up early", "When the power goes off in a lesson", "Fridays"], "answer": 1}
+        ],
+        "a2_1.u03.t2": [
+          {"q": "Since when has Mona worked at the bank?", "options": ["2009", "2019", "2016"], "answer": 1},
+          {"q": "When does she work long hours?", "options": ["At the end of the month", "On Fridays", "In summer"], "answer": 0},
+          {"q": "What would she like in the future?", "options": ["A new bank", "To work part-time", "To stop working"], "answer": 1}
+        ]
+      }
+    },
+    "a2_1.u04": {
+      "note_ar": "بعد before وafter يأتي الفعل بـ ing: after having breakfast، before going to bed. وظروف التكرار تأتي قبل الفعل الأساسي وبعد am/is/are: I usually get up، I'm always in a hurry.",
+      "questions": {
+        "a2_1.u04.t1": [
+          {"q": "What is the first thing Nour does in the morning?", "options": ["She makes coffee.", "She prays.", "She drives to work."], "answer": 1},
+          {"q": "What does she do after she gets home?", "options": ["She has a nap.", "She cooks.", "She goes to the gym."], "answer": 0},
+          {"q": "How often does she work at night?", "options": ["Every night", "Once a week", "Never"], "answer": 1}
+        ],
+        "a2_1.u04.t2": [
+          {"q": "How often does Karim visit his grandparents?", "options": ["Every week", "Every other week", "Once a month"], "answer": 1},
+          {"q": "When does he go to the gym?", "options": ["Saturday and Tuesday", "Friday and Monday", "Every day"], "answer": 0},
+          {"q": "What does he do before going to bed?", "options": ["Watches a film", "Reads a little", "Plays games"], "answer": 1}
+        ]
+      }
+    },
+    "a2_1.u05": {
+      "note_ar": "بعض الأسماء لا تُعدّ في الإنجليزية رغم أنها تُعدّ أحياناً في العربية: rice، water، bread، advice، information. لا تقل rices أو an advice، بل some rice وa piece of advice. ومعها نسأل How much لا How many.",
+      "questions": {
+        "a2_1.u05.t1": [
+          {"q": "Who taught Mona to cook?", "options": ["Her grandmother", "Her mother", "A cooking class"], "answer": 1},
+          {"q": "How much water does she add?", "options": ["Two cups", "About four cups", "A little"], "answer": 1},
+          {"q": "How long does it cook?", "options": ["Fourteen minutes", "Forty minutes", "Four hours"], "answer": 1}
+        ],
+        "a2_1.u05.t2": [
+          {"q": "Why doesn't Omar order the fish?", "options": ["It isn't fresh.", "He's not a big fan of fish.", "It's too expensive."], "answer": 1},
+          {"q": "What does Rana order?", "options": ["The mixed grill", "Lentil soup and a salad", "Fish"], "answer": 1},
+          {"q": "Why does Rana drink only water?", "options": ["She is trying to drink less juice.", "They don't have juice.", "She doesn't like tea."], "answer": 0}
+        ]
+      }
+    },
+    "a2_1.u06": {
+      "note_ar": "too تعني «أكثر من اللازم» (مشكلة): It's too big. وenough تأتي بعد الصفة: big enough. ولطلب مهذب في المتجر استعمل Could I ...? أو Can I ...? لا I want.",
+      "questions": {
+        "a2_1.u06.t1": [
+          {"q": "Who is the jacket for?", "options": ["Huda", "Her son", "Her husband"], "answer": 1},
+          {"q": "How much is the smaller jacket?", "options": ["Sixty shekels", "Fifty shekels", "Ninety shekels"], "answer": 1},
+          {"q": "What deal does the shopkeeper offer?", "options": ["Two for ninety", "Ten per cent off", "A free bag"], "answer": 0}
+        ],
+        "a2_1.u06.t2": [
+          {"q": "What is wrong with the kettle?", "options": ["It's too small.", "It doesn't work.", "It's the wrong colour."], "answer": 1},
+          {"q": "How much more does Ahmad pay?", "options": ["Ten shekels", "Eighty shekels", "Nothing"], "answer": 0},
+          {"q": "What does he ask for at the end?", "options": ["A bag", "A new receipt", "His money back"], "answer": 1}
+        ]
+      }
+    },
+    "a2_1.u07": {
+      "note_ar": "أعمال البيت تُحفظ مع فعلها: do the dishes، do the laundry، make the bed، take out the rubbish. ولا تترجم «يعمل» دائماً إلى make: لا نقول make the dishes.",
+      "questions": {
+        "a2_1.u07.t1": [
+          {"q": "Where is the lamp?", "options": ["Next to the TV", "In the corner", "On the balcony"], "answer": 1},
+          {"q": "What needs fixing?", "options": ["The balcony door", "The kitchen window", "The sofa"], "answer": 0},
+          {"q": "What would Rami like to change?", "options": ["Buy a new sofa", "Paint the kitchen white", "Move house"], "answer": 1}
+        ],
+        "a2_1.u07.t2": [
+          {"q": "Who does the cooking in Ali's family?", "options": ["Ali", "His wife", "The children"], "answer": 1},
+          {"q": "What do the children argue about?", "options": ["Whose turn it is to take out the rubbish", "The TV", "Their beds"], "answer": 0},
+          {"q": "What job can't Ali stand?", "options": ["Washing the dishes", "Ironing", "Cooking"], "answer": 1}
+        ]
+      }
+    },
+    "a2_1.u08": {
+      "note_ar": "لموعد مرتب نستعمل المضارع المستمر: I'm meeting my manager on Thursday، وليس will. وبعد How about يأتي الفعل بـ ing: How about meeting on Friday?",
+      "questions": {
+        "a2_1.u08.t1": [
+          {"q": "Why can't Lina meet on Thursday?", "options": ["She's meeting her manager and visiting her mother.", "She's travelling.", "She's ill."], "answer": 0},
+          {"q": "What time do they agree on?", "options": ["Ten o'clock", "Eleven o'clock", "Twelve o'clock"], "answer": 1},
+          {"q": "Where are they going to meet?", "options": ["At the school", "At the café next to the school", "At Lina's office"], "answer": 1}
+        ],
+        "a2_1.u08.t2": [
+          {"q": "Why does Omar call the clinic?", "options": ["To make a first appointment", "To cancel and move his appointment", "To ask about medicine"], "answer": 1},
+          {"q": "When is his new appointment?", "options": ["Monday at four", "Tuesday at ten", "Tomorrow at nine"], "answer": 1},
+          {"q": "Why was Omar late?", "options": ["The traffic was terrible.", "He forgot.", "His bus didn't come."], "answer": 0}
+        ]
+      }
+    }
+  }
+}

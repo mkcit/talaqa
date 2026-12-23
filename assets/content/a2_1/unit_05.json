@@ -376,6 +376,35 @@
         "a2_1.u05.c10",
         "a2_1.u05.c17",
         "a2_1.u05.c22"
+      ],
+      "questions": [
+        {
+          "q": "Who taught Mona to cook?",
+          "options": [
+            "Her mother",
+            "Her grandmother",
+            "A cooking class"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much water does she add?",
+          "options": [
+            "About four cups",
+            "Two cups",
+            "A little"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How long does it cook?",
+          "options": [
+            "Four hours",
+            "Fourteen minutes",
+            "Forty minutes"
+          ],
+          "answer": 2
+        }
       ]
     },
     {
@@ -390,6 +419,35 @@
         "a2_1.u05.c18",
         "a2_1.u05.c19",
         "a2_1.u05.c20"
+      ],
+      "questions": [
+        {
+          "q": "Why doesn't Omar order the fish?",
+          "options": [
+            "He's not a big fan of fish.",
+            "It isn't fresh.",
+            "It's too expensive."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Rana order?",
+          "options": [
+            "Fish",
+            "The mixed grill",
+            "Lentil soup and a salad"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does Rana drink only water?",
+          "options": [
+            "She doesn't like tea.",
+            "She is trying to drink less juice.",
+            "They don't have juice."
+          ],
+          "answer": 1
+        }
       ]
     }
   ],
@@ -408,7 +466,21 @@
         "a2_1.u05.c10",
         "a2_1.u05.c23"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Then ...",
+          "meaning_ar": "ثم ..."
+        },
+        {
+          "text_en": "It depends.",
+          "meaning_ar": "يعتمد على الظروف."
+        },
+        {
+          "text_en": "What do you do?",
+          "meaning_ar": "ما عملك؟"
+        }
+      ]
     },
     {
       "id": "a2_1.u05.s2",
@@ -423,7 +495,21 @@
         "a2_1.u05.c20",
         "a2_1.u05.c16"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I really enjoy it.",
+          "meaning_ar": "أستمتع به حقاً."
+        },
+        {
+          "text_en": "At the moment, ...",
+          "meaning_ar": "في الوقت الحالي، ..."
+        },
+        {
+          "text_en": "What do you do?",
+          "meaning_ar": "ما عملك؟"
+        }
+      ]
     },
     {
       "id": "a2_1.u05.s3",
@@ -439,7 +525,21 @@
         "a2_1.u05.c13",
         "a2_1.u05.c21"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Then ...",
+          "meaning_ar": "ثم ..."
+        },
+        {
+          "text_en": "Do you like your job?",
+          "meaning_ar": "هل تحب عملك؟"
+        },
+        {
+          "text_en": "The best part is ...",
+          "meaning_ar": "أفضل ما فيه ..."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -451,11 +551,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u05.t1"
         },
         {
@@ -468,6 +568,11 @@
             "a2_1.u05.c07",
             "a2_1.u05.c09"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u05.p1"
         },
         {
           "type": "shadowing",
@@ -485,7 +590,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u05.s1"
         },
         {
@@ -553,11 +658,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u05.t2"
         },
         {
@@ -570,6 +675,11 @@
             "a2_1.u05.c01",
             "a2_1.u05.c02"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_1.u05.p2"
         },
         {
           "type": "shadowing",
@@ -587,7 +697,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a2_1.u05.s2"
         },
         {
@@ -786,5 +896,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "بعض الأسماء لا تُعدّ في الإنجليزية رغم أنها تُعدّ أحياناً في العربية: rice، water، bread، advice، information. لا تقل rices أو an advice، بل some rice وa piece of advice. ومعها نسأل How much لا How many."
 }

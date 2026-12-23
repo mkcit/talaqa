@@ -34,7 +34,7 @@ UNIT = {
         ("I miss her.", "أشتاق إليها.", "opinion", "A1", 2, "My sister lives in Egypt. I miss her."),
     ],
     "texts": [
-        ("أعز صديق", "Rana: Tell me about your best friend.\nAdam: My best friend is Karim. We met at school, so we are friends for twenty years.\nRana: What does he look like?\nAdam: He's tall, and he has got short black hair. He has got brown eyes, like me.\nRana: What's he like?\nAdam: He's very kind and funny. He always helps people.\nRana: What does he do?\nAdam: He works as a nurse. He lives near me, so we often drink tea together.\nRana: That's nice. Do you talk every day?\nAdam: Yes, we talk every day. I trust him.", 70),
+        ("أعز صديق", "Rana: Tell me about your best friend.\nAdam: My best friend is Karim. We met at school twenty years ago.\nRana: What does he look like?\nAdam: He's tall, and he has got short black hair. He has got brown eyes, like me.\nRana: What's he like?\nAdam: He's very kind and funny. He always helps people.\nRana: What does he do?\nAdam: He works as a nurse. He lives near me, so we often drink tea together.\nRana: That's nice. Do you talk every day?\nAdam: Yes, we talk every day. I trust him.", 70),
         ("أختي", "Sami: Do you have a sister, Lina?\nLina: Yes, her name is Huda. She lives in Cairo now. I miss her.\nSami: What does she look like?\nLina: She's short, and she has got long brown hair.\nSami: What's she like?\nLina: She's a bit quiet, but she's very kind. She always helps me.\nSami: What does she like?\nLina: She likes reading and cooking. She doesn't like television.\nSami: Is she married?\nLina: Yes, and she has got two children. We talk every day on the phone.", 68),
     ],
     "scenarios": [

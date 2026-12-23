@@ -380,6 +380,35 @@
         "b1_1.u02.c20",
         "b1_1.u02.c21",
         "b1_1.u02.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why did Hassan leave the company?",
+          "options": [
+            "The pay was low.",
+            "The company closed.",
+            "He missed working with people."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is Hassan thinking of doing?",
+          "options": [
+            "Studying medicine",
+            "Building apps",
+            "Moving abroad"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Hassan feel about a career change?",
+          "options": [
+            "He has decided to change.",
+            "He thinks it's too late.",
+            "He is torn between stability and a new challenge."
+          ],
+          "answer": 2
+        }
       ]
     },
     {
@@ -392,6 +421,35 @@
         "b1_1.u02.c06",
         "b1_1.u02.c22",
         "b1_1.u02.c24"
+      ],
+      "questions": [
+        {
+          "q": "Why was Karim weak in English at school?",
+          "options": [
+            "Because of the grammar and his fear of mistakes",
+            "He had a bad teacher.",
+            "He didn't go to school often."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is still hard for Karim?",
+          "options": [
+            "Writing",
+            "Listening",
+            "Speaking"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What would Karim do differently if he could start again?",
+          "options": [
+            "Take a course abroad",
+            "Study more grammar",
+            "Speak more and worry less"
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -410,7 +468,21 @@
         "b1_1.u02.c08",
         "b1_1.u02.c19"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I learned a lot from it.",
+          "meaning_ar": "تعلّمت منه الكثير."
+        },
+        {
+          "text_en": "How did you feel?",
+          "meaning_ar": "كيف شعرت؟"
+        },
+        {
+          "text_en": "Make yourself at home.",
+          "meaning_ar": "خذ راحتك، البيت بيتك."
+        }
+      ]
     },
     {
       "id": "b1_1.u02.s2",
@@ -425,7 +497,21 @@
         "b1_1.u02.c25",
         "b1_1.u02.c18"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I can't stand ...",
+          "meaning_ar": "لا أطيق ..."
+        },
+        {
+          "text_en": "Luckily, ...",
+          "meaning_ar": "لحسن الحظ، ..."
+        },
+        {
+          "text_en": "It was worth it.",
+          "meaning_ar": "كان يستحق ذلك."
+        }
+      ]
     },
     {
       "id": "b1_1.u02.s3",
@@ -441,7 +527,21 @@
         "b1_1.u02.c21",
         "b1_1.u02.c22"
       ],
-      "maxTurns": 12
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Can we put it off until ...?",
+          "meaning_ar": "هل يمكن تأجيله إلى ...؟"
+        },
+        {
+          "text_en": "How can I put it?",
+          "meaning_ar": "كيف أعبّر عن ذلك؟"
+        },
+        {
+          "text_en": "Something similar happened to me.",
+          "meaning_ar": "حدث معي شيء مشابه."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -453,11 +553,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u02.t1"
         },
         {
@@ -470,6 +570,11 @@
             "b1_1.u02.c05",
             "b1_1.u02.c12"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u02.p1"
         },
         {
           "type": "shadowing",
@@ -487,7 +592,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u02.s1"
         },
         {
@@ -555,11 +660,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u02.t2"
         },
         {
@@ -572,6 +677,11 @@
             "b1_1.u02.c22",
             "b1_1.u02.c24"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_1.u02.p2"
         },
         {
           "type": "shadowing",
@@ -589,7 +699,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b1_1.u02.s2"
         },
         {
@@ -788,5 +898,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "للخبرة بلا وقت محدد نستعمل المضارع التام: Have you ever worked abroad? ومع زمن محدد نعود للماضي البسيط: I graduated in 2008 (لا I have graduated in 2008). وbecause يتبعها جملة، وbecause of يتبعها اسم."
 }

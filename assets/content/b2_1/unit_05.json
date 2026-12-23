@@ -378,6 +378,35 @@
         "b2_1.u05.c21",
         "b2_1.u05.c23",
         "b2_1.u05.c24"
+      ],
+      "questions": [
+        {
+          "q": "What did the bakery owner admit?",
+          "options": [
+            "That he made the video",
+            "That one batch had burned",
+            "That the bread was old"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is Sami suspicious of the video?",
+          "options": [
+            "It's anonymous and shows no date.",
+            "It's from a famous account.",
+            "It's too long."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does 'take it with a pinch of salt' mean?",
+          "options": [
+            "Don't fully believe it",
+            "Share it quickly",
+            "Believe it completely"
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -390,6 +419,35 @@
         "b2_1.u05.c02",
         "b2_1.u05.c20",
         "b2_1.u05.c25"
+      ],
+      "questions": [
+        {
+          "q": "What is an 'echo chamber', in Lina's words?",
+          "options": [
+            "Following only people who agree with us",
+            "Reading only the news",
+            "Watching too much TV"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which part of Lina's statement is her opinion?",
+          "options": [
+            "That this is bad",
+            "Both parts",
+            "That most young people get news from social media"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which sources does Lina trust?",
+          "options": [
+            "The most popular ones",
+            "Those that name their sources and correct mistakes",
+            "TV channels only"
+          ],
+          "answer": 1
+        }
       ]
     }
   ],
@@ -408,7 +466,21 @@
         "b2_1.u05.c17",
         "b2_1.u05.c21"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "That's a good question; let me think.",
+          "meaning_ar": "سؤال جيد؛ دعني أفكر."
+        },
+        {
+          "text_en": "is likely to",
+          "meaning_ar": "من المرجح أن"
+        },
+        {
+          "text_en": "It remains to be seen whether ...",
+          "meaning_ar": "يبقى أن نرى هل ..."
+        }
+      ]
     },
     {
       "id": "b2_1.u05.s2",
@@ -423,7 +495,21 @@
         "b2_1.u05.c11",
         "b2_1.u05.c25"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "The flip side is that ...",
+          "meaning_ar": "الوجه الآخر هو أن ..."
+        },
+        {
+          "text_en": "Granted, ... but ...",
+          "meaning_ar": "صحيح أن ... لكن ..."
+        },
+        {
+          "text_en": "It's a means to an end.",
+          "meaning_ar": "إنها وسيلة لا غاية."
+        }
+      ]
     },
     {
       "id": "b2_1.u05.s3",
@@ -439,7 +525,21 @@
         "b2_1.u05.c24",
         "b2_1.u05.c23"
       ],
-      "maxTurns": 14
+      "maxTurns": 14,
+      "recycled": [
+        {
+          "text_en": "Granted, ... but ...",
+          "meaning_ar": "صحيح أن ... لكن ..."
+        },
+        {
+          "text_en": "as long as",
+          "meaning_ar": "طالما"
+        },
+        {
+          "text_en": "provided that",
+          "meaning_ar": "شريطة أن"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -451,11 +551,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u05.t1"
         },
         {
@@ -468,6 +568,11 @@
             "b2_1.u05.c13",
             "b2_1.u05.c15"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_1.u05.p1"
         },
         {
           "type": "shadowing",
@@ -485,7 +590,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u05.s1"
         },
         {
@@ -553,11 +658,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u05.t2"
         },
         {
@@ -570,6 +675,11 @@
             "b2_1.u05.c04",
             "b2_1.u05.c05"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_1.u05.p2"
         },
         {
           "type": "shadowing",
@@ -587,7 +697,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u05.s2"
         },
         {
@@ -786,5 +896,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "في الكلام المنقول يرجع الزمن خطوة: He said 'the bread is fresh' → He said (that) the bread was fresh. وأفعال النقل تحمل موقفاً: claimed (ادّعى)، denied (نفى)، admitted (اعترف)."
 }

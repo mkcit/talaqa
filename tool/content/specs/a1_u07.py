@@ -33,7 +33,7 @@ UNIT = {
         ("I don't have much free time.", "ليس عندي وقت فراغ كثير.", "describing", "A1", 2, "I work a lot. I don't have much free time."),
     ],
     "texts": [
-        ("الهوايات", "Ali: What do you do in your free time, Nour?\nNour: I enjoy reading, and I love drawing. I'm good at drawing faces.\nAli: That sounds fun! How often do you draw?\nNour: Almost every day. It helps me relax. I love it since I was a child. How about you?\nAli: I play football twice a week. I'm not very good at it, but I love it.\nNour: I'd like to try football!\nAli: Really? We play on Friday. Do you want to join us?\nNour: I'd love to! But I don't have much free time.", 68),
+        ("الهوايات", "Ali: What do you do in your free time, Nour?\nNour: I enjoy reading, and I love drawing. I'm good at drawing faces.\nAli: That sounds fun! How often do you draw?\nNour: Almost every day. It helps me relax. I started when I was a child. How about you?\nAli: I play football twice a week. I'm not very good at it, but I love it.\nNour: I'd like to try football!\nAli: Really? We play on Friday. Do you want to join us?\nNour: I'd love to! But I don't have much free time.", 68),
         ("العطلة", "Mona: Where did you go on holiday last summer?\nAdam: I went to the north with my family. We stayed with my uncle for a week.\nMona: What did you do there?\nAdam: We visited the old city and the market. We swam in the sea every morning.\nMona: How was the food?\nAdam: Wonderful! My aunt cooks very well. We had a great time.\nMona: Was anything boring?\nAdam: The road. It was six hours! And you? Where did you go?\nMona: I stayed at home. It was boring, but I read three books!", 70),
     ],
     "scenarios": [

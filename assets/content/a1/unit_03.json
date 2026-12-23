@@ -380,6 +380,35 @@
         "a1.u03.c14",
         "a1.u03.c16",
         "a1.u03.c24"
+      ],
+      "questions": [
+        {
+          "q": "بماذا نصح النادل؟",
+          "options": [
+            "Pizza",
+            "The soup and the grilled chicken",
+            "Fish and rice"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "كيف تريد نور الدجاج؟",
+          "options": [
+            "With rice",
+            "Without onions",
+            "Spicy"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "ماذا تشرب نور؟",
+          "options": [
+            "Water",
+            "Tea",
+            "Orange juice"
+          ],
+          "answer": 2
+        }
       ]
     },
     {
@@ -400,6 +429,35 @@
         "a1.u03.c22",
         "a1.u03.c23",
         "a1.u03.c25"
+      ],
+      "questions": [
+        {
+          "q": "لماذا لم يأخذ آدم الكنافة؟",
+          "options": [
+            "He was full.",
+            "It was expensive.",
+            "They didn't have any."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "كم كان الحساب؟",
+          "options": [
+            "Nineteen shekels",
+            "Ninety shekels",
+            "A hundred shekels"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "هل الخدمة محسوبة في الحساب؟",
+          "options": [
+            "No",
+            "They don't know",
+            "Yes"
+          ],
+          "answer": 2
+        }
       ]
     }
   ],
@@ -418,7 +476,21 @@
         "a1.u03.c10",
         "a1.u03.c12"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "I'm looking for ...",
+          "meaning_ar": "أبحث عن ..."
+        },
+        {
+          "text_en": "a bigger one",
+          "meaning_ar": "واحد أكبر"
+        },
+        {
+          "text_en": "That's early!",
+          "meaning_ar": "هذا مبكر!"
+        }
+      ]
     },
     {
       "id": "a1.u03.s2",
@@ -433,7 +505,21 @@
         "a1.u03.c19",
         "a1.u03.c20"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "That's expensive.",
+          "meaning_ar": "هذا غالٍ."
+        },
+        {
+          "text_en": "That's early!",
+          "meaning_ar": "هذا مبكر!"
+        },
+        {
+          "text_en": "That's nice.",
+          "meaning_ar": "هذا جميل."
+        }
+      ]
     },
     {
       "id": "a1.u03.s3",
@@ -448,7 +534,21 @@
         "a1.u03.c25",
         "a1.u03.c17"
       ],
-      "maxTurns": 10
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "How do you go to work?",
+          "meaning_ar": "كيف تذهب إلى العمل؟"
+        },
+        {
+          "text_en": "I miss her.",
+          "meaning_ar": "أشتاق إليها."
+        },
+        {
+          "text_en": "Can I pay by card?",
+          "meaning_ar": "هل يمكنني الدفع بالبطاقة؟"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -460,11 +560,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u03.t1"
         },
         {
@@ -477,6 +577,11 @@
             "a1.u03.c04",
             "a1.u03.c05"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u03.p1"
         },
         {
           "type": "shadowing",
@@ -494,7 +599,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u03.s1"
         },
         {
@@ -562,11 +667,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u03.t2"
         },
         {
@@ -579,6 +684,11 @@
             "a1.u03.c08",
             "a1.u03.c15"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a1.u03.p2"
         },
         {
           "type": "shadowing",
@@ -596,7 +706,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "a1.u03.s2"
         },
         {
@@ -795,5 +905,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "في العربية «أريد» عادية، أما I want في المطعم فتبدو فظة. قل I'd like ... أو Can/Could I have ...? وsome مع الإثبات والطلب، وany مع النفي والسؤال: We don't have any kunafa."
 }

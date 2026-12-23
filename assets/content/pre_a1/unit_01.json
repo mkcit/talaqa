@@ -407,6 +407,35 @@
         "pre_a1.u01.c15",
         "pre_a1.u01.c16",
         "pre_a1.u01.c17"
+      ],
+      "questions": [
+        {
+          "q": "من أين عمر؟",
+          "options": [
+            "من غزة",
+            "من رام الله",
+            "من القاهرة"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "كم عمر عمر؟",
+          "options": [
+            "40 سنة",
+            "24 سنة",
+            "14 سنة"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "ماذا طلب المعلم من عمر أن يفعل باسمه؟",
+          "options": [
+            "أن يكرره بصوت عالٍ",
+            "أن يكتبه",
+            "أن يتهجّاه حرفاً حرفاً"
+          ],
+          "answer": 2
+        }
       ]
     },
     {
@@ -434,6 +463,35 @@
         "pre_a1.u01.c25",
         "pre_a1.u01.c26",
         "pre_a1.u01.c27"
+      ],
+      "questions": [
+        {
+          "q": "من علي بالنسبة إلى لينا؟",
+          "options": [
+            "صديقها",
+            "أخوها",
+            "ابن عمها"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "ماذا قال علي حين لم يفهم؟",
+          "options": [
+            "I'm fine.",
+            "Goodbye!",
+            "Sorry? I don't understand."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "متى ستلتقي لينا بسارة مرة أخرى؟",
+          "options": [
+            "بعد أسبوع",
+            "غداً",
+            "اليوم مساءً"
+          ],
+          "answer": 1
+        }
       ]
     }
   ],
@@ -451,7 +509,8 @@
         "pre_a1.u01.c13",
         "pre_a1.u01.c15"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": []
     },
     {
       "id": "pre_a1.u01.s2",
@@ -466,7 +525,8 @@
         "pre_a1.u01.c24",
         "pre_a1.u01.c25"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": []
     },
     {
       "id": "pre_a1.u01.s3",
@@ -481,7 +541,8 @@
         "pre_a1.u01.c20",
         "pre_a1.u01.c21"
       ],
-      "maxTurns": 6
+      "maxTurns": 6,
+      "recycled": []
     }
   ],
   "lessons": [
@@ -493,11 +554,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u01.t1"
         },
         {
@@ -510,6 +571,11 @@
             "pre_a1.u01.c09",
             "pre_a1.u01.c10"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u01.p1"
         },
         {
           "type": "shadowing",
@@ -527,7 +593,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u01.s1"
         },
         {
@@ -595,11 +661,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u01.t2"
         },
         {
@@ -612,6 +678,11 @@
             "pre_a1.u01.c02",
             "pre_a1.u01.c04"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "pre_a1.u01.p2"
         },
         {
           "type": "shadowing",
@@ -629,7 +700,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "pre_a1.u01.s2"
         },
         {
@@ -828,5 +899,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "في العربية نقول «أنا عمر» بلا فعل، أما في الإنجليزية فلا بد من am أو is أو are: I am Omar، He is Ali. لا تقل: I Omar."
 }

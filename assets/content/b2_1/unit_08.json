@@ -380,6 +380,35 @@
         "b2_1.u08.c23",
         "b2_1.u08.c24",
         "b2_1.u08.c25"
+      ],
+      "questions": [
+        {
+          "q": "What did Huda ask for in return for a three-month order?",
+          "options": [
+            "Delivery every Sunday",
+            "Free delivery",
+            "A lower price only"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the final price?",
+          "options": [
+            "2,000",
+            "1,700",
+            "1,800"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Huda recap at the end?",
+          "options": [
+            "Because she forgot",
+            "To change the deal",
+            "To make sure both sides agree on the details"
+          ],
+          "answer": 2
+        }
       ]
     },
     {
@@ -395,6 +424,35 @@
         "b2_1.u08.c17",
         "b2_1.u08.c18",
         "b2_1.u08.c20"
+      ],
+      "questions": [
+        {
+          "q": "Why has Karim been opening late?",
+          "options": [
+            "He has another job.",
+            "He oversleeps.",
+            "He takes his mother to the clinic."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What arrangement do they agree on?",
+          "options": [
+            "They close the shop in the mornings.",
+            "Adam opens on clinic days; Karim closes every day.",
+            "Karim works only in the evenings."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Adam ask for 'next time'?",
+          "options": [
+            "A doctor's note",
+            "That Karim just tells him",
+            "That Karim finds a replacement"
+          ],
+          "answer": 1
+        }
       ]
     }
   ],
@@ -413,7 +471,21 @@
         "b2_1.u08.c21",
         "b2_1.u08.c24"
       ],
-      "maxTurns": 16
+      "maxTurns": 16,
+      "recycled": [
+        {
+          "text_en": "Who's behind it?",
+          "meaning_ar": "من وراءه؟"
+        },
+        {
+          "text_en": "If you ask me, ...",
+          "meaning_ar": "إن سألتني، ..."
+        },
+        {
+          "text_en": "That wasn't my intention.",
+          "meaning_ar": "لم تكن تلك نيتي."
+        }
+      ]
     },
     {
       "id": "b2_1.u08.s2",
@@ -429,7 +501,21 @@
         "b2_1.u08.c13",
         "b2_1.u08.c25"
       ],
-      "maxTurns": 16
+      "maxTurns": 16,
+      "recycled": [
+        {
+          "text_en": "live within your means",
+          "meaning_ar": "يعيش في حدود إمكاناته"
+        },
+        {
+          "text_en": "a sound investment",
+          "meaning_ar": "استثمار سليم"
+        },
+        {
+          "text_en": "How did that make you feel?",
+          "meaning_ar": "بماذا شعرت حينها؟"
+        }
+      ]
     },
     {
       "id": "b2_1.u08.s3",
@@ -447,7 +533,21 @@
         "b2_1.u08.c22",
         "b2_1.u08.c23"
       ],
-      "maxTurns": 16
+      "maxTurns": 16,
+      "recycled": [
+        {
+          "text_en": "Sorry, I meant per month, not per week.",
+          "meaning_ar": "آسف، قصدت شهرياً لا أسبوعياً."
+        },
+        {
+          "text_en": "It's not worth it.",
+          "meaning_ar": "لا يستحق."
+        },
+        {
+          "text_en": "One thing you could work on is ...",
+          "meaning_ar": "شيء يمكنك تحسينه هو ..."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -459,11 +559,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u08.t1"
         },
         {
@@ -476,6 +576,11 @@
             "b2_1.u08.c05",
             "b2_1.u08.c06"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_1.u08.p1"
         },
         {
           "type": "shadowing",
@@ -493,7 +598,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u08.s1"
         },
         {
@@ -561,11 +666,11 @@
       "steps": [
         {
           "type": "srs_warmup",
-          "minutes": 7
+          "minutes": 5
         },
         {
           "type": "comprehensible_input",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u08.t2"
         },
         {
@@ -578,6 +683,11 @@
             "b2_1.u08.c14",
             "b2_1.u08.c16"
           ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_1.u08.p2"
         },
         {
           "type": "shadowing",
@@ -595,7 +705,7 @@
         },
         {
           "type": "free_conversation",
-          "minutes": 8,
+          "minutes": 7,
           "ref": "b2_1.u08.s2"
         },
         {
@@ -794,5 +904,6 @@
         }
       ]
     }
-  }
+  },
+  "note_ar": "العرض المشروط بالشرط الثاني يبدو مرناً غير ملزم: If you could order for three months, we could lower the price. والرفض المهذب: I'm afraid that's not something we can ... بدل No المباشرة."
 }
