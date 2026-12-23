@@ -266,6 +266,8 @@ abstract final class S {
   static const stagePickerHint = 'اختر المرحلة التي تتعلم منها. تقدمك في كل مرحلة محفوظ، ويمكنك التنقل بينها متى شئت.';
   static String stageChanged(String code) => 'انتقلت إلى المرحلة $code.';
 
+  static const reviewLoadFailed = 'تعذّر تحميل بطاقات المراجعة. تابع بـ«التالي»، وستعود المراجعة في الجلسة القادمة.';
+
   // المستويات
   static const testYourLevel = 'اختبر\nمستواك';
   static const testYourLevelHint = 'لا تعرف من أين تبدأ؟ اختبر مستواك أولاً، أو اختر مستوى من الدوائر.';

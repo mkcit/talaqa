@@ -9,5 +9,5 @@
   "reviewSecondsPerCard": 8,
   "maxReviewMinutes": 7,
   "checkpointSeconds": 5,
-  "partnerMaxWords": { "A2": 20, "B1": 35, "B2": 50 }
+  "partnerMaxWords": { "Pre-A1": 10, "A1": 15, "A2": 20, "B1": 35, "B2": 50, "C1": 60 }
 }

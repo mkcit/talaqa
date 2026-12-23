@@ -11,9 +11,12 @@
   "maximumIntervalDays": 36500,
   "enableFuzzing": true,
   "newCardsPerDay": {
+    "Pre-A1": 6,
+    "A1": 8,
     "A2": 10,
     "B1": 15,
-    "B2": 20
+    "B2": 20,
+    "C1": 20
   },
   "maxDueBeforeNoNew": 60,
   "maxConsecutiveSameUnit": 2,

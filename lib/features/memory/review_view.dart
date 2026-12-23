@@ -67,7 +67,18 @@ class _ReviewSessionViewState extends State<ReviewSessionView> {
     super.dispose();
   }
 
+  bool _failed = false;
+
   Future<void> _load() async {
+    try {
+      await _loadQueue();
+    } catch (_) {
+      // خطأ في الإعدادات أو البيانات: رسالة بدل انتظار لا ينتهي، والجلسة تكمل بـ«التالي».
+      if (mounted) setState(() => _failed = true);
+    }
+  }
+
+  Future<void> _loadQueue() async {
     final d = widget.deps;
     final cards = await d.store.allCards();
     final logs = await d.store.reviewLogs();
@@ -159,6 +170,9 @@ class _ReviewSessionViewState extends State<ReviewSessionView> {
   @override
   Widget build(BuildContext context) {
     final queue = _queue;
+    if (_failed) {
+      return const Center(child: Padding(padding: EdgeInsets.all(24), child: Text(S.reviewLoadFailed, textAlign: TextAlign.center)));
+    }
     if (queue == null) return const Center(child: Padding(padding: EdgeInsets.all(24), child: CircularProgressIndicator()));
     final card = _card;
     if (card == null) {
