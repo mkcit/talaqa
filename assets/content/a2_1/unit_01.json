@@ -16,47 +16,415 @@
       "name_ar": "المضارع البسيط للحديث عن النفس",
       "formula": "I / You / We / They + verb  ·  He / She + verb-s",
       "explanation_ar": "نستخدم المضارع البسيط للحقائق الثابتة عنّا: أين نسكن، وماذا نعمل، وماذا نحب. مع he و she نضيف s للفعل.",
-      "examples": ["I live in Gaza.", "She works in a hotel.", "We like football."]
+      "examples": [
+        "I live in Gaza.",
+        "She works in a hotel.",
+        "We like football."
+      ]
     },
     {
       "id": "a2_1.u01.p2",
       "name_ar": "أسئلة Wh",
       "formula": "Wh- + do / does + subject + verb?  ·  Wh- + be + subject?",
       "explanation_ar": "نبدأ بكلمة السؤال (where, what, why) ثم do أو does مع الأفعال العادية، أو be مباشرة.",
-      "examples": ["Where do you live?", "What does she do?", "Where are you from?"]
+      "examples": [
+        "Where do you live?",
+        "What does she do?",
+        "Where are you from?"
+      ]
     }
   ],
   "chunks": [
-    { "id": "a2_1.u01.c01", "text_en": "Nice to meet you.", "meaning_ar": "سعيد بلقائك.", "function": "greeting", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c01.opus", "image": null, "examples": ["Hi, I'm Sara. Nice to meet you."] },
-    { "id": "a2_1.u01.c02", "text_en": "Nice to meet you too.", "meaning_ar": "وأنا أيضاً سعيد بلقائك.", "function": "greeting", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c02.opus", "image": null, "examples": ["Nice to meet you too, Sara."] },
-    { "id": "a2_1.u01.c03", "text_en": "My name is ...", "meaning_ar": "اسمي ...", "function": "introducing", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c03.opus", "image": null, "examples": ["My name is Mohammed."] },
-    { "id": "a2_1.u01.c04", "text_en": "I'm from ...", "meaning_ar": "أنا من ...", "function": "introducing", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c04.opus", "image": null, "examples": ["I'm from Palestine."] },
-    { "id": "a2_1.u01.c05", "text_en": "I live in ...", "meaning_ar": "أسكن في ...", "function": "introducing", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c05.opus", "image": null, "examples": ["I live in Nuseirat with my family."] },
-    { "id": "a2_1.u01.c06", "text_en": "Where are you from?", "meaning_ar": "من أين أنت؟", "function": "asking", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c06.opus", "image": null, "examples": ["Where are you from, Lina?"] },
-    { "id": "a2_1.u01.c07", "text_en": "What do you do?", "meaning_ar": "ماذا تعمل؟", "function": "asking", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c07.opus", "image": null, "examples": ["So, what do you do?"] },
-    { "id": "a2_1.u01.c08", "text_en": "I work as a ...", "meaning_ar": "أعمل ... (المهنة)", "function": "introducing", "cefr": "A2", "freqBand": 1, "audio": "audio/a2_1/u01/c08.opus", "image": null, "examples": ["I work as a computer teacher."] },
-    { "id": "a2_1.u01.c09", "text_en": "How about you?", "meaning_ar": "وماذا عنك؟", "function": "asking", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c09.opus", "image": null, "examples": ["I'm from Gaza. How about you?"] },
-    { "id": "a2_1.u01.c10", "text_en": "Let me introduce myself.", "meaning_ar": "دعني أعرّفك بنفسي.", "function": "introducing", "cefr": "A2", "freqBand": 2, "audio": "audio/a2_1/u01/c10.opus", "image": null, "examples": ["Good morning, everyone. Let me introduce myself."] },
-    { "id": "a2_1.u01.c11", "text_en": "This is my friend ...", "meaning_ar": "هذا صديقي ...", "function": "introducing", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c11.opus", "image": null, "examples": ["This is my friend Omar."] },
-    { "id": "a2_1.u01.c12", "text_en": "I'm married with ... children.", "meaning_ar": "أنا متزوج ولديّ ... أطفال.", "function": "describing", "cefr": "A2", "freqBand": 1, "audio": "audio/a2_1/u01/c12.opus", "image": null, "examples": ["I'm married with three children."] },
-    { "id": "a2_1.u01.c13", "text_en": "I have two brothers and one sister.", "meaning_ar": "لديّ أخوان وأخت واحدة.", "function": "describing", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c13.opus", "image": null, "examples": ["I have two brothers and one sister. I'm the oldest."] },
-    { "id": "a2_1.u01.c14", "text_en": "In my free time, I ...", "meaning_ar": "في وقت فراغي ...", "function": "describing", "cefr": "A2", "freqBand": 1, "audio": "audio/a2_1/u01/c14.opus", "image": null, "examples": ["In my free time, I read and play with my kids."] },
-    { "id": "a2_1.u01.c15", "text_en": "I really like ...", "meaning_ar": "أحب ... كثيراً.", "function": "opinion", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c15.opus", "image": null, "examples": ["I really like computers."] },
-    { "id": "a2_1.u01.c16", "text_en": "I'm not very good at ...", "meaning_ar": "لستُ جيداً جداً في ...", "function": "describing", "cefr": "A2", "freqBand": 1, "audio": "audio/a2_1/u01/c16.opus", "image": null, "examples": ["I'm not very good at cooking."] },
-    { "id": "a2_1.u01.c17", "text_en": "I'm learning English because ...", "meaning_ar": "أتعلم الإنجليزية لأن ...", "function": "describing", "cefr": "A2", "freqBand": 1, "audio": "audio/a2_1/u01/c17.opus", "image": null, "examples": ["I'm learning English because I want to travel."] },
-    { "id": "a2_1.u01.c18", "text_en": "Could you say that again, please?", "meaning_ar": "هل يمكنك أن تعيد ذلك من فضلك؟", "function": "repair", "cefr": "A2", "freqBand": 1, "audio": "audio/a2_1/u01/c18.opus", "image": null, "examples": ["Sorry, could you say that again, please?"] },
-    { "id": "a2_1.u01.c19", "text_en": "Sorry, I didn't catch your name.", "meaning_ar": "عذراً، لم أسمع اسمك جيداً.", "function": "repair", "cefr": "A2", "freqBand": 2, "audio": "audio/a2_1/u01/c19.opus", "image": null, "examples": ["Sorry, I didn't catch your name. Is it Huda?"] },
-    { "id": "a2_1.u01.c20", "text_en": "How do you spell that?", "meaning_ar": "كيف تتهجّى ذلك؟", "function": "repair", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c20.opus", "image": null, "examples": ["Nuseirat? How do you spell that?"] },
-    { "id": "a2_1.u01.c21", "text_en": "Do you live near here?", "meaning_ar": "هل تسكن قريباً من هنا؟", "function": "asking", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c21.opus", "image": null, "examples": ["Do you live near here, or do you take the bus?"] },
-    { "id": "a2_1.u01.c22", "text_en": "What about your family?", "meaning_ar": "وماذا عن عائلتك؟", "function": "asking", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c22.opus", "image": null, "examples": ["What about your family? Are they here too?"] },
-    { "id": "a2_1.u01.c23", "text_en": "Really? That's interesting.", "meaning_ar": "حقاً؟ هذا مثير للاهتمام.", "function": "reacting", "cefr": "A2", "freqBand": 1, "audio": "audio/a2_1/u01/c23.opus", "image": null, "examples": ["You speak three languages? Really? That's interesting."] },
-    { "id": "a2_1.u01.c24", "text_en": "Me too.", "meaning_ar": "وأنا أيضاً.", "function": "reacting", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c24.opus", "image": null, "examples": ["I love tea. Me too!"] },
-    { "id": "a2_1.u01.c25", "text_en": "Let me think...", "meaning_ar": "دعني أفكر...", "function": "time_gaining", "cefr": "A2", "freqBand": 1, "audio": "audio/a2_1/u01/c25.opus", "image": null, "examples": ["My favourite food? Let me think... maqluba!"] },
-    { "id": "a2_1.u01.c26", "text_en": "I'm originally from ...", "meaning_ar": "أصلي من ...", "function": "introducing", "cefr": "A2", "freqBand": 2, "audio": "audio/a2_1/u01/c26.opus", "image": null, "examples": ["I live in Gaza, but I'm originally from Jaffa."] },
-    { "id": "a2_1.u01.c27", "text_en": "It was nice talking to you.", "meaning_ar": "سُررت بالحديث معك.", "function": "closing", "cefr": "A2", "freqBand": 1, "audio": "audio/a2_1/u01/c27.opus", "image": null, "examples": ["I have to go now. It was nice talking to you."] },
-    { "id": "a2_1.u01.c28", "text_en": "See you later.", "meaning_ar": "أراك لاحقاً.", "function": "closing", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c28.opus", "image": null, "examples": ["OK, see you later!"] },
-    { "id": "a2_1.u01.c29", "text_en": "Have a nice day.", "meaning_ar": "أتمنى لك يوماً سعيداً.", "function": "closing", "cefr": "A1", "freqBand": 1, "audio": "audio/a2_1/u01/c29.opus", "image": null, "examples": ["Thanks for your help. Have a nice day."] },
-    { "id": "a2_1.u01.c30", "text_en": "What do you like doing?", "meaning_ar": "ماذا تحب أن تفعل؟", "function": "asking", "cefr": "A2", "freqBand": 1, "audio": "audio/a2_1/u01/c30.opus", "image": null, "examples": ["What do you like doing at the weekend?"] }
+    {
+      "id": "a2_1.u01.c01",
+      "text_en": "Nice to meet you.",
+      "meaning_ar": "سعيد بلقائك.",
+      "function": "greeting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c01.opus",
+      "image": null,
+      "examples": [
+        "Hi, I'm Sara. Nice to meet you."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c02",
+      "text_en": "Nice to meet you too.",
+      "meaning_ar": "وأنا أيضاً سعيد بلقائك.",
+      "function": "greeting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c02.opus",
+      "image": null,
+      "examples": [
+        "Nice to meet you too, Sara."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c03",
+      "text_en": "My name is ...",
+      "meaning_ar": "اسمي ...",
+      "function": "introducing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c03.opus",
+      "image": null,
+      "examples": [
+        "My name is Mohammed."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c04",
+      "text_en": "I'm from ...",
+      "meaning_ar": "أنا من ...",
+      "function": "introducing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c04.opus",
+      "image": null,
+      "examples": [
+        "I'm from Palestine."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c05",
+      "text_en": "I live in ...",
+      "meaning_ar": "أسكن في ...",
+      "function": "introducing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c05.opus",
+      "image": null,
+      "examples": [
+        "I live in Nuseirat with my family."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c06",
+      "text_en": "Where are you from?",
+      "meaning_ar": "من أين أنت؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c06.opus",
+      "image": null,
+      "examples": [
+        "Where are you from, Lina?"
+      ]
+    },
+    {
+      "id": "a2_1.u01.c07",
+      "text_en": "What do you do?",
+      "meaning_ar": "ماذا تعمل؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c07.opus",
+      "image": null,
+      "examples": [
+        "So, what do you do?"
+      ]
+    },
+    {
+      "id": "a2_1.u01.c08",
+      "text_en": "I work as a ...",
+      "meaning_ar": "أعمل ... (المهنة)",
+      "function": "introducing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c08.opus",
+      "image": null,
+      "examples": [
+        "I work as a computer teacher."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c09",
+      "text_en": "How about you?",
+      "meaning_ar": "وماذا عنك؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c09.opus",
+      "image": null,
+      "examples": [
+        "I'm from Gaza. How about you?"
+      ]
+    },
+    {
+      "id": "a2_1.u01.c10",
+      "text_en": "Let me introduce myself.",
+      "meaning_ar": "دعني أعرّفك بنفسي.",
+      "function": "introducing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u01/c10.opus",
+      "image": null,
+      "examples": [
+        "Good morning, everyone. Let me introduce myself."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c11",
+      "text_en": "This is my friend ...",
+      "meaning_ar": "هذا صديقي ...",
+      "function": "introducing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c11.opus",
+      "image": null,
+      "examples": [
+        "This is my friend Omar."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c12",
+      "text_en": "I'm married with ... children.",
+      "meaning_ar": "أنا متزوج ولديّ ... أطفال.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c12.opus",
+      "image": null,
+      "examples": [
+        "I'm married with three children."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c13",
+      "text_en": "I have two brothers and one sister.",
+      "meaning_ar": "لديّ أخوان وأخت واحدة.",
+      "function": "describing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c13.opus",
+      "image": null,
+      "examples": [
+        "I have two brothers and one sister. I'm the oldest."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c14",
+      "text_en": "In my free time, I ...",
+      "meaning_ar": "في وقت فراغي ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c14.opus",
+      "image": null,
+      "examples": [
+        "In my free time, I read and play with my kids."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c15",
+      "text_en": "I really like ...",
+      "meaning_ar": "أحب ... كثيراً.",
+      "function": "opinion",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c15.opus",
+      "image": null,
+      "examples": [
+        "I really like computers."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c16",
+      "text_en": "I'm not very good at ...",
+      "meaning_ar": "لستُ جيداً جداً في ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c16.opus",
+      "image": null,
+      "examples": [
+        "I'm not very good at cooking."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c17",
+      "text_en": "I'm learning English because ...",
+      "meaning_ar": "أتعلم الإنجليزية لأن ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c17.opus",
+      "image": null,
+      "examples": [
+        "I'm learning English because I want to travel."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c18",
+      "text_en": "Could you say that again, please?",
+      "meaning_ar": "هل يمكنك أن تعيد ذلك من فضلك؟",
+      "function": "repair",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c18.opus",
+      "image": null,
+      "examples": [
+        "Sorry, could you say that again, please?"
+      ]
+    },
+    {
+      "id": "a2_1.u01.c19",
+      "text_en": "Sorry, I didn't catch your name.",
+      "meaning_ar": "عذراً، لم أسمع اسمك جيداً.",
+      "function": "repair",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u01/c19.opus",
+      "image": null,
+      "examples": [
+        "Sorry, I didn't catch your name. Is it Huda?"
+      ]
+    },
+    {
+      "id": "a2_1.u01.c20",
+      "text_en": "How do you spell that?",
+      "meaning_ar": "كيف تتهجّى ذلك؟",
+      "function": "repair",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c20.opus",
+      "image": null,
+      "examples": [
+        "Nuseirat? How do you spell that?"
+      ]
+    },
+    {
+      "id": "a2_1.u01.c21",
+      "text_en": "Do you live near here?",
+      "meaning_ar": "هل تسكن قريباً من هنا؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c21.opus",
+      "image": null,
+      "examples": [
+        "Do you live near here, or do you take the bus?"
+      ]
+    },
+    {
+      "id": "a2_1.u01.c22",
+      "text_en": "What about your family?",
+      "meaning_ar": "وماذا عن عائلتك؟",
+      "function": "asking",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c22.opus",
+      "image": null,
+      "examples": [
+        "What about your family? Are they here too?"
+      ]
+    },
+    {
+      "id": "a2_1.u01.c23",
+      "text_en": "Really? That's interesting.",
+      "meaning_ar": "حقاً؟ هذا مثير للاهتمام.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c23.opus",
+      "image": null,
+      "examples": [
+        "You speak three languages? Really? That's interesting."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c24",
+      "text_en": "Me too.",
+      "meaning_ar": "وأنا أيضاً.",
+      "function": "reacting",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c24.opus",
+      "image": null,
+      "examples": [
+        "I love tea. Me too!"
+      ]
+    },
+    {
+      "id": "a2_1.u01.c25",
+      "text_en": "Let me think...",
+      "meaning_ar": "دعني أفكر...",
+      "function": "time_gaining",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c25.opus",
+      "image": null,
+      "examples": [
+        "My favourite food? Let me think... maqluba!"
+      ]
+    },
+    {
+      "id": "a2_1.u01.c26",
+      "text_en": "I'm originally from ...",
+      "meaning_ar": "أصلي من ...",
+      "function": "introducing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_1/u01/c26.opus",
+      "image": null,
+      "examples": [
+        "I live in Gaza, but I'm originally from Jaffa."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c27",
+      "text_en": "It was nice talking to you.",
+      "meaning_ar": "سُررت بالحديث معك.",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c27.opus",
+      "image": null,
+      "examples": [
+        "I have to go now. It was nice talking to you."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c28",
+      "text_en": "See you later.",
+      "meaning_ar": "أراك لاحقاً.",
+      "function": "closing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c28.opus",
+      "image": null,
+      "examples": [
+        "OK, see you later!"
+      ]
+    },
+    {
+      "id": "a2_1.u01.c29",
+      "text_en": "Have a nice day.",
+      "meaning_ar": "أتمنى لك يوماً سعيداً.",
+      "function": "closing",
+      "cefr": "A1",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c29.opus",
+      "image": null,
+      "examples": [
+        "Thanks for your help. Have a nice day."
+      ]
+    },
+    {
+      "id": "a2_1.u01.c30",
+      "text_en": "What do you like doing?",
+      "meaning_ar": "ماذا تحب أن تفعل؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_1/u01/c30.opus",
+      "image": null,
+      "examples": [
+        "What do you like doing at the weekend?"
+      ]
+    }
   ],
   "inputTexts": [
     {
@@ -66,9 +434,21 @@
       "durationSec": 70,
       "transcript": "Sami: Good morning! Let me introduce myself. My name is Sami. I live in the building across the street.\nLina: Oh, hello! Nice to meet you. I'm Lina.\nSami: Nice to meet you too. Where are you from, Lina?\nLina: I'm from Nablus, but I live in Gaza now. How about you?\nSami: I'm originally from Rafah. What do you do?\nLina: I work as a nurse at the hospital. And you?\nSami: I'm a teacher. I teach maths at a school in this street. Do you live near here?\nLina: Yes, just around the corner.\nSami: Me too! So we're neighbours.\nLina: Great! Sorry, my bus is here. It was nice talking to you.\nSami: You too. See you later!\nLina: See you! Have a nice day.",
       "targetChunkIds": [
-        "a2_1.u01.c01", "a2_1.u01.c02", "a2_1.u01.c03", "a2_1.u01.c04", "a2_1.u01.c05",
-        "a2_1.u01.c06", "a2_1.u01.c07", "a2_1.u01.c08", "a2_1.u01.c09", "a2_1.u01.c10",
-        "a2_1.u01.c21", "a2_1.u01.c24", "a2_1.u01.c26", "a2_1.u01.c27", "a2_1.u01.c28",
+        "a2_1.u01.c01",
+        "a2_1.u01.c02",
+        "a2_1.u01.c03",
+        "a2_1.u01.c04",
+        "a2_1.u01.c05",
+        "a2_1.u01.c06",
+        "a2_1.u01.c07",
+        "a2_1.u01.c08",
+        "a2_1.u01.c09",
+        "a2_1.u01.c10",
+        "a2_1.u01.c21",
+        "a2_1.u01.c24",
+        "a2_1.u01.c26",
+        "a2_1.u01.c27",
+        "a2_1.u01.c28",
         "a2_1.u01.c29"
       ]
     },
@@ -79,10 +459,23 @@
       "durationSec": 95,
       "transcript": "Teacher: Good evening, everyone. Today we're going to talk about ourselves. Ahmad, can you start?\nAhmad: OK. Let me think... My name is Ahmad. I'm married with three children. I work as a driver.\nTeacher: Thank you, Ahmad. What do you like doing?\nAhmad: In my free time, I play football with my friends. I really like cooking too, but I'm not very good at it!\nTeacher: Ha! Me too. And why are you here?\nAhmad: I'm learning English because I want a better job.\nTeacher: Great. Now, this is my friend Huda. She's new in our class.\nHuda: Hello, everyone. I'm a student at the university. I have two brothers and one sister.\nAhmad: Sorry, I didn't catch your name.\nHuda: It's Huda.\nAhmad: How do you spell that?\nHuda: H-U-D-A.\nTeacher: What about your family, Huda? Does your family speak English at home?\nHuda: Could you say that again, please?\nTeacher: Of course. Does your family speak English at home?\nHuda: Not really. But my father speaks it at work. He works in a hotel.\nAhmad: Really? That's interesting.",
       "targetChunkIds": [
-        "a2_1.u01.c03", "a2_1.u01.c08", "a2_1.u01.c11", "a2_1.u01.c12", "a2_1.u01.c13",
-        "a2_1.u01.c14", "a2_1.u01.c15", "a2_1.u01.c16", "a2_1.u01.c17", "a2_1.u01.c18",
-        "a2_1.u01.c19", "a2_1.u01.c20", "a2_1.u01.c22", "a2_1.u01.c23", "a2_1.u01.c24",
-        "a2_1.u01.c25", "a2_1.u01.c30"
+        "a2_1.u01.c03",
+        "a2_1.u01.c08",
+        "a2_1.u01.c11",
+        "a2_1.u01.c12",
+        "a2_1.u01.c13",
+        "a2_1.u01.c14",
+        "a2_1.u01.c15",
+        "a2_1.u01.c16",
+        "a2_1.u01.c17",
+        "a2_1.u01.c18",
+        "a2_1.u01.c19",
+        "a2_1.u01.c20",
+        "a2_1.u01.c22",
+        "a2_1.u01.c23",
+        "a2_1.u01.c24",
+        "a2_1.u01.c25",
+        "a2_1.u01.c30"
       ]
     }
   ],
@@ -92,7 +485,14 @@
       "persona": "Lina, a friendly new neighbour in her thirties who works as a nurse",
       "setting_ar": "تلتقي جارتك الجديدة لينا أمام باب العمارة لأول مرة.",
       "learnerGoal_ar": "عرّف بنفسك، واسألها ثلاثة أسئلة على الأقل عن نفسها، ثم ودّعها بلطف.",
-      "targetChunkIds": ["a2_1.u01.c01", "a2_1.u01.c03", "a2_1.u01.c06", "a2_1.u01.c07", "a2_1.u01.c09", "a2_1.u01.c27"],
+      "targetChunkIds": [
+        "a2_1.u01.c01",
+        "a2_1.u01.c03",
+        "a2_1.u01.c06",
+        "a2_1.u01.c07",
+        "a2_1.u01.c09",
+        "a2_1.u01.c27"
+      ],
       "maxTurns": 10
     },
     {
@@ -100,7 +500,14 @@
       "persona": "Mr. Brown, a calm and patient English teacher meeting a new adult student",
       "setting_ar": "أول حصة في دورة إنجليزية مسائية، والمعلم يطلب منك أن تعرّف بنفسك.",
       "learnerGoal_ar": "قدّم نفسك: اسمك، وعملك، وعائلتك، ولماذا تتعلم الإنجليزية. واطلب الإعادة مرة إذا لم تفهم.",
-      "targetChunkIds": ["a2_1.u01.c10", "a2_1.u01.c08", "a2_1.u01.c12", "a2_1.u01.c17", "a2_1.u01.c14", "a2_1.u01.c18"],
+      "targetChunkIds": [
+        "a2_1.u01.c10",
+        "a2_1.u01.c08",
+        "a2_1.u01.c12",
+        "a2_1.u01.c17",
+        "a2_1.u01.c14",
+        "a2_1.u01.c18"
+      ],
       "maxTurns": 12
     },
     {
@@ -108,80 +515,312 @@
       "persona": "Omar, a talkative colleague meeting you on your first day at a new job",
       "setting_ar": "يومك الأول في عمل جديد، وزميلك عمر يتعرف عليك في استراحة القهوة.",
       "learnerGoal_ar": "تحدث عن هواياتك وعائلتك، واسأله عن هواياته، واطلب التوضيح مرة واحدة على الأقل.",
-      "targetChunkIds": ["a2_1.u01.c15", "a2_1.u01.c16", "a2_1.u01.c22", "a2_1.u01.c23", "a2_1.u01.c19", "a2_1.u01.c25", "a2_1.u01.c30"],
+      "targetChunkIds": [
+        "a2_1.u01.c15",
+        "a2_1.u01.c16",
+        "a2_1.u01.c22",
+        "a2_1.u01.c23",
+        "a2_1.u01.c19",
+        "a2_1.u01.c25",
+        "a2_1.u01.c30"
+      ],
       "maxTurns": 12
     }
   ],
   "lessons": [
     {
-      "id": "a2_1.u01.l1", "order": 1, "bloomLevel": 1, "title_ar": "تعرّف",
+      "id": "a2_1.u01.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
       "steps": [
-        { "type": "srs_warmup", "minutes": 7 },
-        { "type": "comprehensible_input", "minutes": 8, "ref": "a2_1.u01.t1" },
-        { "type": "noticing", "minutes": 5, "refs": ["a2_1.u01.c01", "a2_1.u01.c03", "a2_1.u01.c04", "a2_1.u01.c05", "a2_1.u01.c06"] },
-        { "type": "shadowing", "minutes": 5, "ref": "a2_1.u01.t1" },
-        { "type": "guided_production", "minutes": 5, "prompts": ["What's your name?", "Where are you from?", "Where do you live?"] },
-        { "type": "free_conversation", "minutes": 8, "ref": "a2_1.u01.s1" },
-        { "type": "reflection", "minutes": 2 }
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u01.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u01.c01",
+            "a2_1.u01.c03",
+            "a2_1.u01.c04",
+            "a2_1.u01.c05",
+            "a2_1.u01.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's your name?",
+            "Where are you from?",
+            "Where do you live?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u01.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
       ]
     },
     {
-      "id": "a2_1.u01.l2", "order": 2, "bloomLevel": 2, "title_ar": "تكرار وتثبيت",
+      "id": "a2_1.u01.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
       "steps": [
-        { "type": "srs_warmup", "minutes": 7 },
-        { "type": "comprehensible_input", "minutes": 8, "ref": "a2_1.u01.t1" },
-        { "type": "noticing", "minutes": 5, "refs": ["a2_1.u01.c07", "a2_1.u01.c08", "a2_1.u01.c09", "a2_1.u01.c10", "a2_1.u01.c26"] },
-        { "type": "shadowing", "minutes": 5, "ref": "a2_1.u01.t1" },
-        { "type": "guided_production", "minutes": 5, "prompts": ["What do you do?", "Where are you originally from?", "Can you introduce yourself?"] },
-        { "type": "free_conversation", "minutes": 8, "ref": "a2_1.u01.s1" },
-        { "type": "reflection", "minutes": 2 }
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u01.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u01.c07",
+            "a2_1.u01.c08",
+            "a2_1.u01.c09",
+            "a2_1.u01.c10",
+            "a2_1.u01.c26"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you do?",
+            "Where are you originally from?",
+            "Can you introduce yourself?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u01.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
       ]
     },
     {
-      "id": "a2_1.u01.l3", "order": 3, "bloomLevel": 3, "title_ar": "تطبيق موجّه",
+      "id": "a2_1.u01.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
       "steps": [
-        { "type": "srs_warmup", "minutes": 7 },
-        { "type": "comprehensible_input", "minutes": 8, "ref": "a2_1.u01.t2" },
-        { "type": "noticing", "minutes": 5, "refs": ["a2_1.u01.c12", "a2_1.u01.c13", "a2_1.u01.c14", "a2_1.u01.c15", "a2_1.u01.c17"] },
-        { "type": "shadowing", "minutes": 5, "ref": "a2_1.u01.t2" },
-        { "type": "guided_production", "minutes": 5, "prompts": ["Tell me about your family.", "What do you do in your free time?", "Why are you learning English?"] },
-        { "type": "free_conversation", "minutes": 8, "ref": "a2_1.u01.s2" },
-        { "type": "reflection", "minutes": 2 }
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u01.c12",
+            "a2_1.u01.c13",
+            "a2_1.u01.c14",
+            "a2_1.u01.c15",
+            "a2_1.u01.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about your family.",
+            "What do you do in your free time?",
+            "Why are you learning English?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u01.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
       ]
     },
     {
-      "id": "a2_1.u01.l4", "order": 4, "bloomLevel": 4, "title_ar": "تطبيق حر",
+      "id": "a2_1.u01.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
       "steps": [
-        { "type": "srs_warmup", "minutes": 7 },
-        { "type": "comprehensible_input", "minutes": 8, "ref": "a2_1.u01.t2" },
-        { "type": "noticing", "minutes": 5, "refs": ["a2_1.u01.c18", "a2_1.u01.c19", "a2_1.u01.c20", "a2_1.u01.c22", "a2_1.u01.c25"] },
-        { "type": "shadowing", "minutes": 5, "ref": "a2_1.u01.t2" },
-        { "type": "guided_production", "minutes": 5, "prompts": ["What's your favourite food?", "What about your family? Where do they live?", "How do you spell your name?"] },
-        { "type": "free_conversation", "minutes": 8, "ref": "a2_1.u01.s3" },
-        { "type": "reflection", "minutes": 2 }
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u01.c18",
+            "a2_1.u01.c19",
+            "a2_1.u01.c20",
+            "a2_1.u01.c22",
+            "a2_1.u01.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's your favourite food?",
+            "What about your family? Where do they live?",
+            "How do you spell your name?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u01.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
       ]
     },
     {
-      "id": "a2_1.u01.l5", "order": 5, "bloomLevel": 5, "title_ar": "تحليل وطلاقة",
+      "id": "a2_1.u01.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
       "steps": [
-        { "type": "srs_warmup", "minutes": 7 },
-        { "type": "fluency_432", "minutes": 13, "prompt": "Introduce yourself: your name, where you are from, your family, your work and your free time." },
-        { "type": "shadowing", "minutes": 5, "ref": "a2_1.u01.t1" },
-        { "type": "guided_production", "minutes": 5, "prompts": ["What do you like doing?", "What are you not very good at?", "Tell me about your work."] },
-        { "type": "free_conversation", "minutes": 8, "ref": "a2_1.u01.s3" },
-        { "type": "reflection", "minutes": 2 }
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Introduce yourself: your name, where you are from, your family, your work and your free time."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you like doing?",
+            "What are you not very good at?",
+            "Tell me about your work."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_1.u01.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
       ]
     },
     {
-      "id": "a2_1.u01.l6", "order": 6, "bloomLevel": 6, "title_ar": "إنتاج ختامي",
+      "id": "a2_1.u01.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
       "steps": [
-        { "type": "srs_warmup", "minutes": 7 },
-        { "type": "comprehensible_input", "minutes": 8, "ref": "a2_1.u01.t2" },
-        { "type": "noticing", "minutes": 5, "refs": ["a2_1.u01.c11", "a2_1.u01.c16", "a2_1.u01.c23", "a2_1.u01.c24", "a2_1.u01.c30"] },
-        { "type": "shadowing", "minutes": 5, "ref": "a2_1.u01.t2" },
-        { "type": "guided_production", "minutes": 5, "prompts": ["Who is your best friend?", "What do you do?", "What do you like doing at the weekend?"] },
-        { "type": "final_task", "minutes": 8, "ref": "a2_1.u01.task" },
-        { "type": "reflection", "minutes": 2 }
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_1.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_1.u01.c11",
+            "a2_1.u01.c16",
+            "a2_1.u01.c23",
+            "a2_1.u01.c24",
+            "a2_1.u01.c30"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Who is your best friend?",
+            "What do you do?",
+            "What do you like doing at the weekend?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a2_1.u01.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
       ]
     }
   ],

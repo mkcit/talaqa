@@ -141,6 +141,7 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
 
   Future<void> _next() async {
     if (_busy) return;
+    _movedBack = false;
     setState(() => _busy = true);
     try {
       if (_savedSteps.add(_cursor.stepIndex)) await _saveStepOutput();
@@ -152,9 +153,23 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
     }
   }
 
+  /// آخر حركة كانت رجوعاً: الخطوة الفارغة لا تُتخطى عندها، وإلا علق المتعلم بين خطوتين.
+  bool _movedBack = false;
+
+  /// خطوة لا شيء فيها (مراجعة بلا بطاقات مستحقة) تُتخطى تلقائياً عند التقدّم.
+  void _skipEmptyStep() {
+    if (_movedBack || _busy || !mounted) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text(S.emptyStepSkipped)));
+      _next();
+    });
+  }
+
   /// الخطوة السابقة؛ ما كتبه المتعلم يبقى في المسودات.
   Future<void> _previous() async {
     if (_busy || _cursor.isFirstStep) return;
+    _movedBack = true;
     await widget.audio?.speaker.stop();
     final prev = _cursor.previous();
     await widget.store.checkpoint(_id, prev);
@@ -233,8 +248,6 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
     if (_cursor.isComplete) return _DoneView(plan: widget.plan, lesson: widget.lesson, cursor: _cursor);
     final theme = Theme.of(context);
     final steps = widget.plan.steps;
-    final remaining = _cursor.remainingSec(widget.plan);
-    final overtime = remaining < 0;
     final nextLabel = _cursor.isLastStep(widget.plan)
         ? S.finishSession
         : '${S.next}: ${steps[_cursor.stepIndex + 1].type.labelAr}';
@@ -264,15 +277,19 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
           actions: [
             Padding(
               padding: const EdgeInsetsDirectional.only(end: 16),
+              // الوقت المنقضي بهدوء بدل عدّ تنازلي يضغط على المتعلم.
               child: Directionality(
                 textDirection: TextDirection.ltr,
-                child: Text(
-                  formatClock(remaining),
-                  style: theme.textTheme.titleMedium?.copyWith(
-                    fontFeatures: const [FontFeature.tabularFigures()],
-                    color: overtime ? theme.colorScheme.tertiary : theme.colorScheme.primary,
+                child: Row(mainAxisSize: MainAxisSize.min, spacing: 4, children: [
+                  Icon(Icons.schedule_rounded, size: 18, color: theme.colorScheme.outline),
+                  Text(
+                    formatClock(_cursor.totalElapsedSec + _cursor.stepElapsedSec),
+                    style: theme.textTheme.titleSmall?.copyWith(
+                      fontFeatures: const [FontFeature.tabularFigures()],
+                      color: theme.colorScheme.outline,
+                    ),
                   ),
-                ),
+                ]),
               ),
             ),
           ],
@@ -312,11 +329,6 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
                     child: ListView(
                       padding: const EdgeInsets.all(16),
                       children: [
-                        if (overtime)
-                          Padding(
-                            padding: const EdgeInsets.only(bottom: 12),
-                            child: Text(S.timeUp, style: TextStyle(color: theme.colorScheme.tertiary)),
-                          ),
                         StepView(
                           key: ValueKey(_cursor.stepIndex),
                           step: _step,
@@ -329,6 +341,7 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
                             audio: widget.audio,
                             stageCode: widget.stageCode,
                             limit: _step.minutes * Duration.secondsPerMinute ~/ widget.config.reviewSecondsPerCard,
+                            onEmpty: _skipEmptyStep,
                           ),
                           onAddChunk: _addChunk,
                           audio: widget.audio,

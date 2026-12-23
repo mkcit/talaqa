@@ -7,7 +7,7 @@ enum SessionMode {
   full('full', 'جلسة اليوم'),
 
   /// جلسة الحد الأدنى: تُحسب يوماً نشطاً، ولا تنقل إلى الدرس التالي.
-  minimum('minimum', 'جلسة الحد الأدنى');
+  minimum('minimum', 'جلسة قصيرة');
 
   const SessionMode(this.key, this.labelAr);
   final String key;

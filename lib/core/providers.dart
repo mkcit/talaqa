@@ -85,6 +85,13 @@ final currentStageIdProvider = FutureProvider<String>((ref) async {
   return saved != null && index.ids.contains(saved) ? saved : index.defaultId;
 });
 
+/// هل اختار المتعلم مستوى بنفسه (من دائرة أو بعد الاختبار)؛ قبل ذلك لا يُعرض «أكمل».
+final stageChosenProvider = FutureProvider<bool>((ref) async {
+  ref.watch(currentStageIdProvider);
+  final db = ref.watch(databaseProvider);
+  return await (db.select(db.appSettings)..where((s) => s.key.equals(StageSettings.key))).getSingleOrNull() != null;
+});
+
 /// يغيّر المرحلة ويسجّل ذلك؛ كل ما يعتمد على المحتوى يُعاد تحميله.
 Future<void> selectStage(WidgetRef ref, String stageId) async {
   final db = ref.read(databaseProvider);

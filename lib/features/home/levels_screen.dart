@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:session_engine/session_engine.dart' show SessionMode;
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/audio/audio_providers.dart';
@@ -39,7 +40,8 @@ final levelProgressProvider = FutureProvider<Map<String, ({int done, int total})
       s.id: (
         done: completed.where((l) => l.startsWith('${s.id}.')).length,
         // كل وحدة ست دروس (المولّد والوحدة الأولى اليدوية).
-        total: ((jsonDecode(await read(AssetPaths.stageFile(s.id))) as Map)['units'] as List)
+        total:
+            ((jsonDecode(await read(AssetPaths.stageFile(s.id))) as Map)['units'] as List)
                 .where((u) => (u as Map)['file'] != null)
                 .length *
             6,
@@ -82,15 +84,18 @@ class _LevelsScreenState extends ConsumerState<LevelsScreen> {
       evaluation = await ref.read(evaluationDepsProvider.future);
     } catch (_) {}
     String? chosen;
-    await navigator.push(MaterialPageRoute<void>(
-      builder: (_) => PlacementScreen(
-        config: config,
-        onComplete: (r) => ref.read(eventLogProvider).append(learnerId: learner, type: PlacementEvents.completed, payload: r),
-        onStartAt: (code) async => chosen = nearestAvailable(code, await ref.read(availableStagesProvider.future)),
-        audio: audio,
-        evaluation: evaluation,
+    await navigator.push(
+      MaterialPageRoute<void>(
+        builder: (_) => PlacementScreen(
+          config: config,
+          onComplete: (r) =>
+              ref.read(eventLogProvider).append(learnerId: learner, type: PlacementEvents.completed, payload: r),
+          onStartAt: (code) async => chosen = nearestAvailable(code, await ref.read(availableStagesProvider.future)),
+          audio: audio,
+          evaluation: evaluation,
+        ),
       ),
-    ));
+    );
     ref.invalidate(placementResultProvider);
     ref.invalidate(openEvaluationsCountProvider);
     // «ابدأ من المرحلة» في النتيجة: يفتح المستوى المقترح مباشرة.
@@ -113,75 +118,152 @@ class _LevelsScreenState extends ConsumerState<LevelsScreen> {
     final suggested = placed == null ? null : nearestAvailable(placed, stages);
     final streak = ref.watch(streakProvider).value;
     final pending = ref.watch(openEvaluationsCountProvider).value ?? 0;
+    final h = ref.watch(homeStateProvider).value;
+    final chosen = ref.watch(stageChosenProvider).value ?? false;
+    // «أكمل» بعد أن يختار المتعلم مستوى، أو إن كانت عنده جلسة مفتوحة.
+    final continueLabel = switch (h) {
+      HomeState(resumable: final r?) => S.continueLesson(
+        h.stageCode,
+        r.unit.order,
+        r.unit.lessons.indexOf(r.lesson) + 1,
+        r.lesson.titleAr,
+      ),
+      HomeState(next: final n?) when chosen => S.todayLesson(
+        h.stageCode,
+        n.unit.order,
+        n.lessonNumber,
+        n.lesson.titleAr,
+        n.lesson.totalMinutes,
+      ),
+      _ => null,
+    };
 
     return Scaffold(
       appBar: AppBar(title: const Text(S.appName)),
       body: Center(
         child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 640),
-          child: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 24), children: [
-            if (streak != null)
-              Row(mainAxisAlignment: MainAxisAlignment.center, spacing: 6, children: [
-                Icon(Icons.local_fire_department_rounded, color: theme.colorScheme.tertiary),
-                Flexible(child: Text(S.streakValue(streak.current, streak.best, streak.activeToday))),
-              ]),
-            const SizedBox(height: 20),
-            Center(
-              child: _Circle(
-                size: 150,
-                filled: true,
-                onTap: _openPlacement,
-                child: Column(mainAxisSize: MainAxisSize.min, spacing: 6, children: [
-                  Icon(Icons.quiz_rounded, size: 40, color: theme.colorScheme.onPrimary),
-                  Text(S.testYourLevel,
-                      textAlign: TextAlign.center,
-                      style: theme.textTheme.titleMedium
-                          ?.copyWith(color: theme.colorScheme.onPrimary, fontWeight: FontWeight.w700)),
-                ]),
-              ),
-            ),
-            const SizedBox(height: 8),
-            Text(placed == null ? S.testYourLevelHint : S.yourLevelIs(placed),
-                textAlign: TextAlign.center, style: theme.textTheme.bodyMedium),
-            const SizedBox(height: 28),
-            Wrap(alignment: WrapAlignment.center, spacing: 18, runSpacing: 22, children: [
-              for (final lv in _levels)
-                if (_stageFor(lv.code, stages) case final id?)
-                  _LevelCircle(
-                    label: lv.label,
-                    nameAr: lv.nameAr,
-                    progress: switch (progress[id]) {
-                      (done: final d, total: final t) when t > 0 => d / t,
-                      _ => 0,
-                    },
-                    note: id == current
-                        ? S.levelCurrent
-                        : id == suggested
-                            ? S.levelSuggested
-                            : null,
-                    highlighted: id == current,
-                    onTap: () => _openLevel(id, stages.firstWhere((s) => s.id == id).code),
-                  )
-                else
-                  _LevelCircle(label: lv.label, nameAr: lv.nameAr, progress: null, note: S.comingSoon),
-            ]),
-            if (pending > 0) ...[
-              const SizedBox(height: 28),
-              Card(
-                child: ListTile(
-                  leading: const Icon(Icons.content_paste_outlined),
-                  title: const Text(S.pendingEvaluations),
-                  subtitle: Text('$pending'),
-                  trailing: const Icon(Icons.chevron_left_rounded),
-                  onTap: () async {
-                    await Navigator.of(context)
-                        .push(MaterialPageRoute<void>(builder: (_) => const PendingEvaluationsScreen()));
-                    ref.invalidate(openEvaluationsCountProvider);
-                  },
+          // على اللابتوب تتسع الدوائر لصف واحد بدل عمود ضيق.
+          constraints: const BoxConstraints(maxWidth: 980),
+          child: ListView(
+            padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
+            children: [
+              if (streak != null)
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  spacing: 6,
+                  children: [
+                    Icon(Icons.local_fire_department_rounded, color: theme.colorScheme.tertiary),
+                    Flexible(child: Text(S.streakValue(streak.current, streak.best, streak.activeToday))),
+                  ],
+                ),
+              if (continueLabel != null && h != null) ...[
+                const SizedBox(height: 16),
+                Center(
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 640),
+                    child: FilledButton(
+                      style: FilledButton.styleFrom(
+                        minimumSize: const Size.fromHeight(72),
+                        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
+                        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+                      ),
+                      onPressed: () async {
+                        await openSession(context, ref, h, SessionMode.full);
+                        ref.invalidate(levelProgressProvider);
+                      },
+                      child: Row(
+                        spacing: 12,
+                        children: [
+                          const Icon(Icons.play_circle_fill_rounded, size: 36),
+                          Expanded(
+                            child: Text(
+                              continueLabel,
+                              style: theme.textTheme.titleMedium?.copyWith(
+                                color: theme.colorScheme.onPrimary,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+              ],
+              const SizedBox(height: 24),
+              Center(
+                child: _Circle(
+                  size: 150,
+                  filled: true,
+                  onTap: _openPlacement,
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    spacing: 6,
+                    children: [
+                      Icon(Icons.quiz_rounded, size: 40, color: theme.colorScheme.onPrimary),
+                      Text(
+                        S.testYourLevel,
+                        textAlign: TextAlign.center,
+                        style: theme.textTheme.titleMedium?.copyWith(
+                          color: theme.colorScheme.onPrimary,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
               ),
+              const SizedBox(height: 8),
+              Text(
+                placed == null ? S.testYourLevelHint : S.yourLevelIs(placed),
+                textAlign: TextAlign.center,
+                style: theme.textTheme.bodyMedium,
+              ),
+              const SizedBox(height: 28),
+              Wrap(
+                alignment: WrapAlignment.center,
+                spacing: 18,
+                runSpacing: 22,
+                children: [
+                  for (final lv in _levels)
+                    if (_stageFor(lv.code, stages) case final id?)
+                      _LevelCircle(
+                        label: lv.label,
+                        nameAr: lv.nameAr,
+                        progress: switch (progress[id]) {
+                          (done: final d, total: final t) when t > 0 => d / t,
+                          _ => 0,
+                        },
+                        note: (chosen && id == current)
+                            ? S.levelCurrent
+                            : id == suggested
+                            ? S.levelSuggested
+                            : null,
+                        highlighted: (chosen && id == current),
+                        onTap: () => _openLevel(id, stages.firstWhere((s) => s.id == id).code),
+                      )
+                    else
+                      _LevelCircle(label: lv.label, nameAr: lv.nameAr, progress: null, note: S.comingSoon),
+                ],
+              ),
+              if (pending > 0) ...[
+                const SizedBox(height: 28),
+                Card(
+                  child: ListTile(
+                    leading: const Icon(Icons.content_paste_outlined),
+                    title: const Text(S.pendingEvaluations),
+                    subtitle: Text('$pending'),
+                    trailing: const Icon(Icons.chevron_left_rounded),
+                    onTap: () async {
+                      await Navigator.of(context)
+                          .push(MaterialPageRoute<void>(builder: (_) => const PendingEvaluationsScreen()));
+                      ref.invalidate(openEvaluationsCountProvider);
+                    },
+                  ),
+                ),
+              ],
             ],
-          ]),
+          ),
         ),
       ),
     );
@@ -204,13 +286,19 @@ class _Circle extends StatelessWidget {
       color: filled
           ? c.primary
           : onTap == null
-              ? c.surfaceContainerHighest.withValues(alpha: 0.5)
-              : highlighted
-                  ? c.primaryContainer
-                  : c.surfaceContainerLow,
+          ? c.surfaceContainerHighest
+          : highlighted
+          ? c.primaryContainer
+          : c.surfaceContainerLow,
       elevation: filled ? 3 : 1,
       clipBehavior: Clip.antiAlias,
-      child: InkWell(onTap: onTap, child: SizedBox.square(dimension: size, child: Center(child: child))),
+      child: InkWell(
+        onTap: onTap,
+        child: SizedBox.square(
+          dimension: size,
+          child: Center(child: child),
+        ),
+      ),
     );
   }
 }
@@ -238,38 +326,53 @@ class _LevelCircle extends StatelessWidget {
     final enabled = onTap != null;
     return SizedBox(
       width: 100,
-      child: Column(mainAxisSize: MainAxisSize.min, spacing: 6, children: [
-        Stack(alignment: Alignment.center, children: [
-          _Circle(
-            size: 92,
-            highlighted: highlighted,
-            onTap: onTap,
-            child: Text(label,
-                textDirection: TextDirection.ltr,
-                style: theme.textTheme.titleLarge?.copyWith(
-                  fontWeight: FontWeight.w800,
-                  color: enabled ? theme.colorScheme.primary : theme.disabledColor,
-                )),
-          ),
-          if (progress != null)
-            IgnorePointer(
-              child: SizedBox.square(
-                dimension: 100,
-                child: CircularProgressIndicator(
-                  value: progress,
-                  strokeWidth: 5,
-                  backgroundColor: theme.colorScheme.outlineVariant.withValues(alpha: 0.5),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        spacing: 6,
+        children: [
+          Stack(
+            alignment: Alignment.center,
+            children: [
+              _Circle(
+                size: 92,
+                highlighted: highlighted,
+                onTap: onTap,
+                child: Text(
+                  label,
+                  textDirection: TextDirection.ltr,
+                  style: theme.textTheme.titleLarge?.copyWith(
+                    fontWeight: FontWeight.w800,
+                    color: enabled ? theme.colorScheme.primary : theme.colorScheme.onSurfaceVariant,
+                  ),
                 ),
               ),
-            ),
-        ]),
-        Text(nameAr, style: theme.textTheme.bodyMedium, textAlign: TextAlign.center),
-        if (note != null)
-          Text(note!,
+              if (progress != null)
+                IgnorePointer(
+                  child: SizedBox.square(
+                    dimension: 100,
+                    child: CircularProgressIndicator(
+                      value: progress,
+                      strokeWidth: 7,
+                      strokeCap: StrokeCap.round,
+                      color: theme.colorScheme.primary,
+                      backgroundColor: theme.colorScheme.outlineVariant,
+                    ),
+                  ),
+                ),
+            ],
+          ),
+          Text(nameAr, style: theme.textTheme.bodyMedium, textAlign: TextAlign.center),
+          if (note != null)
+            Text(
+              note!,
               textAlign: TextAlign.center,
               style: theme.textTheme.labelSmall?.copyWith(
-                  color: enabled ? theme.colorScheme.primary : theme.disabledColor, fontWeight: FontWeight.w700)),
-      ]),
+                color: enabled ? theme.colorScheme.primary : theme.colorScheme.onSurfaceVariant,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+        ],
+      ),
     );
   }
 }

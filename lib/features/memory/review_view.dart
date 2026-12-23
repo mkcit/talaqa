@@ -21,8 +21,12 @@ class ReviewSessionView extends StatefulWidget {
     required this.stageCode,
     required this.limit,
     this.audio,
+    this.onEmpty,
     this.now = _utcNow,
   });
+
+  /// يُستدعى إن لم يكن هناك ما يُراجع (في الجلسة: تُتخطى الخطوة).
+  final VoidCallback? onEmpty;
 
   final MemoryDeps deps;
   final String stageCode;
@@ -87,6 +91,7 @@ class _ReviewSessionViewState extends State<ReviewSessionView> {
     final queue = buildReviewQueue(cards, now: now, newAllowed: counts.newToday, config: d.config, limit: widget.limit);
     if (!mounted) return;
     setState(() => _queue = queue);
+    if (queue.isEmpty) widget.onEmpty?.call();
     _watch.start();
   }
 

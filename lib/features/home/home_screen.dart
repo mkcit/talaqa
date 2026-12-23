@@ -30,57 +30,6 @@ class _LevelScreenState extends ConsumerState<LevelScreen> {
     });
   }
 
-  Future<void> _open(BuildContext context, WidgetRef ref, HomeState h, SessionMode mode) async {
-    final resume = h.resumable;
-    // الصوت اختياري: إن تعذّر (منصة بلا ميكروفون مثلاً) تعمل الجلسة نصاً.
-    AudioDeps? audio;
-    try {
-      audio = await ref.read(audioDepsProvider.future);
-    } catch (_) {}
-    EvaluationDeps? evaluation;
-    try {
-      evaluation = await ref.read(evaluationDepsProvider.future);
-    } catch (_) {}
-    late final SessionScreen screen;
-    if (mode == SessionMode.full && resume != null) {
-      screen = SessionScreen(
-        store: h.store,
-        unit: resume.unit,
-        lesson: resume.lesson,
-        plan: planSession(unit: resume.unit, lesson: resume.lesson, mode: resume.session.mode, config: h.config),
-        session: resume.session,
-        stageCode: h.stageCode,
-        config: h.config,
-        partnerTemplate: h.partnerTemplate,
-        audio: audio,
-        evaluation: evaluation,
-        memory: h.memory,
-      );
-    } else {
-      final next = h.next;
-      if (next == null) return;
-      final plan = planSession(unit: next.unit, lesson: next.lesson, mode: mode, config: h.config);
-      final session = await h.store.start(plan);
-      screen = SessionScreen(
-        store: h.store,
-        unit: next.unit,
-        lesson: next.lesson,
-        plan: plan,
-        session: session,
-        stageCode: h.stageCode,
-        config: h.config,
-        partnerTemplate: h.partnerTemplate,
-        audio: audio,
-        evaluation: evaluation,
-        memory: h.memory,
-      );
-    }
-    if (!context.mounted) return;
-    await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => screen));
-    ref.invalidate(homeStateProvider);
-    ref.invalidate(reviewCountsProvider);
-  }
-
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
@@ -126,7 +75,7 @@ class _LevelScreenState extends ConsumerState<LevelScreen> {
               SizedBox(
                 height: 76,
                 child: FilledButton.icon(
-                  onPressed: canStart ? () => _open(context, ref, h, SessionMode.full) : null,
+                  onPressed: canStart ? () => openSession(context, ref, h, SessionMode.full) : null,
                   icon: Icon(resume != null ? Icons.replay_rounded : Icons.play_arrow_rounded, size: 32),
                   label: Text(mainLabel, style: theme.textTheme.titleLarge?.copyWith(color: theme.colorScheme.onPrimary)),
                 ),
@@ -134,7 +83,7 @@ class _LevelScreenState extends ConsumerState<LevelScreen> {
               const SizedBox(height: 8),
               OutlinedButton.icon(
                 style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(52)),
-                onPressed: h != null && next != null ? () => _open(context, ref, h, SessionMode.minimum) : null,
+                onPressed: h != null && next != null ? () => openSession(context, ref, h, SessionMode.minimum) : null,
                 icon: const Icon(Icons.timer_outlined),
                 label: Text(minimumMinutes == null ? S.minimumSession : '${SessionMode.minimum.labelAr} · ${S.minutes(minimumMinutes)}'),
               ),
@@ -174,4 +123,57 @@ class _LevelScreenState extends ConsumerState<LevelScreen> {
       ),
     );
   }
+}
+
+/// يفتح جلسة اليوم (أو يستأنف الجلسة المفتوحة) للمستوى الحالي.
+/// مشتركة بين شاشة المستوى وزر «أكمل» في الرئيسية.
+Future<void> openSession(BuildContext context, WidgetRef ref, HomeState h, SessionMode mode) async {
+  final resume = h.resumable;
+  // الصوت اختياري: إن تعذّر (منصة بلا ميكروفون مثلاً) تعمل الجلسة نصاً.
+  AudioDeps? audio;
+  try {
+    audio = await ref.read(audioDepsProvider.future);
+  } catch (_) {}
+  EvaluationDeps? evaluation;
+  try {
+    evaluation = await ref.read(evaluationDepsProvider.future);
+  } catch (_) {}
+  late final SessionScreen screen;
+  if (mode == SessionMode.full && resume != null) {
+    screen = SessionScreen(
+      store: h.store,
+      unit: resume.unit,
+      lesson: resume.lesson,
+      plan: planSession(unit: resume.unit, lesson: resume.lesson, mode: resume.session.mode, config: h.config),
+      session: resume.session,
+      stageCode: h.stageCode,
+      config: h.config,
+      partnerTemplate: h.partnerTemplate,
+      audio: audio,
+      evaluation: evaluation,
+      memory: h.memory,
+    );
+  } else {
+    final next = h.next;
+    if (next == null) return;
+    final plan = planSession(unit: next.unit, lesson: next.lesson, mode: mode, config: h.config);
+    final session = await h.store.start(plan);
+    screen = SessionScreen(
+      store: h.store,
+      unit: next.unit,
+      lesson: next.lesson,
+      plan: plan,
+      session: session,
+      stageCode: h.stageCode,
+      config: h.config,
+      partnerTemplate: h.partnerTemplate,
+      audio: audio,
+      evaluation: evaluation,
+      memory: h.memory,
+    );
+  }
+  if (!context.mounted) return;
+  await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => screen));
+  ref.invalidate(homeStateProvider);
+  ref.invalidate(reviewCountsProvider);
 }

@@ -82,6 +82,7 @@ class StepView extends StatelessWidget {
         StepType.noticing => _NoticingStep(
             chunks: [for (final id in step.refs) ?unit.chunk(id)],
             drafts: drafts,
+            audio: audio,
           ),
         StepType.shadowing when audio != null => _ShadowingPractice(text: _text!, audio: audio!),
         StepType.shadowing => _ShadowingStep(text: _text!),
@@ -246,29 +247,110 @@ class _InputStepState extends State<_InputStep> {
 
 // ─── الملاحظة والجملة الشخصية ─────────────────────────────────────────────
 
-class _NoticingStep extends StatelessWidget {
-  const _NoticingStep({required this.chunks, required this.drafts});
+/// عبارة واحدة في الشاشة: تسمعها، وتفهم معناها، وتكتب أو تقول جملة عنك (اختياري).
+/// قائمة طويلة من الحقول على الجوال كانت مرهقة.
+class _NoticingStep extends StatefulWidget {
+  const _NoticingStep({required this.chunks, required this.drafts, this.audio});
   final List<Chunk> chunks;
   final SessionDrafts drafts;
+  final AudioDeps? audio;
 
   @override
-  Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        const Padding(padding: EdgeInsets.only(bottom: 12), child: Text(S.noticingHint)),
-        for (final c in chunks)
-          _Panel(children: [
-            EnText(c.textEn, style: _en(context, size: 19, weight: FontWeight.w600)),
-            Text(c.meaningAr),
-            if (c.examples.isNotEmpty) EnText(c.examples.first, style: _en(context, size: 14)),
-            Directionality(
-              textDirection: TextDirection.ltr,
-              child: TextField(
-                controller: drafts.sentenceFor(c.id),
-                decoration: const InputDecoration(labelText: S.personalSentence, border: OutlineInputBorder()),
-                textInputAction: TextInputAction.next,
-              ),
+  State<_NoticingStep> createState() => _NoticingStepState();
+}
+
+class _NoticingStepState extends State<_NoticingStep> {
+  int _i = 0;
+  bool _listening = false;
+
+  Recognizer? get _rec => widget.audio?.recognizer.available == true ? widget.audio!.recognizer : null;
+
+  @override
+  void dispose() {
+    if (_listening) _rec?.cancel();
+    super.dispose();
+  }
+
+  Future<void> _go(int i) async {
+    if (_listening) await _toggleDictation();
+    await widget.audio?.speaker.stop();
+    setState(() => _i = i);
+  }
+
+  /// إملاء الجملة بالصوت بدل الكتابة.
+  Future<void> _toggleDictation() async {
+    final rec = _rec;
+    if (rec == null) return;
+    final field = widget.drafts.sentenceFor(widget.chunks[_i].id);
+    if (!_listening) {
+      setState(() => _listening = true);
+      await rec.start(lang: 'en-US', onPartial: (t) => field.text = t);
+    } else {
+      final r = await rec.stop(grace: const Duration(milliseconds: 600));
+      if (r.text.isNotEmpty) field.text = r.text;
+      if (mounted) setState(() => _listening = false);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final chunks = widget.chunks;
+    if (chunks.isEmpty) return const SizedBox.shrink();
+    final c = chunks[_i];
+    final a = widget.audio;
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      Row(children: [
+        Expanded(child: Text(S.noticingHint, style: theme.textTheme.bodyMedium)),
+        Text(S.phraseOf(_i + 1, chunks.length), style: theme.textTheme.labelLarge),
+      ]),
+      const SizedBox(height: 8),
+      LinearProgressIndicator(value: (_i + 1) / chunks.length, borderRadius: BorderRadius.circular(4)),
+      const SizedBox(height: 12),
+      _Panel(children: [
+        EnText(c.textEn, style: _en(context, size: 24, weight: FontWeight.w700)),
+        Text(c.meaningAr, style: theme.textTheme.titleMedium),
+        if (a != null) _ListenButtons(audio: a, text: c.textEn, label: S.listen),
+        if (c.examples.isNotEmpty) ...[
+          const Divider(),
+          Text(S.example, style: theme.textTheme.labelMedium),
+          EnText(c.examples.first, style: _en(context, size: 17)),
+          if (a != null) _ListenButtons(audio: a, text: c.examples.first, label: S.listen),
+        ],
+      ]),
+      _Panel(children: [
+        Text(S.personalSentenceHint, style: theme.textTheme.bodyMedium),
+        Directionality(
+          textDirection: TextDirection.ltr,
+          child: TextField(
+            key: ValueKey(c.id),
+            controller: widget.drafts.sentenceFor(c.id),
+            decoration: InputDecoration(
+              hintText: c.examples.firstOrNull,
+              border: const OutlineInputBorder(),
+              suffixIcon: _rec == null
+                  ? null
+                  : IconButton(
+                      tooltip: S.dictate,
+                      onPressed: _toggleDictation,
+                      icon: Icon(_listening ? Icons.stop_circle_rounded : Icons.mic_rounded,
+                          color: _listening ? theme.colorScheme.error : null),
+                    ),
             ),
-          ]),
-      ]);
+            textInputAction: TextInputAction.done,
+          ),
+        ),
+      ]),
+      Row(children: [
+        OutlinedButton(onPressed: _i == 0 ? null : () => _go(_i - 1), child: const Text(S.prevPhrase)),
+        const Spacer(),
+        FilledButton.tonal(
+          onPressed: _i == chunks.length - 1 ? null : () => _go(_i + 1),
+          child: const Text(S.nextPhrase),
+        ),
+      ]),
+    ]);
+  }
 }
 
 // ─── المحاكاة والأسئلة و4/3/2 ────────────────────────────────────────────

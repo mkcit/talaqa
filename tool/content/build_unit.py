@@ -155,12 +155,12 @@ def build_unit(sid, n, st, u):
         return {"id": f"{uid}.l{n}", "order": n, "bloomLevel": n, "title_ar": title, "steps": steps}
 
     lessons = [
-        lesson(1, "تعرّف", T1, groups[0], S1),
-        lesson(2, "تكرار وتثبيت", T1, groups[1], S1),
-        lesson(3, "تطبيق موجّه", T2, groups[2], S2),
-        lesson(4, "تطبيق حر", T2, groups[3], S3),
-        lesson(5, "تحليل وطلاقة", None, None, S3),
-        lesson(6, "إنتاج ختامي", T2, groups[4], None, final=True),
+        lesson(1, "تعرّف على العبارات", T1, groups[0], S1),
+        lesson(2, "ثبّت ما تعلّمته", T1, groups[1], S1),
+        lesson(3, "تدرّب في موقف", T2, groups[2], S2),
+        lesson(4, "تحدّث بحرية", T2, groups[3], S3),
+        lesson(5, "طلاقة أسرع", None, None, S3),
+        lesson(6, "مهمة الوحدة", T2, groups[4], None, final=True),
     ]
     tk = u["task"]
     return {

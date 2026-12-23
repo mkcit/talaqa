@@ -42,7 +42,8 @@ Set<DateTime> activeDaysFrom(Iterable<({String type, DateTime at})> events, Map<
   return {for (final e in counts.entries) if (e.value >= (minPerDay[e.key.$2] ?? 1 << 30)) e.key.$1};
 }
 
-final streakProvider = FutureProvider<Streak>((ref) async {
+/// أيام النشاط (بتوقيت الجهاز)، أساس السلسلة وملخص التقدّم.
+final activeDaysProvider = FutureProvider<Set<DateTime>>((ref) async {
   // يُعاد الحساب كلما تحدّثت الصفحة الرئيسية أو عدّاد المراجعات (بعد جلسة أو مراجعة).
   ref.watch(homeStateProvider);
   ref.watch(reviewCountsProvider);
@@ -55,5 +56,8 @@ final streakProvider = FutureProvider<Streak>((ref) async {
         ..where(db.events.type.isIn(minPerDay.keys)))
       .get();
   final events = [for (final r in rows) (type: r.read(db.events.type)!, at: r.read(db.events.createdAt)!)];
-  return computeStreak(activeDaysFrom(events, minPerDay), DateTime.now());
+  return activeDaysFrom(events, minPerDay);
 });
+
+final streakProvider = FutureProvider<Streak>(
+    (ref) async => computeStreak(await ref.watch(activeDaysProvider.future), DateTime.now()));

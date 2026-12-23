@@ -460,7 +460,7 @@
       "id": "pre_a1.u08.l1",
       "order": 1,
       "bloomLevel": 1,
-      "title_ar": "تعرّف",
+      "title_ar": "تعرّف على العبارات",
       "steps": [
         {
           "type": "srs_warmup",
@@ -511,7 +511,7 @@
       "id": "pre_a1.u08.l2",
       "order": 2,
       "bloomLevel": 2,
-      "title_ar": "تكرار وتثبيت",
+      "title_ar": "ثبّت ما تعلّمته",
       "steps": [
         {
           "type": "srs_warmup",
@@ -562,7 +562,7 @@
       "id": "pre_a1.u08.l3",
       "order": 3,
       "bloomLevel": 3,
-      "title_ar": "تطبيق موجّه",
+      "title_ar": "تدرّب في موقف",
       "steps": [
         {
           "type": "srs_warmup",
@@ -613,7 +613,7 @@
       "id": "pre_a1.u08.l4",
       "order": 4,
       "bloomLevel": 4,
-      "title_ar": "تطبيق حر",
+      "title_ar": "تحدّث بحرية",
       "steps": [
         {
           "type": "srs_warmup",
@@ -664,7 +664,7 @@
       "id": "pre_a1.u08.l5",
       "order": 5,
       "bloomLevel": 5,
-      "title_ar": "تحليل وطلاقة",
+      "title_ar": "طلاقة أسرع",
       "steps": [
         {
           "type": "srs_warmup",
@@ -704,7 +704,7 @@
       "id": "pre_a1.u08.l6",
       "order": 6,
       "bloomLevel": 6,
-      "title_ar": "إنتاج ختامي",
+      "title_ar": "مهمة الوحدة",
       "steps": [
         {
           "type": "srs_warmup",

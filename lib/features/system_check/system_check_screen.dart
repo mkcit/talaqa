@@ -40,7 +40,7 @@ class SystemCheckScreen extends ConsumerWidget {
               ok: c.isValid,
               lines: [
                 if (c.stage != null)
-                  '${c.units.length} من ${c.stage!.units.length} وحدات مكتوبة في المرحلة ${c.stage!.code}',
+                  '${c.units.length} من ${c.stage!.units.length} وحدات مكتوبة في المستوى ${S.level(c.stage!.code)}',
                 for (final u in c.units)
                   'وحدة "${u.topicAr}": ${u.chunks.length} عبارة، ${u.lessons.length} جلسات',
                 'أخطاء: ${c.errors.length} · تحذيرات: ${c.warnings.length}',

@@ -50,7 +50,7 @@ class MoreScreen extends ConsumerWidget {
             leading: const Icon(Icons.stairs_outlined),
             title: const Text(S.stageTitle),
             subtitle: Text(switch ((ref.watch(availableStagesProvider).value, ref.watch(currentStageIdProvider).value)) {
-              (final all?, final id?) => [for (final s in all) if (s.id == id) '${s.code} · ${s.titleAr}'].firstOrNull ?? '',
+              (final all?, final id?) => [for (final s in all) if (s.id == id) '${S.level(s.code)} · ${s.titleAr}'].firstOrNull ?? '',
               _ => '',
             }),
             trailing: const Icon(Icons.chevron_left_rounded),

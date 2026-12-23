@@ -121,7 +121,7 @@ class AudioPacksScreen extends ConsumerWidget {
               if (ref.watch(packStateProvider(s.id)).value case final info?)
                 Card(
                   child: ListTile(
-                    title: Text(s.code, textDirection: TextDirection.ltr, textAlign: TextAlign.start,
+                    title: Text(S.level(s.code), textDirection: TextDirection.ltr, textAlign: TextAlign.start,
                         style: const TextStyle(fontWeight: FontWeight.w700)),
                     subtitle: Text('${switch (info.state) {
                       PackState.installed => S.packInstalled,
