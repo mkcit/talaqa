@@ -455,6 +455,11 @@ abstract final class S {
   static const pinWrong = 'الرمز غير صحيح.';
   static const changePin = 'تغيير رمز الوالدين';
   static const pinChanged = 'تغيّر الرمز.';
+  static String pinStep(int n) => 'الخطوة $n من 2';
+  static const pinNext = 'التالي';
+  static const pinOpen = 'دخول';
+  static const pinShow = 'إظهار الرمز';
+  static const pinHide = 'إخفاء الرمز';
   static const levelNow = 'المستوى';
   static const lessonsDoneLabel = 'دروس مكتملة';
   static const streakLabel = 'أيام متتالية';

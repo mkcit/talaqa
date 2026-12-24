@@ -25,6 +25,8 @@ Future<bool> askParentPin(BuildContext context, WidgetRef ref, {bool forceCreate
   if (!context.mounted) return false;
   final ok = await showDialog<bool>(
     context: context,
+    // لمسة خارج المربع لا تغلقه أثناء الكتابة.
+    barrierDismissible: false,
     builder: (_) => _PinDialog(create: create),
   );
   return ok ?? false;
@@ -42,6 +44,7 @@ class _PinDialogState extends ConsumerState<_PinDialog> {
   final _pin = TextEditingController();
   String? _first;
   String? _error;
+  bool _show = false;
 
   @override
   void dispose() {
@@ -80,24 +83,56 @@ class _PinDialogState extends ConsumerState<_PinDialog> {
   }
 
   @override
-  Widget build(BuildContext context) => AlertDialog(
-    title: Text(!widget.create ? S.enterPin : (_first == null ? S.createPin : S.confirmPin)),
-    content: TextField(
-      controller: _pin,
-      autofocus: true,
-      obscureText: true,
-      keyboardType: TextInputType.number,
-      textAlign: TextAlign.center,
-      maxLength: 4,
-      style: const TextStyle(fontSize: 28, letterSpacing: 12),
-      inputFormatters: [FilteringTextInputFormatter.digitsOnly],
-      decoration: InputDecoration(errorText: _error, counterText: ''),
-      onChanged: (v) {
-        if (v.length == 4) _submit();
-      },
-    ),
-    actions: [TextButton(onPressed: () => Navigator.of(context).pop(false), child: const Text(S.cancel))],
-  );
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final step = !widget.create ? null : (_first == null ? 1 : 2);
+    // لا تأكيد تلقائي عند الرقم الرابع: المستخدم يراجع ما كتبه ثم يضغط الزر.
+    return AlertDialog(
+      title: Text(!widget.create ? S.enterPin : (_first == null ? S.createPin : S.confirmPin)),
+      content: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        spacing: 8,
+        children: [
+          if (step != null) Text(S.pinStep(step), style: theme.textTheme.bodySmall, textAlign: TextAlign.center),
+          TextField(
+            key: ValueKey(step),
+            controller: _pin,
+            autofocus: true,
+            obscureText: !_show,
+            keyboardType: TextInputType.number,
+            textAlign: TextAlign.center,
+            textDirection: TextDirection.ltr,
+            maxLength: 4,
+            style: const TextStyle(fontSize: 28, letterSpacing: 12),
+            inputFormatters: [FilteringTextInputFormatter.digitsOnly],
+            decoration: InputDecoration(
+              errorText: _error,
+              counterText: '',
+              suffixIcon: IconButton(
+                tooltip: _show ? S.pinHide : S.pinShow,
+                icon: Icon(_show ? Icons.visibility_off_outlined : Icons.visibility_outlined),
+                onPressed: () => setState(() => _show = !_show),
+              ),
+            ),
+            onChanged: (_) => setState(() => _error = null),
+            onSubmitted: (_) => _submit(),
+          ),
+        ],
+      ),
+      actions: [
+        TextButton(onPressed: () => Navigator.of(context).pop(false), child: const Text(S.cancel)),
+        FilledButton(
+          onPressed: _pin.text.length == 4 ? _submit : null,
+          child: Text(switch (step) {
+            null => S.pinOpen,
+            1 => S.pinNext,
+            _ => S.save,
+          }),
+        ),
+      ],
+    );
+  }
 }
 
 class ParentDashboard extends ConsumerWidget {
