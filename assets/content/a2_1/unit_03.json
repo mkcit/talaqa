@@ -104,7 +104,7 @@
       "text_en": "I'm responsible for ...",
       "meaning_ar": "أنا مسؤول عن ...",
       "function": "describing",
-      "cefr": "A2",
+      "cefr": "B1",
       "freqBand": 3,
       "audio": "audio/a2_1/u03/c06.opus",
       "image": null,
@@ -143,7 +143,7 @@
       "text_en": "My job involves ...",
       "meaning_ar": "يتضمن عملي ...",
       "function": "describing",
-      "cefr": "A2",
+      "cefr": "B1",
       "freqBand": 3,
       "audio": "audio/a2_1/u03/c09.opus",
       "image": null,
@@ -234,7 +234,7 @@
       "text_en": "It's quite stressful.",
       "meaning_ar": "إنه مرهق إلى حد ما.",
       "function": "opinion",
-      "cefr": "A2",
+      "cefr": "B1",
       "freqBand": 2,
       "audio": "audio/a2_1/u03/c16.opus",
       "image": null,
@@ -260,7 +260,7 @@
       "text_en": "my colleagues",
       "meaning_ar": "زملائي",
       "function": "describing",
-      "cefr": "A2",
+      "cefr": "B2",
       "freqBand": 2,
       "audio": "audio/a2_1/u03/c18.opus",
       "image": null,
@@ -338,7 +338,7 @@
       "text_en": "What does a typical day look like?",
       "meaning_ar": "كيف يبدو يومك المعتاد؟",
       "function": "asking",
-      "cefr": "A2",
+      "cefr": "B1",
       "freqBand": 3,
       "audio": "audio/a2_1/u03/c24.opus",
       "image": null,
@@ -410,6 +410,16 @@
           ],
           "answer": 0
         }
+      ],
+      "glossary": [
+        {
+          "en": "lab",
+          "ar": "مختبر"
+        },
+        {
+          "en": "sometimes",
+          "ar": "أحياناً"
+        }
       ]
     },
     {
@@ -456,6 +466,12 @@
             "To work part-time"
           ],
           "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "involve",
+          "ar": "يتضمّن"
         }
       ]
     }

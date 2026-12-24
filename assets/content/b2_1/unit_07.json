@@ -405,6 +405,12 @@
           ],
           "answer": 1
         }
+      ],
+      "glossary": [
+        {
+          "en": "drift apart",
+          "ar": "يتباعدان تدريجياً"
+        }
       ]
     },
     {
@@ -449,6 +455,12 @@
             "He ignores it."
           ],
           "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "timer",
+          "ar": "مؤقّت"
         }
       ]
     }

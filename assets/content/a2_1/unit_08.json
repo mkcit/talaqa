@@ -260,7 +260,7 @@
       "text_en": "I need to cancel.",
       "meaning_ar": "أحتاج إلى الإلغاء.",
       "function": "reacting",
-      "cefr": "A2",
+      "cefr": "B1",
       "freqBand": 2,
       "audio": "audio/a2_1/u08/c18.opus",
       "image": null,
@@ -407,6 +407,12 @@
             "At the café next to the school"
           ],
           "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "project",
+          "ar": "مشروع"
         }
       ]
     },

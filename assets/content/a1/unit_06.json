@@ -104,7 +104,7 @@
       "text_en": "It's windy.",
       "meaning_ar": "الجو عاصف.",
       "function": "describing",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 2,
       "audio": "audio/a1/u06/c06.opus",
       "image": null,
@@ -182,7 +182,7 @@
       "text_en": "My favourite season is ...",
       "meaning_ar": "فصلي المفضل هو ...",
       "function": "opinion",
-      "cefr": "A1",
+      "cefr": "B1",
       "freqBand": 1,
       "audio": "audio/a1/u06/c12.opus",
       "image": null,
@@ -260,7 +260,7 @@
       "text_en": "I can't stand the heat.",
       "meaning_ar": "لا أحتمل الحر.",
       "function": "opinion",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 3,
       "audio": "audio/a1/u06/c18.opus",
       "image": null,
@@ -286,7 +286,7 @@
       "text_en": "about thirty degrees",
       "meaning_ar": "حوالي ثلاثين درجة",
       "function": "describing",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 2,
       "audio": "audio/a1/u06/c20.opus",
       "image": null,
@@ -452,6 +452,12 @@
             "He loves the rain."
           ],
           "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "especially",
+          "ar": "خصوصاً"
         }
       ]
     }

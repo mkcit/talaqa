@@ -202,3 +202,5 @@ if __name__ == "__main__":
     # الأسئلة والتنبيهات وخطوة القاعدة والتدوير تُضاف بعد التوليد، بترتيب المستويات.
     for sid in [s for s in enrich.STAGES if s in sys.argv[1:]]:
         enrich.enrich(sid)
+    import placement_listening  # نصوص الاستماع في اختبار المستوى تتبع المحتوى
+    placement_listening.main()

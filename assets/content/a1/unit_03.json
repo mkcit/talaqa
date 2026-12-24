@@ -52,7 +52,7 @@
       "text_en": "Can I see the menu?",
       "meaning_ar": "هل يمكنني رؤية قائمة الطعام؟",
       "function": "request",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 1,
       "audio": "audio/a1/u03/c02.opus",
       "image": null,
@@ -117,7 +117,7 @@
       "text_en": "What do you recommend?",
       "meaning_ar": "ماذا تنصح؟",
       "function": "asking",
-      "cefr": "A1",
+      "cefr": "B1",
       "freqBand": 2,
       "audio": "audio/a1/u03/c07.opus",
       "image": null,
@@ -143,7 +143,7 @@
       "text_en": "Is it spicy?",
       "meaning_ar": "هل هو حار؟",
       "function": "asking",
-      "cefr": "A1",
+      "cefr": "B1",
       "freqBand": 1,
       "audio": "audio/a1/u03/c09.opus",
       "image": null,
@@ -156,7 +156,7 @@
       "text_en": "without onions",
       "meaning_ar": "بدون بصل",
       "function": "request",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 2,
       "audio": "audio/a1/u03/c10.opus",
       "image": null,
@@ -260,7 +260,7 @@
       "text_en": "Could we have the bill, please?",
       "meaning_ar": "هل يمكننا الحصول على الحساب؟",
       "function": "request",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 2,
       "audio": "audio/a1/u03/c18.opus",
       "image": null,
@@ -273,7 +273,7 @@
       "text_en": "Is service included?",
       "meaning_ar": "هل الخدمة محسوبة؟",
       "function": "asking",
-      "cefr": "A1",
+      "cefr": "B1",
       "freqBand": 3,
       "audio": "audio/a1/u03/c19.opus",
       "image": null,
@@ -325,7 +325,7 @@
       "text_en": "Something for dessert?",
       "meaning_ar": "شيء للحلوى؟",
       "function": "asking",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 2,
       "audio": "audio/a1/u03/c23.opus",
       "image": null,
@@ -457,6 +457,12 @@
             "Yes"
           ],
           "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "hundred",
+          "ar": "مئة"
         }
       ]
     }

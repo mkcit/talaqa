@@ -208,7 +208,7 @@
       "text_en": "It's a vicious circle.",
       "meaning_ar": "إنها حلقة مفرغة.",
       "function": "opinion",
-      "cefr": "B2",
+      "cefr": "C1",
       "freqBand": 3,
       "audio": "audio/b2_1/u06/c14.opus",
       "image": null,
@@ -260,7 +260,7 @@
       "text_en": "weigh up the pros and cons",
       "meaning_ar": "يوازن بين الإيجابيات والسلبيات",
       "function": "advice",
-      "cefr": "B2",
+      "cefr": "C1",
       "freqBand": 3,
       "audio": "audio/b2_1/u06/c18.opus",
       "image": null,
@@ -453,6 +453,12 @@
             "Don't buy panels at all"
           ],
           "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "generator",
+          "ar": "مولّد كهرباء"
         }
       ]
     }

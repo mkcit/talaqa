@@ -273,7 +273,7 @@
       "text_en": "I have a nap.",
       "meaning_ar": "آخذ قيلولة.",
       "function": "describing",
-      "cefr": "A2",
+      "cefr": "B1",
       "freqBand": 2,
       "audio": "audio/a2_1/u04/c19.opus",
       "image": null,
@@ -458,6 +458,16 @@
             "Watches a film"
           ],
           "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "gym",
+          "ar": "صالة رياضة"
+        },
+        {
+          "en": "sometimes",
+          "ar": "أحياناً"
         }
       ]
     }

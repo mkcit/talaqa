@@ -2,26 +2,306 @@
   "_doc": "اختبار المفردات «أعرف / لا أعرف»: 8 كلمات من كل شريحة تكرار (كل شريحة ألف كلمة)، و10 كلمات مخترعة تكشف التخمين. تقدير حجم المفردات = مجموع (ألف × نسبة المعرفة المصحَّحة) لكل شريحة، والتصحيح: (الإصابة − الإنذار الكاذب) ÷ (1 − الإنذار الكاذب). انتماء الكلمات إلى الشرائح تقريبي، والنتيجة تقدير أوّلي يُصحَّح بتقييم مهام الكلام.",
   "bandSize": 1000,
   "bands": [
-    ["time", "house", "friend", "water", "open", "money", "family", "young"],
-    ["borrow", "kitchen", "quiet", "journey", "invite", "plenty", "lazy", "wedding"],
-    ["ancient", "rescue", "grateful", "harvest", "fierce", "puzzle", "wander", "tidy"],
-    ["reluctant", "glimpse", "stubborn", "verdict", "linger", "thrive", "dwell", "cramped"],
-    ["frugal", "scrutiny", "meticulous", "deter", "plight", "wary", "quell", "tenacious"]
+    [
+      "time",
+      "house",
+      "friend",
+      "water",
+      "open",
+      "money",
+      "family",
+      "young"
+    ],
+    [
+      "borrow",
+      "kitchen",
+      "quiet",
+      "journey",
+      "invite",
+      "plenty",
+      "lazy",
+      "wedding"
+    ],
+    [
+      "ancient",
+      "rescue",
+      "grateful",
+      "harvest",
+      "fierce",
+      "puzzle",
+      "wander",
+      "tidy"
+    ],
+    [
+      "reluctant",
+      "glimpse",
+      "stubborn",
+      "verdict",
+      "linger",
+      "thrive",
+      "dwell",
+      "cramped"
+    ],
+    [
+      "frugal",
+      "scrutiny",
+      "meticulous",
+      "deter",
+      "plight",
+      "wary",
+      "quell",
+      "tenacious"
+    ]
   ],
-  "pseudowords": ["plinder", "brastle", "morphet", "quelpish", "trindle", "sorvent", "blenture", "crandle", "voshing", "fethery"],
+  "pseudowords": [
+    "plinder",
+    "brastle",
+    "morphet",
+    "quelpish",
+    "trindle",
+    "sorvent",
+    "blenture",
+    "crandle",
+    "voshing",
+    "fethery"
+  ],
   "maxFalseAlarmRate": 0.3,
   "stageByVocab": [
-    {"min": 0, "stage": "A1"},
-    {"min": 1000, "stage": "A2.1"},
-    {"min": 1750, "stage": "A2.2"},
-    {"min": 2500, "stage": "B1.1"},
-    {"min": 3000, "stage": "B1.2"},
-    {"min": 3500, "stage": "B2.1"},
-    {"min": 4000, "stage": "B2.2"}
+    {
+      "min": 0,
+      "stage": "Pre-A1"
+    },
+    {
+      "min": 400,
+      "stage": "A1"
+    },
+    {
+      "min": 1000,
+      "stage": "A2.1"
+    },
+    {
+      "min": 1750,
+      "stage": "A2.2"
+    },
+    {
+      "min": 2500,
+      "stage": "B1.1"
+    },
+    {
+      "min": 3000,
+      "stage": "B1.2"
+    },
+    {
+      "min": 3500,
+      "stage": "B2.1"
+    },
+    {
+      "min": 4000,
+      "stage": "B2.2"
+    }
   ],
   "speakingTasks": [
-    {"id": "intro", "promptAr": "عرّف بنفسك: اسمك، ومن أين أنت، وأين تسكن، وماذا تعمل.", "promptEn": "Introduce yourself: your name, where you are from, where you live and what you do.", "maxSec": 90},
-    {"id": "describe", "promptAr": "صف بيتك أو الحي الذي تسكن فيه لشخص لم يزره.", "promptEn": "Describe your home or your neighbourhood to someone who has never been there.", "maxSec": 90},
-    {"id": "opinion", "promptAr": "ما رأيك: هل التعلّم من الهاتف أفضل من التعلّم في صف؟ ولماذا؟", "promptEn": "Is learning on a phone better than learning in a classroom? Why?", "maxSec": 90}
-  ]
+    {
+      "id": "intro",
+      "promptAr": "عرّف بنفسك: اسمك، ومن أين أنت، وأين تسكن، وماذا تعمل.",
+      "promptEn": "Introduce yourself: your name, where you are from, where you live and what you do.",
+      "maxSec": 90
+    },
+    {
+      "id": "describe",
+      "promptAr": "صف بيتك أو الحي الذي تسكن فيه لشخص لم يزره.",
+      "promptEn": "Describe your home or your neighbourhood to someone who has never been there.",
+      "maxSec": 90
+    },
+    {
+      "id": "opinion",
+      "promptAr": "ما رأيك: هل التعلّم من الهاتف أفضل من التعلّم في صف؟ ولماذا؟",
+      "promptEn": "Is learning on a phone better than learning in a classroom? Why?",
+      "maxSec": 90
+    }
+  ],
+  "listening": [
+    {
+      "stage": "Pre-A1",
+      "source": "pre_a1.u08.t2",
+      "transcript": "Shopkeeper: Hello! Can I help you?\nOmar: I'm looking for a bag for my son.\nShopkeeper: What about this one? It's blue.\nOmar: Can I see it? ... It's small. Do you have a bigger one?\nShopkeeper: Sorry, we don't have a bigger blue one. There's this black one.\nOmar: How much is it?\nShopkeeper: It's sixty shekels.\nOmar: That's expensive. Hmm ... OK, I'll take it. Can I pay by card?\nShopkeeper: Sorry, cash, please.\nOmar: OK. Here you are.\nShopkeeper: Thank you. Your change.",
+      "questions": [
+        {
+          "q": "لمن الحقيبة التي يبحث عنها عمر؟",
+          "options": [
+            "لابنه",
+            "لنفسه",
+            "لزوجته"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "ما مشكلة الحقيبة الزرقاء؟",
+          "options": [
+            "صغيرة",
+            "مكسورة",
+            "غالية"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "كيف دفع عمر؟",
+          "options": [
+            "نقداً",
+            "لم يدفع",
+            "بالبطاقة"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "stage": "A1",
+      "source": "a1.u08.t2",
+      "transcript": "Rana: You look tired, Hassan. What's the matter?\nHassan: My back hurts. I carried boxes all day yesterday.\nRana: Oh no! You should see a doctor.\nHassan: I'd like to see a doctor, but I don't have an appointment.\nRana: Call the clinic now. Ask for an appointment today.\nHassan: Good idea. ... OK, at four o'clock.\nRana: Great. You shouldn't carry heavy things this week. I hope you feel better.\nHassan: Thanks, Rana.\nRana: Hassan! It's Thursday now. How's your back?\nHassan: I feel much better now, thank you!",
+      "questions": [
+        {
+          "q": "لماذا يؤلم ظهر حسن؟",
+          "options": [
+            "He slept badly.",
+            "He carried boxes all day.",
+            "He played football."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "متى موعده عند الطبيب؟",
+          "options": [
+            "At four o'clock",
+            "At two o'clock",
+            "Tomorrow"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "كيف حاله يوم الخميس؟",
+          "options": [
+            "Worse",
+            "Much better",
+            "The same"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "stage": "A2.1",
+      "source": "a2_1.u08.t2",
+      "transcript": "Receptionist: Good morning, Al-Amal Clinic.\nOmar: Hello. I have an appointment with Dr Hassan tomorrow at nine. I'm afraid I need to cancel.\nReceptionist: No problem. Would you like another day?\nOmar: Yes. Can we put it off until next week?\nReceptionist: Is Monday at four OK for you?\nOmar: I'm busy then. How about Tuesday morning?\nReceptionist: Tuesday at ten.\nOmar: That suits me. Thank you.\n(Tuesday, 10:15)\nOmar: Sorry I'm late! The traffic was terrible.\nReceptionist: Don't worry. The doctor is running late too.",
+      "questions": [
+        {
+          "q": "Why does Omar call the clinic?",
+          "options": [
+            "To cancel and move his appointment",
+            "To make a first appointment",
+            "To ask about medicine"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When is his new appointment?",
+          "options": [
+            "Monday at four",
+            "Tomorrow at nine",
+            "Tuesday at ten"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why was Omar late?",
+          "options": [
+            "He forgot.",
+            "His bus didn't come.",
+            "The traffic was terrible."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "stage": "B1.1",
+      "source": "b1_1.u08.t2",
+      "transcript": "Adam: How are weddings different now from when you were young?\nHuda: How should I put it ... In the past, the whole neighbourhood would come, and the celebration lasted a week. Nowadays weddings are smaller, whereas the costs are much higher!\nAdam: Is there a special reason for the henna night?\nHuda: It's hard to explain, but it's the bride's night with her family and friends. They sing old songs.\nAdam: Do young people still sing them?\nHuda: Some do. We should keep our traditions alive. Do you have something similar in your culture?\nAdam: We have a party before the wedding, but no henna.",
+      "questions": [
+        {
+          "q": "How have weddings changed?",
+          "options": [
+            "The same as before",
+            "Smaller but more expensive",
+            "Bigger and cheaper"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the henna night?",
+          "options": [
+            "The groom's party",
+            "A party after the wedding",
+            "The bride's night with her family and friends"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Adam's culture have?",
+          "options": [
+            "A henna night",
+            "A party before the wedding, but no henna",
+            "No celebration before the wedding"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "stage": "B2.1",
+      "source": "b2_1.u08.t2",
+      "transcript": "Adam: I'm not happy, Karim. You opened the shop late three times this week.\nKarim: Let's not get personal. You don't know what's happening at home.\nAdam: You're right, I'm sorry. I understand your frustration. Can you tell me?\nKarim: My mother is ill. I take her to the clinic in the morning.\nAdam: I didn't know. Let's focus on the way forward. What if you opened at ten on those days, and I came in early?\nKarim: That's fair. In return, I'll stay late in the evenings.\nAdam: So, if I've understood correctly, I open on clinic days, and you close every day.\nKarim: Exactly. A win-win situation.\nAdam: Good. And next time, just tell me.",
+      "questions": [
+        {
+          "q": "Why has Karim been opening late?",
+          "options": [
+            "He has another job.",
+            "He oversleeps.",
+            "He takes his mother to the clinic."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What arrangement do they agree on?",
+          "options": [
+            "They close the shop in the mornings.",
+            "Adam opens on clinic days; Karim closes every day.",
+            "Karim works only in the evenings."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Adam ask for 'next time'?",
+          "options": [
+            "A doctor's note",
+            "That Karim just tells him",
+            "That Karim finds a replacement"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "listeningPassMin": 2,
+  "stageOrder": [
+    "Pre-A1",
+    "A1",
+    "A2.1",
+    "A2.2",
+    "B1.1",
+    "B1.2",
+    "B2.1",
+    "B2.2"
+  ],
+  "_doc_listening": "الاستماع: نص من آخر وحدة في كل مستوى (من الأسهل)، 3 أسئلة، والنص مفهوم بإجابتين صحيحتين. يتوقف عند أول نص لم يُفهم. البداية المقترحة = الأدنى بين المفردات والاستماع."
 }

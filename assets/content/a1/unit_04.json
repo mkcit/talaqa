@@ -65,7 +65,7 @@
       "text_en": "medium",
       "meaning_ar": "متوسط",
       "function": "describing",
-      "cefr": "A1",
+      "cefr": "B1",
       "freqBand": 2,
       "audio": "audio/a1/u04/c03.opus",
       "image": null,
@@ -156,7 +156,7 @@
       "text_en": "It's cheaper than ...",
       "meaning_ar": "إنه أرخص من ...",
       "function": "opinion",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 2,
       "audio": "audio/a1/u04/c10.opus",
       "image": null,
@@ -182,7 +182,7 @@
       "text_en": "It's good quality.",
       "meaning_ar": "جودته جيدة.",
       "function": "opinion",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 2,
       "audio": "audio/a1/u04/c12.opus",
       "image": null,
@@ -195,7 +195,7 @@
       "text_en": "Is there a discount?",
       "meaning_ar": "هل يوجد خصم؟",
       "function": "asking",
-      "cefr": "A1",
+      "cefr": "B1",
       "freqBand": 2,
       "audio": "audio/a1/u04/c13.opus",
       "image": null,
@@ -208,7 +208,7 @@
       "text_en": "Can you make it cheaper?",
       "meaning_ar": "هل يمكنك أن تخفّض السعر؟",
       "function": "request",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 2,
       "audio": "audio/a1/u04/c14.opus",
       "image": null,
@@ -234,7 +234,7 @@
       "text_en": "That's my last price.",
       "meaning_ar": "هذا آخر سعر.",
       "function": "reacting",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 3,
       "audio": "audio/a1/u04/c16.opus",
       "image": null,
@@ -247,7 +247,7 @@
       "text_en": "OK, deal.",
       "meaning_ar": "حسناً، اتفقنا.",
       "function": "reacting",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 2,
       "audio": "audio/a1/u04/c17.opus",
       "image": null,
@@ -286,7 +286,7 @@
       "text_en": "It fits well.",
       "meaning_ar": "مقاسه مناسب.",
       "function": "describing",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 2,
       "audio": "audio/a1/u04/c20.opus",
       "image": null,
@@ -312,7 +312,7 @@
       "text_en": "by card or cash",
       "meaning_ar": "بالبطاقة أو نقداً",
       "function": "describing",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 2,
       "audio": "audio/a1/u04/c22.opus",
       "image": null,
@@ -338,7 +338,7 @@
       "text_en": "with the receipt",
       "meaning_ar": "مع الإيصال",
       "function": "describing",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 3,
       "audio": "audio/a1/u04/c24.opus",
       "image": null,
@@ -351,7 +351,7 @@
       "text_en": "I prefer this one.",
       "meaning_ar": "أفضّل هذا.",
       "function": "opinion",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 2,
       "audio": "audio/a1/u04/c25.opus",
       "image": null,
@@ -407,6 +407,12 @@
           ],
           "answer": 1
         }
+      ],
+      "glossary": [
+        {
+          "en": "hundred",
+          "ar": "مئة"
+        }
       ]
     },
     {
@@ -450,6 +456,16 @@
             "She can't change them."
           ],
           "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "low",
+          "ar": "منخفض"
+        },
+        {
+          "en": "sandals",
+          "ar": "صندل"
         }
       ]
     }

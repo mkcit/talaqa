@@ -39,7 +39,7 @@
       "text_en": "It tastes delicious.",
       "meaning_ar": "طعمه لذيذ.",
       "function": "opinion",
-      "cefr": "A2",
+      "cefr": "B1",
       "freqBand": 1,
       "audio": "audio/a2_1/u05/c01.opus",
       "image": null,
@@ -52,7 +52,7 @@
       "text_en": "It's a bit too spicy.",
       "meaning_ar": "إنه حار قليلاً أكثر من اللازم.",
       "function": "opinion",
-      "cefr": "A2",
+      "cefr": "B1",
       "freqBand": 2,
       "audio": "audio/a2_1/u05/c02.opus",
       "image": null,
@@ -260,7 +260,7 @@
       "text_en": "What do you recommend?",
       "meaning_ar": "بماذا تنصح؟",
       "function": "asking",
-      "cefr": "A2",
+      "cefr": "B1",
       "freqBand": 2,
       "audio": "audio/a2_1/u05/c18.opus",
       "image": null,
@@ -299,7 +299,7 @@
       "text_en": "It smells amazing!",
       "meaning_ar": "رائحته رائعة!",
       "function": "reacting",
-      "cefr": "A2",
+      "cefr": "B1",
       "freqBand": 2,
       "audio": "audio/a2_1/u05/c21.opus",
       "image": null,
@@ -405,6 +405,20 @@
           ],
           "answer": 2
         }
+      ],
+      "glossary": [
+        {
+          "en": "eggplant",
+          "ar": "باذنجان"
+        },
+        {
+          "en": "pot",
+          "ar": "قِدر"
+        },
+        {
+          "en": "upside down",
+          "ar": "مقلوباً"
+        }
       ]
     },
     {
@@ -447,6 +461,16 @@
             "They don't have juice."
           ],
           "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "grill",
+          "ar": "مشاوي"
+        },
+        {
+          "en": "lentil",
+          "ar": "عدس"
         }
       ]
     }

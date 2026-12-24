@@ -454,6 +454,12 @@
           ],
           "answer": 0
         }
+      ],
+      "glossary": [
+        {
+          "en": "infrastructure",
+          "ar": "البنية التحتية"
+        }
       ]
     },
     {
@@ -502,6 +508,12 @@
             "They will discuss it again tomorrow."
           ],
           "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "app",
+          "ar": "تطبيق"
         }
       ]
     }

@@ -91,7 +91,7 @@
       "text_en": "I've got a sore throat.",
       "meaning_ar": "عندي التهاب حلق.",
       "function": "describing",
-      "cefr": "A1",
+      "cefr": "B2",
       "freqBand": 2,
       "audio": "audio/a1/u08/c05.opus",
       "image": null,
@@ -130,7 +130,7 @@
       "text_en": "since yesterday",
       "meaning_ar": "منذ أمس",
       "function": "describing",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 2,
       "audio": "audio/a1/u08/c08.opus",
       "image": null,
@@ -169,7 +169,7 @@
       "text_en": "Do you have an appointment?",
       "meaning_ar": "هل لديك موعد؟",
       "function": "asking",
-      "cefr": "A1",
+      "cefr": "A2",
       "freqBand": 2,
       "audio": "audio/a1/u08/c11.opus",
       "image": null,
@@ -208,7 +208,7 @@
       "text_en": "It's nothing serious.",
       "meaning_ar": "ليس شيئاً خطيراً.",
       "function": "reacting",
-      "cefr": "A1",
+      "cefr": "B1",
       "freqBand": 3,
       "audio": "audio/a1/u08/c14.opus",
       "image": null,
@@ -221,7 +221,7 @@
       "text_en": "You should rest.",
       "meaning_ar": "يجب أن ترتاح.",
       "function": "advice",
-      "cefr": "A1",
+      "cefr": "B1",
       "freqBand": 2,
       "audio": "audio/a1/u08/c15.opus",
       "image": null,
@@ -351,7 +351,7 @@
       "text_en": "Is it serious?",
       "meaning_ar": "هل الأمر خطير؟",
       "function": "asking",
-      "cefr": "A1",
+      "cefr": "B1",
       "freqBand": 2,
       "audio": "audio/a1/u08/c25.opus",
       "image": null,
@@ -455,6 +455,12 @@
             "The same"
           ],
           "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "clinic",
+          "ar": "عيادة"
         }
       ]
     }

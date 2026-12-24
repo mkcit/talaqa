@@ -156,7 +156,7 @@
       "text_en": "It's quite small, but cosy.",
       "meaning_ar": "صغير نوعاً ما لكنه دافئ ومريح.",
       "function": "opinion",
-      "cefr": "A2",
+      "cefr": "B2",
       "freqBand": 3,
       "audio": "audio/a2_1/u07/c10.opus",
       "image": null,
@@ -221,7 +221,7 @@
       "text_en": "do the laundry",
       "meaning_ar": "يغسل الملابس",
       "function": "describing",
-      "cefr": "A2",
+      "cefr": "B2",
       "freqBand": 2,
       "audio": "audio/a2_1/u07/c15.opus",
       "image": null,
@@ -247,7 +247,7 @@
       "text_en": "take out the rubbish",
       "meaning_ar": "يُخرج القمامة",
       "function": "describing",
-      "cefr": "A2",
+      "cefr": "B1",
       "freqBand": 2,
       "audio": "audio/a2_1/u07/c17.opus",
       "image": null,
@@ -452,6 +452,16 @@
             "Washing the dishes"
           ],
           "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "housework",
+          "ar": "أعمال البيت"
+        },
+        {
+          "en": "iron",
+          "ar": "يكوي"
         }
       ]
     }

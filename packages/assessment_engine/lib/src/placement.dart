@@ -9,6 +9,14 @@ class PlacementTask {
   final int maxSec;
 }
 
+/// نص استماع في اختبار تحديد المستوى، بمستواه وأسئلته.
+class ListeningItem {
+  const ListeningItem({required this.stage, required this.transcript, required this.questions});
+  final String stage;
+  final String transcript;
+  final List<({String q, List<String> options, int answer})> questions;
+}
+
 /// إعدادات اختبار تحديد المستوى من assets/config/placement.json.
 class PlacementConfig {
   PlacementConfig({
@@ -18,6 +26,9 @@ class PlacementConfig {
     required this.maxFalseAlarmRate,
     required this.stageByVocab,
     required this.speakingTasks,
+    this.listening = const [],
+    this.listeningPassMin = 2,
+    this.stageOrder = const [],
   }) : items = _mix([...bands.expand((b) => b), ...pseudowords]);
 
   final int bandSize;
@@ -26,6 +37,15 @@ class PlacementConfig {
   final double maxFalseAlarmRate;
   final List<({int min, String stage})> stageByVocab;
   final List<PlacementTask> speakingTasks;
+
+  /// نصوص الاستماع من الأسهل للأصعب؛ يتوقف الاختبار عند أول نص لم يُفهم.
+  final List<ListeningItem> listening;
+
+  /// أقل عدد إجابات صحيحة ليُعدّ النص مفهوماً.
+  final int listeningPassMin;
+
+  /// ترتيب المراحل من الأدنى للأعلى، لأخذ الأدنى بين المفردات والاستماع.
+  final List<String> stageOrder;
 
   /// البنود بترتيب ممزوج ثابت (بذرة ثابتة) حتى يتكرر الاختبار نفسه.
   final List<String> items;
@@ -58,8 +78,39 @@ class PlacementConfig {
             maxSec: (t['maxSec'] as num).toInt(),
           ),
       ],
+      listening: [
+        for (final l in (j['listening'] as List<dynamic>? ?? const []))
+          ListeningItem(
+            stage: l['stage'] as String,
+            transcript: l['transcript'] as String,
+            questions: [
+              for (final q in l['questions'] as List)
+                (q: q['q'] as String, options: [for (final o in q['options'] as List) o as String], answer: q['answer'] as int),
+            ],
+          ),
+      ],
+      listeningPassMin: (j['listeningPassMin'] as num?)?.toInt() ?? 2,
+      stageOrder: [for (final s in (j['stageOrder'] as List<dynamic>? ?? const [])) s as String],
     );
   }
+}
+
+/// مستوى الاستماع: أعلى نص فُهم قبل أول نص لم يُفهم. [correct] عدد الصحيح لكل نص أُجيب عنه بالترتيب.
+String scoreListening(List<int> correct, PlacementConfig c) {
+  var stage = c.listening.first.stage;
+  for (final (i, n) in correct.indexed) {
+    if (n < c.listeningPassMin) break;
+    stage = c.listening[i].stage;
+  }
+  return stage;
+}
+
+/// البداية المقترحة: الأدنى بين المفردات والاستماع، فالبداية الأسهل أقل ضرراً من الأصعب.
+String combinedStage(String vocab, String? listening, PlacementConfig c) {
+  if (listening == null || c.stageOrder.isEmpty) return vocab;
+  final a = c.stageOrder.indexOf(vocab), b = c.stageOrder.indexOf(listening);
+  if (a < 0 || b < 0) return vocab;
+  return c.stageOrder[math.min(a, b)];
 }
 
 class VocabularyResult {

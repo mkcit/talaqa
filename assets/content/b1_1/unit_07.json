@@ -182,7 +182,7 @@
       "text_en": "The main drawback is ...",
       "meaning_ar": "العيب الرئيسي هو ...",
       "function": "opinion",
-      "cefr": "B1",
+      "cefr": "C1",
       "freqBand": 3,
       "audio": "audio/b1_1/u07/c12.opus",
       "image": null,
@@ -247,7 +247,7 @@
       "text_en": "My account was hacked.",
       "meaning_ar": "اختُرق حسابي.",
       "function": "describing",
-      "cefr": "B1",
+      "cefr": "C1",
       "freqBand": 2,
       "audio": "audio/b1_1/u07/c17.opus",
       "image": null,
@@ -273,7 +273,7 @@
       "text_en": "It's not very user-friendly.",
       "meaning_ar": "ليس سهل الاستعمال.",
       "function": "opinion",
-      "cefr": "B1",
+      "cefr": "B2",
       "freqBand": 3,
       "audio": "audio/b1_1/u07/c19.opus",
       "image": null,
@@ -455,6 +455,12 @@
             "Clear rules at home"
           ],
           "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "login",
+          "ar": "تسجيل الدخول"
         }
       ]
     }

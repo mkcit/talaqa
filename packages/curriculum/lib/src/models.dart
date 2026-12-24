@@ -98,6 +98,7 @@ class InputText {
     required this.transcript,
     required this.targetChunkIds,
     this.questions = const [],
+    this.glossary = const [],
   });
 
   factory InputText.fromJson(Map<String, dynamic> j) => InputText(
@@ -108,6 +109,10 @@ class InputText {
         transcript: j['transcript'] as String,
         targetChunkIds: _strings(j['targetChunkIds']),
         questions: _objects(j['questions'], ComprehensionQuestion.fromJson),
+        glossary: [
+          for (final g in (j['glossary'] as List<dynamic>? ?? const []))
+            (en: (g as Map)['en'] as String, ar: g['ar'] as String),
+        ],
       );
 
   final String id;
@@ -119,6 +124,9 @@ class InputText {
 
   /// أسئلة الفهم بعد الاستماع.
   final List<ComprehensionQuestion> questions;
+
+  /// كلمات في النص أعلى من مستواه وليست من عبارات الوحدة، بمعناها.
+  final List<({String en, String ar})> glossary;
 
   /// قائمة كلمات النص تُشتق منه، فلا تُحفظ نسخة قد تختلف عنه.
   Set<String> get wordList => wordSet(transcript);

@@ -182,7 +182,7 @@
       "text_en": "Is there a discount?",
       "meaning_ar": "هل يوجد خصم؟",
       "function": "asking",
-      "cefr": "A2",
+      "cefr": "B1",
       "freqBand": 2,
       "audio": "audio/a2_1/u06/c12.opus",
       "image": null,
@@ -444,6 +444,12 @@
             "A bag"
           ],
           "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "kettle",
+          "ar": "غلاية"
         }
       ]
     }

@@ -240,7 +240,8 @@ abstract final class S {
   static String vocabEstimate(int n) => 'تقدير مفرداتك: نحو $n كلمة';
   static String startStage(String s) => 'المستوى المقترح للبداية: ${level(s)}';
   static const unreliable = 'قلتَ «أعرفها» لكثير من الكلمات المخترعة، فالتقدير غير موثوق. أعد الاختبار لاحقاً بتأنٍّ.';
-  static const placementNextSteps = 'هذا تقدير أوّلي من المفردات. ستكتمل صورة مستواك حين تقيّم مهام الكلام من «التقييمات المعلّقة»، ويظهر في «التقدم».';
+  static const placementNextSteps =
+      'هذا تقدير أوّلي من المفردات والاستماع. ستكتمل صورة مستواك حين تقيّم مهام الكلام من «التقييمات المعلّقة»، ويظهر في «التقدم».';
   static const done = 'تم';
   static const takePlacement = 'اضغط لإجراء اختبار تحديد المستوى';
   static String placementStage(String s) => 'تقدير البداية: ${level(s)}';
@@ -280,6 +281,12 @@ abstract final class S {
   static const statDays = 'أيام تعلّم';
   static const statBest = 'أطول سلسلة';
   static const statCards = 'عبارات في المراجعة';
+  static const listeningTitle = 'الاستماع';
+  static const listeningHint = 'استمع للحوار (مرتين إن شئت) ثم أجب. لا تُعرض الإجابة الصحيحة: الاختبار يقيس فقط. يتوقف هذا الجزء حين يصعب عليك النص.';
+  static String vocabLevel(String code) => 'المفردات: ${level(code)}';
+  static String listeningLevel(String code) => 'الاستماع: ${level(code)}';
+  static const listeningLowered = 'بدأنا من مستوى استماعك لأنه أدنى من مفرداتك: الفهم بالسمع هو أساس المحادثة.';
+  static const newWords = 'كلمات جديدة في النص';
   static const comprehensionTitle = 'هل فهمت؟';
   static const comprehensionHint = 'أجب بعد أن تستمع. جرّب أولاً دون قراءة النص.';
   static String comprehensionScore(int right, int total) => '$right من $total';

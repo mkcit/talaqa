@@ -1,5 +1,6 @@
 import 'package:assessment_engine/assessment_engine.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:session_engine/session_engine.dart' show fullTextOf;
 
 import '../../core/audio/audio_providers.dart';
 import '../../core/audio/audio_services.dart';
@@ -44,6 +45,16 @@ class _PlacementScreenState extends State<PlacementScreen> {
   final _recorded = <String>{};
   VocabularyResult? _vocab;
 
+  // الخطوات: 0 الهدف، 1 المفردات، 2 الاستماع، 3 الكلام، 4 النتيجة.
+  static const _listenStep = 2, _speakStep = 3, _resultStep_ = 4;
+
+  /// الاستماع ممكن إن وُجدت نصوصه وصوت يشغّلها.
+  bool get _hasListening => c.listening.isNotEmpty && widget.audio != null;
+  int _li = 0;
+  final _liPicked = <int, int>{};
+  final _liScores = <int>[];
+  String? _listening;
+
   PlacementConfig get c => widget.config;
 
   @override
@@ -58,7 +69,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
       _item++;
       if (_item == c.items.length) {
         _vocab = scoreVocabulary(_known, c);
-        _step = 2;
+        _step = _hasListening ? _listenStep : _speakStep;
       }
     });
   }
@@ -71,18 +82,54 @@ class _PlacementScreenState extends State<PlacementScreen> {
         _known.remove(c.items[_item]);
       case 1:
         _step = 0;
-      case 2 when _task > 0:
+      case _listenStep when _li > 0:
+        _li--;
+        _liScores.removeLast();
+        _liPicked.clear();
+      case _listenStep:
+        _toLastVocab();
+      case _speakStep when _task > 0:
         _task--;
-      case 2:
-        _step = 1;
-        _vocab = null;
-        _item = c.items.length - 1;
-        _known.remove(c.items[_item]);
+      case _speakStep when _hasListening:
+        _step = _listenStep;
+        _li = _liScores.length - 1;
+        _liScores.removeLast();
+        _liPicked.clear();
+        _listening = null;
+      case _speakStep:
+        _toLastVocab();
     }
   });
 
+  void _toLastVocab() {
+    _step = 1;
+    _vocab = null;
+    _item = c.items.length - 1;
+    _known.remove(c.items[_item]);
+  }
+
+  /// ينهي نص الاستماع الحالي: إن لم يُفهم أو كان الأخير، يُحسب المستوى ويُنتقل إلى الكلام.
+  void _nextListening() {
+    final item = c.listening[_li];
+    final right = [
+      for (final (i, q) in item.questions.indexed)
+        if (_liPicked[i] == q.answer) 1,
+    ].length;
+    widget.audio?.speaker.stop();
+    setState(() {
+      _liScores.add(right);
+      _liPicked.clear();
+      if (right < c.listeningPassMin || _li == c.listening.length - 1) {
+        _listening = scoreListening(_liScores, c);
+        _step = _speakStep;
+      } else {
+        _li++;
+      }
+    });
+  }
+
   /// زر الرجوع والسحب للخلف: سؤال سابق أثناء الاختبار، ومغادرة في البداية والنهاية.
-  bool get _inTest => _step == 1 || _step == 2;
+  bool get _inTest => _step >= 1 && _step <= _speakStep;
 
   Widget _previousButton() =>
       TextButton.icon(onPressed: _back, icon: const Icon(Icons.arrow_back_rounded), label: const Text(S.previous));
@@ -113,6 +160,8 @@ class _PlacementScreenState extends State<PlacementScreen> {
     if (mounted) setState(() => _recorded.add(task.id));
   }
 
+  String get _finalStage => combinedStage(_vocab!.stage, _listening, c);
+
   Future<void> _finish() async {
     final v = _vocab!;
     await widget.onComplete({
@@ -121,11 +170,14 @@ class _PlacementScreenState extends State<PlacementScreen> {
       'vocabEstimate': v.estimate.round(),
       'falseAlarmRate': v.falseAlarmRate,
       'reliable': v.reliable,
-      'stage': v.stage,
+      'stage': _finalStage,
+      'vocabStage': v.stage,
+      'listeningStage': ?_listening,
+      'listeningScores': _liScores,
       'knownItems': _known.toList(),
       'speakingTasks': _recorded.toList(),
     });
-    if (mounted) setState(() => _step = 3);
+    if (mounted) setState(() => _step = _resultStep_);
   }
 
   @override
@@ -142,12 +194,13 @@ class _PlacementScreenState extends State<PlacementScreen> {
           child: ListView(
             padding: const EdgeInsets.all(20),
             children: [
-              LinearProgressIndicator(value: (_step + 1) / 4),
+              LinearProgressIndicator(value: (_step + 1) / 5),
               const SizedBox(height: 20),
               switch (_step) {
                 0 => _goalStep(context),
                 1 => _vocabStep(context),
-                2 => _speakingStep(context),
+                _listenStep => _listeningStep(context),
+                _speakStep => _speakingStep(context),
                 _ => _resultStep(context),
               },
             ],
@@ -196,7 +249,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
         Card(
           child: Padding(
             padding: const EdgeInsets.symmetric(vertical: 40),
-            child: EnText(c.items[_item], style: theme.textTheme.displaySmall),
+            child: EnText(c.items[_item], style: theme.textTheme.displaySmall, center: true),
           ),
         ),
         Row(
@@ -217,6 +270,57 @@ class _PlacementScreenState extends State<PlacementScreen> {
               ),
             ),
           ],
+        ),
+        Align(alignment: AlignmentDirectional.centerStart, child: _previousButton()),
+      ],
+    );
+  }
+
+  Widget _listeningStep(BuildContext context) {
+    final theme = Theme.of(context);
+    final item = c.listening[_li];
+    final audio = widget.audio!;
+    bool ar(String t) => RegExp(r'[\u0600-\u06FF]').hasMatch(t);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      spacing: 12,
+      children: [
+        Text(S.listeningTitle, style: theme.textTheme.titleMedium),
+        Text(S.listeningHint, style: theme.textTheme.bodySmall),
+        Text(S.itemOf(_li + 1, c.listening.length), textAlign: TextAlign.center),
+        FilledButton.tonalIcon(
+          style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(56)),
+          onPressed: () => audio.speaker.speak(fullTextOf(item.transcript)),
+          icon: const Icon(Icons.volume_up_rounded),
+          label: const Text(S.listenAll),
+        ),
+        for (final (qi, q) in item.questions.indexed)
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(12),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                spacing: 6,
+                children: [
+                  ar(q.q) ? Text('${qi + 1}. ${q.q}', style: theme.textTheme.titleSmall) : EnText('${qi + 1}. ${q.q}'),
+                  for (final (oi, o) in q.options.indexed)
+                    // الاختبار يقيس: لا تُكشف الإجابة الصحيحة.
+                    Directionality(
+                      textDirection: ar(o) ? TextDirection.rtl : TextDirection.ltr,
+                      child: ChoiceChip(
+                        label: SizedBox(width: double.infinity, child: Text(o)),
+                        selected: _liPicked[qi] == oi,
+                        onSelected: (_) => setState(() => _liPicked[qi] = oi),
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ),
+        FilledButton(
+          style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(52)),
+          onPressed: _liPicked.length == item.questions.length ? _nextListening : null,
+          child: const Text(S.next),
         ),
         Align(alignment: AlignmentDirectional.centerStart, child: _previousButton()),
       ],
@@ -279,7 +383,10 @@ class _PlacementScreenState extends State<PlacementScreen> {
       children: [
         Text(S.placementResult, style: theme.textTheme.titleLarge),
         Text(S.vocabEstimate((v.estimate / 50).round() * 50)),
-        Text(S.startStage(v.stage), style: theme.textTheme.titleMedium?.copyWith(color: theme.colorScheme.primary)),
+        Text(S.vocabLevel(v.stage)),
+        if (_listening case final l?) Text(S.listeningLevel(l)),
+        Text(S.startStage(_finalStage), style: theme.textTheme.titleMedium?.copyWith(color: theme.colorScheme.primary)),
+        if (_listening != null && _finalStage != v.stage) Text(S.listeningLowered, style: theme.textTheme.bodySmall),
         if (!v.reliable) Text(S.unreliable, style: TextStyle(color: theme.colorScheme.error)),
         const Text(S.placementNextSteps),
         const SizedBox(height: 8),
@@ -288,10 +395,10 @@ class _PlacementScreenState extends State<PlacementScreen> {
             style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(52)),
             onPressed: () async {
               final navigator = Navigator.of(context);
-              await widget.onStartAt!(v.stage);
+              await widget.onStartAt!(_finalStage);
               navigator.pop();
             },
-            child: Text(S.startAtStage(v.stage)),
+            child: Text(S.startAtStage(_finalStage)),
           ),
         OutlinedButton(
           style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(48)),

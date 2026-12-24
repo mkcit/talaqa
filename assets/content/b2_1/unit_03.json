@@ -104,7 +104,7 @@
       "text_en": "tailor ... to ...",
       "meaning_ar": "يكيّف ... لـ ...",
       "function": "describing",
-      "cefr": "B2",
+      "cefr": "C1",
       "freqBand": 3,
       "audio": "audio/b2_1/u03/c06.opus",
       "image": null,
@@ -286,7 +286,7 @@
       "text_en": "I'd be wary of ...",
       "meaning_ar": "سأكون حذراً من ...",
       "function": "opinion",
-      "cefr": "B2",
+      "cefr": "C1",
       "freqBand": 3,
       "audio": "audio/b2_1/u03/c20.opus",
       "image": null,
@@ -404,6 +404,16 @@
             "It is a tool, not the goal."
           ],
           "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "ministry",
+          "ar": "وزارة"
+        },
+        {
+          "en": "offline",
+          "ar": "دون اتصال بالإنترنت"
         }
       ]
     },

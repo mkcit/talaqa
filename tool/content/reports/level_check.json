@@ -1,0 +1,2287 @@
+{
+ "source": "CEFR-J Wordlist 1.5 + Octanove C1/C2",
+ "target": 0.95,
+ "stages": {
+  "pre_a1": {
+   "texts": [
+    {
+     "id": "pre_a1.u01.t1",
+     "tokens": 43,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "pre_a1.u01.t2",
+     "tokens": 48,
+     "coverage": 0.938,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "understand"
+     ],
+     "unknown": [
+      "goodbye"
+     ]
+    },
+    {
+     "id": "pre_a1.u02.t1",
+     "tokens": 38,
+     "coverage": 0.974,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "slowly"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "pre_a1.u02.t2",
+     "tokens": 55,
+     "coverage": 0.982,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "count"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "pre_a1.u03.t1",
+     "tokens": 59,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "pre_a1.u03.t2",
+     "tokens": 66,
+     "coverage": 0.985,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "married"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "pre_a1.u04.t1",
+     "tokens": 52,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "pre_a1.u04.t2",
+     "tokens": 60,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "pre_a1.u05.t1",
+     "tokens": 44,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "pre_a1.u05.t2",
+     "tokens": 62,
+     "coverage": 0.984,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "thirsty"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "pre_a1.u06.t1",
+     "tokens": 61,
+     "coverage": 0.967,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "balcony"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "pre_a1.u06.t2",
+     "tokens": 64,
+     "coverage": 0.969,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "next"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "pre_a1.u07.t1",
+     "tokens": 44,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "pre_a1.u07.t2",
+     "tokens": 53,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "pre_a1.u08.t1",
+     "tokens": 62,
+     "coverage": 0.952,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "cheap",
+      "kilo"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "pre_a1.u08.t2",
+     "tokens": 77,
+     "coverage": 0.987,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "cash"
+     ],
+     "unknown": []
+    }
+   ],
+   "chunks_above": [
+    {
+     "id": "pre_a1.u01.c21",
+     "text": "I don't understand.",
+     "level": "A2",
+     "words": [
+      "understand"
+     ]
+    },
+    {
+     "id": "pre_a1.u02.c09",
+     "text": "Slowly, please.",
+     "level": "A2",
+     "words": [
+      "slowly"
+     ]
+    },
+    {
+     "id": "pre_a1.u02.c15",
+     "text": "a hundred",
+     "level": "A2",
+     "words": [
+      "hundred"
+     ]
+    },
+    {
+     "id": "pre_a1.u02.c26",
+     "text": "Let me count.",
+     "level": "A2",
+     "words": [
+      "count"
+     ]
+    },
+    {
+     "id": "pre_a1.u03.c15",
+     "text": "Are you married?",
+     "level": "A2",
+     "words": [
+      "married"
+     ]
+    },
+    {
+     "id": "pre_a1.u05.c14",
+     "text": "I'm thirsty.",
+     "level": "A2",
+     "words": [
+      "thirsty"
+     ]
+    },
+    {
+     "id": "pre_a1.u06.c16",
+     "text": "a balcony",
+     "level": "A2",
+     "words": [
+      "balcony"
+     ]
+    },
+    {
+     "id": "pre_a1.u06.c19",
+     "text": "It's next to ...",
+     "level": "A2",
+     "words": [
+      "next"
+     ]
+    },
+    {
+     "id": "pre_a1.u08.c08",
+     "text": "That's cheap.",
+     "level": "A2",
+     "words": [
+      "cheap"
+     ]
+    },
+    {
+     "id": "pre_a1.u08.c10",
+     "text": "a kilo of ...",
+     "level": "A2",
+     "words": [
+      "kilo"
+     ]
+    },
+    {
+     "id": "pre_a1.u08.c16",
+     "text": "Cash, please.",
+     "level": "A2",
+     "words": [
+      "cash"
+     ]
+    }
+   ],
+   "words_above": [
+    [
+     "balcony",
+     2
+    ],
+    [
+     "next",
+     2
+    ],
+    [
+     "kilo",
+     2
+    ],
+    [
+     "understand",
+     1
+    ],
+    [
+     "slowly",
+     1
+    ],
+    [
+     "count",
+     1
+    ],
+    [
+     "married",
+     1
+    ],
+    [
+     "thirsty",
+     1
+    ],
+    [
+     "cheap",
+     1
+    ],
+    [
+     "cash",
+     1
+    ]
+   ],
+   "unknown": [
+    [
+     "goodbye",
+     2
+    ]
+   ]
+  },
+  "a1": {
+   "texts": [
+    {
+     "id": "a1.u01.t1",
+     "tokens": 110,
+     "coverage": 0.982,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "foot",
+      "sometimes"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u01.t2",
+     "tokens": 95,
+     "coverage": 0.958,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "foot",
+      "market",
+      "slowly",
+      "sometimes"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u02.t1",
+     "tokens": 88,
+     "coverage": 0.989,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "trust"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u02.t2",
+     "tokens": 80,
+     "coverage": 0.975,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "bit",
+      "married"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u03.t1",
+     "tokens": 87,
+     "coverage": 0.931,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "grilled",
+      "menu",
+      "onions",
+      "recommend",
+      "spicy",
+      "without"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u03.t2",
+     "tokens": 71,
+     "coverage": 0.93,
+     "coverage_taught": 0.986,
+     "untaught": [
+      "hundred"
+     ],
+     "above": [
+      "bill",
+      "dessert",
+      "hundred",
+      "included",
+      "service"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u04.t1",
+     "tokens": 96,
+     "coverage": 0.927,
+     "coverage_taught": 0.99,
+     "untaught": [
+      "hundred"
+     ],
+     "above": [
+      "cash",
+      "fits",
+      "hundred",
+      "medium",
+      "quality"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u04.t2",
+     "tokens": 72,
+     "coverage": 0.847,
+     "coverage_taught": 0.972,
+     "untaught": [
+      "low",
+      "sandals"
+     ],
+     "above": [
+      "cheaper",
+      "deal",
+      "discount",
+      "last",
+      "low",
+      "prefer",
+      "quality",
+      "receipt",
+      "sandals",
+      "within"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u05.t1",
+     "tokens": 96,
+     "coverage": 0.875,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "bakery",
+      "far",
+      "foot",
+      "mosque",
+      "next",
+      "opposite",
+      "pharmacy",
+      "traffic"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u05.t2",
+     "tokens": 98,
+     "coverage": 0.969,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "far",
+      "lost",
+      "opposite"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u06.t1",
+     "tokens": 86,
+     "coverage": 0.942,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "degrees",
+      "heat",
+      "season",
+      "windy"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u06.t2",
+     "tokens": 97,
+     "coverage": 0.969,
+     "coverage_taught": 0.99,
+     "untaught": [
+      "especially"
+     ],
+     "above": [
+      "degrees",
+      "especially",
+      "windy"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u07.t1",
+     "tokens": 91,
+     "coverage": 0.967,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "relax",
+      "sounds",
+      "twice"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u07.t2",
+     "tokens": 85,
+     "coverage": 0.953,
+     "coverage_taught": 0.965,
+     "untaught": [
+      "market",
+      "north",
+      "road"
+     ],
+     "above": [
+      "last",
+      "market",
+      "north",
+      "road"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u08.t1",
+     "tokens": 96,
+     "coverage": 0.938,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "rest",
+      "serious",
+      "since",
+      "sore",
+      "throat"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a1.u08.t2",
+     "tokens": 76,
+     "coverage": 0.961,
+     "coverage_taught": 0.987,
+     "untaught": [
+      "clinic"
+     ],
+     "above": [
+      "appointment",
+      "clinic"
+     ],
+     "unknown": []
+    }
+   ],
+   "chunks_above": [
+    {
+     "id": "a1.u01.c12",
+     "text": "I sometimes ...",
+     "level": "B1",
+     "words": [
+      "sometimes"
+     ]
+    },
+    {
+     "id": "a1.u01.c21",
+     "text": "on foot",
+     "level": "B1",
+     "words": [
+      "foot"
+     ]
+    },
+    {
+     "id": "a1.u01.c27",
+     "text": "Can you speak slowly, please?",
+     "level": "A2",
+     "words": [
+      "slowly"
+     ]
+    },
+    {
+     "id": "a1.u02.c09",
+     "text": "He's a bit quiet.",
+     "level": "A2",
+     "words": [
+      "bit"
+     ]
+    },
+    {
+     "id": "a1.u02.c19",
+     "text": "I trust him.",
+     "level": "A2",
+     "words": [
+      "trust"
+     ]
+    },
+    {
+     "id": "a1.u02.c21",
+     "text": "Is he married?",
+     "level": "A2",
+     "words": [
+      "married"
+     ]
+    },
+    {
+     "id": "a1.u03.c02",
+     "text": "Can I see the menu?",
+     "level": "A2",
+     "words": [
+      "menu"
+     ]
+    },
+    {
+     "id": "a1.u03.c07",
+     "text": "What do you recommend?",
+     "level": "B1",
+     "words": [
+      "recommend"
+     ]
+    },
+    {
+     "id": "a1.u03.c09",
+     "text": "Is it spicy?",
+     "level": "B1",
+     "words": [
+      "spicy"
+     ]
+    },
+    {
+     "id": "a1.u03.c10",
+     "text": "without onions",
+     "level": "A2",
+     "words": [
+      "without",
+      "onions"
+     ]
+    },
+    {
+     "id": "a1.u03.c18",
+     "text": "Could we have the bill, please?",
+     "level": "A2",
+     "words": [
+      "bill"
+     ]
+    },
+    {
+     "id": "a1.u03.c19",
+     "text": "Is service included?",
+     "level": "B1",
+     "words": [
+      "service",
+      "included"
+     ]
+    },
+    {
+     "id": "a1.u03.c23",
+     "text": "Something for dessert?",
+     "level": "A2",
+     "words": [
+      "dessert"
+     ]
+    },
+    {
+     "id": "a1.u04.c03",
+     "text": "medium",
+     "level": "B1",
+     "words": [
+      "medium"
+     ]
+    },
+    {
+     "id": "a1.u04.c10",
+     "text": "It's cheaper than ...",
+     "level": "A2",
+     "words": [
+      "cheaper"
+     ]
+    },
+    {
+     "id": "a1.u04.c12",
+     "text": "It's good quality.",
+     "level": "A2",
+     "words": [
+      "quality"
+     ]
+    },
+    {
+     "id": "a1.u04.c13",
+     "text": "Is there a discount?",
+     "level": "B1",
+     "words": [
+      "discount"
+     ]
+    },
+    {
+     "id": "a1.u04.c14",
+     "text": "Can you make it cheaper?",
+     "level": "A2",
+     "words": [
+      "cheaper"
+     ]
+    },
+    {
+     "id": "a1.u04.c16",
+     "text": "That's my last price.",
+     "level": "A2",
+     "words": [
+      "last"
+     ]
+    },
+    {
+     "id": "a1.u04.c17",
+     "text": "OK, deal.",
+     "level": "A2",
+     "words": [
+      "deal"
+     ]
+    },
+    {
+     "id": "a1.u04.c20",
+     "text": "It fits well.",
+     "level": "A2",
+     "words": [
+      "fits"
+     ]
+    },
+    {
+     "id": "a1.u04.c22",
+     "text": "by card or cash",
+     "level": "A2",
+     "words": [
+      "cash"
+     ]
+    },
+    {
+     "id": "a1.u04.c24",
+     "text": "with the receipt",
+     "level": "A2",
+     "words": [
+      "receipt"
+     ]
+    },
+    {
+     "id": "a1.u04.c25",
+     "text": "I prefer this one.",
+     "level": "A2",
+     "words": [
+      "prefer"
+     ]
+    },
+    {
+     "id": "a1.u05.c07",
+     "text": "at the traffic lights",
+     "level": "A2",
+     "words": [
+      "traffic"
+     ]
+    },
+    {
+     "id": "a1.u05.c09",
+     "text": "It's next to ...",
+     "level": "A2",
+     "words": [
+      "next"
+     ]
+    },
+    {
+     "id": "a1.u05.c10",
+     "text": "It's opposite ...",
+     "level": "A2",
+     "words": [
+      "opposite"
+     ]
+    },
+    {
+     "id": "a1.u05.c13",
+     "text": "Is it far?",
+     "level": "A2",
+     "words": [
+      "far"
+     ]
+    },
+    {
+     "id": "a1.u05.c14",
+     "text": "It's about ten minutes on foot.",
+     "level": "B1",
+     "words": [
+      "foot"
+     ]
+    },
+    {
+     "id": "a1.u05.c18",
+     "text": "I'm lost.",
+     "level": "A2",
+     "words": [
+      "lost"
+     ]
+    },
+    {
+     "id": "a1.u05.c23",
+     "text": "the pharmacy",
+     "level": "B1",
+     "words": [
+      "pharmacy"
+     ]
+    },
+    {
+     "id": "a1.u06.c06",
+     "text": "It's windy.",
+     "level": "A2",
+     "words": [
+      "windy"
+     ]
+    },
+    {
+     "id": "a1.u06.c12",
+     "text": "My favourite season is ...",
+     "level": "B1",
+     "words": [
+      "season"
+     ]
+    },
+    {
+     "id": "a1.u06.c18",
+     "text": "I can't stand the heat.",
+     "level": "A2",
+     "words": [
+      "heat"
+     ]
+    },
+    {
+     "id": "a1.u06.c20",
+     "text": "about thirty degrees",
+     "level": "A2",
+     "words": [
+      "degrees"
+     ]
+    },
+    {
+     "id": "a1.u07.c06",
+     "text": "I play football twice a week.",
+     "level": "A2",
+     "words": [
+      "twice"
+     ]
+    },
+    {
+     "id": "a1.u07.c08",
+     "text": "since I was a child",
+     "level": "A2",
+     "words": [
+      "since"
+     ]
+    },
+    {
+     "id": "a1.u07.c09",
+     "text": "It helps me relax.",
+     "level": "A2",
+     "words": [
+      "relax"
+     ]
+    },
+    {
+     "id": "a1.u07.c10",
+     "text": "That sounds fun!",
+     "level": "A2",
+     "words": [
+      "sounds"
+     ]
+    },
+    {
+     "id": "a1.u07.c20",
+     "text": "last summer",
+     "level": "A2",
+     "words": [
+      "last"
+     ]
+    },
+    {
+     "id": "a1.u08.c05",
+     "text": "I've got a sore throat.",
+     "level": "B2",
+     "words": [
+      "sore",
+      "throat"
+     ]
+    },
+    {
+     "id": "a1.u08.c08",
+     "text": "since yesterday",
+     "level": "A2",
+     "words": [
+      "since"
+     ]
+    },
+    {
+     "id": "a1.u08.c11",
+     "text": "Do you have an appointment?",
+     "level": "A2",
+     "words": [
+      "appointment"
+     ]
+    },
+    {
+     "id": "a1.u08.c14",
+     "text": "It's nothing serious.",
+     "level": "B1",
+     "words": [
+      "serious"
+     ]
+    },
+    {
+     "id": "a1.u08.c15",
+     "text": "You should rest.",
+     "level": "B1",
+     "words": [
+      "rest"
+     ]
+    },
+    {
+     "id": "a1.u08.c25",
+     "text": "Is it serious?",
+     "level": "B1",
+     "words": [
+      "serious"
+     ]
+    }
+   ],
+   "words_above": [
+    [
+     "foot",
+     3
+    ],
+    [
+     "medium",
+     3
+    ],
+    [
+     "sometimes",
+     2
+    ],
+    [
+     "market",
+     2
+    ],
+    [
+     "hundred",
+     2
+    ],
+    [
+     "quality",
+     2
+    ],
+    [
+     "cheaper",
+     2
+    ],
+    [
+     "last",
+     2
+    ],
+    [
+     "pharmacy",
+     2
+    ],
+    [
+     "traffic",
+     2
+    ],
+    [
+     "next",
+     2
+    ],
+    [
+     "bakery",
+     2
+    ],
+    [
+     "opposite",
+     2
+    ],
+    [
+     "far",
+     2
+    ],
+    [
+     "windy",
+     2
+    ],
+    [
+     "degrees",
+     2
+    ],
+    [
+     "season",
+     2
+    ],
+    [
+     "serious",
+     2
+    ],
+    [
+     "appointment",
+     2
+    ],
+    [
+     "slowly",
+     1
+    ],
+    [
+     "trust",
+     1
+    ],
+    [
+     "bit",
+     1
+    ],
+    [
+     "married",
+     1
+    ],
+    [
+     "menu",
+     1
+    ],
+    [
+     "recommend",
+     1
+    ],
+    [
+     "grilled",
+     1
+    ],
+    [
+     "spicy",
+     1
+    ],
+    [
+     "without",
+     1
+    ],
+    [
+     "onions",
+     1
+    ],
+    [
+     "dessert",
+     1
+    ],
+    [
+     "bill",
+     1
+    ],
+    [
+     "service",
+     1
+    ],
+    [
+     "included",
+     1
+    ],
+    [
+     "fits",
+     1
+    ],
+    [
+     "cash",
+     1
+    ],
+    [
+     "sandals",
+     1
+    ],
+    [
+     "discount",
+     1
+    ],
+    [
+     "low",
+     1
+    ],
+    [
+     "prefer",
+     1
+    ],
+    [
+     "deal",
+     1
+    ],
+    [
+     "within",
+     1
+    ],
+    [
+     "receipt",
+     1
+    ],
+    [
+     "mosque",
+     1
+    ],
+    [
+     "lost",
+     1
+    ],
+    [
+     "heat",
+     1
+    ],
+    [
+     "especially",
+     1
+    ],
+    [
+     "sounds",
+     1
+    ],
+    [
+     "relax",
+     1
+    ],
+    [
+     "twice",
+     1
+    ],
+    [
+     "north",
+     1
+    ],
+    [
+     "road",
+     1
+    ],
+    [
+     "sore",
+     1
+    ],
+    [
+     "throat",
+     1
+    ],
+    [
+     "since",
+     1
+    ],
+    [
+     "rest",
+     1
+    ],
+    [
+     "clinic",
+     1
+    ]
+   ],
+   "unknown": []
+  },
+  "a2_1": {
+   "texts": [
+    {
+     "id": "a2_1.u01.t1",
+     "tokens": 113,
+     "coverage": 0.991,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "originally"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a2_1.u01.t2",
+     "tokens": 161,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "a2_1.u02.t1",
+     "tokens": 110,
+     "coverage": 0.991,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "sometimes"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a2_1.u02.t2",
+     "tokens": 87,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "a2_1.u03.t1",
+     "tokens": 99,
+     "coverage": 0.939,
+     "coverage_taught": 0.98,
+     "untaught": [
+      "lab",
+      "sometimes"
+     ],
+     "above": [
+      "colleagues",
+      "lab",
+      "responsible",
+      "sometimes",
+      "stressful",
+      "typical"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a2_1.u03.t2",
+     "tokens": 94,
+     "coverage": 0.968,
+     "coverage_taught": 0.989,
+     "untaught": [
+      "involve"
+     ],
+     "above": [
+      "colleagues",
+      "involve",
+      "stressful"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a2_1.u04.t1",
+     "tokens": 107,
+     "coverage": 0.991,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "nap"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a2_1.u04.t2",
+     "tokens": 94,
+     "coverage": 0.979,
+     "coverage_taught": 0.979,
+     "untaught": [
+      "gym",
+      "sometimes"
+     ],
+     "above": [
+      "gym",
+      "sometimes"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a2_1.u05.t1",
+     "tokens": 95,
+     "coverage": 0.947,
+     "coverage_taught": 0.958,
+     "untaught": [
+      "eggplant",
+      "pot",
+      "upside"
+     ],
+     "above": [
+      "pot",
+      "tastes"
+     ],
+     "unknown": [
+      "eggplant",
+      "upside"
+     ]
+    },
+    {
+     "id": "a2_1.u05.t2",
+     "tokens": 88,
+     "coverage": 0.955,
+     "coverage_taught": 0.966,
+     "untaught": [
+      "grill",
+      "lentil"
+     ],
+     "above": [
+      "grill",
+      "recommend"
+     ],
+     "unknown": [
+      "lentil"
+     ]
+    },
+    {
+     "id": "a2_1.u06.t1",
+     "tokens": 97,
+     "coverage": 0.99,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "discount"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a2_1.u06.t2",
+     "tokens": 92,
+     "coverage": 0.989,
+     "coverage_taught": 0.989,
+     "untaught": [
+      "kettle"
+     ],
+     "above": [
+      "kettle"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a2_1.u07.t1",
+     "tokens": 103,
+     "coverage": 0.99,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "cosy"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a2_1.u07.t2",
+     "tokens": 82,
+     "coverage": 0.915,
+     "coverage_taught": 0.976,
+     "untaught": [
+      "housework",
+      "iron"
+     ],
+     "above": [
+      "housework",
+      "iron",
+      "ironing",
+      "laundry",
+      "rubbish"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a2_1.u08.t1",
+     "tokens": 90,
+     "coverage": 0.989,
+     "coverage_taught": 0.989,
+     "untaught": [
+      "project"
+     ],
+     "above": [
+      "project"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "a2_1.u08.t2",
+     "tokens": 70,
+     "coverage": 0.986,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "cancel"
+     ],
+     "unknown": []
+    }
+   ],
+   "chunks_above": [
+    {
+     "id": "a2_1.u01.c26",
+     "text": "I'm originally from ...",
+     "level": "B2",
+     "words": [
+      "originally"
+     ]
+    },
+    {
+     "id": "a2_1.u02.c14",
+     "text": "relatives",
+     "level": "B1",
+     "words": [
+      "relatives"
+     ]
+    },
+    {
+     "id": "a2_1.u02.c25",
+     "text": "It's a bit noisy sometimes!",
+     "level": "B1",
+     "words": [
+      "sometimes"
+     ]
+    },
+    {
+     "id": "a2_1.u03.c06",
+     "text": "I'm responsible for ...",
+     "level": "B1",
+     "words": [
+      "responsible"
+     ]
+    },
+    {
+     "id": "a2_1.u03.c09",
+     "text": "My job involves ...",
+     "level": "B1",
+     "words": [
+      "involves"
+     ]
+    },
+    {
+     "id": "a2_1.u03.c16",
+     "text": "It's quite stressful.",
+     "level": "B1",
+     "words": [
+      "stressful"
+     ]
+    },
+    {
+     "id": "a2_1.u03.c18",
+     "text": "my colleagues",
+     "level": "B2",
+     "words": [
+      "colleagues"
+     ]
+    },
+    {
+     "id": "a2_1.u03.c24",
+     "text": "What does a typical day look like?",
+     "level": "B1",
+     "words": [
+      "typical"
+     ]
+    },
+    {
+     "id": "a2_1.u04.c19",
+     "text": "I have a nap.",
+     "level": "B1",
+     "words": [
+      "nap"
+     ]
+    },
+    {
+     "id": "a2_1.u05.c01",
+     "text": "It tastes delicious.",
+     "level": "B1",
+     "words": [
+      "tastes"
+     ]
+    },
+    {
+     "id": "a2_1.u05.c02",
+     "text": "It's a bit too spicy.",
+     "level": "B1",
+     "words": [
+      "spicy"
+     ]
+    },
+    {
+     "id": "a2_1.u05.c18",
+     "text": "What do you recommend?",
+     "level": "B1",
+     "words": [
+      "recommend"
+     ]
+    },
+    {
+     "id": "a2_1.u05.c21",
+     "text": "It smells amazing!",
+     "level": "B1",
+     "words": [
+      "amazing"
+     ]
+    },
+    {
+     "id": "a2_1.u06.c12",
+     "text": "Is there a discount?",
+     "level": "B1",
+     "words": [
+      "discount"
+     ]
+    },
+    {
+     "id": "a2_1.u07.c10",
+     "text": "It's quite small, but cosy.",
+     "level": "B2",
+     "words": [
+      "cosy"
+     ]
+    },
+    {
+     "id": "a2_1.u07.c15",
+     "text": "do the laundry",
+     "level": "B2",
+     "words": [
+      "laundry"
+     ]
+    },
+    {
+     "id": "a2_1.u07.c17",
+     "text": "take out the rubbish",
+     "level": "B1",
+     "words": [
+      "rubbish"
+     ]
+    },
+    {
+     "id": "a2_1.u08.c18",
+     "text": "I need to cancel.",
+     "level": "B1",
+     "words": [
+      "cancel"
+     ]
+    }
+   ],
+   "words_above": [
+    [
+     "sometimes",
+     3
+    ],
+    [
+     "colleagues",
+     2
+    ],
+    [
+     "stressful",
+     2
+    ],
+    [
+     "pot",
+     2
+    ],
+    [
+     "grill",
+     2
+    ],
+    [
+     "laundry",
+     2
+    ],
+    [
+     "ironing",
+     2
+    ],
+    [
+     "originally",
+     1
+    ],
+    [
+     "responsible",
+     1
+    ],
+    [
+     "lab",
+     1
+    ],
+    [
+     "typical",
+     1
+    ],
+    [
+     "involve",
+     1
+    ],
+    [
+     "nap",
+     1
+    ],
+    [
+     "gym",
+     1
+    ],
+    [
+     "tastes",
+     1
+    ],
+    [
+     "recommend",
+     1
+    ],
+    [
+     "discount",
+     1
+    ],
+    [
+     "kettle",
+     1
+    ],
+    [
+     "cosy",
+     1
+    ],
+    [
+     "housework",
+     1
+    ],
+    [
+     "rubbish",
+     1
+    ],
+    [
+     "iron",
+     1
+    ],
+    [
+     "project",
+     1
+    ],
+    [
+     "cancel",
+     1
+    ]
+   ],
+   "unknown": [
+    [
+     "eggplant",
+     1
+    ],
+    [
+     "upside",
+     1
+    ],
+    [
+     "lentil",
+     1
+    ]
+   ]
+  },
+  "b1_1": {
+   "texts": [
+    {
+     "id": "b1_1.u01.t1",
+     "tokens": 148,
+     "coverage": 0.993,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "relieved"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "b1_1.u01.t2",
+     "tokens": 117,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "b1_1.u02.t1",
+     "tokens": 112,
+     "coverage": 0.991,
+     "coverage_taught": 0.991,
+     "untaught": [
+      "apps"
+     ],
+     "above": [],
+     "unknown": [
+      "apps"
+     ]
+    },
+    {
+     "id": "b1_1.u02.t2",
+     "tokens": 100,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "b1_1.u03.t1",
+     "tokens": 110,
+     "coverage": 0.991,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "friendly"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "b1_1.u03.t2",
+     "tokens": 87,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "b1_1.u04.t1",
+     "tokens": 125,
+     "coverage": 0.984,
+     "coverage_taught": 0.992,
+     "untaught": [
+      "generator"
+     ],
+     "above": [],
+     "unknown": [
+      "downside",
+      "generator"
+     ]
+    },
+    {
+     "id": "b1_1.u04.t2",
+     "tokens": 101,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "b1_1.u05.t1",
+     "tokens": 122,
+     "coverage": 0.984,
+     "coverage_taught": 0.984,
+     "untaught": [
+      "apps",
+      "projects"
+     ],
+     "above": [
+      "projects"
+     ],
+     "unknown": [
+      "apps"
+     ]
+    },
+    {
+     "id": "b1_1.u05.t2",
+     "tokens": 99,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "b1_1.u06.t1",
+     "tokens": 112,
+     "coverage": 0.991,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "fizzy"
+     ]
+    },
+    {
+     "id": "b1_1.u06.t2",
+     "tokens": 92,
+     "coverage": 0.978,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "moderation",
+      "ought"
+     ]
+    },
+    {
+     "id": "b1_1.u07.t1",
+     "tokens": 107,
+     "coverage": 0.991,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "app"
+     ]
+    },
+    {
+     "id": "b1_1.u07.t2",
+     "tokens": 107,
+     "coverage": 0.963,
+     "coverage_taught": 0.991,
+     "untaught": [
+      "login"
+     ],
+     "above": [
+      "drawback",
+      "hacked"
+     ],
+     "unknown": [
+      "addictive",
+      "login"
+     ]
+    },
+    {
+     "id": "b1_1.u08.t1",
+     "tokens": 103,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "b1_1.u08.t2",
+     "tokens": 98,
+     "coverage": 0.99,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "whereas"
+     ],
+     "unknown": []
+    }
+   ],
+   "chunks_above": [
+    {
+     "id": "b1_1.u01.c27",
+     "text": "I was so relieved.",
+     "level": "B2",
+     "words": [
+      "relieved"
+     ]
+    },
+    {
+     "id": "b1_1.u03.c20",
+     "text": "The locals were very friendly.",
+     "level": "B2",
+     "words": [
+      "friendly"
+     ]
+    },
+    {
+     "id": "b1_1.u07.c12",
+     "text": "The main drawback is ...",
+     "level": "C1",
+     "words": [
+      "drawback"
+     ]
+    },
+    {
+     "id": "b1_1.u07.c17",
+     "text": "My account was hacked.",
+     "level": "C1",
+     "words": [
+      "hacked"
+     ]
+    },
+    {
+     "id": "b1_1.u07.c19",
+     "text": "It's not very user-friendly.",
+     "level": "B2",
+     "words": [
+      "user",
+      "friendly"
+     ]
+    },
+    {
+     "id": "b1_1.u08.c11",
+     "text": "whereas",
+     "level": "B2",
+     "words": [
+      "whereas"
+     ]
+    }
+   ],
+   "words_above": [
+    [
+     "relieved",
+     1
+    ],
+    [
+     "friendly",
+     1
+    ],
+    [
+     "projects",
+     1
+    ],
+    [
+     "drawback",
+     1
+    ],
+    [
+     "hacked",
+     1
+    ],
+    [
+     "whereas",
+     1
+    ]
+   ],
+   "unknown": [
+    [
+     "apps",
+     2
+    ],
+    [
+     "generator",
+     1
+    ],
+    [
+     "downside",
+     1
+    ],
+    [
+     "fizzy",
+     1
+    ],
+    [
+     "moderation",
+     1
+    ],
+    [
+     "ought",
+     1
+    ],
+    [
+     "app",
+     1
+    ],
+    [
+     "addictive",
+     1
+    ],
+    [
+     "login",
+     1
+    ]
+   ]
+  },
+  "b2_1": {
+   "texts": [
+    {
+     "id": "b2_1.u01.t1",
+     "tokens": 168,
+     "coverage": 0.988,
+     "coverage_taught": 0.994,
+     "untaught": [
+      "infrastructure"
+     ],
+     "above": [],
+     "unknown": [
+      "downside",
+      "infrastructure"
+     ]
+    },
+    {
+     "id": "b2_1.u01.t2",
+     "tokens": 134,
+     "coverage": 0.955,
+     "coverage_taught": 0.955,
+     "untaught": [
+      "app",
+      "apps"
+     ],
+     "above": [],
+     "unknown": [
+      "app",
+      "apps"
+     ]
+    },
+    {
+     "id": "b2_1.u02.t1",
+     "tokens": 124,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "b2_1.u02.t2",
+     "tokens": 102,
+     "coverage": 0.98,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "reskill",
+      "upskill"
+     ]
+    },
+    {
+     "id": "b2_1.u03.t1",
+     "tokens": 110,
+     "coverage": 0.982,
+     "coverage_taught": 0.982,
+     "untaught": [
+      "ministry",
+      "offline"
+     ],
+     "above": [],
+     "unknown": [
+      "ministry",
+      "offline"
+     ]
+    },
+    {
+     "id": "b2_1.u03.t2",
+     "tokens": 120,
+     "coverage": 0.983,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "tailor",
+      "wary"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "b2_1.u04.t1",
+     "tokens": 113,
+     "coverage": 0.973,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "generators",
+      "overcrowding",
+      "renewable"
+     ]
+    },
+    {
+     "id": "b2_1.u04.t2",
+     "tokens": 106,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "b2_1.u05.t1",
+     "tokens": 113,
+     "coverage": 0.973,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "according",
+      "pinch",
+      "viral"
+     ]
+    },
+    {
+     "id": "b2_1.u05.t2",
+     "tokens": 106,
+     "coverage": 0.972,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "echo"
+     ],
+     "unknown": [
+      "biased",
+      "chamber"
+     ]
+    },
+    {
+     "id": "b2_1.u06.t1",
+     "tokens": 115,
+     "coverage": 0.991,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "vicious"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "b2_1.u06.t2",
+     "tokens": 104,
+     "coverage": 0.981,
+     "coverage_taught": 0.99,
+     "untaught": [
+      "generator"
+     ],
+     "above": [
+      "cons"
+     ],
+     "unknown": [
+      "generator"
+     ]
+    },
+    {
+     "id": "b2_1.u07.t1",
+     "tokens": 115,
+     "coverage": 0.991,
+     "coverage_taught": 0.991,
+     "untaught": [
+      "drifting"
+     ],
+     "above": [],
+     "unknown": [
+      "drifting"
+     ]
+    },
+    {
+     "id": "b2_1.u07.t2",
+     "tokens": 98,
+     "coverage": 0.99,
+     "coverage_taught": 0.99,
+     "untaught": [
+      "timer"
+     ],
+     "above": [],
+     "unknown": [
+      "timer"
+     ]
+    },
+    {
+     "id": "b2_1.u08.t1",
+     "tokens": 124,
+     "coverage": 0.984,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "halfway",
+      "recap"
+     ]
+    },
+    {
+     "id": "b2_1.u08.t2",
+     "tokens": 119,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    }
+   ],
+   "chunks_above": [
+    {
+     "id": "b2_1.u03.c06",
+     "text": "tailor ... to ...",
+     "level": "C1",
+     "words": [
+      "tailor"
+     ]
+    },
+    {
+     "id": "b2_1.u03.c20",
+     "text": "I'd be wary of ...",
+     "level": "C1",
+     "words": [
+      "wary"
+     ]
+    },
+    {
+     "id": "b2_1.u05.c19",
+     "text": "an echo chamber",
+     "level": "C2",
+     "words": [
+      "echo"
+     ]
+    },
+    {
+     "id": "b2_1.u06.c14",
+     "text": "It's a vicious circle.",
+     "level": "C1",
+     "words": [
+      "vicious"
+     ]
+    },
+    {
+     "id": "b2_1.u06.c18",
+     "text": "weigh up the pros and cons",
+     "level": "C1",
+     "words": [
+      "cons"
+     ]
+    }
+   ],
+   "words_above": [
+    [
+     "wary",
+     1
+    ],
+    [
+     "tailor",
+     1
+    ],
+    [
+     "echo",
+     1
+    ],
+    [
+     "vicious",
+     1
+    ],
+    [
+     "cons",
+     1
+    ]
+   ],
+   "unknown": [
+    [
+     "app",
+     4
+    ],
+    [
+     "apps",
+     2
+    ],
+    [
+     "downside",
+     1
+    ],
+    [
+     "infrastructure",
+     1
+    ],
+    [
+     "upskill",
+     1
+    ],
+    [
+     "reskill",
+     1
+    ],
+    [
+     "ministry",
+     1
+    ],
+    [
+     "offline",
+     1
+    ],
+    [
+     "overcrowding",
+     1
+    ],
+    [
+     "generators",
+     1
+    ],
+    [
+     "renewable",
+     1
+    ],
+    [
+     "viral",
+     1
+    ],
+    [
+     "according",
+     1
+    ],
+    [
+     "pinch",
+     1
+    ],
+    [
+     "chamber",
+     1
+    ],
+    [
+     "biased",
+     1
+    ],
+    [
+     "generator",
+     1
+    ],
+    [
+     "drifting",
+     1
+    ],
+    [
+     "timer",
+     1
+    ],
+    [
+     "halfway",
+     1
+    ],
+    [
+     "recap",
+     1
+    ]
+   ]
+  }
+ }
+}

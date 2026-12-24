@@ -5,7 +5,9 @@
 2. تنبيه للمتعلم العربي لكل وحدة (note_ar).
 3. خطوة «افهم القاعدة» في الدرسين 1 و3 بعد «تعلّم العبارات» (النمط الأول ثم الثاني)،
    تأخذ 4 دقائق من الإحماء والاستماع والمحادثة فيبقى الدرس 40 دقيقة.
-4. تدوير: لكل محادثة 3 عبارات عامة من الوحدات الثلاث السابقة (ومن المستوى السابق لأول وحداته).
+4. معجم الكلمات الجديدة تحت النص (extras/glossary.json)، ومستوى العبارة الحقيقي
+   حسب CEFR-J (extras/chunk_levels.json، يولّده level_check.py).
+5. تدوير: لكل محادثة 3 عبارات عامة من الوحدات الثلاث السابقة (ومن المستوى السابق لأول وحداته).
 
 الاستعمال: python3 tool/content/enrich.py pre_a1 a1 a2_1 b1_1 b2_1
 """
@@ -49,6 +51,16 @@ def add_questions(u, extra):
         u["note_ar"] = extra["note_ar"]
 
 
+def add_levels(u, glossary, chunk_levels):
+    for t in u["inputTexts"]:
+        if t["id"] in glossary:
+            t["glossary"] = glossary[t["id"]]
+    for c in u["chunks"]:
+        lv = chunk_levels.get(c["id"])
+        if lv and lv > c["cefr"]:  # A1 < A2 < B1 أبجدياً أيضاً
+            c["cefr"] = lv
+
+
 def add_grammar(u):
     for lesson, pat in ((u["lessons"][0], u["patterns"][0]), (u["lessons"][2], u["patterns"][1])):
         steps = lesson["steps"]
@@ -81,10 +93,14 @@ def enrich(sid):
     prev_stage = STAGES[STAGES.index(sid) - 1] if STAGES.index(sid) > 0 else None
     prev_units = [u for _, u in units_of(prev_stage)] if prev_stage else []
     units = units_of(sid)
+    glossary = json.load(open(os.path.join(HERE, "extras", "glossary.json"), encoding="utf-8"))["texts"]
+    levels_path = os.path.join(HERE, "extras", "chunk_levels.json")
+    chunk_levels = json.load(open(levels_path, encoding="utf-8"))["levels"] if os.path.exists(levels_path) else {}
     done = []
     for f, u in units:
         add_questions(u, extras.get(u["id"], {}))
         add_grammar(u)
+        add_levels(u, glossary, chunk_levels)
         history = (prev_units + [x for _, x in units])  # كل ما قبل هذه الوحدة
         before = history[: len(prev_units) + done.__len__()]
         add_recycling(u, [c for x in before[-3:] for c in x["chunks"]])

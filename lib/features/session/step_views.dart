@@ -257,6 +257,23 @@ class _InputStepState extends State<_InputStep> {
               ),
             ],
           ),
+        if (widget.text.glossary.isNotEmpty)
+          _Panel(
+            children: [
+              Text(S.newWords, style: Theme.of(context).textTheme.titleSmall),
+              for (final g in widget.text.glossary)
+                Row(
+                  children: [
+                    Directionality(
+                      textDirection: TextDirection.ltr,
+                      child: Text(g.en, style: _en(context, size: 16, weight: FontWeight.w600)),
+                    ),
+                    const Text('  ·  '),
+                    Expanded(child: Text(g.ar)),
+                  ],
+                ),
+            ],
+          ),
         if (widget.text.questions.isNotEmpty)
           _ComprehensionQuiz(
             key: ValueKey(widget.text.id),
