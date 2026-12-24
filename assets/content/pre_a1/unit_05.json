@@ -459,6 +459,57 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "pre_a1.u05.t3",
+      "title_ar": "ماذا آكل في اليوم؟",
+      "audio": "audio/pre_a1/u05/t3.opus",
+      "durationSec": 24,
+      "transcript": "Nour: I'm Nour. I like food!\nNour: For breakfast, I have bread and falafel, and a cup of tea. No sugar, thanks.\nNour: For lunch, I have rice and chicken. It's delicious! My favourite food is rice and chicken.\nNour: I don't like coffee. I like water and tea.\nNour: In the evening, I have an apple. That's all!",
+      "targetChunkIds": [
+        "pre_a1.u05.c03",
+        "pre_a1.u05.c04",
+        "pre_a1.u05.c05",
+        "pre_a1.u05.c06",
+        "pre_a1.u05.c07",
+        "pre_a1.u05.c08",
+        "pre_a1.u05.c09",
+        "pre_a1.u05.c10",
+        "pre_a1.u05.c11",
+        "pre_a1.u05.c15",
+        "pre_a1.u05.c19",
+        "pre_a1.u05.c22",
+        "pre_a1.u05.c23"
+      ],
+      "questions": [
+        {
+          "q": "ماذا تشرب نور في الفطور؟",
+          "options": [
+            "شاي بلا سكر",
+            "قهوة",
+            "عصير"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "ما أكلتها المفضلة؟",
+          "options": [
+            "التفاح",
+            "الأرز والدجاج",
+            "الفلافل"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "ماذا لا تحب؟",
+          "options": [
+            "الماء",
+            "القهوة",
+            "الشاي"
+          ],
+          "answer": 1
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -818,7 +869,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "pre_a1.u05.t2"
+          "ref": "pre_a1.u05.t3"
         },
         {
           "type": "noticing",

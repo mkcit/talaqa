@@ -1,0 +1,77 @@
+{
+  "_doc": "B2: نصوص ثالثة من 220 إلى 280 كلمة: مقال رأي، محاضرة، تقرير إخباري، بودكاست. أسئلة عن الحجة والموقف والاستنتاج.",
+  "units": {
+    "b2_1.u01": {
+      "title_ar": "مقال رأي مسموع: هل يجب تعلم البرمجة في المدرسة؟",
+      "transcript": "Lina: As far as I'm concerned, every child should learn to code at school, and I'd like to explain why.\nLina: The main reason is that programming teaches a way of thinking, not just a skill. When children write code, they break big problems into small steps, test their ideas, and learn from mistakes. For instance, a simple game teaches logic, patience and creativity at the same time.\nLina: On the one hand, critics say that schools already have too many subjects, and that most children will never become programmers. That's a fair point. Not everyone needs to write software for a living.\nLina: On the other hand, the same argument could be made about maths or science. We don't teach physics because every child will become a physicist. We teach it because it helps them understand the world.\nLina: Having said that, coding shouldn't replace reading, art or sport. It depends on how it's taught. If lessons are boring and focused only on memorising commands, children will hate it.\nLina: The thing is, technology is shaping every job, from medicine to farming. As a result, children who understand how it works will have more choices in the future.\nLina: So my answer is yes, but with a condition: teach it through projects and play, not through exams.",
+      "questions": [
+        {"q": "What is Lina's main argument for coding?", "options": ["It teaches a way of thinking.", "Every child will become a programmer.", "It replaces maths."], "answer": 0},
+        {"q": "How does she respond to the critics?", "options": ["She compares coding to maths and science.", "She ignores them.", "She agrees completely."], "answer": 0},
+        {"q": "What condition does she set?", "options": ["Teach it through projects and play, not exams.", "Only teach older students.", "Replace sport with coding."], "answer": 0}
+      ]
+    },
+    "b2_1.u02": {
+      "title_ar": "مقطع من محاضرة: مستقبل الوظائف",
+      "transcript": "Adam: Good morning. Today I want to look at a question that worries many of you: what will work look like in fifteen years?\nAdam: Let's start with what is likely to change. Routine tasks, such as data entry or simple customer service, are bound to be automated. By 2040, many of these jobs will have disappeared or changed completely.\nAdam: However, that doesn't mean mass unemployment. History shows that new technologies create new jobs as well. There's a good chance that some of you will work in jobs that don't exist yet.\nAdam: The second big change is where we work. Hybrid work, a few days at home and a few in the office, may well become normal. It cuts down on commuting and lets people be more productive. The flip side is that it can blur the line between work and family, and many remote workers report a sense of isolation.\nAdam: So what should you do? First, adapt to change. Second, keep learning: people who upskill regularly are unlikely to be left behind. And third, don't underestimate human skills such as communication, empathy and teamwork. Machines are improving fast, but they're still bad at these.\nAdam: Next week, we'll look at which skills employers are asking for right now.",
+      "questions": [
+        {"q": "Which jobs does Adam say are bound to be automated?", "options": ["Routine tasks like data entry", "Nursing", "Teaching"], "answer": 0},
+        {"q": "Why does he say technology won't cause mass unemployment?", "options": ["New technologies create new jobs.", "Machines are too expensive.", "Governments will stop it."], "answer": 0},
+        {"q": "Which skills does he say machines are still bad at?", "options": ["Communication, empathy and teamwork", "Calculation", "Data entry"], "answer": 0}
+      ]
+    },
+    "b2_1.u03": {
+      "title_ar": "تقرير: مدرسة تجرّب التعلم بالمشاريع",
+      "transcript": "Reporter: At a primary school in central Gaza, students haven't opened a textbook for a month, and their teachers say it's the best month of the year.\nReporter: The school is trying project-based learning. Instead of rote learning, students work in groups on real problems. This term, Grade 6 is designing a small garden that can grow vegetables with very little water.\nReporter: \"From my experience, children learn far more when they can see why it matters,\" says Rana, a science teacher. \"To put it simply, the garden is a means to an end. It teaches maths, science and teamwork at the same time.\"\nReporter: Not everyone is convinced. Some parents worry that their children will fall behind in exams. One father told us, \"If they had given us more information at the start, we would have felt more comfortable.\"\nReporter: The head teacher admits that a one-size-fits-all approach doesn't work. Lessons will be tailored to each class, and exams will continue, provided that the projects cover the curriculum.\nReporter: It remains to be seen whether results improve. But walking through the garden today, the students' pride is clear.",
+      "questions": [
+        {"q": "What are Grade 6 students designing?", "options": ["A garden that needs little water", "A computer game", "A new classroom"], "answer": 0},
+        {"q": "What is some parents' concern?", "options": ["Their children will fall behind in exams.", "The garden is too small.", "The projects are too expensive."], "answer": 0},
+        {"q": "What does the father's comment suggest?", "options": ["The school should have explained more at the start.", "He wants the project to stop.", "He is happy with everything."], "answer": 0}
+      ]
+    },
+    "b2_1.u04": {
+      "title_ar": "خطاب قصير: الطاقة الشمسية للحي",
+      "transcript": "Omar: Friends and neighbours, thank you for coming tonight. I want to talk about electricity, the problem that affects every family in this street.\nOmar: We all know the situation. Power cuts lead to long hours without light, and the generators we depend on are expensive and noisy. Worse, their smoke contributes to air pollution, which is caused mostly by burning diesel in small spaces.\nOmar: Imagine a street where every roof has a solar panel. In the long term, renewable energy would cut our bills, our noise and our pollution.\nOmar: I know what some of you are thinking: it's easy to say, but who's going to pay? That's precisely the point. Individually, a panel is expensive. Together, it isn't. If twenty families share the cost, the price per family falls sharply, and we can negotiate a better deal with suppliers.\nOmar: Granted, it won't solve everything in the short term. Batteries are still costly, and we'll need someone to maintain the system.\nOmar: But it's essential that we start somewhere. What needs to happen first is simple: a list of families who are interested.\nOmar: To sum up: lower bills, cleaner air, and a project we own together. Please write your name on the list before you leave.",
+      "questions": [
+        {"q": "Why are generators a problem, according to Omar?", "options": ["They're expensive, noisy and pollute the air.", "They're too small.", "They're illegal."], "answer": 0},
+        {"q": "How does Omar answer the question of cost?", "options": ["Families share the cost and negotiate a better deal.", "The government will pay.", "Panels are cheap for everyone."], "answer": 0},
+        {"q": "What does he ask people to do now?", "options": ["Write their names on a list", "Buy batteries", "Stop using generators"], "answer": 0}
+      ]
+    },
+    "b2_1.u05": {
+      "title_ar": "بودكاست: كيف تتحقق من خبر قبل نشره",
+      "transcript": "Sami: Welcome back to \"Clear Facts\". Last week, a video went viral claiming that the city's water was dangerous to drink. Thousands of people shared it in a day.\nSami: According to the water authority, the claim was false. They admitted that one pipe had been damaged, but they denied that the water was unsafe, and they published test results the next morning.\nSami: So how could you have checked it yourself? Here are three simple steps.\nSami: First, ask who's behind it. The video came from an account with no name and no history. That doesn't prove it's fake news, but you should take it with a pinch of salt.\nSami: Second, separate fact from opinion. \"A pipe was damaged\" was a fact. \"The water will make your children ill\" was an opinion presented as a fact.\nSami: Third, check the facts with a reliable source, one that names its sources and corrects its mistakes publicly.\nSami: It is said that a lie travels around the world while the truth is putting on its shoes. We can't stop every lie, but we can stop sharing them.\nSami: Next week: why misleading headlines work so well on our brains.",
+      "questions": [
+        {"q": "What did the water authority admit?", "options": ["One pipe had been damaged.", "The water was dangerous.", "They made the video."], "answer": 0},
+        {"q": "Why should the viral video be taken with a pinch of salt?", "options": ["It came from an account with no name or history.", "It was too short.", "It was in English."], "answer": 0},
+        {"q": "What does the saying about the lie and the truth mean?", "options": ["False stories spread faster than corrections.", "The truth always wins quickly.", "Shoes are important."], "answer": 0}
+      ]
+    },
+    "b2_1.u06": {
+      "title_ar": "تقرير اقتصادي: الأسعار في السوق",
+      "transcript": "Reporter: Walking through the central market this week, the same complaint is heard everywhere: the cost of living has risen sharply.\nReporter: The price of flour has doubled since last year, and cooking gas now costs twice as much as it did in the summer. Vegetables have fallen slightly in price, thanks to the local harvest, but not enough to help most families.\nReporter: At the same time, salaries have stayed the same. As a result, many families are struggling to make ends meet. A mother of four told us she now spends roughly half of her budget on food alone.\nReporter: Shop owners are suffering too. \"The more prices rise, the less people buy,\" said one grocer. \"Some customers are in debt to me, and my cash flow is terrible. It's a vicious circle.\"\nReporter: Economists say the main cause is simple supply and demand: fewer goods are entering the market, while demand stays high.\nReporter: In the short term, there's little families can do except cut back and live within their means. Some are buying together in groups to get better prices.\nReporter: Whether prices will fall in the coming months depends largely on how much can enter the market.",
+      "questions": [
+        {"q": "What has happened to the price of flour?", "options": ["It has doubled.", "It has fallen slightly.", "It has stayed the same."], "answer": 0},
+        {"q": "What 'vicious circle' does the grocer describe?", "options": ["Higher prices mean fewer sales and worse cash flow.", "More customers mean more debt.", "Lower prices mean more work."], "answer": 0},
+        {"q": "According to economists, what is the main cause?", "options": ["Supply and demand: fewer goods, high demand", "Lazy shop owners", "Higher salaries"], "answer": 0}
+      ]
+    },
+    "b2_1.u07": {
+      "title_ar": "مقالة نصائح: حين يبتعد الأصدقاء",
+      "transcript": "Huda: A listener wrote to me this week: \"My best friend and I used to talk every day. Now she hardly replies to my messages. Did I do something wrong?\"\nHuda: First, I want to say that this is very common. Friends often drift apart, not because of a fight, but because life changes: a new job, a baby, moving to another city.\nHuda: Before you decide what happened, be careful with your guesses. She might have been very busy. She can't have forgotten you after so many years. And if something did upset her, she must have had her reasons, even if you don't know them yet.\nHuda: Instead of waiting, I'd suggest a gentle message. Something like: \"I was wondering if everything's OK. I miss our chats.\" It might be worth suggesting a short meeting, too, rather than a long phone call.\nHuda: If she says you hurt her feelings, listen first. You can say, \"That wasn't my intention,\" but don't argue about the details. Trust is earned slowly, and it can be rebuilt slowly too.\nHuda: And if the friendship has changed for good, that's sad but not a failure. Some friends are for a season, others for life. Either way, let's clear the air rather than guess.",
+      "questions": [
+        {"q": "Why do friends often drift apart, according to Huda?", "options": ["Life changes, not always a fight", "They always have a big fight", "They live too close"], "answer": 0},
+        {"q": "What kind of message does Huda suggest?", "options": ["A gentle message saying you miss your chats", "An angry message", "No message at all"], "answer": 0},
+        {"q": "What is Huda's view if the friendship has changed for good?", "options": ["It's sad but not a failure.", "It's always your fault.", "You must force it to continue."], "answer": 0}
+      ]
+    },
+    "b2_1.u08": {
+      "title_ar": "محاضرة قصيرة: أسرار التفاوض الناجح",
+      "transcript": "Karim: Most people think negotiation is about winning. In my experience, the best negotiators think about it differently: they look for a solution that works for both sides.\nKarim: Let me give you three practical rules.\nKarim: Rule one: before talking about price, ask, \"What matters most to you?\" Very often, the other side cares about something you can easily give, like faster payment or a longer contract. Finding common ground first makes everything else easier.\nKarim: Rule two: make your offers conditional. Don't just say, \"I'll pay more.\" Say, \"We'd be willing to pay more, provided that you deliver every week.\" That way, every concession you make brings something back.\nKarim: Rule three: learn to say no politely. \"I'm afraid that's not something we can accept\" is firm but respectful. And if you need time, say, \"Let me get back to you on that.\" Never decide under pressure.\nKarim: One more thing: when emotions rise, don't get personal. Focus on the problem, not the person.\nKarim: Finally, always recap at the end: \"So, if I've understood correctly, we've agreed on three things.\" Then put it in writing. A deal that isn't written down is just a conversation.",
+      "questions": [
+        {"q": "What should you ask before talking about price?", "options": ["What matters most to the other side", "Their lowest price", "Their name"], "answer": 0},
+        {"q": "Why make offers conditional?", "options": ["Every concession brings something back.", "It's faster.", "It confuses the other side."], "answer": 0},
+        {"q": "What does 'a deal that isn't written down is just a conversation' mean?", "options": ["Agreements must be written to be reliable.", "Conversations are useless.", "Never talk before writing."], "answer": 0}
+      ]
+    }
+  }
+}

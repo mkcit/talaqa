@@ -1,0 +1,77 @@
+{
+  "_doc": "B1.2: نصوص ثالثة من 160 إلى 190 كلمة: بودكاست، حديث فردي، تقرير، رسالة صوتية، مقابلة.",
+  "units": {
+    "b1_2.u01": {
+      "title_ar": "بودكاست: كيف تشتكي فتحصل على حل",
+      "transcript": "Host: Welcome to \"Smart Shopper\". Today's question comes from a listener: \"I've already complained three times, and nothing happens. What am I doing wrong?\" Well, here are my three tips.\nHost: First, stay calm. If you shout, the person on the phone stops listening. Start with something like, \"I'm afraid there's a problem with my order,\" and then explain what exactly happened, with dates.\nHost: Second, know what you want. Do you want a refund? A replacement? A repair? If you don't say it, they'll choose for you, and you might not like their choice.\nHost: Third, keep records. Write down the date, the name of the person you spoke to and what they promised. Then, if it still hasn't been sorted out, you can say, \"On Monday, Ahmad told me that a new one would arrive in three days.\" That's very hard to argue with.\nHost: And finally, to be fair, say thank you when someone helps. Good service should be noticed, too. See you next week!",
+      "questions": [
+        {"q": "Why should you stay calm, according to the host?", "options": ["If you shout, people stop listening.", "Calls are recorded.", "It's cheaper."], "answer": 0},
+        {"q": "Why is it important to say what you want?", "options": ["Otherwise the company chooses for you.", "It makes the call shorter.", "Refunds are always better."], "answer": 0},
+        {"q": "How do records help you?", "options": ["You can report exactly who promised what and when.", "They prove you paid.", "They let you skip the queue."], "answer": 0}
+      ]
+    },
+    "b1_2.u02": {
+      "title_ar": "رسالة صوتية: من مستأجرة إلى المالك",
+      "transcript": "Rana: Hello, Mr Hassan. This is Rana from flat four. Sorry to bother you again, but I'm calling about the bathroom. The pipe under the sink has been leaking for ten days now, and the water is coming through the ceiling of the flat downstairs. Our neighbour, Mrs Huda, told me that she would call you herself if it wasn't fixed by the weekend.\nRana: I know that repairs are expensive, and I understand you're busy. The thing is, it's getting worse. Yesterday I had to put three buckets on the floor.\nRana: I'd like to suggest something. My cousin is a plumber, and he could come on Thursday. Would it be possible for you to pay for the parts, and I'll pay for his time? I think that seems fair for both of us.\nRana: Also, just a small thing: the light on the stairs doesn't work, so it's too dark at night for the children.\nRana: Could you call me back today, please? Thank you, and have a good day.",
+      "questions": [
+        {"q": "Why is the leak becoming urgent?", "options": ["Water is going into the flat downstairs.", "The rent is due.", "The sink fell down."], "answer": 0},
+        {"q": "What compromise does Rana suggest?", "options": ["The landlord pays for parts and she pays for the plumber's time.", "She pays for everything.", "The neighbour pays half."], "answer": 0},
+        {"q": "What is the second, smaller problem?", "options": ["The light on the stairs doesn't work.", "The door is broken.", "The neighbour is noisy."], "answer": 0}
+      ]
+    },
+    "b1_2.u03": {
+      "title_ar": "حديث فردي: المعلّم الذي غيّرني",
+      "transcript": "Adam: When I was fifteen, I hated maths. I thought I wasn't clever enough, and I used to sit at the back of the class and say nothing. Then Mr Karim arrived.\nAdam: At first, he seemed strict. He was tall, with grey hair and very serious eyes, and he never smiled in the first week. But actually, he was the most patient teacher I've ever had. He was the kind of person who noticed everything. For example, one day he saw that I was drawing in my notebook instead of listening. I expected him to shout, but he didn't lose his temper. He asked me to stay after class and said, \"You're good at drawing shapes. Geometry is just drawing with rules.\"\nAdam: From that day, I looked at maths differently. He gave me extra problems, and he was always reliable: if he promised to check my work, he checked it the next morning.\nAdam: Today I'm an engineer. I really look up to him, and I try to be that kind of person for my own students.",
+      "questions": [
+        {"q": "Why did Adam sit at the back of the class?", "options": ["He thought he wasn't clever enough at maths.", "He couldn't see the board.", "He was tall."], "answer": 0},
+        {"q": "What surprised Adam when Mr Karim saw him drawing?", "options": ["He didn't shout; he connected drawing to geometry.", "He took his notebook.", "He laughed at him."], "answer": 0},
+        {"q": "How does Mr Karim still influence Adam today?", "options": ["Adam tries to be like him with his own students.", "Adam became a maths teacher in his school.", "Adam visits him every week."], "answer": 0}
+      ]
+    },
+    "b1_2.u04": {
+      "title_ar": "نشرة أخبار محلية",
+      "transcript": "Reporter: Good evening. Here is the local news. A new water station was opened in Nuseirat this morning. According to the municipality, it will give clean drinking water to about twenty thousand people. The project was paid for by local businesses and an international organisation.\nReporter: The mayor said that the station was just the beginning. He told reporters that two more stations would be built before the summer. However, some residents we spoke to were not so sure. One man told us that the same promise was made last year. \"I'll believe it when I see it,\" he said.\nReporter: In other news, the main road near the hospital was closed for three hours after a lorry lost part of its load. Nobody was hurt, but drivers were asked to use the coast road. Police said that the road was open again by midday.\nReporter: And finally, students at Al-Amal School won first prize in a national science competition. Their teacher said that she was very proud. That's all for tonight.",
+      "questions": [
+        {"q": "Who paid for the water station?", "options": ["Local businesses and an international organisation", "The residents", "The hospital"], "answer": 0},
+        {"q": "Why are some residents doubtful about the mayor's promise?", "options": ["The same promise was made last year.", "The station doesn't work.", "The water is expensive."], "answer": 0},
+        {"q": "What happened on the main road?", "options": ["It was closed after a lorry lost part of its load.", "There was a serious accident.", "It was closed for repairs all day."], "answer": 0}
+      ]
+    },
+    "b1_2.u05": {
+      "title_ar": "برنامج طبخ: المسخّن",
+      "transcript": "Host: Welcome back to \"Kitchen Stories\". Today we're making musakhan, a dish that's made with chicken, onions, bread and lots of sumac. My grandmother used to make it every olive season, when the new oil was ready.\nHost: First, cut a big chicken into four pieces and cook it in water with salt, pepper and cardamom. Leave it for about forty minutes, until it's soft.\nHost: While the chicken is cooking, slice six large onions. Yes, six! The secret is the onions. Cook them slowly in a lot of olive oil. Don't let them burn. Once they're soft and sweet, add three big spoons of sumac and a pinch of salt.\nHost: Now take the flat bread, put some onions on each piece, and put the chicken on top. Bake everything in the oven for fifteen minutes.\nHost: Musakhan is a dish for sharing, so everyone eats from the same plate, with their hands. When guests come, tell them, \"Help yourself!\" And if they say they're really full, don't believe them the first time!",
+      "questions": [
+        {"q": "When did the host's grandmother use to make musakhan?", "options": ["Every olive season", "Every Friday", "Only at weddings"], "answer": 0},
+        {"q": "What is the secret of the dish?", "options": ["The onions, cooked slowly in olive oil", "The type of chicken", "A lot of water"], "answer": 0},
+        {"q": "What does the joke at the end mean?", "options": ["Hosts usually offer food again, even after guests refuse.", "Guests are never full.", "You should stop offering food."], "answer": 0}
+      ]
+    },
+    "b1_2.u06": {
+      "title_ar": "مقابلة: متطوعة في مركز الأطفال",
+      "transcript": "Host: Today I'm talking to Huda, who has been volunteering at a children's centre in Deir al-Balah for three years. Huda, how did you get involved?\nHuda: By accident, really. I took my nephew to a painting class there, and they told me that they needed someone to help on Tuesdays. I said, \"Why not?\" and I've been going every week since then.\nHost: What does it involve?\nHuda: I help with art activities, I read stories, and sometimes I just listen. Many of these children have lost their homes. For them, a safe place to play for two hours makes a real difference.\nHost: Isn't it hard emotionally?\nHuda: Sometimes, yes. But it's very rewarding. When a shy child who never used to speak shows me a drawing and explains it, that's the best feeling in the world.\nHost: What would you say to people who want to help but think they don't have time?\nHuda: It only takes an hour or two. You don't need special skills. Every little helps.",
+      "questions": [
+        {"q": "How did Huda start volunteering?", "options": ["By accident, after taking her nephew to a class", "Her university required it", "She saw an advert online"], "answer": 0},
+        {"q": "Why does a safe place to play matter so much for these children?", "options": ["Many of them have lost their homes.", "They have no school.", "Their parents work all day."], "answer": 0},
+        {"q": "What is 'the best feeling in the world' for Huda?", "options": ["When a shy child starts to talk about his drawing", "When the centre gets money", "When she finishes at the end of the day"], "answer": 0}
+      ]
+    },
+    "b1_2.u07": {
+      "title_ar": "حديث فردي: رسالة إلى نفسي قبل عشرين عاماً",
+      "transcript": "Sami: If I could talk to myself twenty years ago, this is what I'd say.\nSami: Back then, you used to worry about everything: exams, what people thought, whether you were good enough. You didn't use to sleep before tests. Relax. Most of those things didn't matter in the end.\nSami: You used to think that a good life meant a big house and an expensive car. These days, I know that's not true. Compared to then, I have less money, but I'm much happier than before, because I spend time with people I love.\nSami: I'm glad that you kept reading, and that you learned English, even when it was hard. It opened doors you can't imagine yet.\nSami: But I wish I had called Grandma more often. In those days, a phone call felt like a waste of time. Now I'd give anything to hear her voice again.\nSami: Things have changed a lot, for better or worse. But one thing hasn't: you're still the same curious person. Don't lose that.",
+      "questions": [
+        {"q": "What did young Sami use to believe about a good life?", "options": ["That it meant a big house and an expensive car", "That it meant travelling", "That it meant studying all the time"], "answer": 0},
+        {"q": "What does Sami regret?", "options": ["Not calling his grandmother more often", "Learning English", "Reading too much"], "answer": 0},
+        {"q": "What hasn't changed about Sami?", "options": ["He's still curious.", "He still worries about everything.", "He still has no money."], "answer": 0}
+      ]
+    },
+    "b1_2.u08": {
+      "title_ar": "برنامج إذاعي: سؤال المستمعين",
+      "transcript": "Host: This week we asked our listeners one question: \"If you had one day with no responsibilities, what would you do?\" Here are some of your answers.\nHost: Lina from Khan Younis says that the first thing she'd do is sleep until ten! Then she'd go to the beach with a good book and no phone. \"It would be amazing,\" she says.\nHost: Omar, a taxi driver, told us that he'd rather spend the day at home than go anywhere. \"I drive all day. If I had a free day, I'd never get into a car!\"\nHost: Mona had a different idea. She said that she'd visit her old school and thank her teachers, as long as they still remembered her.\nHost: And Rami asked a very good question: \"What if we did these things on a normal day, too?\" That's a tough question. Maybe we don't need a free day to read, rest or say thank you.\nHost: If I were you, I'd try one of these ideas this week. Write to us and tell us how it went.",
+      "questions": [
+        {"q": "Why wouldn't Omar get into a car on his free day?", "options": ["He drives all day for work.", "He doesn't have a car.", "He hates the beach."], "answer": 0},
+        {"q": "What condition does Mona give for her plan?", "options": ["Her teachers would still remember her.", "The school would be open.", "She'd have a car."], "answer": 0},
+        {"q": "What is the main idea of Rami's question?", "options": ["We can do these good things on normal days too.", "Free days are useless.", "Everybody should take a holiday."], "answer": 0}
+      ]
+    }
+  }
+}

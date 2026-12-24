@@ -471,6 +471,48 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "pre_a1.u02.t3",
+      "title_ar": "يعرّف بنفسه وأرقامه",
+      "audio": "audio/pre_a1/u02/t3.opus",
+      "durationSec": 22,
+      "transcript": "Ahmad: Hi! I'm Ahmad. I'm forty years old.\nAhmad: I have two children. My son is ten, and my daughter is six.\nAhmad: I have three brothers and one sister. A big family!\nAhmad: My birthday is in May. My phone number is 059 214 7836. I repeat: 059 214 7836.\nAhmad: Thank you!",
+      "targetChunkIds": [
+        "pre_a1.u02.c02",
+        "pre_a1.u02.c13",
+        "pre_a1.u02.c17",
+        "pre_a1.u02.c19"
+      ],
+      "questions": [
+        {
+          "q": "كم عمر أحمد؟",
+          "options": [
+            "40",
+            "4",
+            "14"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "كم عمر ابنه؟",
+          "options": [
+            "سنتان",
+            "ست سنوات",
+            "عشر سنوات"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "متى عيد ميلاده؟",
+          "options": [
+            "في مارس وفي مايو",
+            "في مارس",
+            "في مايو"
+          ],
+          "answer": 2
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -830,7 +872,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "pre_a1.u02.t2"
+          "ref": "pre_a1.u02.t3"
         },
         {
           "type": "noticing",

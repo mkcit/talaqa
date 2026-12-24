@@ -453,6 +453,64 @@
           "answer": 1
         }
       ]
+    },
+    {
+      "id": "b2_1.u02.t3",
+      "title_ar": "مقطع من محاضرة: مستقبل الوظائف",
+      "audio": "audio/b2_1/u02/t3.opus",
+      "durationSec": 73,
+      "transcript": "Adam: Good morning. Today I want to look at a question that worries many of you: what will work look like in fifteen years?\nAdam: Let's start with what is likely to change. Routine tasks, such as data entry or simple customer service, are bound to be automated. By 2040, many of these jobs will have disappeared or changed completely.\nAdam: However, that doesn't mean mass unemployment. History shows that new technologies create new jobs as well. There's a good chance that some of you will work in jobs that don't exist yet.\nAdam: The second big change is where we work. Hybrid work, a few days at home and a few in the office, may well become normal. It cuts down on commuting and lets people be more productive. The flip side is that it can blur the line between work and family, and many remote workers report a sense of isolation.\nAdam: So what should you do? First, adapt to change. Second, keep learning: people who upskill regularly are unlikely to be left behind. And third, don't underestimate human skills such as communication, empathy and teamwork. Machines are improving fast, but they're still bad at these.\nAdam: Next week, we'll look at which skills employers are asking for right now.",
+      "targetChunkIds": [
+        "b2_1.u02.c02",
+        "b2_1.u02.c03",
+        "b2_1.u02.c05",
+        "b2_1.u02.c06",
+        "b2_1.u02.c07",
+        "b2_1.u02.c09",
+        "b2_1.u02.c10",
+        "b2_1.u02.c12",
+        "b2_1.u02.c14",
+        "b2_1.u02.c20"
+      ],
+      "questions": [
+        {
+          "q": "Which jobs does Adam say are bound to be automated?",
+          "options": [
+            "Routine tasks like data entry",
+            "Nursing",
+            "Teaching"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does he say technology won't cause mass unemployment?",
+          "options": [
+            "Governments will stop it.",
+            "New technologies create new jobs.",
+            "Machines are too expensive."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which skills does he say machines are still bad at?",
+          "options": [
+            "Calculation",
+            "Communication, empathy and teamwork",
+            "Data entry"
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "automated",
+          "ar": "يُدار آلياً"
+        },
+        {
+          "en": "empathy",
+          "ar": "التعاطف"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -473,8 +531,8 @@
       "maxTurns": 14,
       "recycled": [
         {
-          "text_en": "It's not very user-friendly.",
-          "meaning_ar": "ليس سهل الاستعمال."
+          "text_en": "Do you mean when you were young?",
+          "meaning_ar": "هل تقصد عندما كنت صغيراً؟"
         },
         {
           "text_en": "On the other hand, ...",
@@ -533,16 +591,16 @@
       "maxTurns": 14,
       "recycled": [
         {
-          "text_en": "It means a lot to me.",
-          "meaning_ar": "يعني لي الكثير."
+          "text_en": "It would be amazing.",
+          "meaning_ar": "سيكون ذلك مذهلاً."
         },
         {
           "text_en": "That's a fair point, but ...",
           "meaning_ar": "هذه نقطة وجيهة، لكن ..."
         },
         {
-          "text_en": "I can't imagine life without ...",
-          "meaning_ar": "لا أتخيل الحياة بدون ..."
+          "text_en": "Those were the days!",
+          "meaning_ar": "كانت أياماً جميلة!"
         }
       ]
     }
@@ -815,7 +873,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b2_1.u02.t2"
+          "ref": "b2_1.u02.t3"
         },
         {
           "type": "noticing",

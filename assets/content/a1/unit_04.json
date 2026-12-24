@@ -468,6 +468,58 @@
           "ar": "صندل"
         }
       ]
+    },
+    {
+      "id": "a1.u04.t3",
+      "title_ar": "إعلان إذاعي: تخفيضات في المتجر",
+      "audio": "audio/a1/u04/t3.opus",
+      "durationSec": 36,
+      "transcript": "Rami: Are you looking for new clothes for the winter? Come to Rami's Shop in the city centre!\nRami: This week, there is a big discount on jackets and shoes. A good quality jacket is only ninety shekels. It's cheaper than in the market!\nRami: We have all sizes: small, medium and large. You can try it on in the shop.\nRami: You can pay by card or cash. Do you want to change it? No problem. You can change it in one week, with the receipt.\nRami: Rami's Shop. Open every day from nine to nine!",
+      "targetChunkIds": [
+        "a1.u04.c03",
+        "a1.u04.c10",
+        "a1.u04.c22",
+        "a1.u04.c24"
+      ],
+      "questions": [
+        {
+          "q": "ما سعر الجاكيت؟",
+          "options": [
+            "Nine shekels",
+            "Nineteen shekels",
+            "Ninety shekels"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "متى يمكنك تبديل ما اشتريت؟",
+          "options": [
+            "You can't change it.",
+            "In one week, with the receipt",
+            "Any time"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "متى يفتح المتجر؟",
+          "options": [
+            "Monday to Thursday",
+            "Only at the weekend",
+            "Every day, nine to nine"
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "centre",
+          "ar": "وسط"
+        },
+        {
+          "en": "market",
+          "ar": "سوق"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -829,7 +881,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a1.u04.t2"
+          "ref": "a1.u04.t3"
         },
         {
           "type": "noticing",

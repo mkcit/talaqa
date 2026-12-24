@@ -4,6 +4,10 @@ abstract final class S {
   /// اسم المستوى كما يراه المتعلم: المراحل الداخلية (A2.1، B1.2) تظهر باسم مستواها (A2، B1).
   static String level(String code) => code == 'Pre-A1' ? 'Pre A1' : code.split('.').first;
 
+  /// رقم الوحدة داخل المستوى: النصف الثاني من المستوى (A2.2 مثلاً) يكمل ترقيم الأول،
+  /// فوحدته الأولى هي الوحدة 9. كل نصف ثماني وحدات بحسب المنهج.
+  static int unitNumber(String code, int order) => code.endsWith('.2') ? order + 8 : order;
+
   static const appName = 'طلاقة';
 
   // التنقل
@@ -19,31 +23,32 @@ abstract final class S {
   static const levelUnknown = 'يُحدَّد بعد اختبار تحديد المستوى';
   static const streakTitle = 'سلسلة الأيام';
   static String streakValue(int current, int best, bool today) => switch ((current, today)) {
-        (0, _) => 'ابدأ اليوم: خطوة واحدة من جلسة تكفي',
-        (_, false) => '${_days(current)} · تعلّم اليوم لتستمر',
-        _ => '${_days(current)} · الأفضل ${_days(best)}',
-      };
+    (0, _) => 'ابدأ اليوم: خطوة واحدة من جلسة تكفي',
+    (_, false) => '${_days(current)} · تعلّم اليوم لتستمر',
+    _ => '${_days(current)} · الأفضل ${_days(best)}',
+  };
   static String _days(int n) => switch (n) {
-        1 => 'يوم واحد',
-        2 => 'يومان',
-        >= 3 && <= 10 => '$n أيام',
-        _ => '$n يوماً',
-      };
+    1 => 'يوم واحد',
+    2 => 'يومان',
+    >= 3 && <= 10 => '$n أيام',
+    _ => '$n يوماً',
+  };
   static const dueReviews = 'مراجعات مستحقة';
   static const pendingEvaluations = 'تقييمات معلّقة';
   static const comingInPhase1 = 'تعمل في المرحلة 1';
 
   static const resumeSession = 'أكمل جلستك';
   static const stageFinished = 'أنهيت كل الوحدات المكتوبة حتى الآن';
+
   /// تمييز العدد بالعربية: دقيقة، دقيقتان، 3–10 دقائق، 11 فأكثر دقيقة.
   static String minutes(int n) => switch (n % 100) {
-        _ when n == 1 => 'دقيقة',
-        _ when n == 2 => 'دقيقتان',
-        >= 3 && <= 10 => '$n دقائق',
-        _ => '$n دقيقة',
-      };
+    _ when n == 1 => 'دقيقة',
+    _ when n == 2 => 'دقيقتان',
+    >= 3 && <= 10 => '$n دقائق',
+    _ => '$n دقيقة',
+  };
   static String unitLesson(String stage, int unit, String topic, int lesson, int count, String title) =>
-      '${level(stage)} · الوحدة $unit «$topic» · الدرس $lesson من $count: $title';
+      '${level(stage)} · الوحدة ${unitNumber(stage, unit)} «$topic» · الدرس $lesson من $count: $title';
   static String stepOf(int i, int n) => 'الخطوة $i من $n';
 
   // مشغّل الجلسة
@@ -80,17 +85,17 @@ abstract final class S {
 
   // المراجعة
   static String hours(int n) => switch (n % 100) {
-        _ when n == 1 => 'ساعة',
-        _ when n == 2 => 'ساعتان',
-        >= 3 && <= 10 => '$n ساعات',
-        _ => '$n ساعة',
-      };
+    _ when n == 1 => 'ساعة',
+    _ when n == 2 => 'ساعتان',
+    >= 3 && <= 10 => '$n ساعات',
+    _ => '$n ساعة',
+  };
   static String days(int n) => switch (n % 100) {
-        _ when n == 1 => 'يوم',
-        _ when n == 2 => 'يومان',
-        >= 3 && <= 10 => '$n أيام',
-        _ => '$n يوماً',
-      };
+    _ when n == 1 => 'يوم',
+    _ when n == 2 => 'يومان',
+    >= 3 && <= 10 => '$n أيام',
+    _ => '$n يوماً',
+  };
 
   /// متى تعود البطاقة، كما يُكتب تحت أزرار التقييم.
   static String interval(Duration d) {
@@ -141,7 +146,8 @@ abstract final class S {
   static const repeat = 'كرّر';
   static String stopRecording(String clock) => 'أوقف  $clock';
   static const processing = 'أجهّز ما سمعته…';
-  static const micFailed = 'لم أصل إلى الميكروفون. اسمح للتطبيق باستخدامه من إعدادات الجهاز أو المتصفح، ثم أعد المحاولة.';
+  static const micFailed =
+      'لم أصل إلى الميكروفون. اسمح للتطبيق باستخدامه من إعدادات الجهاز أو المتصفح، ثم أعد المحاولة.';
   static const retry = 'أعد المحاولة';
   static const noRecognizer = 'التعرّف على الكلام غير متاح على هذا الجهاز بعد: يُحفظ تسجيلك، وتقيّم نفسك.';
   static const heardNothing = 'لم أسمع كلاماً إنجليزياً. اقترب من الميكروفون وأعد المحاولة.';
@@ -153,7 +159,8 @@ abstract final class S {
   static const askAndAnswer = 'اسمع السؤال وأجب';
   static String latency(String sec) => 'بدأتَ الكلام بعد $sec ثانية';
   static const savedNoTranscript = 'حُفظ التسجيل.';
-  static String roundResult(String clock, int words, int wpm) => 'المدة $clock، $words كلمة تقريباً، نحو $wpm كلمة في الدقيقة';
+  static String roundResult(String clock, int words, int wpm) =>
+      'المدة $clock، $words كلمة تقريباً، نحو $wpm كلمة في الدقيقة';
   static String roundLocked(int n) => 'تُفتح بعد المحاولة ${n - 1}';
   static const finalTaskRecord = 'سجّل المهمة';
   static const finalTaskSaved = 'حُفظت مهمتك.';
@@ -186,11 +193,11 @@ abstract final class S {
   static const evalSuggested = 'عبارة مقترحة';
   static const evalDimensions = 'تقدير الأبعاد';
   static String contextLabel(String t) => switch (t) {
-        'task' => 'المهمة الختامية',
-        'conversation' => 'محادثة',
-        'placement' => 'اختبار تحديد المستوى',
-        _ => 'تسجيل',
-      };
+    'task' => 'المهمة الختامية',
+    'conversation' => 'محادثة',
+    'placement' => 'اختبار تحديد المستوى',
+    _ => 'تسجيل',
+  };
   static const pasteConversation = 'الصق نص المحادثة';
   static const pasteConversationHint = 'بعد انتهاء المحادثة في Claude، انسخ نصها كاملاً والصقه هنا';
   static const saveForEvaluation = 'احفظ للتقييم';
@@ -198,14 +205,16 @@ abstract final class S {
   static const taskQueued = 'تنتظر مهمتك التقييم في «التقييمات المعلّقة».';
 
   // ─── لوحة التقدم ───
-  static const progressEmpty = 'تقييم مستوى كلامك يظهر هنا بعد أول تسجيل صوتي لك في خطوة «ردّد بعد المتحدث» أو «أجب بصوتك».';
+  static const progressEmpty =
+      'تقييم مستوى كلامك يظهر هنا بعد أول تسجيل صوتي لك في خطوة «ردّد بعد المتحدث» أو «أجب بصوتك».';
   static const yourLevel = 'مستواك الآن';
   static String inStage(String code, int pct) => 'في المستوى ${level(code)}: $pct٪';
   static String confidenceLabel(String c) => 'الثقة: $c';
   static const lowConfidenceHint = 'الثقة منخفضة لقلة التسجيلات في آخر أسبوعين؛ تزيد مع كل جلسة.';
   static String weakestHint(String d) => 'أضعف بُعد: $d. التركيز عليه يرفع مستواك أكثر من غيره.';
   static const levelPending = 'يكتمل المستوى الكلي حين تتوفر الأبعاد الستة. ينقصك:';
-  static const levelPendingHow = 'النطق يأتي من المحاكاة، والطلاقة والدقة والثروة والتفاعل والتماسك من تقييم المهمة الختامية أو المحادثة في «التقييمات المعلّقة».';
+  static const levelPendingHow =
+      'النطق يأتي من المحاكاة، والطلاقة والدقة والثروة والتفاعل والتماسك من تقييم المهمة الختامية أو المحادثة في «التقييمات المعلّقة».';
   static const dimensionsNow = 'الأبعاد الستة';
   static const radarLegend = 'المساحة الملوّنة: الآن. الخط الرمادي: أول يوم.';
   static const levelOverTime = 'المستوى عبر الأيام';
@@ -221,7 +230,8 @@ abstract final class S {
 
   // ─── اختبار تحديد المستوى ───
   static const placementTitle = 'اختبار تحديد المستوى';
-  static const placementIntro = 'ثلاث خطوات في نحو 15 دقيقة: هدفك، ثم اختبار مفردات سريع، ثم ثلاث مهام كلام قصيرة تُحفظ كتسجيل بداية تقارن به تقدمك لاحقاً.';
+  static const placementIntro =
+      'ثلاث خطوات في نحو 15 دقيقة: هدفك، ثم اختبار مفردات سريع، ثم ثلاث مهام كلام قصيرة تُحفظ كتسجيل بداية تقارن به تقدمك لاحقاً.';
   static const placementGoal = 'لماذا تتعلم الإنجليزية؟';
   static const placementGoalHint = 'مثلاً: أتحدث بثقة في العمل';
   static const placementDaily = 'كم دقيقة تستطيع يومياً؟';
@@ -272,7 +282,8 @@ abstract final class S {
   static String stageChanged(String code) => 'انتقلت إلى المستوى ${level(code)}.';
 
   static String phraseOf(int i, int n) => 'العبارة $i من $n';
-  static const personalSentenceHint = 'جملة عنك تستعمل فيها العبارة (اختياري): اكتبها أو قلها بالميكروفون. تصبح بطاقتك للمراجعة.';
+  static const personalSentenceHint =
+      'جملة عنك تستعمل فيها العبارة (اختياري): اكتبها أو قلها بالميكروفون. تصبح بطاقتك للمراجعة.';
   static const dictate = 'قل الجملة';
   static const prevPhrase = 'العبارة السابقة';
   static const nextPhrase = 'العبارة التالية';
@@ -282,7 +293,8 @@ abstract final class S {
   static const statBest = 'أطول سلسلة';
   static const statCards = 'عبارات في المراجعة';
   static const listeningTitle = 'الاستماع';
-  static const listeningHint = 'استمع للحوار (مرتين إن شئت) ثم أجب. لا تُعرض الإجابة الصحيحة: الاختبار يقيس فقط. يتوقف هذا الجزء حين يصعب عليك النص.';
+  static const listeningHint =
+      'استمع للحوار (مرتين إن شئت) ثم أجب. لا تُعرض الإجابة الصحيحة: الاختبار يقيس فقط. يتوقف هذا الجزء حين يصعب عليك النص.';
   static String vocabLevel(String code) => 'المفردات: ${level(code)}';
   static String listeningLevel(String code) => 'الاستماع: ${level(code)}';
   static const listeningLowered = 'بدأنا من مستوى استماعك لأنه أدنى من مفرداتك: الفهم بالسمع هو أساس المحادثة.';
@@ -307,14 +319,15 @@ abstract final class S {
   static String yourLevelIs(String code) => 'نتيجة اختبارك: ${level(code)} · اضغط الدائرة لتعيد الاختبار';
   static const levelCurrent = 'تتعلّمه الآن';
   static String continueLesson(String code, int unit, int lesson, String title) =>
-      'أكمل درسك · ${level(code)} · الوحدة $unit · الدرس $lesson: $title';
+      'أكمل درسك · ${level(code)} · الوحدة ${unitNumber(code, unit)} · الدرس $lesson: $title';
   static String todayLesson(String code, int unit, int lesson, String title, int minutes) =>
-      'درس اليوم · ${level(code)} · الوحدة $unit · الدرس $lesson: $title · ${S.minutes(minutes)}';
+      'درس اليوم · ${level(code)} · الوحدة ${unitNumber(code, unit)} · الدرس $lesson: $title · ${S.minutes(minutes)}';
   static const levelSuggested = 'مقترح لك';
   static const comingSoon = 'قريباً';
   static const levelUnits = 'وحدات المستوى';
   static String levelTitle(String code) => 'المستوى ${level(code)}';
-  static String unitTitle(int order, String topic) => 'الوحدة $order: $topic';
+  static String unitTitle(String code, int order, String topic) => 'الوحدة ${unitNumber(code, order)}: $topic';
+  static String levelPart(int i) => i == 1 ? 'الجزء الأول' : 'الجزء الثاني';
   static String lessonsDone(int done, int total) => '$done من $total دروس مكتملة';
 
   // التثبيت
@@ -395,9 +408,8 @@ abstract final class S {
   static String packAskTitle(String code) => 'صوت المستوى ${level(code)}';
   static String packAskBody(int bytes) =>
       'صوت هذا المستوى غير منزَّل بعد (${packSize(bytes)}). نزّله الآن ليعمل الصوت الطبيعي دون إنترنت؟';
-  static String packProgress(int got, int? total) => total == null
-      ? 'جارٍ التنزيل: ${packSize(got)}'
-      : 'جارٍ التنزيل: ${packSize(got)} من ${packSize(total)}';
+  static String packProgress(int got, int? total) =>
+      total == null ? 'جارٍ التنزيل: ${packSize(got)}' : 'جارٍ التنزيل: ${packSize(got)} من ${packSize(total)}';
   static const packExtracting = 'جارٍ التجهيز…';
   static const packDone = 'اكتمل تنزيل الصوت.';
   static const packFailed = 'تعذّر التنزيل. تأكد من الاتصال وحاول مرة أخرى.';

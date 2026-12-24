@@ -1,0 +1,980 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_2.u04",
+  "stageId": "b2_2",
+  "order": 4,
+  "topic_ar": "العلم والاكتشافات",
+  "goals_ar": [
+    "أشرح فكرة علمية لغير المتخصص بتشبيه بسيط",
+    "أنقل ما يقوله العلماء بلغة محايدة",
+    "أميّز بين الحقيقة المثبتة والادعاء"
+  ],
+  "patterns": [
+    {
+      "id": "b2_2.u04.p1",
+      "name_ar": "المجهول في النقل العلمي",
+      "formula": "It is believed / thought / known that ...  ·  X is said to ...",
+      "explanation_ar": "لغة محايدة لا تحدد القائل، شائعة في العلوم والأخبار.",
+      "examples": [
+        "It is believed that the first wheel was made in Mesopotamia.",
+        "It is known that sleep helps memory.",
+        "Coffee is said to protect the liver."
+      ]
+    },
+    {
+      "id": "b2_2.u04.p2",
+      "name_ar": "التشبيه للتبسيط",
+      "formula": "It works a bit like ...  ·  Think of it as ...  ·  Imagine ...",
+      "explanation_ar": "نربط الفكرة الجديدة بشيء يعرفه السامع.",
+      "examples": [
+        "The heart works a bit like a pump.",
+        "Think of DNA as a recipe book.",
+        "Imagine the internet as a huge post office."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_2.u04.c01",
+      "text_en": "It is believed that ...",
+      "meaning_ar": "يُعتقد أنّ ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c01.opus",
+      "image": null,
+      "examples": [
+        "It is believed that bees can recognise faces."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c02",
+      "text_en": "It is known that ...",
+      "meaning_ar": "من المعروف أنّ ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c02.opus",
+      "image": null,
+      "examples": [
+        "It is known that exercise improves mood."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c03",
+      "text_en": "Scientists have found that ...",
+      "meaning_ar": "وجد العلماء أنّ ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u04/c03.opus",
+      "image": null,
+      "examples": [
+        "Scientists have found that plants can 'hear' water."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c04",
+      "text_en": "Research suggests that ...",
+      "meaning_ar": "تشير الأبحاث إلى أنّ ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c04.opus",
+      "image": null,
+      "examples": [
+        "Research suggests that reading reduces stress."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c05",
+      "text_en": "It works a bit like ...",
+      "meaning_ar": "يعمل تقريباً مثل ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c05.opus",
+      "image": null,
+      "examples": [
+        "A vaccine works a bit like a training exercise for the body."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c06",
+      "text_en": "Think of it as ...",
+      "meaning_ar": "اعتبره مثل ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c06.opus",
+      "image": null,
+      "examples": [
+        "Think of it as a map of your brain."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c07",
+      "text_en": "In other words, ...",
+      "meaning_ar": "بعبارة أخرى، ...",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u04/c07.opus",
+      "image": null,
+      "examples": [
+        "It's renewable. In other words, it never runs out."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c08",
+      "text_en": "a breakthrough",
+      "meaning_ar": "اختراق علمي / إنجاز كبير",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u04/c08.opus",
+      "image": null,
+      "examples": [
+        "The new drug is a real breakthrough."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c09",
+      "text_en": "to carry out an experiment",
+      "meaning_ar": "يجري تجربة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c09.opus",
+      "image": null,
+      "examples": [
+        "They carried out an experiment with two hundred people."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c10",
+      "text_en": "the results show that ...",
+      "meaning_ar": "تُظهر النتائج أنّ ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c10.opus",
+      "image": null,
+      "examples": [
+        "The results show that the drug works."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c11",
+      "text_en": "There's no evidence that ...",
+      "meaning_ar": "لا دليل على أنّ ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c11.opus",
+      "image": null,
+      "examples": [
+        "There's no evidence that it causes cancer."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c12",
+      "text_en": "It hasn't been proven yet.",
+      "meaning_ar": "لم يُثبت بعد.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c12.opus",
+      "image": null,
+      "examples": [
+        "It's a nice idea, but it hasn't been proven yet."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c13",
+      "text_en": "correlation isn't causation",
+      "meaning_ar": "الترابط ليس سببية",
+      "function": "opinion",
+      "cefr": "C2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u04/c13.opus",
+      "image": null,
+      "examples": [
+        "Ice cream and sunburn rise together, but correlation isn't causation."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c14",
+      "text_en": "It turns out that ...",
+      "meaning_ar": "يتضح أنّ ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c14.opus",
+      "image": null,
+      "examples": [
+        "It turns out that the old idea was wrong."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c15",
+      "text_en": "by accident",
+      "meaning_ar": "بالصدفة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u04/c15.opus",
+      "image": null,
+      "examples": [
+        "Penicillin was discovered by accident."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c16",
+      "text_en": "That's fascinating!",
+      "meaning_ar": "هذا مدهش!",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u04/c16.opus",
+      "image": null,
+      "examples": [
+        "Octopuses have three hearts? That's fascinating!"
+      ]
+    },
+    {
+      "id": "b2_2.u04.c17",
+      "text_en": "I find that hard to believe.",
+      "meaning_ar": "يصعب عليّ تصديق ذلك.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c17.opus",
+      "image": null,
+      "examples": [
+        "We only use ten per cent of our brain? I find that hard to believe."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c18",
+      "text_en": "Where does that come from?",
+      "meaning_ar": "من أين جاء ذلك؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c18.opus",
+      "image": null,
+      "examples": [
+        "Interesting claim. Where does that come from?"
+      ]
+    },
+    {
+      "id": "b2_2.u04.c19",
+      "text_en": "How does it actually work?",
+      "meaning_ar": "كيف يعمل فعلياً؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u04/c19.opus",
+      "image": null,
+      "examples": [
+        "Solar panels are great, but how does it actually work?"
+      ]
+    },
+    {
+      "id": "b2_2.u04.c20",
+      "text_en": "in simple terms",
+      "meaning_ar": "بعبارات بسيطة",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c20.opus",
+      "image": null,
+      "examples": [
+        "In simple terms, the body attacks the virus."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c21",
+      "text_en": "Let me put it this way.",
+      "meaning_ar": "دعني أقولها هكذا.",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c21.opus",
+      "image": null,
+      "examples": [
+        "Let me put it this way: it's like a filter."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c22",
+      "text_en": "I'm no expert, but ...",
+      "meaning_ar": "لست خبيراً، لكن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u04/c22.opus",
+      "image": null,
+      "examples": [
+        "I'm no expert, but I think it's safe."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c23",
+      "text_en": "as far as we know",
+      "meaning_ar": "على حد علمنا",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c23.opus",
+      "image": null,
+      "examples": [
+        "As far as we know, there's no life on Mars."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c24",
+      "text_en": "to make sense of ...",
+      "meaning_ar": "يفهم / يستوعب ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u04/c24.opus",
+      "image": null,
+      "examples": [
+        "Scientists are still trying to make sense of the data."
+      ]
+    },
+    {
+      "id": "b2_2.u04.c25",
+      "text_en": "Where was I?",
+      "meaning_ar": "أين كنت؟",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u04/c25.opus",
+      "image": null,
+      "examples": [
+        "Sorry, where was I? Oh yes, the experiment."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_2.u04.t1",
+      "title_ar": "كيف يعمل اللقاح؟",
+      "audio": "audio/b2_2/u04/t1.opus",
+      "durationSec": 115,
+      "transcript": "Lina: My son asked me how vaccines work, and I didn't know what to say.\nAdam: In simple terms, a vaccine works a bit like a fire drill. Think of it as a practice for your body.\nLina: A practice?\nAdam: Yes. The vaccine shows your body a weak or dead version of a virus, or just a small part of it. Your body learns to recognise it and makes defenders, called antibodies. In other words, if the real virus comes later, your body is ready.\nLina: That's fascinating! But how does it actually work for so long?\nAdam: It is known that the body keeps 'memory cells' for years. Let me put it this way: it's like keeping a photo of a criminal at the police station.\nLina: And is it true that vaccines cause other illnesses? I read that online.\nAdam: I'm no expert, but there's no evidence that they do. Many large studies were carried out, and the results show that they're safe for most people.\nLina: Thanks. Now I can explain it to him!",
+      "targetChunkIds": [
+        "b2_2.u04.c02",
+        "b2_2.u04.c06",
+        "b2_2.u04.c07",
+        "b2_2.u04.c10",
+        "b2_2.u04.c11",
+        "b2_2.u04.c16",
+        "b2_2.u04.c19",
+        "b2_2.u04.c20",
+        "b2_2.u04.c21",
+        "b2_2.u04.c22"
+      ],
+      "questions": [
+        {
+          "q": "What comparison does Adam use to explain vaccines?",
+          "options": [
+            "A fire drill",
+            "A football match",
+            "A school exam"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What are 'memory cells' compared to?",
+          "options": [
+            "A computer file",
+            "A recipe book",
+            "A photo of a criminal kept at the police station"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Adam answer the claim Lina read online?",
+          "options": [
+            "He says there's no evidence for it.",
+            "He says he doesn't know.",
+            "He agrees with it."
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "antibodies",
+          "ar": "أجسام مضادة"
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u04.t2",
+      "title_ar": "اكتشاف بالصدفة",
+      "audio": "audio/b2_2/u04/t2.opus",
+      "durationSec": 120,
+      "transcript": "Sami: Did you know that many great discoveries happened by accident?\nRana: Like what?\nSami: Penicillin, for example. In 1928, Alexander Fleming went on holiday and left some dishes of bacteria in his lab. When he came back, he noticed a mould that had killed the bacteria around it. It turns out that the mould was producing a natural medicine. It was a breakthrough that has saved millions of lives.\nRana: Wow. But I find that hard to believe. He just got lucky?\nSami: Not exactly. It is believed that many scientists had seen something similar before, but Fleming was curious enough to ask why. Where was I? Oh yes, so the lesson is that luck helps only people who pay attention.\nRana: That reminds me of an article I read. It said people who drink coffee live longer.\nSami: Where does that come from? Remember, correlation isn't causation. Maybe coffee drinkers are just richer or more active. As far as we know, it hasn't been proven yet.",
+      "targetChunkIds": [
+        "b2_2.u04.c01",
+        "b2_2.u04.c08",
+        "b2_2.u04.c12",
+        "b2_2.u04.c13",
+        "b2_2.u04.c14",
+        "b2_2.u04.c15",
+        "b2_2.u04.c17",
+        "b2_2.u04.c18",
+        "b2_2.u04.c23",
+        "b2_2.u04.c25"
+      ],
+      "questions": [
+        {
+          "q": "How was penicillin discovered?",
+          "options": [
+            "Fleming noticed mould killing bacteria after a holiday.",
+            "Fleming planned a long experiment.",
+            "A student found it in a book."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Sami's lesson from Fleming's story?",
+          "options": [
+            "Holidays are good for science.",
+            "Luck helps only people who pay attention.",
+            "All discoveries are accidents."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is Sami doubtful about the coffee article?",
+          "options": [
+            "The article is very old.",
+            "He hates coffee.",
+            "A link between two things doesn't prove one causes the other."
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "bacteria",
+          "ar": "بكتيريا"
+        },
+        {
+          "en": "mould",
+          "ar": "عفن"
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u04.t3",
+      "title_ar": "تقرير: علماء النحل",
+      "audio": "audio/b2_2/u04/t3.opus",
+      "durationSec": 76,
+      "transcript": "Reporter: For centuries, bees were thought to be simple creatures following simple rules. Recent research suggests that we may have seriously underestimated them.\nReporter: In one experiment carried out in London, scientists trained bees to pull a string to get a sugary reward. Other bees watched, and within days, they had learned the trick themselves. In other words, the bees weren't just following instinct; they were learning from each other.\nReporter: Another study found that bees seem to play. Researchers placed small wooden balls in a bee's path, and many bees rolled them again and again, even though there was no food involved. It is believed that this could be a form of play, although scientists are careful to say that it hasn't been proven yet.\nReporter: Why does this matter? Bees pollinate about a third of the food we eat, and their numbers are falling worldwide. If we understand how they think and learn, we might be able to protect them better.\nReporter: Not everyone is convinced, however. Some scientists warn against describing insect behaviour in human terms. \"We should be careful,\" one researcher told us. \"Correlation isn't causation, and a bee rolling a ball may simply be confused.\"\nReporter: As far as we know, the debate will continue. But one thing is clear: the humble bee is far more complex than we thought.",
+      "targetChunkIds": [
+        "b2_2.u04.c01",
+        "b2_2.u04.c04",
+        "b2_2.u04.c07",
+        "b2_2.u04.c12",
+        "b2_2.u04.c13",
+        "b2_2.u04.c23"
+      ],
+      "questions": [
+        {
+          "q": "What did the string experiment show?",
+          "options": [
+            "Bees prefer string to sugar.",
+            "Bees can learn by watching other bees.",
+            "Bees only follow instinct."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why are scientists careful about the 'play' finding?",
+          "options": [
+            "It hasn't been proven and could be interpreted differently.",
+            "The balls were too small.",
+            "Only one bee was studied."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does understanding bees matter?",
+          "options": [
+            "They are dangerous.",
+            "They can be trained for jobs.",
+            "They pollinate much of our food and their numbers are falling."
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "pollinate",
+          "ar": "يلقّح (النباتات)"
+        },
+        {
+          "en": "underestimated",
+          "ar": "استهان بـ"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_2.u04.s1",
+      "persona": "Lina, a parent who wants to explain science to her children",
+      "setting_ar": "أم تريد أن تشرح ظاهرة علمية لأطفالها.",
+      "learnerGoal_ar": "اشرح لها فكرة علمية تعرفها بعبارات بسيطة وتشبيه، وأجب عن أسئلتها.",
+      "targetChunkIds": [
+        "b2_2.u04.c05",
+        "b2_2.u04.c06",
+        "b2_2.u04.c07",
+        "b2_2.u04.c20",
+        "b2_2.u04.c21",
+        "b2_2.u04.c19",
+        "b2_2.u04.c25"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "On balance, ...",
+          "meaning_ar": "بعد الموازنة، ..."
+        },
+        {
+          "text_en": "I know how you feel.",
+          "meaning_ar": "أعرف شعورك."
+        },
+        {
+          "text_en": "What I'd like to stress is ...",
+          "meaning_ar": "ما أود التأكيد عليه هو ..."
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u04.s2",
+      "persona": "Sami, a friend who believes everything he reads online",
+      "setting_ar": "صديقك يصدّق ادعاءات علمية من الإنترنت.",
+      "learnerGoal_ar": "اسأله عن المصدر، وميّز بين الدليل والادعاء، وأقنعه بلطف بالتفكير النقدي.",
+      "targetChunkIds": [
+        "b2_2.u04.c18",
+        "b2_2.u04.c11",
+        "b2_2.u04.c12",
+        "b2_2.u04.c13",
+        "b2_2.u04.c17",
+        "b2_2.u04.c22",
+        "b2_2.u04.c04"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I couldn't agree more.",
+          "meaning_ar": "أتفق تماماً."
+        },
+        {
+          "text_en": "Let's weigh up the options.",
+          "meaning_ar": "لنوازن بين الخيارات."
+        },
+        {
+          "text_en": "The downside is that ...",
+          "meaning_ar": "العيب هو أن ..."
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u04.s3",
+      "persona": "Rana, a radio host interviewing you about a discovery",
+      "setting_ar": "مذيعة تسألك عن اكتشاف علمي يهمك.",
+      "learnerGoal_ar": "صف الاكتشاف وكيف حدث بالمجهول المحايد، واشرح أهميته وما لا نعرفه بعد.",
+      "targetChunkIds": [
+        "b2_2.u04.c01",
+        "b2_2.u04.c02",
+        "b2_2.u04.c03",
+        "b2_2.u04.c08",
+        "b2_2.u04.c09",
+        "b2_2.u04.c10",
+        "b2_2.u04.c14",
+        "b2_2.u04.c23"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I couldn't agree more.",
+          "meaning_ar": "أتفق تماماً."
+        },
+        {
+          "text_en": "Off the top of my head, ...",
+          "meaning_ar": "دون تفكير طويل، ..."
+        },
+        {
+          "text_en": "This brings me to ...",
+          "meaning_ar": "وهذا يقودني إلى ..."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_2.u04.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b2_2.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u04.c02",
+            "b2_2.u04.c06",
+            "b2_2.u04.c07",
+            "b2_2.u04.c10",
+            "b2_2.u04.c11"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_2.u04.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Which scientific discovery do you think is the most important? Why?",
+            "How did it happen?",
+            "What changed after it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b2_2.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u04.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u04.c16",
+            "b2_2.u04.c19",
+            "b2_2.u04.c20",
+            "b2_2.u04.c21",
+            "b2_2.u04.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Explain how something works, like a fridge or the internet, in simple terms.",
+            "What is it a bit like?",
+            "Can you put it another way?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u04.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b2_2.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u04.c01",
+            "b2_2.u04.c08",
+            "b2_2.u04.c12",
+            "b2_2.u04.c13",
+            "b2_2.u04.c14"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_2.u04.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Have you ever believed something that turned out to be false?",
+            "Where did it come from?",
+            "How did you find out?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b2_2.u04.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u04.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u04.c15",
+            "b2_2.u04.c17",
+            "b2_2.u04.c18",
+            "b2_2.u04.c23",
+            "b2_2.u04.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How can people tell good science from bad science?",
+            "What questions should they ask?",
+            "Give an example."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u04.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Explain a scientific idea you find interesting to someone who knows nothing about it."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What is something scientists are still trying to make sense of?",
+            "What do we know so far?",
+            "What hasn't been proven yet?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u04.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u04.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u04.c03",
+            "b2_2.u04.c04",
+            "b2_2.u04.c05",
+            "b2_2.u04.c09",
+            "b2_2.u04.c24"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Would you like to take part in a scientific experiment?",
+            "What kind?",
+            "What would worry you?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_2.u04.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_2.u04.task",
+    "type": "final",
+    "prompt_ar": "تشارك في برنامج إذاعي للشباب عن «العلم في حياتنا». اشرح فكرة علمية واحدة (كالجاذبية أو الطاقة الشمسية أو النوم) لجمهور غير متخصص بتشبيه واضح، واذكر ما يُعرف عنها وما لم يُثبت بعد، ثم أجب عن سؤال متصل يحمل ادعاءً خاطئاً.",
+    "prompt_en": "You're on a youth radio programme about 'science in our lives'. Explain one scientific idea (such as gravity, solar energy or sleep) to a general audience with a clear comparison, say what is known and what hasn't been proven yet, then answer a caller's question that contains a false claim.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_2.u04.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر الفكرة باسمها فقط.",
+            "2": "شرح الفكرة دون تبسيط أو تشبيه.",
+            "3": "شرح الفكرة بتشبيه وميّز المعروف من غير المثبت.",
+            "4": "شرح الفكرة ببساطة ودقة وتشبيه موفق، وميّز المثبت من الادعاء، وصحّح ادعاء المتصل بلباقة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات تقطع الأفكار المجردة.",
+            "2": "كلام متصل في المألوف ومتقطع في المجرد.",
+            "3": "كلام متصل حتى في المجرد مع توقفات قليلة للبحث عن الكلمة.",
+            "4": "كلام متدفق ومنظم بإشارات انتقال، والتوقفات طبيعية."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تعيق فهم الأفكار.",
+            "2": "أخطاء متكررة في التراكيب المعقدة.",
+            "3": "التراكيب المعقدة صحيحة غالباً مع أخطاء في الشرط الثالث والتخمين في الماضي.",
+            "4": "تحكّم جيد في التخمين والشرط والتوكيد، وأخطاء نادرة لا تعيق."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع الأسئلة.",
+            "2": "يجيب دون أن يبني على كلام غيره.",
+            "3": "يتفاعل ويبني على كلام غيره ويطلب التوضيح.",
+            "4": "يدير الحوار بلباقة: يلخّص ويوجّه ويتعامل مع الاعتراض ويغيّر الأسلوب حسب الموقف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "في اللغة العلمية نستعمل المجهول المحايد: It is believed that ... بدل «يقولون إن». وفرّق بين ما ثبت (Research shows) وما يُقترح فقط (Research suggests)."
+}

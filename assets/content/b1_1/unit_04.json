@@ -459,6 +459,51 @@
           "answer": 0
         }
       ]
+    },
+    {
+      "id": "b1_1.u04.t3",
+      "title_ar": "اجتماع أولياء الأمور: مشكلة الطريق",
+      "audio": "audio/b1_1/u04/t3.opus",
+      "durationSec": 59,
+      "transcript": "Rana: Good evening, everyone. Thank you for coming. I'd like to talk about a problem that keeps happening outside our school.\nRana: Every morning, cars stop in front of the gate, and the road becomes very busy. As a result, the children have to walk between the cars. It's getting worse every week.\nRana: The main cause is simple: most parents drive to the gate because there's nowhere else to stop.\nRana: I'd like to suggest two solutions. First, why don't we use the empty land behind the mosque as a parking area? Parents could park there and walk two minutes to school.\nRana: Second, what if older students helped younger ones cross the road, with a teacher?\nRana: The good thing about the first idea is that it costs almost nothing. The downside is that some parents will say it's too far.\nRana: But if we don't do anything, someone will get hurt. It won't work unless everyone helps.\nRana: Let's vote tonight and start next week.",
+      "targetChunkIds": [
+        "b1_1.u04.c03",
+        "b1_1.u04.c04",
+        "b1_1.u04.c05",
+        "b1_1.u04.c06",
+        "b1_1.u04.c10",
+        "b1_1.u04.c11",
+        "b1_1.u04.c13"
+      ],
+      "questions": [
+        {
+          "q": "What is the main cause of the problem?",
+          "options": [
+            "Parents drive to the gate.",
+            "There are too many students.",
+            "The road is broken."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the downside of the first idea?",
+          "options": [
+            "It's expensive.",
+            "Some parents will think it's too far.",
+            "The mosque doesn't agree."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Rana want to happen tonight?",
+          "options": [
+            "A meeting with the police",
+            "A party",
+            "A vote"
+          ],
+          "answer": 2
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -821,7 +866,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b1_1.u04.t2"
+          "ref": "b1_1.u04.t3"
         },
         {
           "type": "noticing",

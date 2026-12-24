@@ -1,0 +1,966 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_2.u07",
+  "stageId": "b2_2",
+  "order": 7,
+  "topic_ar": "ريادة الأعمال",
+  "goals_ar": [
+    "أعرض فكرة مشروع وأبيّن قيمتها",
+    "أقنع مستثمراً أو شريكاً وأرد على اعتراضاته",
+    "أتحدث عن المخاطر والخطط البديلة"
+  ],
+  "patterns": [
+    {
+      "id": "b2_2.u07.p1",
+      "name_ar": "المستقبل التام والمستمر للخطط",
+      "formula": "By ..., we will have + p.p.  ·  This time next year, we'll be + verb-ing",
+      "explanation_ar": "will have + p.p. لما سيكتمل قبل وقت محدد، و will be + ing لما سيكون جارياً في وقت محدد.",
+      "examples": [
+        "By June, we will have opened two shops.",
+        "This time next year, we'll be selling online.",
+        "By the end of the year, we'll have paid back the loan."
+      ]
+    },
+    {
+      "id": "b2_2.u07.p2",
+      "name_ar": "الإقناع بالتأكيد",
+      "formula": "Not only ... but also ...  ·  The beauty of it is that ...",
+      "explanation_ar": "تراكيب تجعل الميزة أبرز وأقوى في أذن السامع.",
+      "examples": [
+        "Not only is it cheap, but it's also healthy.",
+        "The beauty of it is that customers come back.",
+        "Not only do we save time, but we also save money."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_2.u07.c01",
+      "text_en": "We're looking for ...",
+      "meaning_ar": "نبحث عن ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u07/c01.opus",
+      "image": null,
+      "examples": [
+        "We're looking for an investor who understands food."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c02",
+      "text_en": "Our target market is ...",
+      "meaning_ar": "سوقنا المستهدف هو ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u07/c02.opus",
+      "image": null,
+      "examples": [
+        "Our target market is working mothers."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c03",
+      "text_en": "There's a gap in the market.",
+      "meaning_ar": "هناك فجوة في السوق.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u07/c03.opus",
+      "image": null,
+      "examples": [
+        "Nobody sells healthy snacks here. There's a gap in the market."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c04",
+      "text_en": "What makes us different is ...",
+      "meaning_ar": "ما يميزنا هو ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u07/c04.opus",
+      "image": null,
+      "examples": [
+        "What makes us different is home delivery in thirty minutes."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c05",
+      "text_en": "Not only ..., but also ...",
+      "meaning_ar": "ليس فقط ...، بل أيضاً ...",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u07/c05.opus",
+      "image": null,
+      "examples": [
+        "Not only is it fast, but it's also cheap."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c06",
+      "text_en": "The beauty of it is that ...",
+      "meaning_ar": "الجميل فيه أنّ ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u07/c06.opus",
+      "image": null,
+      "examples": [
+        "The beauty of it is that we need no shop."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c07",
+      "text_en": "By the end of the year, we will have ...",
+      "meaning_ar": "بنهاية العام سنكون قد ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u07/c07.opus",
+      "image": null,
+      "examples": [
+        "By the end of the year, we will have reached a thousand customers."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c08",
+      "text_en": "break even",
+      "meaning_ar": "يغطي التكاليف دون ربح أو خسارة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u07/c08.opus",
+      "image": null,
+      "examples": [
+        "We expect to break even in eight months."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c09",
+      "text_en": "make a profit",
+      "meaning_ar": "يحقق ربحاً",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u07/c09.opus",
+      "image": null,
+      "examples": [
+        "We'll start to make a profit next year."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c10",
+      "text_en": "start-up costs",
+      "meaning_ar": "تكاليف البداية",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u07/c10.opus",
+      "image": null,
+      "examples": [
+        "Our start-up costs are about five thousand dollars."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c11",
+      "text_en": "a risk worth taking",
+      "meaning_ar": "مخاطرة تستحق",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u07/c11.opus",
+      "image": null,
+      "examples": [
+        "It's not safe, but it's a risk worth taking."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c12",
+      "text_en": "What if it doesn't work?",
+      "meaning_ar": "ماذا لو لم ينجح؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u07/c12.opus",
+      "image": null,
+      "examples": [
+        "It sounds great, but what if it doesn't work?"
+      ]
+    },
+    {
+      "id": "b2_2.u07.c13",
+      "text_en": "We have a plan B.",
+      "meaning_ar": "لدينا خطة بديلة.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u07/c13.opus",
+      "image": null,
+      "examples": [
+        "Don't worry. We have a plan B."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c14",
+      "text_en": "We've done our research.",
+      "meaning_ar": "قمنا بدراستنا.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u07/c14.opus",
+      "image": null,
+      "examples": [
+        "We've done our research: people want this."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c15",
+      "text_en": "How do you plan to ...?",
+      "meaning_ar": "كيف تخططون لـ ...؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u07/c15.opus",
+      "image": null,
+      "examples": [
+        "How do you plan to find customers?"
+      ]
+    },
+    {
+      "id": "b2_2.u07.c16",
+      "text_en": "Word of mouth",
+      "meaning_ar": "التسويق الشفهي / من فم إلى فم",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u07/c16.opus",
+      "image": null,
+      "examples": [
+        "Most of our customers come through word of mouth."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c17",
+      "text_en": "What's in it for me?",
+      "meaning_ar": "ما الفائدة التي تعود عليّ؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u07/c17.opus",
+      "image": null,
+      "examples": [
+        "I'm interested, but what's in it for me?"
+      ]
+    },
+    {
+      "id": "b2_2.u07.c18",
+      "text_en": "a fair share of the profits",
+      "meaning_ar": "حصة عادلة من الأرباح",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u07/c18.opus",
+      "image": null,
+      "examples": [
+        "You'd get a fair share of the profits."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c19",
+      "text_en": "Let me play devil's advocate.",
+      "meaning_ar": "دعني ألعب دور المعارض.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u07/c19.opus",
+      "image": null,
+      "examples": [
+        "Let me play devil's advocate: why would anyone pay for this?"
+      ]
+    },
+    {
+      "id": "b2_2.u07.c20",
+      "text_en": "That's a valid concern.",
+      "meaning_ar": "هذا قلق مشروع.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u07/c20.opus",
+      "image": null,
+      "examples": [
+        "Competition? That's a valid concern."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c21",
+      "text_en": "I'm sold!",
+      "meaning_ar": "اقتنعت!",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u07/c21.opus",
+      "image": null,
+      "examples": [
+        "Free delivery and a good price? I'm sold!"
+      ]
+    },
+    {
+      "id": "b2_2.u07.c22",
+      "text_en": "in the first year",
+      "meaning_ar": "في السنة الأولى",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u07/c22.opus",
+      "image": null,
+      "examples": [
+        "In the first year, we'll focus on one area."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c23",
+      "text_en": "scale up",
+      "meaning_ar": "يوسّع المشروع",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u07/c23.opus",
+      "image": null,
+      "examples": [
+        "If it works, we'll scale up to other cities."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c24",
+      "text_en": "To be more specific, ...",
+      "meaning_ar": "لأكون أكثر تحديداً، ...",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u07/c24.opus",
+      "image": null,
+      "examples": [
+        "To be more specific, we need two thousand dollars for equipment."
+      ]
+    },
+    {
+      "id": "b2_2.u07.c25",
+      "text_en": "I'm glad you asked that.",
+      "meaning_ar": "يسرني أنك سألت.",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u07/c25.opus",
+      "image": null,
+      "examples": [
+        "The competition? I'm glad you asked that."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_2.u07.t1",
+      "title_ar": "فكرة المطبخ المنزلي",
+      "audio": "audio/b2_2/u07/t1.opus",
+      "durationSec": 120,
+      "transcript": "Sara: Thank you for meeting us. We're looking for an investor for our project, 'Home Kitchen'.\nInvestor: Go ahead.\nSara: Many families here have no time to cook, but restaurant food is expensive and unhealthy. There's a gap in the market. Our idea is simple: women from the neighbourhood cook healthy meals at home, and we deliver them.\nOmar: Our target market is working parents and students. What makes us different is that it's real home food, at half the price of a restaurant. The beauty of it is that we don't need to rent a kitchen.\nInvestor: What are your start-up costs?\nSara: To be more specific, we need three thousand dollars for boxes, a motorbike and an app.\nInvestor: And when will you make a profit?\nOmar: We've done our research. We expect to break even in six months. By the end of the year, we will have reached five hundred regular customers.\nInvestor: Interesting. Not only does it help families, but it also gives women work.\nSara: Exactly.",
+      "targetChunkIds": [
+        "b2_2.u07.c01",
+        "b2_2.u07.c02",
+        "b2_2.u07.c03",
+        "b2_2.u07.c04",
+        "b2_2.u07.c05",
+        "b2_2.u07.c06",
+        "b2_2.u07.c07",
+        "b2_2.u07.c08",
+        "b2_2.u07.c09",
+        "b2_2.u07.c10",
+        "b2_2.u07.c14",
+        "b2_2.u07.c24"
+      ],
+      "questions": [
+        {
+          "q": "What gap in the market does 'Home Kitchen' fill?",
+          "options": [
+            "Cooking classes",
+            "Luxury restaurant food",
+            "Healthy food that's cheaper than restaurants for busy families"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why don't they need to rent a kitchen?",
+          "options": [
+            "They buy ready meals.",
+            "Women cook in their own homes.",
+            "They use a restaurant's kitchen."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What social benefit does the investor notice?",
+          "options": [
+            "It cleans the streets.",
+            "It trains students.",
+            "It gives women work."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u07.t2",
+      "title_ar": "أسئلة المستثمر",
+      "audio": "audio/b2_2/u07/t2.opus",
+      "durationSec": 120,
+      "transcript": "Investor: Let me play devil's advocate. What if it doesn't work? What if the food makes someone ill?\nSara: That's a valid concern. Every cook gets training and a health check, and we visit their kitchens every month.\nInvestor: And how do you plan to find customers?\nOmar: I'm glad you asked that. At first, through word of mouth and social media. In the first year, we'll focus on two neighbourhoods only. Then, if it works, we'll scale up.\nInvestor: And if a big company copies you?\nSara: We have a plan B. Our cooks are our strength. Big companies can't copy grandmother's maqluba!\nInvestor: Ha. So, what's in it for me?\nOmar: You'd get a fair share of the profits: twenty per cent for three years.\nInvestor: It's a risk, but I think it's a risk worth taking. Home food, local jobs and a good return? I'm sold! Send me the full plan by Sunday.",
+      "targetChunkIds": [
+        "b2_2.u07.c11",
+        "b2_2.u07.c12",
+        "b2_2.u07.c13",
+        "b2_2.u07.c15",
+        "b2_2.u07.c16",
+        "b2_2.u07.c17",
+        "b2_2.u07.c18",
+        "b2_2.u07.c19",
+        "b2_2.u07.c20",
+        "b2_2.u07.c21",
+        "b2_2.u07.c22",
+        "b2_2.u07.c23",
+        "b2_2.u07.c25"
+      ],
+      "questions": [
+        {
+          "q": "How do they answer the food safety concern?",
+          "options": [
+            "Training, health checks and monthly kitchen visits",
+            "They buy insurance.",
+            "They only sell drinks."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is their advantage against big companies?",
+          "options": [
+            "Their cooks and real home food",
+            "Lower prices than everyone",
+            "A famous brand"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does 'I'm sold!' mean?",
+          "options": [
+            "The investor sold his company.",
+            "The investor wants to buy food.",
+            "The investor is convinced."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u07.t3",
+      "title_ar": "قصة نجاح: من غرفة صغيرة إلى ثلاث مدن",
+      "audio": "audio/b2_2/u07/t3.opus",
+      "durationSec": 79,
+      "transcript": "Reporter: Five years ago, Lina Hassan was sewing school bags in a small room above her parents' shop in Deir al-Balah. Today, her company employs twenty-two women and sells in three cities.\nReporter: \"There was a gap in the market,\" she explains. \"Imported bags were expensive, and the cheap ones broke in a month. Parents wanted something strong, local and affordable.\"\nReporter: Her start-up costs were tiny: one second-hand sewing machine and fabric bought on credit. What made her different was a simple promise: if a bag breaks within a year, she repairs it for free. Not only did this build trust, but it also brought customers back to her shop, where they often bought something else.\nReporter: Most of her early customers came through word of mouth. \"Mothers talk,\" she laughs. \"One happy mother brings ten more.\"\nReporter: It wasn't always easy. In her second year, a larger company started copying her designs at a lower price. \"That was a valid concern,\" she admits. \"But we had a plan B. We started making bags with traditional embroidery, which they couldn't copy cheaply.\"\nReporter: The company broke even in its first eighteen months and has made a profit every year since. Lina's next goal is ambitious. \"By the end of next year, we will have opened our first online shop,\" she says. \"And this time in three years, I hope we'll be selling abroad.\"",
+      "targetChunkIds": [
+        "b2_2.u07.c05",
+        "b2_2.u07.c10",
+        "b2_2.u07.c16"
+      ],
+      "questions": [
+        {
+          "q": "What gap in the market did Lina find?",
+          "options": [
+            "Cheap imported toys",
+            "Luxury handbags",
+            "Strong, local and affordable school bags"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How did her repair promise help the business?",
+          "options": [
+            "It attracted investors.",
+            "It built trust and brought customers back to the shop.",
+            "It made the bags cheaper."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How did she respond when a bigger company copied her?",
+          "options": [
+            "She lowered her prices.",
+            "She added traditional embroidery that was hard to copy cheaply.",
+            "She closed the shop for a year."
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "embroidery",
+          "ar": "تطريز"
+        },
+        {
+          "en": "on credit",
+          "ar": "بالدَّين"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_2.u07.s1",
+      "persona": "An investor who is interested but careful",
+      "setting_ar": "تعرض فكرة مشروع صغير على مستثمر.",
+      "learnerGoal_ar": "اعرض المشكلة والفجوة في السوق وما يميز فكرتك، واذكر التكاليف ومتى تتوقع الربح.",
+      "targetChunkIds": [
+        "b2_2.u07.c01",
+        "b2_2.u07.c02",
+        "b2_2.u07.c03",
+        "b2_2.u07.c04",
+        "b2_2.u07.c06",
+        "b2_2.u07.c07",
+        "b2_2.u07.c08",
+        "b2_2.u07.c10"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "In other words, ...",
+          "meaning_ar": "بعبارة أخرى، ..."
+        },
+        {
+          "text_en": "I'd have done the same.",
+          "meaning_ar": "كنت سأفعل الشيء نفسه."
+        },
+        {
+          "text_en": "You did what you could.",
+          "meaning_ar": "فعلت ما بوسعك."
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u07.s2",
+      "persona": "Omar, a friend who plays devil's advocate",
+      "setting_ar": "صديقك يتعمد الاعتراض على فكرتك ليختبرها.",
+      "learnerGoal_ar": "رد على اعتراضاته بهدوء، واعترف بالمخاوف المشروعة، واعرض خطتك البديلة.",
+      "targetChunkIds": [
+        "b2_2.u07.c19",
+        "b2_2.u07.c20",
+        "b2_2.u07.c12",
+        "b2_2.u07.c13",
+        "b2_2.u07.c14",
+        "b2_2.u07.c25",
+        "b2_2.u07.c11"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'd have done the same.",
+          "meaning_ar": "كنت سأفعل الشيء نفسه."
+        },
+        {
+          "text_en": "I have no regrets.",
+          "meaning_ar": "لست نادماً على شيء."
+        },
+        {
+          "text_en": "It's no use crying over spilt milk.",
+          "meaning_ar": "لا فائدة من البكاء على اللبن المسكوب."
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u07.s3",
+      "persona": "Sara, a possible business partner",
+      "setting_ar": "شخص قد يصبح شريكك في المشروع.",
+      "learnerGoal_ar": "أقنعه بالشراكة، واشرح كيف ستجدون الزبائن وكيف ستتوسعون، واتفقا على تقسيم الأرباح.",
+      "targetChunkIds": [
+        "b2_2.u07.c17",
+        "b2_2.u07.c18",
+        "b2_2.u07.c15",
+        "b2_2.u07.c16",
+        "b2_2.u07.c23",
+        "b2_2.u07.c05",
+        "b2_2.u07.c21"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "It's part of who I am.",
+          "meaning_ar": "إنه جزء من هويتي."
+        },
+        {
+          "text_en": "I find that hard to believe.",
+          "meaning_ar": "يصعب عليّ تصديق ذلك."
+        },
+        {
+          "text_en": "correlation isn't causation",
+          "meaning_ar": "الترابط ليس سببية"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_2.u07.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b2_2.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u07.c01",
+            "b2_2.u07.c02",
+            "b2_2.u07.c03",
+            "b2_2.u07.c04",
+            "b2_2.u07.c05"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_2.u07.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "If you started a business, what would it be?",
+            "Is there a gap in the market?",
+            "What would make you different?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b2_2.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u07.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u07.c06",
+            "b2_2.u07.c07",
+            "b2_2.u07.c08",
+            "b2_2.u07.c09",
+            "b2_2.u07.c10"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a small business in your area that works well.",
+            "Why does it work?",
+            "Could it scale up?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u07.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b2_2.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u07.c14",
+            "b2_2.u07.c24",
+            "b2_2.u07.c11",
+            "b2_2.u07.c12",
+            "b2_2.u07.c13"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_2.u07.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are the biggest risks of starting a business where you live?",
+            "Is it a risk worth taking?",
+            "What would your plan B be?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b2_2.u07.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u07.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u07.c15",
+            "b2_2.u07.c16",
+            "b2_2.u07.c17",
+            "b2_2.u07.c18",
+            "b2_2.u07.c19"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Let me play devil's advocate: why would anyone buy your product?",
+            "What if a big company copies you?",
+            "How will you find customers?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u07.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Present an idea for a small business that would work in your community and explain why it would succeed."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Where will your project be this time next year?",
+            "What will you have done by then?",
+            "What will you be doing?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u07.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u07.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u07.c20",
+            "b2_2.u07.c21",
+            "b2_2.u07.c22",
+            "b2_2.u07.c23",
+            "b2_2.u07.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Would you rather work for yourself or for a company?",
+            "Why?",
+            "What's in it for you?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_2.u07.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_2.u07.task",
+    "type": "final",
+    "prompt_ar": "مسابقة لمشاريع الشباب تمنح تمويلاً صغيراً. في ثلاث دقائق قدّم فكرتك: المشكلة، والفجوة في السوق، وما يميزك، والتكاليف ومتى ستحقق الربح، وأين ستكون بعد سنة. ثم رد على اعتراضين من اللجنة.",
+    "prompt_en": "A competition for young people's projects offers small funding. In three minutes, present your idea: the problem, the gap in the market, what makes you different, the costs and when you'll make a profit, and where you'll be in a year. Then answer two objections from the panel.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_2.u07.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر الفكرة دون تفاصيل.",
+            "2": "عرض الفكرة دون أرقام أو رد مقنع.",
+            "3": "عرض الفكرة بالتكاليف والخطة ورد على الاعتراضين.",
+            "4": "قدّم عرضاً مقنعاً بأرقام ومستقبل تام وتراكيب توكيد، ورد على الاعتراضين بثقة وخطة بديلة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات تقطع الأفكار المجردة.",
+            "2": "كلام متصل في المألوف ومتقطع في المجرد.",
+            "3": "كلام متصل حتى في المجرد مع توقفات قليلة للبحث عن الكلمة.",
+            "4": "كلام متدفق ومنظم بإشارات انتقال، والتوقفات طبيعية."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تعيق فهم الأفكار.",
+            "2": "أخطاء متكررة في التراكيب المعقدة.",
+            "3": "التراكيب المعقدة صحيحة غالباً مع أخطاء في الشرط الثالث والتخمين في الماضي.",
+            "4": "تحكّم جيد في التخمين والشرط والتوكيد، وأخطاء نادرة لا تعيق."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع الأسئلة.",
+            "2": "يجيب دون أن يبني على كلام غيره.",
+            "3": "يتفاعل ويبني على كلام غيره ويطلب التوضيح.",
+            "4": "يدير الحوار بلباقة: يلخّص ويوجّه ويتعامل مع الاعتراض ويغيّر الأسلوب حسب الموقف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "في المستقبل التام: By June we will have opened (سنكون قد افتتحنا). وبعد Not only في أول الجملة نقدّم الفعل المساعد: Not only is it cheap، لا Not only it is cheap."
+}

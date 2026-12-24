@@ -461,6 +461,60 @@
           "ar": "مولّد كهرباء"
         }
       ]
+    },
+    {
+      "id": "b2_1.u06.t3",
+      "title_ar": "تقرير اقتصادي: الأسعار في السوق",
+      "audio": "audio/b2_1/u06/t3.opus",
+      "durationSec": 69,
+      "transcript": "Reporter: Walking through the central market this week, the same complaint is heard everywhere: the cost of living has risen sharply.\nReporter: The price of flour has doubled since last year, and cooking gas now costs twice as much as it did in the summer. Vegetables have fallen slightly in price, thanks to the local harvest, but not enough to help most families.\nReporter: At the same time, salaries have stayed the same. As a result, many families are struggling to make ends meet. A mother of four told us she now spends roughly half of her budget on food alone.\nReporter: Shop owners are suffering too. \"The more prices rise, the less people buy,\" said one grocer. \"Some customers are in debt to me, and my cash flow is terrible. It's a vicious circle.\"\nReporter: Economists say the main cause is simple supply and demand: fewer goods are entering the market, while demand stays high.\nReporter: In the short term, there's little families can do except cut back and live within their means. Some are buying together in groups to get better prices.\nReporter: Whether prices will fall in the coming months depends largely on how much can enter the market.",
+      "targetChunkIds": [
+        "b2_1.u06.c01",
+        "b2_1.u06.c02",
+        "b2_1.u06.c04",
+        "b2_1.u06.c05",
+        "b2_1.u06.c06",
+        "b2_1.u06.c11",
+        "b2_1.u06.c12",
+        "b2_1.u06.c13",
+        "b2_1.u06.c14",
+        "b2_1.u06.c15"
+      ],
+      "questions": [
+        {
+          "q": "What has happened to the price of flour?",
+          "options": [
+            "It has fallen slightly.",
+            "It has doubled.",
+            "It has stayed the same."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What 'vicious circle' does the grocer describe?",
+          "options": [
+            "More customers mean more debt.",
+            "Lower prices mean more work.",
+            "Higher prices mean fewer sales and worse cash flow."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "According to economists, what is the main cause?",
+          "options": [
+            "Lazy shop owners",
+            "Supply and demand: fewer goods, high demand",
+            "Higher salaries"
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "grocer",
+          "ar": "بقّال"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -823,7 +877,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b2_1.u06.t2"
+          "ref": "b2_1.u06.t3"
         },
         {
           "type": "noticing",

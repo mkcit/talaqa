@@ -447,6 +447,51 @@
           "answer": 1
         }
       ]
+    },
+    {
+      "id": "a2_1.u02.t3",
+      "title_ar": "مدونة: عائلتي الكبيرة",
+      "audio": "audio/a2_1/u02/t3.opus",
+      "durationSec": 44,
+      "transcript": "Karim: I come from a big family. There are seven of us, and I'm the oldest.\nKarim: My brother Sami is two years younger than me. We get on very well, but we don't see each other often because he lives in Qatar now.\nKarim: My sister Huda takes after our mother: she's kind and very organised. At the moment, she's studying medicine.\nKarim: My youngest brother, Ali, is looking for a job. He's very good with computers.\nKarim: Every Friday, we usually get together at my parents' house with our uncles and cousins. It's noisy, but I love it.\nKarim: Next month, my cousin Adam is getting married, so the whole family is busy. Family is very important to me.",
+      "targetChunkIds": [
+        "a2_1.u02.c01",
+        "a2_1.u02.c02",
+        "a2_1.u02.c06",
+        "a2_1.u02.c10",
+        "a2_1.u02.c11",
+        "a2_1.u02.c15",
+        "a2_1.u02.c20"
+      ],
+      "questions": [
+        {
+          "q": "Why doesn't Karim see Sami often?",
+          "options": [
+            "They don't get on.",
+            "Sami lives in Qatar.",
+            "Sami is always busy."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who does Huda take after?",
+          "options": [
+            "Her mother",
+            "Her uncle",
+            "Her father"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is happening next month?",
+          "options": [
+            "A family trip",
+            "Adam's wedding",
+            "Huda's graduation"
+          ],
+          "answer": 1
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -808,7 +853,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a2_1.u02.t2"
+          "ref": "a2_1.u02.t3"
         },
         {
           "type": "noticing",

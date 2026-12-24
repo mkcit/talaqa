@@ -464,6 +464,57 @@
           "answer": 0
         }
       ]
+    },
+    {
+      "id": "pre_a1.u08.t3",
+      "title_ar": "في السوق",
+      "audio": "audio/pre_a1/u08/t3.opus",
+      "durationSec": 25,
+      "transcript": "Hassan: Today, I'm at the market. I'm looking for tomatoes and bread.\nHassan: A kilo of tomatoes is five shekels. That's cheap!\nHassan: A bottle of water is two shekels. Bread is three shekels.\nHassan: I'm looking for a bag too. The black bag is sixty shekels. That's expensive! I don't take it.\nHassan: I pay cash. That's all. Have a nice day!",
+      "targetChunkIds": [
+        "pre_a1.u08.c02",
+        "pre_a1.u08.c07",
+        "pre_a1.u08.c08",
+        "pre_a1.u08.c10",
+        "pre_a1.u08.c11",
+        "pre_a1.u08.c19",
+        "pre_a1.u08.c22"
+      ],
+      "questions": [
+        {
+          "q": "كم سعر كيلو الطماطم؟",
+          "options": [
+            "5 شيكلات",
+            "2 شيكل",
+            "60 شيكلاً"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "لماذا لم يأخذ الحقيبة؟",
+          "options": [
+            "لأنها مكسورة",
+            "لأنها غالية",
+            "لأنها صغيرة"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "كيف دفع؟",
+          "options": [
+            "نقداً",
+            "بالبطاقة",
+            "لم يدفع"
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "market",
+          "ar": "سوق"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -823,7 +874,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "pre_a1.u08.t2"
+          "ref": "pre_a1.u08.t3"
         },
         {
           "type": "noticing",

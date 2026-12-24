@@ -24,7 +24,7 @@ from lemminflect import getAllLemmas
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 RANK = {"A1": 1, "A2": 2, "B1": 3, "B2": 4, "C1": 5, "C2": 6}
-STAGE_CAP = {"pre_a1": 1, "a1": 1, "a2_1": 2, "b1_1": 3, "b2_1": 4}
+STAGE_CAP = {"pre_a1": 1, "a1": 1, "a2_1": 2, "a2_2": 2, "b1_1": 3, "b1_2": 3, "b2_1": 4, "b2_2": 4}
 TARGET = 0.95
 # اختصارات الإنجليزية: كلها من A1.
 CONTRACTIONS = {"m": "am", "re": "are", "s": "is", "ve": "have", "ll": "will", "d": "would", "t": "not"}
@@ -87,6 +87,8 @@ def main():
     report = {"source": "CEFR-J Wordlist 1.5 + Octanove C1/C2", "target": TARGET, "stages": {}}
     print(f"{'المستوى':8} {'نصوص':>4} {'التغطية الخام':>12} {'مع المعلَّم':>14} {'نصوص تحت 95%':>12} {'عبارات أعلى':>16}")
     for sid, cap in STAGE_CAP.items():
+        if not glob.glob(os.path.join(ROOT, "assets", "content", sid, "unit_*.json")):
+            continue  # مرحلة لم تُكتب بعد
         stage = {"texts": [], "chunks_above": [], "words_above": Counter(), "unknown": Counter()}
         for f in sorted(glob.glob(os.path.join(ROOT, "assets", "content", sid, "unit_*.json"))):
             u = json.load(open(f, encoding="utf-8"))

@@ -516,6 +516,59 @@
           "ar": "تطبيق"
         }
       ]
+    },
+    {
+      "id": "b2_1.u01.t3",
+      "title_ar": "مقال رأي مسموع: هل يجب تعلم البرمجة في المدرسة؟",
+      "audio": "audio/b2_1/u01/t3.opus",
+      "durationSec": 75,
+      "transcript": "Lina: As far as I'm concerned, every child should learn to code at school, and I'd like to explain why.\nLina: The main reason is that programming teaches a way of thinking, not just a skill. When children write code, they break big problems into small steps, test their ideas, and learn from mistakes. For instance, a simple game teaches logic, patience and creativity at the same time.\nLina: On the one hand, critics say that schools already have too many subjects, and that most children will never become programmers. That's a fair point. Not everyone needs to write software for a living.\nLina: On the other hand, the same argument could be made about maths or science. We don't teach physics because every child will become a physicist. We teach it because it helps them understand the world.\nLina: Having said that, coding shouldn't replace reading, art or sport. It depends on how it's taught. If lessons are boring and focused only on memorising commands, children will hate it.\nLina: The thing is, technology is shaping every job, from medicine to farming. As a result, children who understand how it works will have more choices in the future.\nLina: So my answer is yes, but with a condition: teach it through projects and play, not through exams.",
+      "targetChunkIds": [
+        "b2_1.u01.c01",
+        "b2_1.u01.c03",
+        "b2_1.u01.c04",
+        "b2_1.u01.c05",
+        "b2_1.u01.c06",
+        "b2_1.u01.c10",
+        "b2_1.u01.c13",
+        "b2_1.u01.c14",
+        "b2_1.u01.c15"
+      ],
+      "questions": [
+        {
+          "q": "What is Lina's main argument for coding?",
+          "options": [
+            "Every child will become a programmer.",
+            "It replaces maths.",
+            "It teaches a way of thinking."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does she respond to the critics?",
+          "options": [
+            "She agrees completely.",
+            "She ignores them.",
+            "She compares coding to maths and science."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What condition does she set?",
+          "options": [
+            "Teach it through projects and play, not exams.",
+            "Only teach older students.",
+            "Replace sport with coding."
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "physicist",
+          "ar": "عالم فيزياء"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -535,16 +588,16 @@
       "maxTurns": 14,
       "recycled": [
         {
-          "text_en": "You ought to ...",
-          "meaning_ar": "ينبغي أن ..."
+          "text_en": "What does it involve?",
+          "meaning_ar": "ماذا يتضمن؟"
         },
         {
-          "text_en": "Does that make sense?",
-          "meaning_ar": "هل هذا واضح؟"
+          "text_en": "If I were you, I'd ...",
+          "meaning_ar": "لو كنت مكانك، لـ ..."
         },
         {
-          "text_en": "I'm not so sure about that.",
-          "meaning_ar": "لست متأكداً من ذلك."
+          "text_en": "Count me in!",
+          "meaning_ar": "اعتبرني معكم!"
         }
       ]
     },
@@ -564,16 +617,16 @@
       "maxTurns": 14,
       "recycled": [
         {
-          "text_en": "Although ..., ...",
-          "meaning_ar": "رغم أن ...، ..."
+          "text_en": "It makes a real difference.",
+          "meaning_ar": "إنه يُحدث فرقاً حقيقياً."
         },
         {
-          "text_en": "How should I put it ...",
-          "meaning_ar": "كيف أقولها ..."
+          "text_en": "What was it like?",
+          "meaning_ar": "كيف كان الأمر؟"
         },
         {
-          "text_en": "whereas",
-          "meaning_ar": "بينما"
+          "text_en": "It's very rewarding.",
+          "meaning_ar": "إنه مُجزٍ جداً."
         }
       ]
     },
@@ -593,16 +646,16 @@
       "maxTurns": 14,
       "recycled": [
         {
-          "text_en": "It's really handy.",
-          "meaning_ar": "إنه مفيد جداً."
+          "text_en": "I'm glad that ...",
+          "meaning_ar": "أنا سعيد أنّ ..."
         },
         {
-          "text_en": "Small changes make a big difference.",
-          "meaning_ar": "التغييرات الصغيرة تصنع فرقاً كبيراً."
+          "text_en": "How long have you been ...?",
+          "meaning_ar": "منذ متى وأنت ...؟"
         },
         {
-          "text_en": "whereas",
-          "meaning_ar": "بينما"
+          "text_en": "Those were the days!",
+          "meaning_ar": "كانت أياماً جميلة!"
         }
       ]
     }
@@ -875,7 +928,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b2_1.u01.t2"
+          "ref": "b2_1.u01.t3"
         },
         {
           "type": "noticing",

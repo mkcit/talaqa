@@ -461,6 +461,51 @@
           "answer": 0
         }
       ]
+    },
+    {
+      "id": "a1.u05.t3",
+      "title_ar": "كيف تصل إلى بيتي",
+      "audio": "audio/a1/u05/t3.opus",
+      "durationSec": 34,
+      "transcript": "Adam: Hi Karim, it's Adam. You're coming to my house tonight, right? Here's how to get there.\nAdam: Take the bus to the bus station. From the bus station, go straight on for five minutes.\nAdam: At the traffic lights, turn left. Then take the second street on the right.\nAdam: My house is on the corner, next to a small pharmacy and opposite the mosque.\nAdam: It's about ten minutes on foot from the bus station. You can't miss it.\nAdam: If you're lost, call me. See you at eight!",
+      "targetChunkIds": [
+        "a1.u05.c04",
+        "a1.u05.c05",
+        "a1.u05.c07",
+        "a1.u05.c12",
+        "a1.u05.c14",
+        "a1.u05.c15",
+        "a1.u05.c22"
+      ],
+      "questions": [
+        {
+          "q": "أين ينعطف كريم عند الإشارة؟",
+          "options": [
+            "Left",
+            "Right",
+            "He goes straight on."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "بجانب ماذا البيت؟",
+          "options": [
+            "A small pharmacy",
+            "A school",
+            "The bus station"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "متى الموعد؟",
+          "options": [
+            "At five",
+            "At eight",
+            "At ten"
+          ],
+          "answer": 1
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -821,7 +866,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a1.u05.t2"
+          "ref": "a1.u05.t3"
         },
         {
           "type": "noticing",

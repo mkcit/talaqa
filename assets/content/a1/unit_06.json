@@ -460,6 +460,49 @@
           "ar": "خصوصاً"
         }
       ]
+    },
+    {
+      "id": "a1.u06.t3",
+      "title_ar": "نشرة الطقس",
+      "audio": "audio/a1/u06/t3.opus",
+      "durationSec": 30,
+      "transcript": "Reporter: Good morning! Here is the weather for today and tomorrow.\nReporter: Today, it's sunny and hot in Gaza. It's about thirty degrees. It's a beautiful day for the beach!\nReporter: But tomorrow, it's going to be cloudy and windy. In the evening, it's going to rain.\nReporter: It's going to be cold at night, about fifteen degrees. Wear a jacket, and take an umbrella!\nReporter: At the weekend, it's going to be sunny again.\nReporter: Have a nice day!",
+      "targetChunkIds": [
+        "a1.u06.c02",
+        "a1.u06.c08",
+        "a1.u06.c14",
+        "a1.u06.c15",
+        "a1.u06.c20"
+      ],
+      "questions": [
+        {
+          "q": "كيف الطقس اليوم؟",
+          "options": [
+            "Cloudy",
+            "Cold and rainy",
+            "Sunny and hot"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "متى ستمطر؟",
+          "options": [
+            "Today",
+            "At the weekend",
+            "Tomorrow evening"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "بماذا ينصح المذيع؟",
+          "options": [
+            "Stay at home all week.",
+            "Wear a jacket and take an umbrella.",
+            "Go to the beach tomorrow."
+          ],
+          "answer": 1
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -820,7 +863,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a1.u06.t2"
+          "ref": "a1.u06.t3"
         },
         {
           "type": "noticing",

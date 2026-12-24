@@ -1,0 +1,125 @@
+{
+  "_doc": "B1.2: أسئلة فهم واستنتاج بالإنجليزية.",
+  "units": {
+    "b1_2.u01": {
+      "note_ar": "العربي يقول «أنا أنتظر منذ أسبوعين» بالمضارع، والإنجليزية تحتاج المضارع التام: I've been waiting for two weeks، لا I am waiting since two weeks. و Would you mind يتبعها ing: Would you mind checking?",
+      "questions": {
+        "b1_2.u01.t1": [
+          {"q": "Why is the laptop late?", "options": ["There's a problem with the delivery company.", "Rami gave the wrong address.", "It's out of stock."], "answer": 0},
+          {"q": "Why does Rami say 'that's not good enough'?", "options": ["He paid for fast delivery.", "The agent was rude.", "The price went up."], "answer": 0},
+          {"q": "What does the agent finally offer?", "options": ["Delivery by Thursday with another company, for free", "A full refund", "A discount on the next order"], "answer": 0}
+        ],
+        "b1_2.u01.t2": [
+          {"q": "What is wrong with the iron?", "options": ["It gets too hot and burnt a shirt.", "It doesn't get hot.", "It's the wrong colour."], "answer": 0},
+          {"q": "Why can't the assistant replace it?", "options": ["She needs her manager's permission.", "There's no receipt.", "The guarantee has ended."], "answer": 0},
+          {"q": "Why does the manager agree to replace it?", "options": ["Because it could be dangerous.", "Because Lina shouted.", "Because it's cheap."], "answer": 0}
+        ]
+      }
+    },
+    "b1_2.u02": {
+      "note_ar": "انتبه للفرق: don't have to تعني «لست مضطراً» (اختياري)، أما mustn't فتعني «ممنوع». و enough تأتي بعد الصفة: big enough لا enough big.",
+      "questions": {
+        "b1_2.u02.t1": [
+          {"q": "Why isn't the flat right for Omar?", "options": ["It has only two bedrooms and a small kitchen.", "It's too expensive.", "It's far from the school."], "answer": 0},
+          {"q": "What does Omar NOT have to pay for?", "options": ["Water", "Electricity", "Two months in advance"], "answer": 0},
+          {"q": "What does 'Let me think it over' tell us?", "options": ["Omar isn't ready to decide yet.", "Omar wants the flat now.", "Omar is angry."], "answer": 0}
+        ],
+        "b1_2.u02.t2": [
+          {"q": "Why is the noise a special problem this week?", "options": ["Nour's son has exams.", "Nour is ill.", "Nour has guests."], "answer": 0},
+          {"q": "Why didn't Sami know about the noise?", "options": ["He didn't realise how thin the walls are.", "Nour never told the landlord.", "He was away."], "answer": 0},
+          {"q": "What do they agree to do about the pipe?", "options": ["Ask the landlord together and share the plumber's cost", "Fix it themselves", "Wait for the landlord"], "answer": 0}
+        ]
+      }
+    },
+    "b1_2.u03": {
+      "note_ar": "What's he like? سؤال عن الطباع لا عن الشكل، والشكل سؤاله What does he look like?. ولا نكرر الضمير بعد who: a person who helps لا a person who he helps.",
+      "questions": {
+        "b1_2.u03.t1": [
+          {"q": "What was Karim's first impression of his manager?", "options": ["A bit bossy", "Very funny", "Lazy"], "answer": 0},
+          {"q": "What example shows the manager is patient?", "options": ["He explained calmly after a colleague's mistake.", "He answered every email.", "He changed everything in a week."], "answer": 0},
+          {"q": "How does Karim feel about the manager now?", "options": ["Positive; he thinks they'll get on well.", "Worried about his job", "Bored"], "answer": 0}
+        ],
+        "b1_2.u03.t2": [
+          {"q": "How did Adam's grandmother influence him?", "options": ["She taught him to read and was patient with him.", "She taught him to cook.", "She paid for his school."], "answer": 0},
+          {"q": "What do Adam and his grandmother have in common?", "options": ["A love of stories and old songs", "A bad temper", "The same job"], "answer": 0},
+          {"q": "What does Rana mean about her grandfather?", "options": ["He shouted but was kind underneath.", "He was always calm.", "He never gave them anything."], "answer": 0}
+        ]
+      }
+    },
+    "b1_2.u04": {
+      "note_ar": "عند نقل الكلام نرجع الزمن خطوة: قال «المكتبة مغلقة» ← He said the library was closed. و tell يتبعها شخص (told me) أما say فلا (said that).",
+      "questions": {
+        "b1_2.u04.t1": [
+          {"q": "Why were the exams delayed?", "options": ["The main hall was closed for repairs.", "The teachers were on strike.", "There was bad weather."], "answer": 0},
+          {"q": "Why isn't Sara happy about the news?", "options": ["She booked a trip after the exams.", "She wanted to finish early.", "She failed last time."], "answer": 0},
+          {"q": "How does Nour check the news is true?", "options": ["She asks where Sara heard it.", "She calls Dr Hassan.", "She doesn't check."], "answer": 0}
+        ],
+        "b1_2.u04.t2": [
+          {"q": "What happened in the accident?", "options": ["A bus hit a car, but nobody was hurt.", "Two cars hit a bus and people were hurt.", "A man fell from a bus."], "answer": 0},
+          {"q": "Why was Huda's husband late?", "options": ["The road was closed and there was traffic.", "He was in the accident.", "He missed the bus."], "answer": 0},
+          {"q": "What does Huda think about the new traffic lights?", "options": ["She doesn't really believe it will happen.", "She's sure they'll come next week.", "She doesn't want them."], "answer": 0}
+        ]
+      }
+    },
+    "b1_2.u05": {
+      "note_ar": "حين نرفض طعاماً نشكر ونذكر سبباً: I'm fine, thanks. I'm really full. أما No فقط فقد تبدو جافة. و Help yourself دعوة لطيفة لأخذ الطعام بنفسك.",
+      "questions": {
+        "b1_2.u05.t1": [
+          {"q": "What did Adam bring?", "options": ["Flowers", "Sweets", "A cake"], "answer": 0},
+          {"q": "What kind of food isn't Adam keen on?", "options": ["Very spicy food", "Rice", "Chicken"], "answer": 0},
+          {"q": "What does 'You shouldn't have!' show?", "options": ["Mona is happy and surprised by the gift.", "Mona is angry.", "Mona didn't like the flowers."], "answer": 0}
+        ],
+        "b1_2.u05.t2": [
+          {"q": "How many cups of water are in the soup?", "options": ["Six", "Two", "Four"], "answer": 0},
+          {"q": "What is Huda's secret?", "options": ["Fresh lemon juice and good bread", "A lot of salt", "Cooking it for two hours"], "answer": 0},
+          {"q": "How long does the soup take in total?", "options": ["About forty minutes", "About two hours", "About ten minutes"], "answer": 0}
+        ]
+      }
+    },
+    "b1_2.u06": {
+      "note_ar": "للمدة المستمرة حتى الآن نستعمل I've been + ing: I've been volunteering for two years، لا I am volunteering since two years. وبعض الأفعال يتبعها ing (enjoy helping) وبعضها to (decide to).",
+      "questions": {
+        "b1_2.u06.t1": [
+          {"q": "Why did Nour start volunteering at the library?", "options": ["Her children had nowhere to read after school.", "She needed a job.", "Her friend asked her."], "answer": 0},
+          {"q": "Why does Nour ask Sami to join?", "options": ["They need someone for the computers.", "He loves reading stories.", "He is free every day."], "answer": 0},
+          {"q": "How does Sami react?", "options": ["He agrees to join on Saturdays.", "He says he's too busy.", "He wants to think about it."], "answer": 0}
+        ],
+        "b1_2.u06.t2": [
+          {"q": "What is the group collecting?", "options": ["Winter clothes for people in need", "Books for children", "Food for Ramadan"], "answer": 0},
+          {"q": "How will Adam help?", "options": ["He'll drive the bags at the weekend.", "He'll make the posters.", "He'll give money."], "answer": 0},
+          {"q": "What does 'Every little helps' mean here?", "options": ["Even a small amount of clothes is useful.", "They only want little clothes.", "They need a lot of money."], "answer": 0}
+        ]
+      }
+    },
+    "b1_2.u07": {
+      "note_ar": "للعادة المنتهية نقول I used to play، وفي النفي والسؤال: didn't use to و Did you use to بلا d. ولا نستعمل used to للحاضر: «أنا معتاد على» تصبح I'm used to + ing وهذا معنى آخر.",
+      "questions": {
+        "b1_2.u07.t1": [
+          {"q": "What did Sara use to do every morning?", "options": ["Help her grandfather in the fields", "Watch TV", "Take the bus to school"], "answer": 0},
+          {"q": "How is the village different now?", "options": ["It's not as quiet as it used to be.", "It's much quieter.", "Nobody lives there."], "answer": 0},
+          {"q": "What does Sara think about her children's lives?", "options": ["They have more things but less freedom.", "They are much happier.", "They walk too much."], "answer": 0}
+        ],
+        "b1_2.u07.t2": [
+          {"q": "How has Karim changed?", "options": ["He's calmer and more patient.", "He's angrier.", "He's richer and lazier."], "answer": 0},
+          {"q": "What does Karim regret?", "options": ["Not travelling more", "Studying too much", "Leaving his job"], "answer": 0},
+          {"q": "What is Karim's joke about time and money?", "options": ["When he was young he had time but no money; now it's the opposite.", "He never had time or money.", "Money is more important than time."], "answer": 0}
+        ]
+      }
+    },
+    "b1_2.u08": {
+      "note_ar": "في «لو» غير الحقيقية نستعمل الماضي بعد If وwould في الجواب: If I had time, I would ...، لا If I have time, I will (فهذه لما هو محتمل فعلاً). ونقول If I were you حتى مع I.",
+      "questions": {
+        "b1_2.u08.t1": [
+          {"q": "What is the first thing Mona would do with the money?", "options": ["Pay for her brother's university", "Open a bakery", "Travel for a year"], "answer": 0},
+          {"q": "Why does Mona hesitate about the bakery?", "options": ["It wouldn't be easy and it might fail.", "She hates baking.", "Her family doesn't agree."], "answer": 0},
+          {"q": "What is Rami's condition for travelling?", "options": ["His family would come with him.", "He would need a lot of money.", "He would travel alone."], "answer": 0}
+        ],
+        "b1_2.u08.t2": [
+          {"q": "Why doesn't Omar's wife want to move?", "options": ["Her parents are old and she'd be far from them.", "She doesn't like Dubai.", "She has a new job."], "answer": 0},
+          {"q": "What is Lina's advice?", "options": ["Don't accept now; ask for a better job here.", "Go alone to Dubai.", "Leave the company."], "answer": 0},
+          {"q": "Why does Lina ask the 'hypothetical' question?", "options": ["To show that money isn't the only reason to go.", "To change the subject.", "To test his English."], "answer": 0}
+        ]
+      }
+    }
+  }
+}

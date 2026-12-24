@@ -463,6 +463,56 @@
           "ar": "عيادة"
         }
       ]
+    },
+    {
+      "id": "a1.u08.t3",
+      "title_ar": "رسالة صوتية إلى المدير",
+      "audio": "audio/a1/u08/t3.opus",
+      "durationSec": 33,
+      "transcript": "Nour: Good morning, Mr Hassan. It's Nour.\nNour: I'm sorry, I can't come to work today. I don't feel well. I've got a fever and a sore throat since yesterday.\nNour: I saw the doctor this morning. She said it's nothing serious, but I should rest for two days. I shouldn't go to work.\nNour: I'm taking the medicine three times a day, after meals.\nNour: I hope I feel better on Thursday. I can send you my work by email.\nNour: Thank you, and sorry again.",
+      "targetChunkIds": [
+        "a1.u08.c02",
+        "a1.u08.c06",
+        "a1.u08.c08",
+        "a1.u08.c14",
+        "a1.u08.c19",
+        "a1.u08.c20"
+      ],
+      "questions": [
+        {
+          "q": "ما مرض نور؟",
+          "options": [
+            "A headache only",
+            "A broken arm",
+            "A fever and a sore throat"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "ماذا قالت الطبيبة؟",
+          "options": [
+            "Go to work.",
+            "Go to hospital.",
+            "Rest for two days."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "متى تأمل أن تتحسن؟",
+          "options": [
+            "On Thursday",
+            "Tomorrow",
+            "Next week"
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "send",
+          "ar": "يرسل"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -822,7 +872,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a1.u08.t2"
+          "ref": "a1.u08.t3"
         },
         {
           "type": "noticing",

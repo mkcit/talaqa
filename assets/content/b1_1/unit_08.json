@@ -453,6 +453,61 @@
           "answer": 1
         }
       ]
+    },
+    {
+      "id": "b1_1.u08.t3",
+      "title_ar": "ذكريات رمضان",
+      "audio": "audio/b1_1/u08/t3.opus",
+      "durationSec": 59,
+      "transcript": "Mona: When I think of Ramadan, I remember my grandmother's house in Deir al-Balah.\nMona: Every evening, the whole family got together for iftar. My grandmother would cook for hours, and the smell of soup and fresh bread filled the street.\nMona: It's traditional to break the fast with dates and water, and then pray before the big meal. After dinner, we children would go out with lanterns and sing in the street.\nMona: People usually visit relatives during Ramadan, and it's celebrated by sharing food with neighbours. My grandmother would send a plate to every house near us.\nMona: Nowadays, things are different. Families are smaller, whereas life is busier. More and more people buy sweets instead of making them, and Ramadan isn't as simple as before.\nMona: But some things haven't changed. We still get together, we still share, and the smell of soup still brings back memories.\nMona: Ramadan means a lot to me, and I want my children to love it too.",
+      "targetChunkIds": [
+        "b1_1.u08.c01",
+        "b1_1.u08.c02",
+        "b1_1.u08.c03",
+        "b1_1.u08.c07",
+        "b1_1.u08.c10",
+        "b1_1.u08.c11",
+        "b1_1.u08.c13"
+      ],
+      "questions": [
+        {
+          "q": "What would Mona's grandmother do every day?",
+          "options": [
+            "Cook for hours and share food with neighbours",
+            "Travel to visit relatives",
+            "Buy sweets"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Mona compare the past and now?",
+          "options": [
+            "Nothing has changed.",
+            "Ramadan is simpler now.",
+            "Families are smaller and life is busier."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What hasn't changed, according to Mona?",
+          "options": [
+            "Grandmother still cooks.",
+            "Children still sing with lanterns.",
+            "Families still get together and share."
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "iftar",
+          "ar": "الإفطار"
+        },
+        {
+          "en": "lanterns",
+          "ar": "فوانيس"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -814,7 +869,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b1_1.u08.t2"
+          "ref": "b1_1.u08.t3"
         },
         {
           "type": "noticing",

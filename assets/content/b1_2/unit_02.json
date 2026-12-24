@@ -1,0 +1,964 @@
+{
+  "schemaVersion": 1,
+  "id": "b1_2.u02",
+  "stageId": "b1_2",
+  "order": 2,
+  "topic_ar": "السكن والجيران",
+  "goals_ar": [
+    "أصف بيتاً أبحث عنه وأقارن بين خيارين",
+    "أشرح مشكلة مع جار أو مالك",
+    "أتفاوض على حل يرضي الطرفين"
+  ],
+  "patterns": [
+    {
+      "id": "b1_2.u02.p1",
+      "name_ar": "too و enough",
+      "formula": "too + adjective  ·  not + adjective + enough  ·  enough + noun",
+      "explanation_ar": "too تعني «أكثر من اللازم» وتأتي قبل الصفة، و enough تأتي بعد الصفة وقبل الاسم.",
+      "examples": [
+        "The flat is too small for five people.",
+        "The kitchen isn't big enough.",
+        "There isn't enough light in the bedroom."
+      ]
+    },
+    {
+      "id": "b1_2.u02.p2",
+      "name_ar": "الإلزام وعدمه",
+      "formula": "have to  ·  don't have to  ·  mustn't",
+      "explanation_ar": "have to للإلزام، و don't have to تعني «ليس ضرورياً»، أما mustn't فتعني «ممنوع».",
+      "examples": [
+        "You have to pay the rent on the first day of the month.",
+        "You don't have to pay for water.",
+        "You mustn't make noise after eleven."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b1_2.u02.c01",
+      "text_en": "I'm looking for a flat with ...",
+      "meaning_ar": "أبحث عن شقة فيها ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u02/c01.opus",
+      "image": null,
+      "examples": [
+        "I'm looking for a flat with two bedrooms."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c02",
+      "text_en": "How much is the rent?",
+      "meaning_ar": "كم الإيجار؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u02/c02.opus",
+      "image": null,
+      "examples": [
+        "It looks nice. How much is the rent?"
+      ]
+    },
+    {
+      "id": "b1_2.u02.c03",
+      "text_en": "Are bills included?",
+      "meaning_ar": "هل الفواتير مشمولة؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u02/c03.opus",
+      "image": null,
+      "examples": [
+        "Five hundred a month. Are bills included?"
+      ]
+    },
+    {
+      "id": "b1_2.u02.c04",
+      "text_en": "It's too small.",
+      "meaning_ar": "إنها صغيرة جداً.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u02/c04.opus",
+      "image": null,
+      "examples": [
+        "I like the area, but it's too small."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c05",
+      "text_en": "It isn't big enough.",
+      "meaning_ar": "ليست كبيرة بما يكفي.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u02/c05.opus",
+      "image": null,
+      "examples": [
+        "The kitchen isn't big enough for us."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c06",
+      "text_en": "in a quiet area",
+      "meaning_ar": "في منطقة هادئة",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u02/c06.opus",
+      "image": null,
+      "examples": [
+        "We want a flat in a quiet area."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c07",
+      "text_en": "close to ...",
+      "meaning_ar": "قريب من ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u02/c07.opus",
+      "image": null,
+      "examples": [
+        "It's close to the school and the market."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c08",
+      "text_en": "You have to ...",
+      "meaning_ar": "يجب عليك أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u02/c08.opus",
+      "image": null,
+      "examples": [
+        "You have to pay two months in advance."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c09",
+      "text_en": "You don't have to ...",
+      "meaning_ar": "لست مضطراً أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u02/c09.opus",
+      "image": null,
+      "examples": [
+        "You don't have to pay for the internet."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c10",
+      "text_en": "You mustn't ...",
+      "meaning_ar": "ممنوع أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u02/c10.opus",
+      "image": null,
+      "examples": [
+        "You mustn't park in front of the gate."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c11",
+      "text_en": "The landlord",
+      "meaning_ar": "المالك",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u02/c11.opus",
+      "image": null,
+      "examples": [
+        "The landlord lives on the ground floor."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c12",
+      "text_en": "Sorry to bother you, but ...",
+      "meaning_ar": "آسف على الإزعاج، لكن ...",
+      "function": "request",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u02/c12.opus",
+      "image": null,
+      "examples": [
+        "Sorry to bother you, but your music is quite loud."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c13",
+      "text_en": "It's quite loud.",
+      "meaning_ar": "إنه مرتفع إلى حد ما.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u02/c13.opus",
+      "image": null,
+      "examples": [
+        "The TV is quite loud at night."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c14",
+      "text_en": "I can't sleep because of ...",
+      "meaning_ar": "لا أستطيع النوم بسبب ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u02/c14.opus",
+      "image": null,
+      "examples": [
+        "I can't sleep because of the noise."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c15",
+      "text_en": "Would it be possible to ...?",
+      "meaning_ar": "هل من الممكن أن ...؟",
+      "function": "request",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u02/c15.opus",
+      "image": null,
+      "examples": [
+        "Would it be possible to turn it down after eleven?"
+      ]
+    },
+    {
+      "id": "b1_2.u02.c16",
+      "text_en": "I didn't realise.",
+      "meaning_ar": "لم أنتبه.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u02/c16.opus",
+      "image": null,
+      "examples": [
+        "Oh, I'm so sorry. I didn't realise."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c17",
+      "text_en": "It won't happen again.",
+      "meaning_ar": "لن يتكرر ذلك.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u02/c17.opus",
+      "image": null,
+      "examples": [
+        "I'm really sorry. It won't happen again."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c18",
+      "text_en": "How about if ...?",
+      "meaning_ar": "ما رأيك لو ...؟",
+      "function": "request",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u02/c18.opus",
+      "image": null,
+      "examples": [
+        "How about if we share the cost?"
+      ]
+    },
+    {
+      "id": "b1_2.u02.c19",
+      "text_en": "That seems fair.",
+      "meaning_ar": "يبدو ذلك عادلاً.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u02/c19.opus",
+      "image": null,
+      "examples": [
+        "Half each? That seems fair."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c20",
+      "text_en": "Could you fix ...?",
+      "meaning_ar": "هل يمكنك إصلاح ...؟",
+      "function": "request",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u02/c20.opus",
+      "image": null,
+      "examples": [
+        "Could you fix the window this week?"
+      ]
+    },
+    {
+      "id": "b1_2.u02.c21",
+      "text_en": "It's been leaking for ...",
+      "meaning_ar": "إنه يسرّب منذ ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b1_2/u02/c21.opus",
+      "image": null,
+      "examples": [
+        "The pipe has been leaking for three days."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c22",
+      "text_en": "I'd rather ...",
+      "meaning_ar": "أفضّل أن ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u02/c22.opus",
+      "image": null,
+      "examples": [
+        "I'd rather live near my work."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c23",
+      "text_en": "On the other hand, ...",
+      "meaning_ar": "من ناحية أخرى، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u02/c23.opus",
+      "image": null,
+      "examples": [
+        "It's cheap. On the other hand, it's far from everything."
+      ]
+    },
+    {
+      "id": "b1_2.u02.c24",
+      "text_en": "Do you mean ...?",
+      "meaning_ar": "هل تقصد ...؟",
+      "function": "repair",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u02/c24.opus",
+      "image": null,
+      "examples": [
+        "Do you mean every month or every year?"
+      ]
+    },
+    {
+      "id": "b1_2.u02.c25",
+      "text_en": "Let me think it over.",
+      "meaning_ar": "دعني أفكر في الأمر.",
+      "function": "time_gaining",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u02/c25.opus",
+      "image": null,
+      "examples": [
+        "It's a good offer. Let me think it over."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b1_2.u02.t1",
+      "title_ar": "البحث عن شقة",
+      "audio": "audio/b1_2/u02/t1.opus",
+      "durationSec": 80,
+      "transcript": "Owner: Come in. This is the living room, and there are two bedrooms.\nOmar: It's nice, but I'm looking for a flat with three bedrooms. We have three children.\nOwner: I see. On the other hand, it's in a quiet area, and it's close to the school.\nOmar: That's true. How much is the rent?\nOwner: Four hundred dollars a month.\nOmar: Are bills included?\nOwner: Water is included, so you don't have to pay for it. But you have to pay for electricity. And you have to pay two months in advance.\nOmar: Do you mean two months now?\nOwner: Yes. And one more thing: you mustn't park in front of the building.\nOmar: OK. The kitchen isn't big enough for us, really. Let me think it over, and I'll call you tomorrow.",
+      "targetChunkIds": [
+        "b1_2.u02.c01",
+        "b1_2.u02.c02",
+        "b1_2.u02.c03",
+        "b1_2.u02.c06",
+        "b1_2.u02.c07",
+        "b1_2.u02.c08",
+        "b1_2.u02.c09",
+        "b1_2.u02.c10",
+        "b1_2.u02.c23",
+        "b1_2.u02.c24",
+        "b1_2.u02.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why isn't the flat right for Omar?",
+          "options": [
+            "It's too expensive.",
+            "It's far from the school.",
+            "It has only two bedrooms and a small kitchen."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Omar NOT have to pay for?",
+          "options": [
+            "Electricity",
+            "Two months in advance",
+            "Water"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does 'Let me think it over' tell us?",
+          "options": [
+            "Omar is angry.",
+            "Omar isn't ready to decide yet.",
+            "Omar wants the flat now."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u02.t2",
+      "title_ar": "جار مزعج",
+      "audio": "audio/b1_2/u02/t2.opus",
+      "durationSec": 80,
+      "transcript": "Nour: Hi, Sami. Sorry to bother you, but can we talk for a minute?\nSami: Sure. Is everything OK?\nNour: It's about the TV at night. It's quite loud, and I can't sleep because of the noise. My son has exams this week.\nSami: Oh, I'm so sorry. I didn't realise. The walls are very thin.\nNour: Would it be possible to turn it down after eleven?\nSami: Of course. It won't happen again. And the water pipe between our flats? It's been leaking for a week. Did you tell the landlord?\nNour: Not yet. Could he fix it, do you think?\nSami: He's slow. How about if we ask him together and share the cost of the plumber?\nNour: That seems fair.",
+      "targetChunkIds": [
+        "b1_2.u02.c11",
+        "b1_2.u02.c12",
+        "b1_2.u02.c13",
+        "b1_2.u02.c14",
+        "b1_2.u02.c15",
+        "b1_2.u02.c16",
+        "b1_2.u02.c17",
+        "b1_2.u02.c18",
+        "b1_2.u02.c19",
+        "b1_2.u02.c21"
+      ],
+      "questions": [
+        {
+          "q": "Why is the noise a special problem this week?",
+          "options": [
+            "Nour's son has exams.",
+            "Nour has guests.",
+            "Nour is ill."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why didn't Sami know about the noise?",
+          "options": [
+            "Nour never told the landlord.",
+            "He didn't realise how thin the walls are.",
+            "He was away."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What do they agree to do about the pipe?",
+          "options": [
+            "Fix it themselves",
+            "Ask the landlord together and share the plumber's cost",
+            "Wait for the landlord"
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "plumber",
+          "ar": "سبّاك"
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u02.t3",
+      "title_ar": "رسالة صوتية: من مستأجرة إلى المالك",
+      "audio": "audio/b1_2/u02/t3.opus",
+      "durationSec": 60,
+      "transcript": "Rana: Hello, Mr Hassan. This is Rana from flat four. Sorry to bother you again, but I'm calling about the bathroom. The pipe under the sink has been leaking for ten days now, and the water is coming through the ceiling of the flat downstairs. Our neighbour, Mrs Huda, told me that she would call you herself if it wasn't fixed by the weekend.\nRana: I know that repairs are expensive, and I understand you're busy. The thing is, it's getting worse. Yesterday I had to put three buckets on the floor.\nRana: I'd like to suggest something. My cousin is a plumber, and he could come on Thursday. Would it be possible for you to pay for the parts, and I'll pay for his time? I think that seems fair for both of us.\nRana: Also, just a small thing: the light on the stairs doesn't work, so it's too dark at night for the children.\nRana: Could you call me back today, please? Thank you, and have a good day.",
+      "targetChunkIds": [
+        "b1_2.u02.c19"
+      ],
+      "questions": [
+        {
+          "q": "Why is the leak becoming urgent?",
+          "options": [
+            "The sink fell down.",
+            "The rent is due.",
+            "Water is going into the flat downstairs."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What compromise does Rana suggest?",
+          "options": [
+            "She pays for everything.",
+            "The landlord pays for parts and she pays for the plumber's time.",
+            "The neighbour pays half."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the second, smaller problem?",
+          "options": [
+            "The door is broken.",
+            "The neighbour is noisy.",
+            "The light on the stairs doesn't work."
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "ceiling",
+          "ar": "سقف"
+        },
+        {
+          "en": "plumber",
+          "ar": "سبّاك"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b1_2.u02.s1",
+      "persona": "Hassan, a landlord showing a flat who wants a quick decision",
+      "setting_ar": "تزور شقة للإيجار مع أسرتك.",
+      "learnerGoal_ar": "صف ما تحتاجه، واسأل عن الإيجار والفواتير والقواعد، وقارن بما تريد، وأجّل القرار بأدب.",
+      "targetChunkIds": [
+        "b1_2.u02.c01",
+        "b1_2.u02.c02",
+        "b1_2.u02.c03",
+        "b1_2.u02.c05",
+        "b1_2.u02.c06",
+        "b1_2.u02.c22",
+        "b1_2.u02.c25"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "It's a double-edged sword.",
+          "meaning_ar": "سلاح ذو حدين."
+        },
+        {
+          "text_en": "It saves a lot of time.",
+          "meaning_ar": "يوفر الكثير من الوقت."
+        },
+        {
+          "text_en": "Does that make sense?",
+          "meaning_ar": "هل هذا واضح؟"
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u02.s2",
+      "persona": "Sami, a neighbour who plays loud music late at night",
+      "setting_ar": "جارك يزعجك بصوت عالٍ في الليل.",
+      "learnerGoal_ar": "ابدأ بأدب، واشرح المشكلة وأثرها عليك، واطلب حلاً محدداً، وتقبّل اعتذاره.",
+      "targetChunkIds": [
+        "b1_2.u02.c12",
+        "b1_2.u02.c13",
+        "b1_2.u02.c14",
+        "b1_2.u02.c15",
+        "b1_2.u02.c16",
+        "b1_2.u02.c17"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Well, let me see ...",
+          "meaning_ar": "حسناً، دعني أرى ..."
+        },
+        {
+          "text_en": "Would you mind ...?",
+          "meaning_ar": "هل تمانع أن ...؟"
+        },
+        {
+          "text_en": "Is there a special reason for ...?",
+          "meaning_ar": "هل هناك سبب خاص لـ ...؟"
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u02.s3",
+      "persona": "Mona, a landlady who doesn't want to pay for repairs",
+      "setting_ar": "في شقتك تسريب منذ أيام والمالكة لا تريد الدفع.",
+      "learnerGoal_ar": "اشرح المشكلة ومدتها، واطلب الإصلاح، واقترح تقاسم التكلفة حتى تصلا إلى حل عادل.",
+      "targetChunkIds": [
+        "b1_2.u02.c20",
+        "b1_2.u02.c21",
+        "b1_2.u02.c18",
+        "b1_2.u02.c19",
+        "b1_2.u02.c11",
+        "b1_2.u02.c24",
+        "b1_2.u02.c23"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Let me show you.",
+          "meaning_ar": "دعني أريك."
+        },
+        {
+          "text_en": "whereas",
+          "meaning_ar": "بينما"
+        },
+        {
+          "text_en": "It's a double-edged sword.",
+          "meaning_ar": "سلاح ذو حدين."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1_2.u02.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b1_2.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u02.c01",
+            "b1_2.u02.c02",
+            "b1_2.u02.c03",
+            "b1_2.u02.c06",
+            "b1_2.u02.c07"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_2.u02.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe the home you live in now.",
+            "Is it big enough for your family?",
+            "What would you change?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b1_2.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u02.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u02.c08",
+            "b1_2.u02.c09",
+            "b1_2.u02.c10",
+            "b1_2.u02.c23",
+            "b1_2.u02.c24"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are you looking for in a home?",
+            "Would you rather live in the city or a village?",
+            "Why?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u02.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b1_2.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u02.c25",
+            "b1_2.u02.c11",
+            "b1_2.u02.c12",
+            "b1_2.u02.c13",
+            "b1_2.u02.c14"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_2.u02.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are the rules in your building?",
+            "What do people have to do?",
+            "What mustn't they do?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b1_2.u02.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u02.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u02.c15",
+            "b1_2.u02.c16",
+            "b1_2.u02.c17",
+            "b1_2.u02.c18",
+            "b1_2.u02.c19"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Have you ever had a problem with a neighbour?",
+            "What did you say?",
+            "How did it end?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u02.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe your ideal home: where it is, what it has and why it would suit your family."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Your neighbour's music is too loud. What do you say?",
+            "What if they say no?",
+            "How about a compromise?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u02.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u02.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u02.c21",
+            "b1_2.u02.c04",
+            "b1_2.u02.c05",
+            "b1_2.u02.c20",
+            "b1_2.u02.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Compare two places you have lived in.",
+            "Which was better? Why?",
+            "What wasn't good enough?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b1_2.u02.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b1_2.u02.task",
+    "type": "final",
+    "prompt_ar": "في شقتك مشكلتان: نافذة مكسورة منذ أسبوعين، وجار يغلق الممر بسيارته. اتصل بالمالك: اشرح المشكلتين وأثرهما عليك، واقترح حلاً لكل منهما، وتوصل معه إلى اتفاق عادل.",
+    "prompt_en": "Your flat has two problems: a window that has been broken for two weeks, and a neighbour who blocks the entrance with his car. Call the landlord: explain both problems and how they affect you, suggest a solution for each and reach a fair agreement.",
+    "timeLimitSec": 240,
+    "rubric": {
+      "id": "b1_2.u02.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر مشكلة واحدة.",
+            "2": "ذكر المشكلتين دون اقتراح حل.",
+            "3": "شرح المشكلتين واقترح حلولاً.",
+            "4": "شرح المشكلتين ومدتهما وأثرهما، واقترح حلولاً وتفاوض بأدب حتى الاتفاق."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع الفكرة.",
+            "2": "كلام متقطع مع إعادة بدء كثيرة.",
+            "3": "كلام متصل في معظمه مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع طبيعي، مع عبارات لكسب الوقت وإعادة الصياغة."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع الفهم.",
+            "2": "أخطاء متكررة في الأزمنة الأساسية.",
+            "3": "الأزمنة الأساسية صحيحة غالباً، مع أخطاء في الكلام المنقول والشرط.",
+            "4": "الكلام المنقول والشرط الثاني و used to صحيحة غالباً، والأخطاء لا تعيق الفهم."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع المحاور.",
+            "2": "يجيب دون أن يبني على كلام المحاور.",
+            "3": "يجيب ويعلّق ويسأل أسئلة متابعة.",
+            "4": "يدير الحديث: يقترح ويتفاوض ويوافق أو يخالف بأدب ويتأكد من الفهم."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "انتبه للفرق: don't have to تعني «لست مضطراً» (اختياري)، أما mustn't فتعني «ممنوع». و enough تأتي بعد الصفة: big enough لا enough big."
+}

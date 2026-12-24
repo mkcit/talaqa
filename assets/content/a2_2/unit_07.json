@@ -1,0 +1,956 @@
+{
+  "schemaVersion": 1,
+  "id": "a2_2.u07",
+  "stageId": "a2_2",
+  "order": 7,
+  "topic_ar": "المكالمات والرسائل",
+  "goals_ar": [
+    "أبدأ مكالمة وأطلب الشخص الذي أريده",
+    "أترك رسالة أو آخذ رسالة",
+    "أتعامل مع صعوبة السماع على الهاتف"
+  ],
+  "patterns": [
+    {
+      "id": "a2_2.u07.p1",
+      "name_ar": "لغة الهاتف",
+      "formula": "This is ... (speaking)  ·  Can I speak to ...?  ·  I'll call back later",
+      "explanation_ar": "على الهاتف نقول This is Omar لا I am Omar، ونستعمل I'll لقرار نأخذه في لحظة الكلام.",
+      "examples": [
+        "Hello, this is Omar.",
+        "Can I speak to Ms Rana, please?",
+        "OK, I'll call back later."
+      ]
+    },
+    {
+      "id": "a2_2.u07.p2",
+      "name_ar": "الطلب المهذب",
+      "formula": "Can / Could you + verb ...?  ·  Can I + verb ...?",
+      "explanation_ar": "Could أكثر تهذيباً من Can، وكلاهما يتبعهما الفعل في أصله.",
+      "examples": [
+        "Could you ask her to call me?",
+        "Can I leave a message?",
+        "Could you speak up, please?"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a2_2.u07.c01",
+      "text_en": "Hello, this is ...",
+      "meaning_ar": "مرحباً، معك ...",
+      "function": "greeting",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c01.opus",
+      "image": null,
+      "examples": [
+        "Hello, this is Sami from the school."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c02",
+      "text_en": "Can I speak to ..., please?",
+      "meaning_ar": "هل يمكنني التحدث إلى ... من فضلك؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c02.opus",
+      "image": null,
+      "examples": [
+        "Can I speak to Mr Hassan, please?"
+      ]
+    },
+    {
+      "id": "a2_2.u07.c03",
+      "text_en": "Who's calling, please?",
+      "meaning_ar": "من المتصل من فضلك؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u07/c03.opus",
+      "image": null,
+      "examples": [
+        "Good morning. Who's calling, please?"
+      ]
+    },
+    {
+      "id": "a2_2.u07.c04",
+      "text_en": "Hold on a moment.",
+      "meaning_ar": "انتظر لحظة.",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c04.opus",
+      "image": null,
+      "examples": [
+        "Hold on a moment. I'll get her."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c05",
+      "text_en": "I'm afraid he's not here.",
+      "meaning_ar": "للأسف هو ليس هنا.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u07/c05.opus",
+      "image": null,
+      "examples": [
+        "I'm afraid he's not here. He's in a meeting."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c06",
+      "text_en": "Can I leave a message?",
+      "meaning_ar": "هل يمكنني ترك رسالة؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c06.opus",
+      "image": null,
+      "examples": [
+        "She's out? Can I leave a message?"
+      ]
+    },
+    {
+      "id": "a2_2.u07.c07",
+      "text_en": "Could you ask him to call me back?",
+      "meaning_ar": "هل تطلب منه أن يعاود الاتصال بي؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u07/c07.opus",
+      "image": null,
+      "examples": [
+        "Could you ask him to call me back this afternoon?"
+      ]
+    },
+    {
+      "id": "a2_2.u07.c08",
+      "text_en": "Can I take a message?",
+      "meaning_ar": "هل أوصل له رسالة؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u07/c08.opus",
+      "image": null,
+      "examples": [
+        "He's busy now. Can I take a message?"
+      ]
+    },
+    {
+      "id": "a2_2.u07.c09",
+      "text_en": "My number is ...",
+      "meaning_ar": "رقمي هو ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c09.opus",
+      "image": null,
+      "examples": [
+        "My number is 059 123 4567."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c10",
+      "text_en": "I'll call back later.",
+      "meaning_ar": "سأتصل لاحقاً.",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c10.opus",
+      "image": null,
+      "examples": [
+        "No problem. I'll call back later."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c11",
+      "text_en": "Sorry, I can't hear you.",
+      "meaning_ar": "آسف، لا أسمعك.",
+      "function": "repair",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c11.opus",
+      "image": null,
+      "examples": [
+        "Sorry, I can't hear you. The line is bad."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c12",
+      "text_en": "Could you speak up, please?",
+      "meaning_ar": "هل يمكنك أن ترفع صوتك من فضلك؟",
+      "function": "repair",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u07/c12.opus",
+      "image": null,
+      "examples": [
+        "It's noisy here. Could you speak up, please?"
+      ]
+    },
+    {
+      "id": "a2_2.u07.c13",
+      "text_en": "The line is bad.",
+      "meaning_ar": "الخط سيئ.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u07/c13.opus",
+      "image": null,
+      "examples": [
+        "Sorry, the line is bad. I'll call you back."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c14",
+      "text_en": "Can you spell that, please?",
+      "meaning_ar": "هل تتهجاه من فضلك؟",
+      "function": "repair",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c14.opus",
+      "image": null,
+      "examples": [
+        "Your name? Can you spell that, please?"
+      ]
+    },
+    {
+      "id": "a2_2.u07.c15",
+      "text_en": "Let me write it down.",
+      "meaning_ar": "دعني أكتبه.",
+      "function": "time_gaining",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c15.opus",
+      "image": null,
+      "examples": [
+        "Wait, let me write it down."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c16",
+      "text_en": "Could you repeat the number?",
+      "meaning_ar": "هل تعيد الرقم؟",
+      "function": "repair",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u07/c16.opus",
+      "image": null,
+      "examples": [
+        "Sorry, could you repeat the number?"
+      ]
+    },
+    {
+      "id": "a2_2.u07.c17",
+      "text_en": "I'm calling about ...",
+      "meaning_ar": "أتصل بخصوص ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u07/c17.opus",
+      "image": null,
+      "examples": [
+        "I'm calling about the job advert."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c18",
+      "text_en": "I got your message.",
+      "meaning_ar": "وصلتني رسالتك.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c18.opus",
+      "image": null,
+      "examples": [
+        "Hi, Mona. I got your message."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c19",
+      "text_en": "Sorry I missed your call.",
+      "meaning_ar": "آسف، فاتني اتصالك.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c19.opus",
+      "image": null,
+      "examples": [
+        "Sorry I missed your call. I was driving."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c20",
+      "text_en": "Send me a message.",
+      "meaning_ar": "أرسل لي رسالة.",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c20.opus",
+      "image": null,
+      "examples": [
+        "When you arrive, send me a message."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c21",
+      "text_en": "Thanks for calling.",
+      "meaning_ar": "شكراً لاتصالك.",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c21.opus",
+      "image": null,
+      "examples": [
+        "OK. Thanks for calling."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c22",
+      "text_en": "Talk to you soon.",
+      "meaning_ar": "نتحدث قريباً.",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c22.opus",
+      "image": null,
+      "examples": [
+        "I have to go now. Talk to you soon."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c23",
+      "text_en": "Is this a good time?",
+      "meaning_ar": "هل الوقت مناسب؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u07/c23.opus",
+      "image": null,
+      "examples": [
+        "Hi, it's Lina. Is this a good time?"
+      ]
+    },
+    {
+      "id": "a2_2.u07.c24",
+      "text_en": "I'll tell him.",
+      "meaning_ar": "سأخبره.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u07/c24.opus",
+      "image": null,
+      "examples": [
+        "No problem. I'll tell him when he comes back."
+      ]
+    },
+    {
+      "id": "a2_2.u07.c25",
+      "text_en": "What was your name again?",
+      "meaning_ar": "ما اسمك مرة أخرى؟",
+      "function": "repair",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u07/c25.opus",
+      "image": null,
+      "examples": [
+        "Sorry, what was your name again?"
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a2_2.u07.t1",
+      "title_ar": "مكالمة إلى المدرسة",
+      "audio": "audio/a2_2/u07/t1.opus",
+      "durationSec": 60,
+      "transcript": "Woman: Al-Amal School, good morning.\nOmar: Hello, this is Omar Hassan. Can I speak to Ms Rana, please?\nWoman: Who's calling, please?\nOmar: Omar Hassan. I'm calling about my son, Adam.\nWoman: Hold on a moment... I'm afraid she's not here. She's in a class.\nOmar: Can I leave a message?\nWoman: Of course. Let me write it down.\nOmar: Could you ask her to call me back? My number is 059 234 5678.\nWoman: Could you repeat the number?\nOmar: 059 234 5678.\nWoman: OK. I'll tell her.\nOmar: Thanks a lot.\nWoman: Thanks for calling.",
+      "targetChunkIds": [
+        "a2_2.u07.c01",
+        "a2_2.u07.c02",
+        "a2_2.u07.c03",
+        "a2_2.u07.c04",
+        "a2_2.u07.c06",
+        "a2_2.u07.c09",
+        "a2_2.u07.c15",
+        "a2_2.u07.c16",
+        "a2_2.u07.c17",
+        "a2_2.u07.c21"
+      ],
+      "questions": [
+        {
+          "q": "Why is Omar calling the school?",
+          "options": [
+            "About a wedding",
+            "About his son, Adam",
+            "About a job"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why can't Ms Rana speak to him?",
+          "options": [
+            "She is on holiday.",
+            "She is ill.",
+            "She is teaching a class."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is Omar's message?",
+          "options": [
+            "Adam is ill today.",
+            "I'm coming to the school.",
+            "Please call me back."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u07.t2",
+      "title_ar": "خط سيئ",
+      "audio": "audio/a2_2/u07/t2.opus",
+      "durationSec": 55,
+      "transcript": "Mona: Hi, Karim! I got your message. Sorry I missed your call. Is this a good time?\nKarim: Yes, it's fine. Mona, I want to invite you to my brother's wedding.\nMona: Sorry, I can't hear you. The line is bad.\nKarim: A wedding! My brother's wedding!\nMona: Could you speak up, please? I'm on the bus.\nKarim: My BROTHER'S WEDDING! Next Thursday!\nMona: Oh, a wedding! That's wonderful!\nKarim: I'll send the address. Send me a message when you're home.\nMona: OK. Talk to you soon!",
+      "targetChunkIds": [
+        "a2_2.u07.c11",
+        "a2_2.u07.c12",
+        "a2_2.u07.c13",
+        "a2_2.u07.c18",
+        "a2_2.u07.c19",
+        "a2_2.u07.c20",
+        "a2_2.u07.c22",
+        "a2_2.u07.c23"
+      ],
+      "questions": [
+        {
+          "q": "What's the problem during the call?",
+          "options": [
+            "The line is bad and Mona is on the bus.",
+            "Mona is angry.",
+            "Karim's phone is broken."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Karim inviting Mona to?",
+          "options": [
+            "His brother's wedding",
+            "A picnic",
+            "His birthday"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How will Mona get the address?",
+          "options": [
+            "Karim will tell her on the bus.",
+            "Karim will send it in a message.",
+            "She will call the hotel."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u07.t3",
+      "title_ar": "رسالة على المجيب الآلي",
+      "audio": "audio/a2_2/u07/t3.opus",
+      "durationSec": 40,
+      "transcript": "Woman: Hello, this is a message for Mr Karim Hassan. This is Rana from the Al-Shifa Dental Clinic. I'm calling about your appointment on Tuesday at ten. I'm afraid Dr Sami is ill and can't come to the clinic on Tuesday. We're very sorry. Could you come on Wednesday at the same time instead? Or Thursday at four in the afternoon? Please call us back to tell us which day is better for you. Our number is 08 284 6321. I'll repeat that: 08 284 6321. We're open from eight to two every day except Friday. You can also send us a message on the same number. Thank you, and sorry again. Goodbye.",
+      "targetChunkIds": [
+        "a2_2.u07.c01",
+        "a2_2.u07.c17"
+      ],
+      "questions": [
+        {
+          "q": "Why is Rana calling Karim?",
+          "options": [
+            "He forgot to pay.",
+            "His appointment must change because the doctor is ill.",
+            "To remind him about Tuesday."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which new times does she offer?",
+          "options": [
+            "Monday at eight",
+            "Wednesday at ten or Thursday at four",
+            "Tuesday at four or Friday at ten"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When is the clinic closed?",
+          "options": [
+            "On Tuesdays",
+            "In the mornings",
+            "On Fridays"
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "clinic",
+          "ar": "عيادة"
+        },
+        {
+          "en": "dental",
+          "ar": "خاص بالأسنان"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a2_2.u07.s1",
+      "persona": "A receptionist at a company office",
+      "setting_ar": "تتصل بشركة لتسأل عن وظيفة، والمدير غير موجود.",
+      "learnerGoal_ar": "عرّف بنفسك واطلب المدير، واترك رسالة واضحة مع رقمك، وتهجَّ اسمك.",
+      "targetChunkIds": [
+        "a2_2.u07.c01",
+        "a2_2.u07.c02",
+        "a2_2.u07.c17",
+        "a2_2.u07.c06",
+        "a2_2.u07.c07",
+        "a2_2.u07.c09",
+        "a2_2.u07.c14"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Keep the change.",
+          "meaning_ar": "احتفظ بالباقي."
+        },
+        {
+          "text_en": "What time shall we meet?",
+          "meaning_ar": "متى نلتقي؟"
+        },
+        {
+          "text_en": "How about ...?",
+          "meaning_ar": "ما رأيك في ...؟"
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u07.s2",
+      "persona": "Huda, a friend calling you while you are in a noisy street",
+      "setting_ar": "صديقتك تتصل والخط سيئ.",
+      "learnerGoal_ar": "أخبرها بالمشكلة، واطلب منها أن ترفع صوتها أو تعيد، واتفقا على أن تتصل بها لاحقاً.",
+      "targetChunkIds": [
+        "a2_2.u07.c11",
+        "a2_2.u07.c12",
+        "a2_2.u07.c13",
+        "a2_2.u07.c16",
+        "a2_2.u07.c10",
+        "a2_2.u07.c22"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "How about ...?",
+          "meaning_ar": "ما رأيك في ...؟"
+        },
+        {
+          "text_en": "It suits you.",
+          "meaning_ar": "يليق بك."
+        },
+        {
+          "text_en": "What time does it arrive?",
+          "meaning_ar": "متى تصل؟"
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u07.s3",
+      "persona": "Sami, a caller asking for your colleague who is out",
+      "setting_ar": "زميلك غير موجود ويتصل به شخص.",
+      "learnerGoal_ar": "أجب على الهاتف، واسأله من المتصل، وخذ رسالة واكتب رقمه، ووعده بإيصالها.",
+      "targetChunkIds": [
+        "a2_2.u07.c03",
+        "a2_2.u07.c05",
+        "a2_2.u07.c08",
+        "a2_2.u07.c25",
+        "a2_2.u07.c15",
+        "a2_2.u07.c24",
+        "a2_2.u07.c21"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "my favourite season",
+          "meaning_ar": "فصلي المفضّل"
+        },
+        {
+          "text_en": "Take an umbrella.",
+          "meaning_ar": "خذ مظلة."
+        },
+        {
+          "text_en": "It's fun.",
+          "meaning_ar": "إنه ممتع."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2_2.u07.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "a2_2.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u07.c01",
+            "a2_2.u07.c02",
+            "a2_2.u07.c03",
+            "a2_2.u07.c04",
+            "a2_2.u07.c06"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_2.u07.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Who do you call most often?",
+            "Do you prefer calls or messages?",
+            "Why?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "a2_2.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u07.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u07.c09",
+            "a2_2.u07.c15",
+            "a2_2.u07.c16",
+            "a2_2.u07.c17",
+            "a2_2.u07.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Hello, can I speak to your manager, please?",
+            "Can I leave a message?",
+            "Could you ask him to call me back?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u07.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "a2_2.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u07.c11",
+            "a2_2.u07.c12",
+            "a2_2.u07.c13",
+            "a2_2.u07.c18",
+            "a2_2.u07.c19"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_2.u07.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Sorry, I can't hear you. Where are you?",
+            "Could you speak up?",
+            "Shall I call back later?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "a2_2.u07.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u07.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u07.c20",
+            "a2_2.u07.c22",
+            "a2_2.u07.c23",
+            "a2_2.u07.c05",
+            "a2_2.u07.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about an important phone call you made.",
+            "Who did you call?",
+            "What was it about?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u07.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe how you use your phone every day: who you call, who sends you messages and what you talk about."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you say when you miss someone's call?",
+            "Do you call back quickly?",
+            "Do you send a message?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u07.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u07.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u07.c08",
+            "a2_2.u07.c10",
+            "a2_2.u07.c14",
+            "a2_2.u07.c24",
+            "a2_2.u07.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Hello, this is Ahmad. Is Mona there?",
+            "Can you take a message?",
+            "What was your name again?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a2_2.u07.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a2_2.u07.task",
+    "type": "final",
+    "prompt_ar": "تتصل بعيادة لتغيير موعدك، والموظف المسؤول غير موجود والخط ليس واضحاً. عرّف بنفسك، واطلب الإعادة عند الحاجة، واترك رسالة كاملة فيها اسمك ورقمك وسبب الاتصال.",
+    "prompt_en": "You call a clinic to change your appointment, but the person in charge is out and the line isn't clear. Introduce yourself, ask for repetition when needed and leave a full message with your name, your number and the reason for calling.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a2_2.u07.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "قال اسمه فقط.",
+            "2": "طلب الشخص ولم يترك رسالة واضحة.",
+            "3": "ترك رسالة فيها اسمه ورقمه.",
+            "4": "ترك رسالة كاملة بالاسم والرقم والسبب، وتهجى اسمه وتعامل مع ضعف الخط."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة بعد كل كلمتين.",
+            "2": "جمل قصيرة متقطعة مع إعادة كثيرة.",
+            "3": "جمل متصلة في معظمها مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع مريح، ويستعمل عبارات بسيطة لكسب الوقت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم المقصود.",
+            "2": "يستعمل المضارع بدل الماضي كثيراً.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة.",
+            "4": "الماضي البسيط و going to صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على أسئلة المحاور.",
+            "2": "يجيب بكلمة أو كلمتين.",
+            "3": "يجيب بجمل ويسأل سؤالاً واحداً على الأقل.",
+            "4": "يجيب ويسأل ويتفاعل بعبارات مثل That sounds nice ويطلب الإعادة عند الحاجة."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "على الهاتف نقول This is Omar لا I am Omar، ونقول Can I speak to ... لا Can I talk with you Omar?. و I'll call back للوعد الآن بالاتصال لاحقاً."
+}

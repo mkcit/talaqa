@@ -459,6 +459,55 @@
           "answer": 0
         }
       ]
+    },
+    {
+      "id": "b1_1.u06.t3",
+      "title_ar": "عمود نصائح: كيف تنام أفضل",
+      "audio": "audio/b1_1/u06/t3.opus",
+      "durationSec": 58,
+      "transcript": "Huda: This week, a reader asked me: \"I always feel tired, but I can't sleep at night. What should I do?\"\nHuda: First of all, you're not alone. Many people don't get enough sleep, especially when they're stressed out.\nHuda: I used to have the same problem. I used to drink coffee in the evening and look at my phone in bed. Now I'm used to a different routine, and I feel much more energetic.\nHuda: Here's what works for me. Try going to bed at the same time every night, even at the weekend.\nHuda: It's a good idea to stop drinking coffee after lunch. I've also cut down on sugar in the evening.\nHuda: You ought to keep your phone in another room. I know it's easier said than done, but it really helps.\nHuda: Finally, try walking for twenty minutes every day. Exercise in moderation helps you sleep.\nHuda: Small changes make a big difference. Good luck, and sleep well!",
+      "targetChunkIds": [
+        "b1_1.u06.c01",
+        "b1_1.u06.c02",
+        "b1_1.u06.c08",
+        "b1_1.u06.c09",
+        "b1_1.u06.c10",
+        "b1_1.u06.c11",
+        "b1_1.u06.c12",
+        "b1_1.u06.c13",
+        "b1_1.u06.c15",
+        "b1_1.u06.c16",
+        "b1_1.u06.c25"
+      ],
+      "questions": [
+        {
+          "q": "What did Huda use to do in the evening?",
+          "options": [
+            "Read books",
+            "Drink coffee and look at her phone in bed",
+            "Go running"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does she say about keeping the phone in another room?",
+          "options": [
+            "It's easy.",
+            "It's hard but it really helps.",
+            "It doesn't help."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the main message of the column?",
+          "options": [
+            "Stop exercising.",
+            "Small changes make a big difference.",
+            "Sleep medicine is the best solution."
+          ],
+          "answer": 1
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -821,7 +870,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b1_1.u06.t2"
+          "ref": "b1_1.u06.t3"
         },
         {
           "type": "noticing",

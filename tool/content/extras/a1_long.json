@@ -1,0 +1,77 @@
+{
+  "_doc": "A1: نصوص ثالثة من 90 إلى 110 كلمة، بأنواع مختلفة. السؤال بالعربية والخيارات بالإنجليزية.",
+  "units": {
+    "a1.u01": {
+      "title_ar": "يوم في حياة سائق",
+      "transcript": "Ali: Hi, I'm Ali. I'm a bus driver, and I'm very busy.\nAli: I get up at five. That's early! I pray, and then I have breakfast with my wife.\nAli: I go to work by bus, of course. It takes twenty minutes. I start work at six.\nAli: I usually have lunch at the bus station. I finish work at three.\nAli: In the evening, I sometimes play with my children, and I sometimes watch football.\nAli: I never go to bed late. I go to bed at ten.\nAli: At the weekend, I like to visit my parents.",
+      "questions": [
+        {"q": "ما عمل علي؟", "options": ["A bus driver", "A teacher", "A doctor"], "answer": 0},
+        {"q": "متى يبدأ العمل؟", "options": ["At six", "At five", "At three"], "answer": 0},
+        {"q": "ماذا يفعل في عطلة الأسبوع؟", "options": ["He visits his parents.", "He works.", "He goes to the beach."], "answer": 0}
+      ]
+    },
+    "a1.u02": {
+      "title_ar": "رسالة صوتية إلى صديق قديم",
+      "transcript": "Huda: Hi Mona! It's Huda. I miss you!\nHuda: Do you remember Sara, my best friend from school? We met at school twenty years ago.\nHuda: She's tall, and she has got long black hair and brown eyes. She's very kind and very funny.\nHuda: She lives near me now, so we talk every day. We often have coffee together.\nHuda: She works as a nurse. She always helps me.\nHuda: She's married, and she has got two children.\nHuda: Come and see us next week! Call me. Bye!",
+      "questions": [
+        {"q": "متى تعرّفت هدى على سارة؟", "options": ["Twenty years ago", "Last year", "Two years ago"], "answer": 0},
+        {"q": "ماذا تعمل سارة؟", "options": ["A nurse", "A teacher", "A driver"], "answer": 0},
+        {"q": "ماذا تطلب هدى من منى؟", "options": ["To visit them next week", "To send a photo", "To call Sara"], "answer": 0}
+      ]
+    },
+    "a1.u03": {
+      "title_ar": "رأيي في مطعم جديد",
+      "transcript": "Omar: Last Friday, I went to a new restaurant near the sea with my wife.\nOmar: We asked for a table for two. The waiter was very nice. I asked, \"What do you recommend?\" He said, \"The fish soup.\"\nOmar: My wife had grilled chicken without onions. I had the fish soup. It was a bit spicy, but it was delicious.\nOmar: We had some water and a glass of orange juice.\nOmar: We were full, so we didn't have dessert.\nOmar: The bill was eighty shekels. Service was included. I want to go again!",
+      "questions": [
+        {"q": "بماذا نصح النادل؟", "options": ["The fish soup", "Grilled chicken", "Dessert"], "answer": 0},
+        {"q": "كيف كانت الشوربة؟", "options": ["A bit spicy but delicious", "Cold", "Very sweet"], "answer": 0},
+        {"q": "لماذا لم يأكلا الحلوى؟", "options": ["They were full.", "It was expensive.", "They didn't have any."], "answer": 0}
+      ]
+    },
+    "a1.u04": {
+      "title_ar": "إعلان إذاعي: تخفيضات في المتجر",
+      "transcript": "Rami: Are you looking for new clothes for the winter? Come to Rami's Shop in the city centre!\nRami: This week, there is a big discount on jackets and shoes. A good quality jacket is only ninety shekels. It's cheaper than in the market!\nRami: We have all sizes: small, medium and large. You can try it on in the shop.\nRami: You can pay by card or cash. Do you want to change it? No problem. You can change it in one week, with the receipt.\nRami: Rami's Shop. Open every day from nine to nine!",
+      "questions": [
+        {"q": "ما سعر الجاكيت؟", "options": ["Ninety shekels", "Nineteen shekels", "Nine shekels"], "answer": 0},
+        {"q": "متى يمكنك تبديل ما اشتريت؟", "options": ["In one week, with the receipt", "Any time", "You can't change it."], "answer": 0},
+        {"q": "متى يفتح المتجر؟", "options": ["Every day, nine to nine", "Only at the weekend", "Monday to Thursday"], "answer": 0}
+      ]
+    },
+    "a1.u05": {
+      "title_ar": "كيف تصل إلى بيتي",
+      "transcript": "Adam: Hi Karim, it's Adam. You're coming to my house tonight, right? Here's how to get there.\nAdam: Take the bus to the bus station. From the bus station, go straight on for five minutes.\nAdam: At the traffic lights, turn left. Then take the second street on the right.\nAdam: My house is on the corner, next to a small pharmacy and opposite the mosque.\nAdam: It's about ten minutes on foot from the bus station. You can't miss it.\nAdam: If you're lost, call me. See you at eight!",
+      "questions": [
+        {"q": "أين ينعطف كريم عند الإشارة؟", "options": ["Left", "Right", "He goes straight on."], "answer": 0},
+        {"q": "بجانب ماذا البيت؟", "options": ["A small pharmacy", "The bus station", "A school"], "answer": 0},
+        {"q": "متى الموعد؟", "options": ["At eight", "At ten", "At five"], "answer": 0}
+      ]
+    },
+    "a1.u06": {
+      "title_ar": "نشرة الطقس",
+      "transcript": "Reporter: Good morning! Here is the weather for today and tomorrow.\nReporter: Today, it's sunny and hot in Gaza. It's about thirty degrees. It's a beautiful day for the beach!\nReporter: But tomorrow, it's going to be cloudy and windy. In the evening, it's going to rain.\nReporter: It's going to be cold at night, about fifteen degrees. Wear a jacket, and take an umbrella!\nReporter: At the weekend, it's going to be sunny again.\nReporter: Have a nice day!",
+      "questions": [
+        {"q": "كيف الطقس اليوم؟", "options": ["Sunny and hot", "Cold and rainy", "Cloudy"], "answer": 0},
+        {"q": "متى ستمطر؟", "options": ["Tomorrow evening", "Today", "At the weekend"], "answer": 0},
+        {"q": "بماذا ينصح المذيع؟", "options": ["Wear a jacket and take an umbrella.", "Go to the beach tomorrow.", "Stay at home all week."], "answer": 0}
+      ]
+    },
+    "a1.u07": {
+      "title_ar": "عطلتي الماضية",
+      "transcript": "Sara: Last summer, we went to my grandmother's village in the north. We stayed with her for a week.\nSara: It was wonderful! Every morning, we walked in the fields. In the afternoon, I read books under a big tree. Reading helps me relax.\nSara: My brother loves football, so he played with the children in the village every day.\nSara: In the evening, my grandmother cooked for us, and we had a great time together.\nSara: It wasn't boring at all. Next summer, I'd like to go again!",
+      "questions": [
+        {"q": "كم أقامت سارة عند جدتها؟", "options": ["For a week", "For a month", "For two days"], "answer": 0},
+        {"q": "ماذا فعلت سارة بعد الظهر؟", "options": ["She read books.", "She played football.", "She cooked."], "answer": 0},
+        {"q": "ماذا تريد الصيف القادم؟", "options": ["To go again", "To stay at home", "To go to the sea"], "answer": 0}
+      ]
+    },
+    "a1.u08": {
+      "title_ar": "رسالة صوتية إلى المدير",
+      "transcript": "Nour: Good morning, Mr Hassan. It's Nour.\nNour: I'm sorry, I can't come to work today. I don't feel well. I've got a fever and a sore throat since yesterday.\nNour: I saw the doctor this morning. She said it's nothing serious, but I should rest for two days. I shouldn't go to work.\nNour: I'm taking the medicine three times a day, after meals.\nNour: I hope I feel better on Thursday. I can send you my work by email.\nNour: Thank you, and sorry again.",
+      "questions": [
+        {"q": "ما مرض نور؟", "options": ["A fever and a sore throat", "A broken arm", "A headache only"], "answer": 0},
+        {"q": "ماذا قالت الطبيبة؟", "options": ["Rest for two days.", "Go to hospital.", "Go to work."], "answer": 0},
+        {"q": "متى تأمل أن تتحسن؟", "options": ["On Thursday", "Tomorrow", "Next week"], "answer": 0}
+      ]
+    }
+  }
+}

@@ -459,6 +459,58 @@
           "answer": 1
         }
       ]
+    },
+    {
+      "id": "pre_a1.u06.t3",
+      "title_ar": "بيتي",
+      "audio": "audio/pre_a1/u06/t3.opus",
+      "durationSec": 25,
+      "transcript": "Sami: Welcome to my home! Come in. I live in a flat near the sea.\nSami: It's on the second floor. It's small but nice.\nSami: There is a kitchen, a living room and a bathroom. There are two bedrooms.\nSami: There is a balcony, but there isn't a garden.\nSami: The kitchen is next to the living room. Please sit down!",
+      "targetChunkIds": [
+        "pre_a1.u06.c01",
+        "pre_a1.u06.c03",
+        "pre_a1.u06.c04",
+        "pre_a1.u06.c05",
+        "pre_a1.u06.c09",
+        "pre_a1.u06.c12",
+        "pre_a1.u06.c13",
+        "pre_a1.u06.c14",
+        "pre_a1.u06.c16",
+        "pre_a1.u06.c17",
+        "pre_a1.u06.c20",
+        "pre_a1.u06.c21",
+        "pre_a1.u06.c22",
+        "pre_a1.u06.c24"
+      ],
+      "questions": [
+        {
+          "q": "أين شقة سامي؟",
+          "options": [
+            "قرب البحر",
+            "في الطابق الأرضي",
+            "قرب السوق"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "كم غرفة نوم فيها؟",
+          "options": [
+            "واحدة",
+            "ثلاث",
+            "اثنتان"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "ماذا لا يوجد في شقته؟",
+          "options": [
+            "مطبخ",
+            "شرفة",
+            "حديقة"
+          ],
+          "answer": 2
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -820,7 +872,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "pre_a1.u06.t2"
+          "ref": "pre_a1.u06.t3"
         },
         {
           "type": "noticing",

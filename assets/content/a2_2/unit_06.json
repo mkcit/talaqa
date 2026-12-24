@@ -1,0 +1,947 @@
+{
+  "schemaVersion": 1,
+  "id": "a2_2.u06",
+  "stageId": "a2_2",
+  "order": 6,
+  "topic_ar": "المواصلات والتذاكر",
+  "goals_ar": [
+    "أشتري تذكرة وأسأل عن السعر",
+    "أسأل عن مواعيد الانطلاق والوصول",
+    "أتعامل مع تأخير أو تغيير بسيط"
+  ],
+  "patterns": [
+    {
+      "id": "a2_2.u06.p1",
+      "name_ar": "السؤال عن الوقت والمدة",
+      "formula": "What time does ... leave / arrive?  ·  How long does it take?",
+      "explanation_ar": "للمواعيد الثابتة نستعمل المضارع البسيط حتى لو كانت في المستقبل: The bus leaves at six.",
+      "examples": [
+        "What time does the bus leave?",
+        "The train arrives at ten.",
+        "How long does it take to Ramallah?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.p2",
+      "name_ar": "ذهاب فقط أو ذهاب وعودة",
+      "formula": "a single (ticket) · a return (ticket) to ...",
+      "explanation_ar": "single تذكرة ذهاب فقط، و return تذكرة ذهاب وعودة.",
+      "examples": [
+        "A single to Khan Younis, please.",
+        "Two return tickets, please.",
+        "How much is a return?"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a2_2.u06.c01",
+      "text_en": "A ticket to ..., please.",
+      "meaning_ar": "تذكرة إلى ... من فضلك.",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c01.opus",
+      "image": null,
+      "examples": [
+        "A ticket to Gaza City, please."
+      ]
+    },
+    {
+      "id": "a2_2.u06.c02",
+      "text_en": "Single or return?",
+      "meaning_ar": "ذهاب فقط أم ذهاب وعودة؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u06/c02.opus",
+      "image": null,
+      "examples": [
+        "A ticket to Amman? Single or return?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.c03",
+      "text_en": "a return ticket",
+      "meaning_ar": "تذكرة ذهاب وعودة",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u06/c03.opus",
+      "image": null,
+      "examples": [
+        "I'd like a return ticket, please."
+      ]
+    },
+    {
+      "id": "a2_2.u06.c04",
+      "text_en": "How much is it?",
+      "meaning_ar": "كم سعرها؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c04.opus",
+      "image": null,
+      "examples": [
+        "A return ticket? How much is it?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.c05",
+      "text_en": "What time does it leave?",
+      "meaning_ar": "متى تنطلق؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c05.opus",
+      "image": null,
+      "examples": [
+        "The next bus? What time does it leave?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.c06",
+      "text_en": "What time does it arrive?",
+      "meaning_ar": "متى تصل؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c06.opus",
+      "image": null,
+      "examples": [
+        "And what time does it arrive in Rafah?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.c07",
+      "text_en": "How long does it take?",
+      "meaning_ar": "كم تستغرق؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c07.opus",
+      "image": null,
+      "examples": [
+        "How long does it take by taxi?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.c08",
+      "text_en": "It takes about an hour.",
+      "meaning_ar": "تستغرق حوالي ساعة.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c08.opus",
+      "image": null,
+      "examples": [
+        "By bus, it takes about an hour."
+      ]
+    },
+    {
+      "id": "a2_2.u06.c09",
+      "text_en": "the next bus",
+      "meaning_ar": "الحافلة القادمة",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c09.opus",
+      "image": null,
+      "examples": [
+        "When is the next bus?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.c10",
+      "text_en": "Which platform?",
+      "meaning_ar": "أي رصيف؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u06/c10.opus",
+      "image": null,
+      "examples": [
+        "The train to Cairo? Which platform?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.c11",
+      "text_en": "Is this seat free?",
+      "meaning_ar": "هل هذا المقعد شاغر؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c11.opus",
+      "image": null,
+      "examples": [
+        "Excuse me, is this seat free?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.c12",
+      "text_en": "The bus is late.",
+      "meaning_ar": "الحافلة متأخرة.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c12.opus",
+      "image": null,
+      "examples": [
+        "Sorry, I'm late. The bus is late today."
+      ]
+    },
+    {
+      "id": "a2_2.u06.c13",
+      "text_en": "I missed the bus.",
+      "meaning_ar": "فاتتني الحافلة.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c13.opus",
+      "image": null,
+      "examples": [
+        "I missed the bus, so I took a taxi."
+      ]
+    },
+    {
+      "id": "a2_2.u06.c14",
+      "text_en": "Can you stop here, please?",
+      "meaning_ar": "هل يمكنك التوقف هنا من فضلك؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c14.opus",
+      "image": null,
+      "examples": [
+        "That's my house. Can you stop here, please?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.c15",
+      "text_en": "How much is it to ...?",
+      "meaning_ar": "كم الأجرة إلى ...؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u06/c15.opus",
+      "image": null,
+      "examples": [
+        "How much is it to the university?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.c16",
+      "text_en": "Keep the change.",
+      "meaning_ar": "احتفظ بالباقي.",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u06/c16.opus",
+      "image": null,
+      "examples": [
+        "Here's twenty shekels. Keep the change."
+      ]
+    },
+    {
+      "id": "a2_2.u06.c17",
+      "text_en": "Where can I buy a ticket?",
+      "meaning_ar": "من أين أشتري تذكرة؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c17.opus",
+      "image": null,
+      "examples": [
+        "Excuse me, where can I buy a ticket?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.c18",
+      "text_en": "Do I need to change?",
+      "meaning_ar": "هل أحتاج أن أبدّل؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u06/c18.opus",
+      "image": null,
+      "examples": [
+        "To the airport? Do I need to change?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.c19",
+      "text_en": "Could you tell me when to get off?",
+      "meaning_ar": "هل تخبرني متى أنزل؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u06/c19.opus",
+      "image": null,
+      "examples": [
+        "I don't know this area. Could you tell me when to get off?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.c20",
+      "text_en": "by bus",
+      "meaning_ar": "بالحافلة",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c20.opus",
+      "image": null,
+      "examples": [
+        "I go to work by bus."
+      ]
+    },
+    {
+      "id": "a2_2.u06.c21",
+      "text_en": "on time",
+      "meaning_ar": "في الموعد",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u06/c21.opus",
+      "image": null,
+      "examples": [
+        "The train was on time today."
+      ]
+    },
+    {
+      "id": "a2_2.u06.c22",
+      "text_en": "Here you are.",
+      "meaning_ar": "تفضل.",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c22.opus",
+      "image": null,
+      "examples": [
+        "Two tickets. Here you are."
+      ]
+    },
+    {
+      "id": "a2_2.u06.c23",
+      "text_en": "Sorry, how much did you say?",
+      "meaning_ar": "عفواً، كم قلت؟",
+      "function": "repair",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c23.opus",
+      "image": null,
+      "examples": [
+        "Sorry, how much did you say? Fifteen or fifty?"
+      ]
+    },
+    {
+      "id": "a2_2.u06.c24",
+      "text_en": "Just a moment.",
+      "meaning_ar": "لحظة من فضلك.",
+      "function": "time_gaining",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u06/c24.opus",
+      "image": null,
+      "examples": [
+        "Just a moment. I'm looking for my wallet."
+      ]
+    },
+    {
+      "id": "a2_2.u06.c25",
+      "text_en": "I'm in a hurry.",
+      "meaning_ar": "أنا مستعجل.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u06/c25.opus",
+      "image": null,
+      "examples": [
+        "Can we go now? I'm in a hurry."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a2_2.u06.t1",
+      "title_ar": "في محطة الحافلات",
+      "audio": "audio/a2_2/u06/t1.opus",
+      "durationSec": 55,
+      "transcript": "Omar: Excuse me, where can I buy a ticket?\nSeller: Here. Where are you going?\nOmar: A ticket to Khan Younis, please.\nSeller: Single or return?\nOmar: A return ticket, please. How much is it?\nSeller: Twelve shekels.\nOmar: Sorry, how much did you say?\nSeller: Twelve.\nOmar: Here you are. What time does it leave?\nSeller: The next bus leaves at ten fifteen.\nOmar: And how long does it take?\nSeller: It takes about an hour.\nOmar: Do I need to change?\nSeller: No, it goes direct. It arrives at a quarter past eleven.",
+      "targetChunkIds": [
+        "a2_2.u06.c01",
+        "a2_2.u06.c02",
+        "a2_2.u06.c03",
+        "a2_2.u06.c04",
+        "a2_2.u06.c05",
+        "a2_2.u06.c07",
+        "a2_2.u06.c08",
+        "a2_2.u06.c09",
+        "a2_2.u06.c17",
+        "a2_2.u06.c18",
+        "a2_2.u06.c22",
+        "a2_2.u06.c23"
+      ],
+      "questions": [
+        {
+          "q": "What kind of ticket does Omar buy?",
+          "options": [
+            "A return ticket",
+            "A single ticket",
+            "A weekly ticket"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is the ticket?",
+          "options": [
+            "Twenty shekels",
+            "Two shekels",
+            "Twelve shekels"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Does Omar need to change buses?",
+          "options": [
+            "Yes, once.",
+            "Yes, twice.",
+            "No, the bus goes direct."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u06.t2",
+      "title_ar": "في التاكسي",
+      "audio": "audio/a2_2/u06/t2.opus",
+      "durationSec": 55,
+      "transcript": "Driver: Good morning. Where to?\nLina: To the university, please. How much is it to the university?\nDriver: Twenty shekels.\nLina: OK. I'm in a hurry. I missed the bus, and my exam starts at nine.\nDriver: Don't worry. There's no traffic today. We'll be on time.\nLina: Thank you. How long does it take?\nDriver: About fifteen minutes.\nLina: ... OK, that's the main gate. Can you stop here, please?\nDriver: Sure.\nLina: Just a moment... Here's twenty-five. Keep the change.\nDriver: Thanks. Good luck in your exam!",
+      "targetChunkIds": [
+        "a2_2.u06.c04",
+        "a2_2.u06.c07",
+        "a2_2.u06.c13",
+        "a2_2.u06.c14",
+        "a2_2.u06.c15",
+        "a2_2.u06.c16",
+        "a2_2.u06.c21",
+        "a2_2.u06.c24",
+        "a2_2.u06.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why is Lina in a hurry?",
+          "options": [
+            "She is late for work.",
+            "She missed the bus and has an exam.",
+            "Her plane leaves soon."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much does Lina give the driver?",
+          "options": [
+            "Twenty-five shekels",
+            "Fifteen shekels",
+            "Twenty shekels"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why is the driver sure they'll be on time?",
+          "options": [
+            "There's no traffic today.",
+            "The university is near.",
+            "He drives very fast."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u06.t3",
+      "title_ar": "قصة قصيرة: الحافلة الخاطئة",
+      "audio": "audio/a2_2/u06/t3.opus",
+      "durationSec": 42,
+      "transcript": "Adam: Last month, I had a job interview in Gaza City. I was in a hurry, so I took the first bus at the station. I didn't ask the driver anything. After twenty minutes, I looked out of the window, and I didn't know the street. I asked the man next to me, 'Is this the bus to Gaza City?' He laughed and said, 'No, this bus goes to Rafah!' I got off at the next stop and took a taxi back. The driver asked, 'How much time do you have?' I said, 'Fifteen minutes!' He drove very fast, and I arrived on time. I got the job. Now, I always ask, 'Which bus goes to the city centre?'",
+      "targetChunkIds": [
+        "a2_2.u06.c21"
+      ],
+      "questions": [
+        {
+          "q": "What was Adam's mistake?",
+          "options": [
+            "He took a bus without asking where it was going.",
+            "He missed the bus.",
+            "He forgot his ticket."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How did Adam get to the interview in the end?",
+          "options": [
+            "On foot",
+            "By taxi",
+            "By the same bus"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Adam learn?",
+          "options": [
+            "Interviews are easy.",
+            "Never take a taxi.",
+            "Always check which bus goes where."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a2_2.u06.s1",
+      "persona": "Mona, a ticket seller at a busy bus station",
+      "setting_ar": "تشتري تذكرة سفر لمدينة أخرى.",
+      "learnerGoal_ar": "اطلب التذكرة، واختر ذهاباً أو ذهاباً وعودة، واسأل عن السعر والموعد والمدة.",
+      "targetChunkIds": [
+        "a2_2.u06.c01",
+        "a2_2.u06.c02",
+        "a2_2.u06.c03",
+        "a2_2.u06.c04",
+        "a2_2.u06.c05",
+        "a2_2.u06.c07",
+        "a2_2.u06.c23"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Get well soon!",
+          "meaning_ar": "سلامتك! / تمنياتي بالشفاء."
+        },
+        {
+          "text_en": "Is it too big?",
+          "meaning_ar": "هل هو كبير جداً؟"
+        },
+        {
+          "text_en": "How often should I take it?",
+          "meaning_ar": "كم مرة يجب أن آخذه؟"
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u06.s2",
+      "persona": "Hassan, a taxi driver who talks a lot",
+      "setting_ar": "أنت مستعجل في تاكسي.",
+      "learnerGoal_ar": "قل وجهتك واسأل عن الأجرة، واشرح أنك مستعجل، واطلب التوقف في المكان الصحيح.",
+      "targetChunkIds": [
+        "a2_2.u06.c15",
+        "a2_2.u06.c25",
+        "a2_2.u06.c13",
+        "a2_2.u06.c14",
+        "a2_2.u06.c16",
+        "a2_2.u06.c24"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "I'm sorry, I can't.",
+          "meaning_ar": "آسف، لا أستطيع."
+        },
+        {
+          "text_en": "What do you mean?",
+          "meaning_ar": "ماذا تقصد؟"
+        },
+        {
+          "text_en": "I hate the cold.",
+          "meaning_ar": "أكره البرد."
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u06.s3",
+      "persona": "A passenger, Rana, sitting next to you on the bus",
+      "setting_ar": "أنت في حافلة إلى مكان لا تعرفه.",
+      "learnerGoal_ar": "اسأل إن كان المقعد شاغراً، واسأل هل تحتاج أن تبدل، واطلب أن تخبرك متى تنزل.",
+      "targetChunkIds": [
+        "a2_2.u06.c11",
+        "a2_2.u06.c18",
+        "a2_2.u06.c19",
+        "a2_2.u06.c06",
+        "a2_2.u06.c12",
+        "a2_2.u06.c09"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Do you have anything for ...?",
+          "meaning_ar": "هل عندك شيء لـ ...؟"
+        },
+        {
+          "text_en": "my favourite season",
+          "meaning_ar": "فصلي المفضّل"
+        },
+        {
+          "text_en": "It's nothing serious.",
+          "meaning_ar": "ليس شيئاً خطيراً."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2_2.u06.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "a2_2.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u06.c01",
+            "a2_2.u06.c02",
+            "a2_2.u06.c03",
+            "a2_2.u06.c04",
+            "a2_2.u06.c05"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_2.u06.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do you usually go to work or school?",
+            "How long does it take?",
+            "Is the bus usually on time?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "a2_2.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u06.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u06.c07",
+            "a2_2.u06.c08",
+            "a2_2.u06.c09",
+            "a2_2.u06.c17",
+            "a2_2.u06.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "When did you last miss the bus?",
+            "What did you do?",
+            "Were you late?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u06.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "a2_2.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u06.c22",
+            "a2_2.u06.c23",
+            "a2_2.u06.c13",
+            "a2_2.u06.c14",
+            "a2_2.u06.c15"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_2.u06.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "A ticket to the city centre, please.",
+            "Single or return?",
+            "What time does the next bus leave?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "a2_2.u06.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u06.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u06.c16",
+            "a2_2.u06.c21",
+            "a2_2.u06.c24",
+            "a2_2.u06.c25",
+            "a2_2.u06.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Where can I buy a ticket in your city?",
+            "How much is it?",
+            "Do I need to change?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u06.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe how you travel in your city: how you go to work or school, how long it takes and how much it costs."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe your last trip by bus or taxi.",
+            "Where did you go?",
+            "How much did it cost?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u06.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u06.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u06.c10",
+            "a2_2.u06.c11",
+            "a2_2.u06.c12",
+            "a2_2.u06.c19",
+            "a2_2.u06.c20"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's the best way to travel in your city?",
+            "Why?",
+            "What do you do when you're in a hurry?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a2_2.u06.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a2_2.u06.task",
+    "type": "final",
+    "prompt_ar": "تريد السفر إلى مدينة أخرى لزيارة قريب. في المحطة اشترِ التذكرة المناسبة، واسأل عن الموعد والمدة والسعر، ثم اتصل بقريبك وأخبره متى ستصل.",
+    "prompt_en": "You want to travel to another city to visit a relative. At the station, buy the right ticket and ask about the time, the journey and the price, then call your relative and tell them when you'll arrive.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a2_2.u06.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "طلب التذكرة بكلمة واحدة.",
+            "2": "طلب التذكرة دون أن يسأل عن الموعد أو السعر.",
+            "3": "اشترى التذكرة وسأل عن الموعد والسعر وأخبر قريبه.",
+            "4": "اشترى التذكرة الصحيحة وسأل عن كل التفاصيل وتأكد منها، وأخبر قريبه بوقت الوصول بوضوح."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة بعد كل كلمتين.",
+            "2": "جمل قصيرة متقطعة مع إعادة كثيرة.",
+            "3": "جمل متصلة في معظمها مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع مريح، ويستعمل عبارات بسيطة لكسب الوقت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم المقصود.",
+            "2": "يستعمل المضارع بدل الماضي كثيراً.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة.",
+            "4": "الماضي البسيط و going to صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على أسئلة المحاور.",
+            "2": "يجيب بكلمة أو كلمتين.",
+            "3": "يجيب بجمل ويسأل سؤالاً واحداً على الأقل.",
+            "4": "يجيب ويسأل ويتفاعل بعبارات مثل That sounds nice ويطلب الإعادة عند الحاجة."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "للمواعيد الثابتة نستعمل المضارع البسيط حتى للمستقبل: The bus leaves at ten. و How long does it take? للسؤال عن مدة الرحلة لا How much time is it?."
+}

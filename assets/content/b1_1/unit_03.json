@@ -452,6 +452,57 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "b1_1.u03.t3",
+      "title_ar": "تقرير سياحي: قرية في الجبال",
+      "audio": "audio/b1_1/u03/t3.opus",
+      "durationSec": 60,
+      "transcript": "Reporter: If you want to see somewhere off the beaten track, this small village in the mountains of Jordan is worth visiting.\nReporter: We set off early from Amman, and after a long journey of three hours on narrow roads, we arrived just before lunch.\nReporter: The view was absolutely amazing. The houses are made of old stone, and there are olive trees everywhere.\nReporter: The locals were very friendly. A family invited us for lunch, and we ate the best maqluba I had ever tasted.\nReporter: There isn't a big hotel here, but there are small guest houses. Breakfast is included, and the rooms are clean and cheap.\nReporter: The only problem is transport. By the time we wanted to leave, the last bus had already left, so we had to stay another night. Honestly, we didn't mind.\nReporter: My advice: if I were you, I'd book a guest house before you go, and I'd plan to stay at least two nights. You should definitely try the local bread, too.",
+      "targetChunkIds": [
+        "b1_1.u03.c02",
+        "b1_1.u03.c05",
+        "b1_1.u03.c07",
+        "b1_1.u03.c15",
+        "b1_1.u03.c17",
+        "b1_1.u03.c18",
+        "b1_1.u03.c20"
+      ],
+      "questions": [
+        {
+          "q": "How long was the journey from Amman?",
+          "options": [
+            "Thirty minutes",
+            "Three hours",
+            "One hour"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why did they stay another night?",
+          "options": [
+            "They were ill.",
+            "The last bus had already left.",
+            "The hotel was full."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does 'we didn't mind' tell us?",
+          "options": [
+            "They were happy to stay longer.",
+            "They were angry.",
+            "They didn't notice."
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "olive trees",
+          "ar": "أشجار زيتون"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -476,12 +527,12 @@
           "meaning_ar": "لهذا السبب ..."
         },
         {
-          "text_en": "I need to cancel.",
-          "meaning_ar": "أحتاج إلى الإلغاء."
+          "text_en": "first ..., then ...",
+          "meaning_ar": "أولاً ...، ثم ..."
         },
         {
-          "text_en": "How about ...?",
-          "meaning_ar": "ما رأيك في ...؟"
+          "text_en": "How can I put it?",
+          "meaning_ar": "كيف أعبّر عن ذلك؟"
         }
       ]
     },
@@ -534,12 +585,12 @@
           "meaning_ar": "كان يستحق ذلك."
         },
         {
-          "text_en": "Are you free on ...?",
-          "meaning_ar": "هل أنت متفرغ يوم ...؟"
+          "text_en": "Sounds great!",
+          "meaning_ar": "يبدو رائعاً!"
         },
         {
-          "text_en": "I'm busy then.",
-          "meaning_ar": "أنا مشغول وقتها."
+          "text_en": "Have you ever ...?",
+          "meaning_ar": "هل سبق أن ...؟"
         }
       ]
     }
@@ -812,7 +863,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b1_1.u03.t2"
+          "ref": "b1_1.u03.t3"
         },
         {
           "type": "noticing",

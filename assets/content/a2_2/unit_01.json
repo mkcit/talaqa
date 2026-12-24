@@ -1,0 +1,958 @@
+{
+  "schemaVersion": 1,
+  "id": "a2_2.u01",
+  "stageId": "a2_2",
+  "order": 1,
+  "topic_ar": "ما فعلته مؤخراً",
+  "goals_ar": [
+    "أحكي ما فعلته أمس وفي عطلة نهاية الأسبوع",
+    "أسأل غيري عمّا فعله",
+    "أتفاعل مع ما يحكيه غيري"
+  ],
+  "patterns": [
+    {
+      "id": "a2_2.u01.p1",
+      "name_ar": "الماضي البسيط",
+      "formula": "I + verb-ed / went, had, saw  ·  Did you ...?  ·  I didn't + verb",
+      "explanation_ar": "نضيف ed للأفعال المنتظمة، وللأفعال الشاذة صيغة خاصة تُحفظ. في السؤال والنفي نستعمل did و didn't ويعود الفعل إلى أصله.",
+      "examples": [
+        "I visited my aunt yesterday.",
+        "We went to the beach last Friday.",
+        "Did you watch the match? No, I didn't."
+      ]
+    },
+    {
+      "id": "a2_2.u01.p2",
+      "name_ar": "كلمات زمن الماضي",
+      "formula": "yesterday · last night / last week · two days ago · on Friday",
+      "explanation_ar": "تأتي في أول الجملة أو آخرها. كلمة ago تأتي بعد المدة: three days ago، أي قبل ثلاثة أيام.",
+      "examples": [
+        "I saw him two days ago.",
+        "Last night, I went to bed early.",
+        "On Friday, we had a big lunch."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a2_2.u01.c01",
+      "text_en": "What did you do at the weekend?",
+      "meaning_ar": "ماذا فعلت في عطلة نهاية الأسبوع؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c01.opus",
+      "image": null,
+      "examples": [
+        "Hi, Sami! What did you do at the weekend?"
+      ]
+    },
+    {
+      "id": "a2_2.u01.c02",
+      "text_en": "I stayed at home.",
+      "meaning_ar": "بقيت في البيت.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c02.opus",
+      "image": null,
+      "examples": [
+        "It was raining, so I stayed at home."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c03",
+      "text_en": "I went to ...",
+      "meaning_ar": "ذهبت إلى ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c03.opus",
+      "image": null,
+      "examples": [
+        "I went to the market with my mother."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c04",
+      "text_en": "I visited ...",
+      "meaning_ar": "زرت ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c04.opus",
+      "image": null,
+      "examples": [
+        "I visited my grandparents on Friday."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c05",
+      "text_en": "It was really nice.",
+      "meaning_ar": "كان لطيفاً جداً.",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c05.opus",
+      "image": null,
+      "examples": [
+        "We had dinner by the sea. It was really nice."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c06",
+      "text_en": "It wasn't very good.",
+      "meaning_ar": "لم يكن جيداً جداً.",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c06.opus",
+      "image": null,
+      "examples": [
+        "The film? It wasn't very good."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c07",
+      "text_en": "last night",
+      "meaning_ar": "ليلة أمس",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c07.opus",
+      "image": null,
+      "examples": [
+        "I watched a film last night."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c08",
+      "text_en": "two days ago",
+      "meaning_ar": "قبل يومين",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c08.opus",
+      "image": null,
+      "examples": [
+        "I saw Omar two days ago."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c09",
+      "text_en": "Did you have a good time?",
+      "meaning_ar": "هل استمتعت بوقتك؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c09.opus",
+      "image": null,
+      "examples": [
+        "You went to the wedding? Did you have a good time?"
+      ]
+    },
+    {
+      "id": "a2_2.u01.c10",
+      "text_en": "I had a great time.",
+      "meaning_ar": "استمتعت كثيراً.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c10.opus",
+      "image": null,
+      "examples": [
+        "Thanks for the invitation. I had a great time."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c11",
+      "text_en": "Who did you go with?",
+      "meaning_ar": "مع من ذهبت؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u01/c11.opus",
+      "image": null,
+      "examples": [
+        "You went to the beach? Who did you go with?"
+      ]
+    },
+    {
+      "id": "a2_2.u01.c12",
+      "text_en": "I went with ...",
+      "meaning_ar": "ذهبت مع ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c12.opus",
+      "image": null,
+      "examples": [
+        "I went with my sister."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c13",
+      "text_en": "What did you eat?",
+      "meaning_ar": "ماذا أكلت؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c13.opus",
+      "image": null,
+      "examples": [
+        "You went to a new restaurant? What did you eat?"
+      ]
+    },
+    {
+      "id": "a2_2.u01.c14",
+      "text_en": "We had ... for lunch.",
+      "meaning_ar": "تناولنا ... على الغداء.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u01/c14.opus",
+      "image": null,
+      "examples": [
+        "We had fish for lunch."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c15",
+      "text_en": "After that, ...",
+      "meaning_ar": "بعد ذلك، ...",
+      "function": "linking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c15.opus",
+      "image": null,
+      "examples": [
+        "After that, we walked by the sea."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c16",
+      "text_en": "At first, ...",
+      "meaning_ar": "في البداية، ...",
+      "function": "linking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u01/c16.opus",
+      "image": null,
+      "examples": [
+        "At first, I didn't like it."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c17",
+      "text_en": "I didn't have time.",
+      "meaning_ar": "لم يكن لدي وقت.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c17.opus",
+      "image": null,
+      "examples": [
+        "Sorry, I didn't call you. I didn't have time."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c18",
+      "text_en": "I was very tired.",
+      "meaning_ar": "كنت متعباً جداً.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c18.opus",
+      "image": null,
+      "examples": [
+        "I came home late. I was very tired."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c19",
+      "text_en": "How was your day?",
+      "meaning_ar": "كيف كان يومك؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c19.opus",
+      "image": null,
+      "examples": [
+        "Hi! How was your day?"
+      ]
+    },
+    {
+      "id": "a2_2.u01.c20",
+      "text_en": "Not bad, thanks.",
+      "meaning_ar": "ليس سيئاً، شكراً.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c20.opus",
+      "image": null,
+      "examples": [
+        "How was work? Not bad, thanks."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c21",
+      "text_en": "That sounds nice.",
+      "meaning_ar": "يبدو ذلك لطيفاً.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c21.opus",
+      "image": null,
+      "examples": [
+        "You had lunch by the sea? That sounds nice."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c22",
+      "text_en": "What about you?",
+      "meaning_ar": "وأنت؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c22.opus",
+      "image": null,
+      "examples": [
+        "I stayed at home. What about you?"
+      ]
+    },
+    {
+      "id": "a2_2.u01.c23",
+      "text_en": "Sorry, when did you say?",
+      "meaning_ar": "عفواً، متى قلت؟",
+      "function": "repair",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u01/c23.opus",
+      "image": null,
+      "examples": [
+        "Sorry, when did you say? Tuesday or Thursday?"
+      ]
+    },
+    {
+      "id": "a2_2.u01.c24",
+      "text_en": "I can't remember.",
+      "meaning_ar": "لا أتذكر.",
+      "function": "time_gaining",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u01/c24.opus",
+      "image": null,
+      "examples": [
+        "What did I eat yesterday? I can't remember."
+      ]
+    },
+    {
+      "id": "a2_2.u01.c25",
+      "text_en": "It was a long day.",
+      "meaning_ar": "كان يوماً طويلاً.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u01/c25.opus",
+      "image": null,
+      "examples": [
+        "I worked for ten hours. It was a long day."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a2_2.u01.t1",
+      "title_ar": "عطلة نهاية الأسبوع",
+      "audio": "audio/a2_2/u01/t1.opus",
+      "durationSec": 60,
+      "transcript": "Sara: Hi, Omar! How was your day?\nOmar: Not bad, thanks. What did you do at the weekend?\nSara: On Friday, I visited my aunt in Deir al-Balah. We had fish for lunch. It was really nice.\nOmar: That sounds nice. Who did you go with?\nSara: I went with my sister. After that, we walked by the sea. What about you?\nOmar: On Thursday, I went to my cousin's wedding. We came home at two in the morning, so on Friday I was very tired. I stayed at home.\nSara: Did you have a good time at the wedding?\nOmar: Yes, I had a great time.",
+      "targetChunkIds": [
+        "a2_2.u01.c01",
+        "a2_2.u01.c02",
+        "a2_2.u01.c03",
+        "a2_2.u01.c04",
+        "a2_2.u01.c05",
+        "a2_2.u01.c09",
+        "a2_2.u01.c10",
+        "a2_2.u01.c11",
+        "a2_2.u01.c12",
+        "a2_2.u01.c14",
+        "a2_2.u01.c15",
+        "a2_2.u01.c18",
+        "a2_2.u01.c19",
+        "a2_2.u01.c20",
+        "a2_2.u01.c21",
+        "a2_2.u01.c22"
+      ],
+      "questions": [
+        {
+          "q": "Who did Sara visit on Friday?",
+          "options": [
+            "Her cousin",
+            "Her aunt",
+            "Her grandmother"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why was Omar tired on Friday?",
+          "options": [
+            "He worked all night.",
+            "He was ill.",
+            "He came home late from a wedding."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Sara do after lunch?",
+          "options": [
+            "She walked by the sea with her sister.",
+            "She stayed at home.",
+            "She went to a wedding."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u01.t2",
+      "title_ar": "يوم طويل",
+      "audio": "audio/a2_2/u01/t2.opus",
+      "durationSec": 60,
+      "transcript": "Rana: You look tired, Karim.\nKarim: Yes, it was a long day. I didn't have time for lunch.\nRana: Oh no. Did you sleep well last night?\nKarim: No. Two days ago, I started a new job, and I'm still nervous. At first, I didn't understand anything.\nRana: And today?\nKarim: Today was better. My manager helped me. After that, I finished my work early.\nRana: Good! And what did you eat in the end?\nKarim: Let me see... I can't remember. A sandwich, I think!\nRana: Sorry, when did you say you started? Monday?\nKarim: No, on Tuesday.",
+      "targetChunkIds": [
+        "a2_2.u01.c07",
+        "a2_2.u01.c08",
+        "a2_2.u01.c13",
+        "a2_2.u01.c15",
+        "a2_2.u01.c16",
+        "a2_2.u01.c17",
+        "a2_2.u01.c23",
+        "a2_2.u01.c24",
+        "a2_2.u01.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why is Karim tired?",
+          "options": [
+            "He went to a party.",
+            "He is ill.",
+            "He started a new job and he's nervous."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who helped Karim today?",
+          "options": [
+            "Rana",
+            "His manager",
+            "His brother"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When did Karim start his job?",
+          "options": [
+            "On Tuesday",
+            "Last week",
+            "On Monday"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u01.t3",
+      "title_ar": "رسالة صوتية: يوم لم يسر كما خططت",
+      "audio": "audio/a2_2/u01/t3.opus",
+      "durationSec": 40,
+      "transcript": "Huda: Hi, Lina, it's Huda. Sorry I didn't call you yesterday. It was a long day! In the morning, I went to the market with my mother. It was really crowded, and we didn't find any tomatoes. After that, we visited my uncle. He wasn't at home, so we waited for an hour. At first, I was angry, but then his wife made us tea and we talked a lot. It was really nice in the end. In the evening, I wanted to call you, but I was very tired and I fell asleep on the sofa! So, what did you do at the weekend? Call me back when you can. Bye!",
+      "targetChunkIds": [
+        "a2_2.u01.c01",
+        "a2_2.u01.c03",
+        "a2_2.u01.c05",
+        "a2_2.u01.c15",
+        "a2_2.u01.c16",
+        "a2_2.u01.c18",
+        "a2_2.u01.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why didn't Huda call Lina yesterday?",
+          "options": [
+            "She was very tired and fell asleep.",
+            "She was at work.",
+            "She lost her phone."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What happened at her uncle's house?",
+          "options": [
+            "He made them lunch.",
+            "He wasn't there, so they waited and had tea with his wife.",
+            "Nobody opened the door, so they left."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How did Huda feel at the end of the visit?",
+          "options": [
+            "Happy; it was really nice.",
+            "Bored",
+            "Still angry"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a2_2.u01.s1",
+      "persona": "Sara, a friendly neighbour who likes to chat on Saturday mornings",
+      "setting_ar": "جارتك تسألك عن عطلة نهاية الأسبوع.",
+      "learnerGoal_ar": "احكِ لها ما فعلته بترتيب بسيط، واسألها عن عطلتها وتفاعل مع جوابها.",
+      "targetChunkIds": [
+        "a2_2.u01.c01",
+        "a2_2.u01.c03",
+        "a2_2.u01.c04",
+        "a2_2.u01.c05",
+        "a2_2.u01.c15",
+        "a2_2.u01.c21",
+        "a2_2.u01.c22"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Can we put it off until ...?",
+          "meaning_ar": "هل يمكن تأجيله إلى ...؟"
+        },
+        {
+          "text_en": "Could I have a receipt?",
+          "meaning_ar": "هل يمكن أن آخذ إيصالاً؟"
+        },
+        {
+          "text_en": "That suits me.",
+          "meaning_ar": "هذا يناسبني."
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u01.s2",
+      "persona": "Karim, a colleague who just came back from a short holiday",
+      "setting_ar": "زميلك عاد من إجازة قصيرة.",
+      "learnerGoal_ar": "اسأله أربعة أسئلة عن إجازته (أين، مع من، ماذا أكل، هل استمتع)، وتفاعل مع أجوبته.",
+      "targetChunkIds": [
+        "a2_2.u01.c09",
+        "a2_2.u01.c11",
+        "a2_2.u01.c13",
+        "a2_2.u01.c21",
+        "a2_2.u01.c12",
+        "a2_2.u01.c14"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "It's good value for money.",
+          "meaning_ar": "يستحق ثمنه."
+        },
+        {
+          "text_en": "It's your turn.",
+          "meaning_ar": "إنه دورك."
+        },
+        {
+          "text_en": "Is ... OK for you?",
+          "meaning_ar": "هل ... مناسب لك؟"
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u01.s3",
+      "persona": "Rana, an old friend on the phone who speaks a little fast",
+      "setting_ar": "صديقة قديمة تتصل بك وتتكلم بسرعة قليلاً.",
+      "learnerGoal_ar": "احكِ لها عن يوم طويل مررت به مؤخراً، واطلب منها الإعادة إذا لم تفهم شيئاً.",
+      "targetChunkIds": [
+        "a2_2.u01.c19",
+        "a2_2.u01.c25",
+        "a2_2.u01.c17",
+        "a2_2.u01.c18",
+        "a2_2.u01.c23",
+        "a2_2.u01.c24",
+        "a2_2.u01.c07"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "I'd like to paint ...",
+          "meaning_ar": "أود أن أدهن ..."
+        },
+        {
+          "text_en": "Are you free on ...?",
+          "meaning_ar": "هل أنت متفرغ يوم ...؟"
+        },
+        {
+          "text_en": "That suits me.",
+          "meaning_ar": "هذا يناسبني."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2_2.u01.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "a2_2.u01.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u01.c01",
+            "a2_2.u01.c02",
+            "a2_2.u01.c03",
+            "a2_2.u01.c04",
+            "a2_2.u01.c05"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_2.u01.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What did you do at the weekend?",
+            "Who did you go with?",
+            "Was it nice?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "a2_2.u01.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u01.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u01.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u01.c09",
+            "a2_2.u01.c10",
+            "a2_2.u01.c11",
+            "a2_2.u01.c12",
+            "a2_2.u01.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What did you do last night?",
+            "What did you eat?",
+            "Did you go to bed late?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u01.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u01.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "a2_2.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u01.c15",
+            "a2_2.u01.c18",
+            "a2_2.u01.c19",
+            "a2_2.u01.c20",
+            "a2_2.u01.c21"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_2.u01.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a place you visited last month.",
+            "Did you have a good time?",
+            "What did you do after that?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "a2_2.u01.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u01.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u01.c22",
+            "a2_2.u01.c07",
+            "a2_2.u01.c08",
+            "a2_2.u01.c13",
+            "a2_2.u01.c16"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How was your day yesterday?",
+            "Was it a long day?",
+            "What didn't you have time for?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u01.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u01.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Tell me what you did last weekend: where you went, who you went with and what you ate."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What did you do two days ago?",
+            "Who did you see?",
+            "Was it really nice or not very good?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u01.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u01.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u01.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u01.c17",
+            "a2_2.u01.c23",
+            "a2_2.u01.c24",
+            "a2_2.u01.c25",
+            "a2_2.u01.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about your last weekend from morning to evening.",
+            "What was the best part?",
+            "What about your family?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a2_2.u01.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a2_2.u01.task",
+    "type": "final",
+    "prompt_ar": "زميل جديد يسألك يوم الأحد: كيف كانت عطلتك؟ احكِ له ما فعلته يوماً بيوم بترتيب بسيط، وقل رأيك، ثم اسأله عن عطلته.",
+    "prompt_en": "A new colleague asks you on Sunday: how was your weekend? Tell them what you did day by day, say what you thought, then ask about their weekend.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a2_2.u01.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر نشاطاً واحداً فقط.",
+            "2": "ذكر نشاطين بلا ترتيب أو بالمضارع.",
+            "3": "حكى عطلته بالماضي وبترتيب بسيط وسأل سؤالاً.",
+            "4": "حكى عطلته بالماضي وبترتيب وروابط ورأي، وسأل عن عطلة زميله وتفاعل معها."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة بعد كل كلمتين.",
+            "2": "جمل قصيرة متقطعة مع إعادة كثيرة.",
+            "3": "جمل متصلة في معظمها مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع مريح، ويستعمل عبارات بسيطة لكسب الوقت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم المقصود.",
+            "2": "يستعمل المضارع بدل الماضي كثيراً.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة.",
+            "4": "الماضي البسيط و going to صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على أسئلة المحاور.",
+            "2": "يجيب بكلمة أو كلمتين.",
+            "3": "يجيب بجمل ويسأل سؤالاً واحداً على الأقل.",
+            "4": "يجيب ويسأل ويتفاعل بعبارات مثل That sounds nice ويطلب الإعادة عند الحاجة."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "العربية تستعمل الماضي في السؤال نفسه («هل ذهبتَ؟»)، أما الإنجليزية فتضع الماضي في did ويعود الفعل لأصله: Did you go? لا Did you went?. وكلمة ago تأتي بعد المدة: two days ago."
+}

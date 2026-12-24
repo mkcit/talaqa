@@ -1,0 +1,957 @@
+{
+  "schemaVersion": 1,
+  "id": "b1_2.u06",
+  "stageId": "b1_2",
+  "order": 6,
+  "topic_ar": "التطوع وخدمة المجتمع",
+  "goals_ar": [
+    "أتحدث عن عمل تطوعي ومدته وأثره",
+    "أقنع غيري بالمشاركة في نشاط",
+    "أنظّم مهمة جماعية وأوزّع الأدوار"
+  ],
+  "patterns": [
+    {
+      "id": "b1_2.u06.p1",
+      "name_ar": "المضارع التام المستمر",
+      "formula": "I've been + verb-ing for / since ...",
+      "explanation_ar": "لنشاط بدأ في الماضي وما زال مستمراً، مع التركيز على مدته.",
+      "examples": [
+        "I've been volunteering at the library for two years.",
+        "We've been collecting books since January.",
+        "How long have you been helping there?"
+      ]
+    },
+    {
+      "id": "b1_2.u06.p2",
+      "name_ar": "الفعل بعد أفعال معينة",
+      "formula": "enjoy / mind / avoid + verb-ing  ·  decide / hope / offer + to + verb",
+      "explanation_ar": "بعض الأفعال يتبعها ing وبعضها to، وتُحفظ مع الفعل.",
+      "examples": [
+        "I enjoy helping people.",
+        "She offered to drive us.",
+        "We decided to start a reading club."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b1_2.u06.c01",
+      "text_en": "I've been volunteering ...",
+      "meaning_ar": "أتطوع منذ ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c01.opus",
+      "image": null,
+      "examples": [
+        "I've been volunteering at a children's centre since last year."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c02",
+      "text_en": "How long have you been ...?",
+      "meaning_ar": "منذ متى وأنت ...؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c02.opus",
+      "image": null,
+      "examples": [
+        "How long have you been doing it?"
+      ]
+    },
+    {
+      "id": "b1_2.u06.c03",
+      "text_en": "I got involved because ...",
+      "meaning_ar": "شاركت لأن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_2/u06/c03.opus",
+      "image": null,
+      "examples": [
+        "I got involved because my neighbour needed help."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c04",
+      "text_en": "It's very rewarding.",
+      "meaning_ar": "إنه مُجزٍ جداً.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c04.opus",
+      "image": null,
+      "examples": [
+        "It's hard work, but it's very rewarding."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c05",
+      "text_en": "It makes a real difference.",
+      "meaning_ar": "إنه يُحدث فرقاً حقيقياً.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c05.opus",
+      "image": null,
+      "examples": [
+        "Even one hour a week makes a real difference."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c06",
+      "text_en": "I enjoy helping ...",
+      "meaning_ar": "أستمتع بمساعدة ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u06/c06.opus",
+      "image": null,
+      "examples": [
+        "I enjoy helping older people."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c07",
+      "text_en": "Would you be interested in ...?",
+      "meaning_ar": "هل يهمك أن ...؟",
+      "function": "request",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c07.opus",
+      "image": null,
+      "examples": [
+        "Would you be interested in joining us?"
+      ]
+    },
+    {
+      "id": "b1_2.u06.c08",
+      "text_en": "We could really use your help.",
+      "meaning_ar": "نحن بحاجة حقيقية إلى مساعدتك.",
+      "function": "request",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_2/u06/c08.opus",
+      "image": null,
+      "examples": [
+        "You're good with computers. We could really use your help."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c09",
+      "text_en": "It only takes ...",
+      "meaning_ar": "لا يستغرق إلا ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c09.opus",
+      "image": null,
+      "examples": [
+        "It only takes two hours a week."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c10",
+      "text_en": "Count me in!",
+      "meaning_ar": "اعتبرني معكم!",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c10.opus",
+      "image": null,
+      "examples": [
+        "A beach clean-up on Saturday? Count me in!"
+      ]
+    },
+    {
+      "id": "b1_2.u06.c11",
+      "text_en": "I'd like to help, but ...",
+      "meaning_ar": "أود أن أساعد، لكن ...",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u06/c11.opus",
+      "image": null,
+      "examples": [
+        "I'd like to help, but I work on Saturdays."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c12",
+      "text_en": "I could offer to ...",
+      "meaning_ar": "يمكنني أن أعرض ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c12.opus",
+      "image": null,
+      "examples": [
+        "I could offer to teach English once a week."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c13",
+      "text_en": "We decided to ...",
+      "meaning_ar": "قررنا أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u06/c13.opus",
+      "image": null,
+      "examples": [
+        "We decided to collect clothes for families."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c14",
+      "text_en": "Who's going to be in charge of ...?",
+      "meaning_ar": "من سيكون مسؤولاً عن ...؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c14.opus",
+      "image": null,
+      "examples": [
+        "Who's going to be in charge of the food?"
+      ]
+    },
+    {
+      "id": "b1_2.u06.c15",
+      "text_en": "I'll take care of ...",
+      "meaning_ar": "سأتولى ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c15.opus",
+      "image": null,
+      "examples": [
+        "I'll take care of the posters."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c16",
+      "text_en": "Let's divide the work.",
+      "meaning_ar": "لنوزّع العمل.",
+      "function": "request",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c16.opus",
+      "image": null,
+      "examples": [
+        "There's a lot to do. Let's divide the work."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c17",
+      "text_en": "as many people as possible",
+      "meaning_ar": "أكبر عدد ممكن من الناس",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c17.opus",
+      "image": null,
+      "examples": [
+        "We want to help as many people as possible."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c18",
+      "text_en": "the local community",
+      "meaning_ar": "المجتمع المحلي",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c18.opus",
+      "image": null,
+      "examples": [
+        "The project helps the local community."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c19",
+      "text_en": "people in need",
+      "meaning_ar": "المحتاجون",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c19.opus",
+      "image": null,
+      "examples": [
+        "We give food to people in need."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c20",
+      "text_en": "What does it involve?",
+      "meaning_ar": "ماذا يتضمن؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c20.opus",
+      "image": null,
+      "examples": [
+        "Volunteering at the hospital? What does it involve?"
+      ]
+    },
+    {
+      "id": "b1_2.u06.c21",
+      "text_en": "I don't mind ...",
+      "meaning_ar": "لا أمانع أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u06/c21.opus",
+      "image": null,
+      "examples": [
+        "I don't mind working at the weekend."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c22",
+      "text_en": "It's worth it.",
+      "meaning_ar": "إنه يستحق.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u06/c22.opus",
+      "image": null,
+      "examples": [
+        "It's tiring, but it's worth it."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c23",
+      "text_en": "The thing is, ...",
+      "meaning_ar": "المسألة هي أن ...",
+      "function": "time_gaining",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c23.opus",
+      "image": null,
+      "examples": [
+        "The thing is, we don't have enough volunteers."
+      ]
+    },
+    {
+      "id": "b1_2.u06.c24",
+      "text_en": "Sorry, what do you need exactly?",
+      "meaning_ar": "عفواً، ماذا تحتاجون بالضبط؟",
+      "function": "repair",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u06/c24.opus",
+      "image": null,
+      "examples": [
+        "Sorry, what do you need exactly? Money or time?"
+      ]
+    },
+    {
+      "id": "b1_2.u06.c25",
+      "text_en": "Every little helps.",
+      "meaning_ar": "كل مساعدة مهما صغرت مهمة.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_2/u06/c25.opus",
+      "image": null,
+      "examples": [
+        "Even one bag of clothes. Every little helps."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b1_2.u06.t1",
+      "title_ar": "مكتبة الحي",
+      "audio": "audio/b1_2/u06/t1.opus",
+      "durationSec": 80,
+      "transcript": "Sami: You look busy, Nour. What are you doing?\nNour: I'm preparing books for the library. I've been volunteering at the neighbourhood library for two years.\nSami: Two years! How long have you been doing it every week?\nNour: It only takes three hours on Saturdays. I got involved because my children had nowhere to read after school.\nSami: What does it involve?\nNour: I read stories to children, and I help them choose books. I enjoy helping them. It's very rewarding.\nSami: That's great.\nNour: The thing is, we need someone for the computers. We could really use your help. Would you be interested in joining us?\nSami: I don't mind working on Saturdays. Count me in!",
+      "targetChunkIds": [
+        "b1_2.u06.c01",
+        "b1_2.u06.c02",
+        "b1_2.u06.c03",
+        "b1_2.u06.c04",
+        "b1_2.u06.c06",
+        "b1_2.u06.c07",
+        "b1_2.u06.c08",
+        "b1_2.u06.c09",
+        "b1_2.u06.c10",
+        "b1_2.u06.c20",
+        "b1_2.u06.c21",
+        "b1_2.u06.c23"
+      ],
+      "questions": [
+        {
+          "q": "Why did Nour start volunteering at the library?",
+          "options": [
+            "She needed a job.",
+            "Her children had nowhere to read after school.",
+            "Her friend asked her."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Nour ask Sami to join?",
+          "options": [
+            "They need someone for the computers.",
+            "He is free every day.",
+            "He loves reading stories."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Sami react?",
+          "options": [
+            "He agrees to join on Saturdays.",
+            "He wants to think about it.",
+            "He says he's too busy."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u06.t2",
+      "title_ar": "حملة الملابس",
+      "audio": "audio/b1_2/u06/t2.opus",
+      "durationSec": 80,
+      "transcript": "Rami: OK, everyone. We decided to collect winter clothes for people in need before December.\nLina: Great idea. It makes a real difference when it's cold.\nRami: The thing is, there's a lot to do. Let's divide the work. Who's going to be in charge of the posters?\nLina: I'll take care of the posters and the messages online.\nAdam: I'd like to help, but I'm busy on weekdays. I could offer to drive the bags at the weekend.\nRami: Perfect. We want to reach as many people as possible in the local community.\nAdam: Sorry, what do you need exactly? New clothes or old ones?\nRami: Clean ones, new or old. Every little helps.\nLina: It's a lot of work, but it's worth it.",
+      "targetChunkIds": [
+        "b1_2.u06.c05",
+        "b1_2.u06.c11",
+        "b1_2.u06.c12",
+        "b1_2.u06.c13",
+        "b1_2.u06.c14",
+        "b1_2.u06.c15",
+        "b1_2.u06.c16",
+        "b1_2.u06.c17",
+        "b1_2.u06.c18",
+        "b1_2.u06.c19",
+        "b1_2.u06.c22",
+        "b1_2.u06.c23",
+        "b1_2.u06.c24",
+        "b1_2.u06.c25"
+      ],
+      "questions": [
+        {
+          "q": "What is the group collecting?",
+          "options": [
+            "Food for Ramadan",
+            "Winter clothes for people in need",
+            "Books for children"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How will Adam help?",
+          "options": [
+            "He'll drive the bags at the weekend.",
+            "He'll give money.",
+            "He'll make the posters."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does 'Every little helps' mean here?",
+          "options": [
+            "They only want little clothes.",
+            "Even a small amount of clothes is useful.",
+            "They need a lot of money."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u06.t3",
+      "title_ar": "مقابلة: متطوعة في مركز الأطفال",
+      "audio": "audio/b1_2/u06/t3.opus",
+      "durationSec": 60,
+      "transcript": "Host: Today I'm talking to Huda, who has been volunteering at a children's centre in Deir al-Balah for three years. Huda, how did you get involved?\nHuda: By accident, really. I took my nephew to a painting class there, and they told me that they needed someone to help on Tuesdays. I said, \"Why not?\" and I've been going every week since then.\nHost: What does it involve?\nHuda: I help with art activities, I read stories, and sometimes I just listen. Many of these children have lost their homes. For them, a safe place to play for two hours makes a real difference.\nHost: Isn't it hard emotionally?\nHuda: Sometimes, yes. But it's very rewarding. When a shy child who never used to speak shows me a drawing and explains it, that's the best feeling in the world.\nHost: What would you say to people who want to help but think they don't have time?\nHuda: It only takes an hour or two. You don't need special skills. Every little helps.",
+      "targetChunkIds": [
+        "b1_2.u06.c04",
+        "b1_2.u06.c09",
+        "b1_2.u06.c20",
+        "b1_2.u06.c25"
+      ],
+      "questions": [
+        {
+          "q": "How did Huda start volunteering?",
+          "options": [
+            "By accident, after taking her nephew to a class",
+            "Her university required it",
+            "She saw an advert online"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does a safe place to play matter so much for these children?",
+          "options": [
+            "They have no school.",
+            "Their parents work all day.",
+            "Many of them have lost their homes."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is 'the best feeling in the world' for Huda?",
+          "options": [
+            "When the centre gets money",
+            "When she finishes at the end of the day",
+            "When a shy child starts to talk about his drawing"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b1_2.u06.s1",
+      "persona": "Nour, a volunteer coordinator looking for new people",
+      "setting_ar": "منسقة تطوع تبحث عن متطوعين لنشاط تعرفه.",
+      "learnerGoal_ar": "اسألها عما يتضمنه العمل ووقته، واعرض ما يمكنك تقديمه، أو اعتذر جزئياً واقترح بديلاً.",
+      "targetChunkIds": [
+        "b1_2.u06.c20",
+        "b1_2.u06.c09",
+        "b1_2.u06.c11",
+        "b1_2.u06.c12",
+        "b1_2.u06.c21",
+        "b1_2.u06.c24",
+        "b1_2.u06.c10"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Did you hear about ...?",
+          "meaning_ar": "هل سمعت عن ...؟"
+        },
+        {
+          "text_en": "Thank you for having me.",
+          "meaning_ar": "شكراً لاستضافتي."
+        },
+        {
+          "text_en": "Once it's ...",
+          "meaning_ar": "بمجرد أن يصبح ..."
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u06.s2",
+      "persona": "Rami, a friend who thinks volunteering is a waste of time",
+      "setting_ar": "صديقك لا يرى فائدة في التطوع.",
+      "learnerGoal_ar": "احكِ له عن تجربتك ومدتها بالمضارع التام المستمر، وأقنعه بفوائده بأمثلة.",
+      "targetChunkIds": [
+        "b1_2.u06.c01",
+        "b1_2.u06.c03",
+        "b1_2.u06.c04",
+        "b1_2.u06.c05",
+        "b1_2.u06.c22",
+        "b1_2.u06.c25",
+        "b1_2.u06.c06"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Let me see ...",
+          "meaning_ar": "دعني أرى ..."
+        },
+        {
+          "text_en": "Sorry, who said that?",
+          "meaning_ar": "عفواً، من قال ذلك؟"
+        },
+        {
+          "text_en": "What does she look like?",
+          "meaning_ar": "كيف تبدو؟"
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u06.s3",
+      "persona": "Lina and a team planning a community event",
+      "setting_ar": "فريق يخطط لحدث خيري في الحي.",
+      "learnerGoal_ar": "شارك في التخطيط: اقترح النشاط، ووزّع الأدوار، وتطوّع لمهمة محددة.",
+      "targetChunkIds": [
+        "b1_2.u06.c13",
+        "b1_2.u06.c16",
+        "b1_2.u06.c14",
+        "b1_2.u06.c15",
+        "b1_2.u06.c17",
+        "b1_2.u06.c18",
+        "b1_2.u06.c07"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "What does she look like?",
+          "meaning_ar": "كيف تبدو؟"
+        },
+        {
+          "text_en": "Let me see ...",
+          "meaning_ar": "دعني أرى ..."
+        },
+        {
+          "text_en": "I'll believe it when I see it.",
+          "meaning_ar": "لن أصدق حتى أرى بعيني."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1_2.u06.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b1_2.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u06.c01",
+            "b1_2.u06.c02",
+            "b1_2.u06.c03",
+            "b1_2.u06.c04",
+            "b1_2.u06.c06"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_2.u06.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Have you ever volunteered? What did you do?",
+            "How long did you do it?",
+            "Was it rewarding?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b1_2.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u06.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u06.c07",
+            "b1_2.u06.c08",
+            "b1_2.u06.c09",
+            "b1_2.u06.c10",
+            "b1_2.u06.c20"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What could you offer to do for your local community?",
+            "How much time could you give?",
+            "Why?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u06.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b1_2.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u06.c21",
+            "b1_2.u06.c23",
+            "b1_2.u06.c05",
+            "b1_2.u06.c11",
+            "b1_2.u06.c12"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_2.u06.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Why do people volunteer?",
+            "Is it worth it?",
+            "What makes a real difference?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b1_2.u06.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u06.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u06.c13",
+            "b1_2.u06.c14",
+            "b1_2.u06.c15",
+            "b1_2.u06.c16",
+            "b1_2.u06.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How long have you been learning English?",
+            "How long have you been living in your home?",
+            "What else have you been doing for a long time?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u06.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe a project or organisation that helps people in your community and explain why it matters."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Convince me to join a beach clean-up on Saturday.",
+            "What does it involve?",
+            "What if I'm busy?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u06.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u06.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u06.c18",
+            "b1_2.u06.c19",
+            "b1_2.u06.c22",
+            "b1_2.u06.c24",
+            "b1_2.u06.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Plan a small charity event with me.",
+            "Who's going to be in charge of what?",
+            "What will you take care of?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b1_2.u06.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b1_2.u06.task",
+    "type": "final",
+    "prompt_ar": "تريد بدء مبادرة صغيرة في حيّك (دروس تقوية أو جمع كتب أو تنظيف). اعرضها على مجموعة من الجيران: اشرح الفكرة وفائدتها، وأقنعهم بالمشاركة، ووزّعوا المهام، وتعامل مع جار يتردد.",
+    "prompt_en": "You want to start a small project in your neighbourhood (extra lessons, a book collection or a clean-up). Present it to some neighbours: explain the idea and its benefits, persuade them to join, divide the tasks and deal with a neighbour who hesitates.",
+    "timeLimitSec": 240,
+    "rubric": {
+      "id": "b1_2.u06.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر الفكرة فقط.",
+            "2": "شرح الفكرة دون إقناع أو توزيع.",
+            "3": "شرح الفكرة وفائدتها ووزّع بعض المهام.",
+            "4": "شرح الفكرة بوضوح، وأقنع بأمثلة، ووزّع المهام، وتعامل مع المتردد بمرونة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع الفكرة.",
+            "2": "كلام متقطع مع إعادة بدء كثيرة.",
+            "3": "كلام متصل في معظمه مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع طبيعي، مع عبارات لكسب الوقت وإعادة الصياغة."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع الفهم.",
+            "2": "أخطاء متكررة في الأزمنة الأساسية.",
+            "3": "الأزمنة الأساسية صحيحة غالباً، مع أخطاء في الكلام المنقول والشرط.",
+            "4": "الكلام المنقول والشرط الثاني و used to صحيحة غالباً، والأخطاء لا تعيق الفهم."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع المحاور.",
+            "2": "يجيب دون أن يبني على كلام المحاور.",
+            "3": "يجيب ويعلّق ويسأل أسئلة متابعة.",
+            "4": "يدير الحديث: يقترح ويتفاوض ويوافق أو يخالف بأدب ويتأكد من الفهم."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "للمدة المستمرة حتى الآن نستعمل I've been + ing: I've been volunteering for two years، لا I am volunteering since two years. وبعض الأفعال يتبعها ing (enjoy helping) وبعضها to (decide to)."
+}

@@ -469,6 +469,56 @@
           "answer": 0
         }
       ]
+    },
+    {
+      "id": "b1_1.u05.t3",
+      "title_ar": "رسالة إلى نفسي بعد خمس سنوات",
+      "audio": "audio/b1_1/u05/t3.opus",
+      "durationSec": 58,
+      "transcript": "Adam: Dear Adam, I'm writing this to you, my future self, five years from now.\nAdam: Right now, I'm thirty-two, and I work in a shop. But I've always wanted to be a nurse.\nAdam: My goal is to finish a nursing course in the next two years. The first step is to save enough money for the fees. I'm planning to save a little every month, as long as nothing unexpected happens.\nAdam: I'll definitely keep working in the shop while I study, at least at the beginning. I'll probably be very tired, but I know it's worth it.\nAdam: In the long run, I hope to work in a children's hospital. I might even study more one day and become a specialist. To be honest, I doubt I'll have much free time, but that's OK.\nAdam: If things don't go to plan, please don't give up. Try again, step by step.\nAdam: I hope you're reading this in a hospital uniform. Good luck.",
+      "targetChunkIds": [
+        "b1_1.u05.c01",
+        "b1_1.u05.c02",
+        "b1_1.u05.c03",
+        "b1_1.u05.c06",
+        "b1_1.u05.c07",
+        "b1_1.u05.c08",
+        "b1_1.u05.c09",
+        "b1_1.u05.c10",
+        "b1_1.u05.c12",
+        "b1_1.u05.c14",
+        "b1_1.u05.c15",
+        "b1_1.u05.c16"
+      ],
+      "questions": [
+        {
+          "q": "What has Adam always wanted to be?",
+          "options": [
+            "A nurse",
+            "A teacher",
+            "A shop owner"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the first step of his plan?",
+          "options": [
+            "Leaving his job",
+            "Saving money for the fees",
+            "Finding a hospital"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Adam tell his future self to do if things go wrong?",
+          "options": [
+            "Choose another job",
+            "Stay in the shop",
+            "Not give up and try again"
+          ],
+          "answer": 2
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -830,7 +880,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b1_1.u05.t2"
+          "ref": "b1_1.u05.t3"
         },
         {
           "type": "noticing",

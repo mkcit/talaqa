@@ -1,0 +1,961 @@
+{
+  "schemaVersion": 1,
+  "id": "a2_2.u05",
+  "stageId": "a2_2",
+  "order": 5,
+  "topic_ar": "الهوايات والدعوات",
+  "goals_ar": [
+    "أتحدث عن هواياتي وكم مرة أمارسها",
+    "أدعو شخصاً إلى نشاط",
+    "أقبل دعوة أو أعتذر عنها بأدب"
+  ],
+  "patterns": [
+    {
+      "id": "a2_2.u05.p1",
+      "name_ar": "الدعوة والرد عليها",
+      "formula": "Would you like to + verb?  ·  I'd love to.  ·  I'm sorry, I can't. I have to ...",
+      "explanation_ar": "Would you like to دعوة مهذبة. للقبول: I'd love to، وللاعتذار نذكر سبباً بعد I'm sorry, I can't.",
+      "examples": [
+        "Would you like to come to the beach on Friday?",
+        "I'd love to. What time?",
+        "I'm sorry, I can't. I have to work."
+      ]
+    },
+    {
+      "id": "a2_2.u05.p2",
+      "name_ar": "الحديث عن الهوايات",
+      "formula": "I enjoy / I'm into / I'm interested in + verb-ing",
+      "explanation_ar": "بعد enjoy و into و interested in يأتي الفعل بصيغة ing أو اسم.",
+      "examples": [
+        "I enjoy cooking for my friends.",
+        "I'm into football.",
+        "I'm interested in learning photography."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a2_2.u05.c01",
+      "text_en": "What do you do in your free time?",
+      "meaning_ar": "ماذا تفعل في وقت فراغك؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c01.opus",
+      "image": null,
+      "examples": [
+        "What do you do in your free time, Sami?"
+      ]
+    },
+    {
+      "id": "a2_2.u05.c02",
+      "text_en": "I enjoy ...",
+      "meaning_ar": "أستمتع بـ ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c02.opus",
+      "image": null,
+      "examples": [
+        "I enjoy reading in the evening."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c03",
+      "text_en": "I'm into ...",
+      "meaning_ar": "أنا مهتم جداً بـ ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u05/c03.opus",
+      "image": null,
+      "examples": [
+        "I'm into football. I watch every match."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c04",
+      "text_en": "I'm interested in ...",
+      "meaning_ar": "أنا مهتم بـ ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c04.opus",
+      "image": null,
+      "examples": [
+        "I'm interested in photography."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c05",
+      "text_en": "How often do you ...?",
+      "meaning_ar": "كم مرة تـ ...؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c05.opus",
+      "image": null,
+      "examples": [
+        "How often do you play football?"
+      ]
+    },
+    {
+      "id": "a2_2.u05.c06",
+      "text_en": "once a week",
+      "meaning_ar": "مرة في الأسبوع",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c06.opus",
+      "image": null,
+      "examples": [
+        "I go swimming once a week."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c07",
+      "text_en": "I've never tried it.",
+      "meaning_ar": "لم أجربه أبداً.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u05/c07.opus",
+      "image": null,
+      "examples": [
+        "Fishing? I've never tried it."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c08",
+      "text_en": "Would you like to ...?",
+      "meaning_ar": "هل تحب أن ...؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c08.opus",
+      "image": null,
+      "examples": [
+        "Would you like to come with us?"
+      ]
+    },
+    {
+      "id": "a2_2.u05.c09",
+      "text_en": "I'd love to.",
+      "meaning_ar": "يسعدني ذلك.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c09.opus",
+      "image": null,
+      "examples": [
+        "A picnic on Friday? I'd love to."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c10",
+      "text_en": "I'm sorry, I can't.",
+      "meaning_ar": "آسف، لا أستطيع.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c10.opus",
+      "image": null,
+      "examples": [
+        "I'm sorry, I can't. I'm busy on Friday."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c11",
+      "text_en": "I have to ...",
+      "meaning_ar": "يجب أن ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c11.opus",
+      "image": null,
+      "examples": [
+        "I have to visit my grandmother."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c12",
+      "text_en": "Maybe next time.",
+      "meaning_ar": "ربما في المرة القادمة.",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c12.opus",
+      "image": null,
+      "examples": [
+        "I can't come today. Maybe next time."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c13",
+      "text_en": "What time shall we meet?",
+      "meaning_ar": "متى نلتقي؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u05/c13.opus",
+      "image": null,
+      "examples": [
+        "OK, I'm coming. What time shall we meet?"
+      ]
+    },
+    {
+      "id": "a2_2.u05.c14",
+      "text_en": "Where shall we meet?",
+      "meaning_ar": "أين نلتقي؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u05/c14.opus",
+      "image": null,
+      "examples": [
+        "Where shall we meet? At the café?"
+      ]
+    },
+    {
+      "id": "a2_2.u05.c15",
+      "text_en": "How about ...?",
+      "meaning_ar": "ما رأيك في ...؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c15.opus",
+      "image": null,
+      "examples": [
+        "How about five o'clock?"
+      ]
+    },
+    {
+      "id": "a2_2.u05.c16",
+      "text_en": "That's a good idea.",
+      "meaning_ar": "هذه فكرة جيدة.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c16.opus",
+      "image": null,
+      "examples": [
+        "Let's go by bus. That's a good idea."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c17",
+      "text_en": "Let's ...",
+      "meaning_ar": "هيا نـ ...",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c17.opus",
+      "image": null,
+      "examples": [
+        "Let's play football after work."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c18",
+      "text_en": "It's fun.",
+      "meaning_ar": "إنه ممتع.",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c18.opus",
+      "image": null,
+      "examples": [
+        "Try it. It's fun."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c19",
+      "text_en": "It's relaxing.",
+      "meaning_ar": "إنه مريح.",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u05/c19.opus",
+      "image": null,
+      "examples": [
+        "I love gardening. It's relaxing."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c20",
+      "text_en": "I'm not very good at it.",
+      "meaning_ar": "لست جيداً جداً فيه.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c20.opus",
+      "image": null,
+      "examples": [
+        "I play chess, but I'm not very good at it."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c21",
+      "text_en": "Do you want to join us?",
+      "meaning_ar": "هل تريد أن تنضم إلينا؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u05/c21.opus",
+      "image": null,
+      "examples": [
+        "We're playing football. Do you want to join us?"
+      ]
+    },
+    {
+      "id": "a2_2.u05.c22",
+      "text_en": "Thanks for inviting me.",
+      "meaning_ar": "شكراً لدعوتك لي.",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c22.opus",
+      "image": null,
+      "examples": [
+        "Thanks for inviting me. See you on Friday."
+      ]
+    },
+    {
+      "id": "a2_2.u05.c23",
+      "text_en": "See you then!",
+      "meaning_ar": "أراك حينها!",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c23.opus",
+      "image": null,
+      "examples": [
+        "OK, five o'clock at the café. See you then!"
+      ]
+    },
+    {
+      "id": "a2_2.u05.c24",
+      "text_en": "Sorry, which day?",
+      "meaning_ar": "عفواً، أي يوم؟",
+      "function": "repair",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c24.opus",
+      "image": null,
+      "examples": [
+        "Sorry, which day? Friday or Saturday?"
+      ]
+    },
+    {
+      "id": "a2_2.u05.c25",
+      "text_en": "Let me check.",
+      "meaning_ar": "دعني أتأكد.",
+      "function": "time_gaining",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u05/c25.opus",
+      "image": null,
+      "examples": [
+        "Saturday? Let me check. Yes, I'm free."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a2_2.u05.t1",
+      "title_ar": "وقت الفراغ",
+      "audio": "audio/a2_2/u05/t1.opus",
+      "durationSec": 55,
+      "transcript": "Mona: What do you do in your free time, Adam?\nAdam: I'm into football. I play with my friends once a week, on Fridays.\nMona: That's nice. I'm not into sport. I enjoy cooking and reading. It's relaxing.\nAdam: Cooking? I've never tried it! I'm not very good at it.\nMona: It's fun! How often do you watch football on TV?\nAdam: Every day! And you? Are you interested in anything new?\nMona: Yes, I'm interested in photography. I want to take a course.\nAdam: Let's take photos at the match on Friday, then!\nMona: That's a good idea.",
+      "targetChunkIds": [
+        "a2_2.u05.c01",
+        "a2_2.u05.c02",
+        "a2_2.u05.c03",
+        "a2_2.u05.c04",
+        "a2_2.u05.c05",
+        "a2_2.u05.c06",
+        "a2_2.u05.c07",
+        "a2_2.u05.c16",
+        "a2_2.u05.c17",
+        "a2_2.u05.c18",
+        "a2_2.u05.c19",
+        "a2_2.u05.c20"
+      ],
+      "questions": [
+        {
+          "q": "How often does Adam play football?",
+          "options": [
+            "Once a week",
+            "Every day",
+            "Twice a month"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Mona interested in?",
+          "options": [
+            "Photography",
+            "Football",
+            "Swimming"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is their plan for Friday?",
+          "options": [
+            "Cooking together",
+            "Going to a course",
+            "Taking photos at the match"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u05.t2",
+      "title_ar": "دعوة إلى نزهة",
+      "audio": "audio/a2_2/u05/t2.opus",
+      "durationSec": 55,
+      "transcript": "Sami: Hi, Huda. We're going for a picnic by the sea on Friday. Would you like to come?\nHuda: I'd love to! But sorry, which day?\nSami: Friday.\nHuda: Let me check... Oh, I'm sorry, I can't. I have to visit my grandmother on Friday.\nSami: How about Saturday? Do you want to join us on Saturday?\nHuda: Saturday is good. Where shall we meet?\nSami: At the bus station. Let's take the bus together.\nHuda: Great. What time shall we meet?\nSami: At nine.\nHuda: Thanks for inviting me. See you then!",
+      "targetChunkIds": [
+        "a2_2.u05.c08",
+        "a2_2.u05.c09",
+        "a2_2.u05.c10",
+        "a2_2.u05.c11",
+        "a2_2.u05.c13",
+        "a2_2.u05.c14",
+        "a2_2.u05.c15",
+        "a2_2.u05.c17",
+        "a2_2.u05.c21",
+        "a2_2.u05.c22",
+        "a2_2.u05.c23",
+        "a2_2.u05.c24",
+        "a2_2.u05.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why can't Huda go on Friday?",
+          "options": [
+            "She has to visit her grandmother.",
+            "She has to work.",
+            "She is ill."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where are they going to meet?",
+          "options": [
+            "At Huda's house",
+            "At the beach",
+            "At the bus station"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Sami do when Huda says no?",
+          "options": [
+            "He cancels the picnic.",
+            "He suggests another day.",
+            "He invites someone else."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u05.t3",
+      "title_ar": "إعلان: نادي الحي",
+      "audio": "audio/a2_2/u05/t3.opus",
+      "durationSec": 44,
+      "transcript": "Host: Are you interested in something new? Do you want to meet people in your neighbourhood? Then join the Al-Nour Community Club! We're open every day from four to nine in the evening. On Sundays, there's a chess club. Don't worry if you're not very good at it; our teachers are very patient. On Tuesdays and Thursdays, we have football for boys and girls under fifteen. Once a week, on Wednesdays, there's a photography class for adults. And on Saturdays, you can enjoy cooking with Mona, our famous cook. It's fun and relaxing. Have you never tried any of these? Now is your chance! The first week is free. Would you like to join us? Come and visit, or send us a message.",
+      "targetChunkIds": [
+        "a2_2.u05.c06",
+        "a2_2.u05.c08",
+        "a2_2.u05.c18"
+      ],
+      "questions": [
+        {
+          "q": "When is the photography class?",
+          "options": [
+            "Every day",
+            "On Sundays",
+            "Once a week, on Wednesdays"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who is football for?",
+          "options": [
+            "Teachers",
+            "Adults only",
+            "Boys and girls under fifteen"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does the advert say 'Now is your chance'?",
+          "options": [
+            "The club is closing soon.",
+            "The first week is free.",
+            "There's a competition."
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "neighbourhood",
+          "ar": "الحي"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a2_2.u05.s1",
+      "persona": "Adam, a new friend who loves sport",
+      "setting_ar": "تتعرف على صديق جديد وتتحدثان عن الهوايات.",
+      "learnerGoal_ar": "تحدث عن هواياتك وكم مرة تمارسها، واسأله عن هواياته، واقترح نشاطاً مشتركاً.",
+      "targetChunkIds": [
+        "a2_2.u05.c01",
+        "a2_2.u05.c02",
+        "a2_2.u05.c05",
+        "a2_2.u05.c06",
+        "a2_2.u05.c18",
+        "a2_2.u05.c19",
+        "a2_2.u05.c17"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Sorry, I'm not from here.",
+          "meaning_ar": "آسف، لست من هنا."
+        },
+        {
+          "text_en": "Do you have anything for ...?",
+          "meaning_ar": "هل عندك شيء لـ ...؟"
+        },
+        {
+          "text_en": "How do I get to ...?",
+          "meaning_ar": "كيف أصل إلى ...؟"
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u05.s2",
+      "persona": "Huda, a colleague who invites you to a family dinner",
+      "setting_ar": "زميلتك تدعوك إلى عشاء عائلي في يوم أنت مشغول فيه.",
+      "learnerGoal_ar": "اعتذر بأدب مع سبب، واقترح يوماً آخر، واتفقا على الوقت والمكان.",
+      "targetChunkIds": [
+        "a2_2.u05.c10",
+        "a2_2.u05.c11",
+        "a2_2.u05.c15",
+        "a2_2.u05.c13",
+        "a2_2.u05.c14",
+        "a2_2.u05.c24",
+        "a2_2.u05.c22"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "You should drink a lot of water.",
+          "meaning_ar": "يجب أن تشرب الكثير من الماء."
+        },
+        {
+          "text_en": "Let me see...",
+          "meaning_ar": "دعني أرى..."
+        },
+        {
+          "text_en": "Can you show me on the map?",
+          "meaning_ar": "هل تريني على الخريطة؟"
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u05.s3",
+      "persona": "Sami, a friend who wants to try something new",
+      "setting_ar": "صديقك يريد هواية جديدة.",
+      "learnerGoal_ar": "ادعُه إلى هوايتك واشرح لماذا هي ممتعة، واتفقا على موعد.",
+      "targetChunkIds": [
+        "a2_2.u05.c08",
+        "a2_2.u05.c09",
+        "a2_2.u05.c21",
+        "a2_2.u05.c16",
+        "a2_2.u05.c23",
+        "a2_2.u05.c25",
+        "a2_2.u05.c07"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "What does that mean?",
+          "meaning_ar": "ماذا يعني ذلك؟"
+        },
+        {
+          "text_en": "You should wear ...",
+          "meaning_ar": "يجب أن تلبس ..."
+        },
+        {
+          "text_en": "Is it too big?",
+          "meaning_ar": "هل هو كبير جداً؟"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2_2.u05.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "a2_2.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u05.c01",
+            "a2_2.u05.c02",
+            "a2_2.u05.c03",
+            "a2_2.u05.c04",
+            "a2_2.u05.c05"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_2.u05.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you do in your free time?",
+            "How often do you do it?",
+            "Why do you enjoy it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "a2_2.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u05.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u05.c06",
+            "a2_2.u05.c07",
+            "a2_2.u05.c16",
+            "a2_2.u05.c17",
+            "a2_2.u05.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Are you interested in anything new?",
+            "Have you ever tried it?",
+            "Are you good at it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u05.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "a2_2.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u05.c19",
+            "a2_2.u05.c20",
+            "a2_2.u05.c08",
+            "a2_2.u05.c09",
+            "a2_2.u05.c10"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_2.u05.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Would you like to come to the market with me on Friday?",
+            "What time shall we meet?",
+            "Where shall we meet?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "a2_2.u05.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u05.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u05.c11",
+            "a2_2.u05.c13",
+            "a2_2.u05.c14",
+            "a2_2.u05.c15",
+            "a2_2.u05.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "I'm going to the beach tomorrow. Do you want to join us?",
+            "Why can't you come?",
+            "How about next week?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u05.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Talk about your hobbies: what you enjoy, how often you do it and why you like it."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a hobby you had as a child.",
+            "Do you still do it?",
+            "Is it fun or relaxing?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u05.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u05.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u05.c22",
+            "a2_2.u05.c23",
+            "a2_2.u05.c24",
+            "a2_2.u05.c25",
+            "a2_2.u05.c12"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Invite me to something you enjoy.",
+            "Why should I come?",
+            "What do I need to bring?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a2_2.u05.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a2_2.u05.task",
+    "type": "final",
+    "prompt_ar": "تريد أن تجمع صديقين في نشاط تحبه نهاية الأسبوع. ادعُ صديقك، واشرح النشاط ولماذا هو ممتع، وعندما يعتذر عن اليوم الأول اتفقا على يوم آخر ووقت ومكان.",
+    "prompt_en": "You want to get friends together for an activity you love this weekend. Invite your friend, explain the activity and why it's fun, and when they can't come on the first day, agree on another day, time and place.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a2_2.u05.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "قال الدعوة بكلمة دون تفاصيل.",
+            "2": "دعاه وذكر النشاط فقط.",
+            "3": "دعاه وشرح النشاط واتفق على يوم آخر.",
+            "4": "دعاه وشرح سبب المتعة، وتعامل مع الاعتذار، واتفقا على اليوم والوقت والمكان."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة بعد كل كلمتين.",
+            "2": "جمل قصيرة متقطعة مع إعادة كثيرة.",
+            "3": "جمل متصلة في معظمها مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع مريح، ويستعمل عبارات بسيطة لكسب الوقت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم المقصود.",
+            "2": "يستعمل المضارع بدل الماضي كثيراً.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة.",
+            "4": "الماضي البسيط و going to صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على أسئلة المحاور.",
+            "2": "يجيب بكلمة أو كلمتين.",
+            "3": "يجيب بجمل ويسأل سؤالاً واحداً على الأقل.",
+            "4": "يجيب ويسأل ويتفاعل بعبارات مثل That sounds nice ويطلب الإعادة عند الحاجة."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "بعد enjoy يأتي الفعل بـ ing: I enjoy reading لا I enjoy to read. وللقبول نقول I'd love to مع to في آخرها دون أن نكرر الفعل."
+}

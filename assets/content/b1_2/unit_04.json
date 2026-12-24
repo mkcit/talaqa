@@ -1,0 +1,960 @@
+{
+  "schemaVersion": 1,
+  "id": "b1_2.u04",
+  "stageId": "b1_2",
+  "order": 4,
+  "topic_ar": "نقل الأخبار وما قيل",
+  "goals_ar": [
+    "أنقل ما قاله شخص آخر بدقة",
+    "أحكي خبراً سمعته أو قرأته",
+    "أعبّر عن موقفي من الخبر وأتحقق منه"
+  ],
+  "patterns": [
+    {
+      "id": "b1_2.u04.p1",
+      "name_ar": "الكلام المنقول",
+      "formula": "He said (that) ...  ·  She told me (that) ...  ·  He asked me if ...",
+      "explanation_ar": "عند النقل نرجع الزمن خطوة إلى الماضي غالباً: is ← was، will ← would. و told يتبعها الشخص: told me.",
+      "examples": [
+        "He said that the shop was closed.",
+        "She told me she would call later.",
+        "He asked me if I was free."
+      ]
+    },
+    {
+      "id": "b1_2.u04.p2",
+      "name_ar": "المبني للمجهول في الأخبار",
+      "formula": "was / were + past participle",
+      "explanation_ar": "في الأخبار نهتم بالحدث أكثر من الفاعل، فنستعمل المجهول: was built، were injured.",
+      "examples": [
+        "The road was closed for two hours.",
+        "Three people were injured.",
+        "The new school was opened yesterday."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b1_2.u04.c01",
+      "text_en": "Did you hear about ...?",
+      "meaning_ar": "هل سمعت عن ...؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u04/c01.opus",
+      "image": null,
+      "examples": [
+        "Did you hear about the fire in the market?"
+      ]
+    },
+    {
+      "id": "b1_2.u04.c02",
+      "text_en": "Apparently, ...",
+      "meaning_ar": "على ما يبدو، ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u04/c02.opus",
+      "image": null,
+      "examples": [
+        "Apparently, the school is closing for a week."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c03",
+      "text_en": "He said that ...",
+      "meaning_ar": "قال إنّ ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u04/c03.opus",
+      "image": null,
+      "examples": [
+        "He said that the meeting was cancelled."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c04",
+      "text_en": "She told me that ...",
+      "meaning_ar": "أخبرتني أنّ ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u04/c04.opus",
+      "image": null,
+      "examples": [
+        "She told me that she was moving to Ramallah."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c05",
+      "text_en": "He asked me if ...",
+      "meaning_ar": "سألني إن كان ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u04/c05.opus",
+      "image": null,
+      "examples": [
+        "He asked me if I could help him."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c06",
+      "text_en": "According to ...",
+      "meaning_ar": "وفقاً لـ ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u04/c06.opus",
+      "image": null,
+      "examples": [
+        "According to the news, it's going to snow."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c07",
+      "text_en": "I read somewhere that ...",
+      "meaning_ar": "قرأت في مكان ما أنّ ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u04/c07.opus",
+      "image": null,
+      "examples": [
+        "I read somewhere that coffee is good for you."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c08",
+      "text_en": "It was announced that ...",
+      "meaning_ar": "أُعلن أنّ ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_2/u04/c08.opus",
+      "image": null,
+      "examples": [
+        "It was announced that the exams were delayed."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c09",
+      "text_en": "was closed",
+      "meaning_ar": "أُغلق",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u04/c09.opus",
+      "image": null,
+      "examples": [
+        "The main road was closed for an hour."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c10",
+      "text_en": "Nobody was hurt.",
+      "meaning_ar": "لم يُصب أحد.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u04/c10.opus",
+      "image": null,
+      "examples": [
+        "There was a small accident, but nobody was hurt."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c11",
+      "text_en": "I can't believe it!",
+      "meaning_ar": "لا أصدّق!",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u04/c11.opus",
+      "image": null,
+      "examples": [
+        "They won the cup? I can't believe it!"
+      ]
+    },
+    {
+      "id": "b1_2.u04.c12",
+      "text_en": "That's great news!",
+      "meaning_ar": "هذا خبر رائع!",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u04/c12.opus",
+      "image": null,
+      "examples": [
+        "You passed? That's great news!"
+      ]
+    },
+    {
+      "id": "b1_2.u04.c13",
+      "text_en": "What a shame.",
+      "meaning_ar": "يا للأسف.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u04/c13.opus",
+      "image": null,
+      "examples": [
+        "The trip is cancelled? What a shame."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c14",
+      "text_en": "Are you sure?",
+      "meaning_ar": "هل أنت متأكد؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u04/c14.opus",
+      "image": null,
+      "examples": [
+        "The prices are going down? Are you sure?"
+      ]
+    },
+    {
+      "id": "b1_2.u04.c15",
+      "text_en": "Where did you hear that?",
+      "meaning_ar": "أين سمعت ذلك؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u04/c15.opus",
+      "image": null,
+      "examples": [
+        "Where did you hear that? On Facebook?"
+      ]
+    },
+    {
+      "id": "b1_2.u04.c16",
+      "text_en": "It might not be true.",
+      "meaning_ar": "قد لا يكون صحيحاً.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u04/c16.opus",
+      "image": null,
+      "examples": [
+        "Be careful. It might not be true."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c17",
+      "text_en": "I'll believe it when I see it.",
+      "meaning_ar": "لن أصدق حتى أرى بعيني.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_2/u04/c17.opus",
+      "image": null,
+      "examples": [
+        "A new bridge next year? I'll believe it when I see it."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c18",
+      "text_en": "By the way, ...",
+      "meaning_ar": "بالمناسبة، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u04/c18.opus",
+      "image": null,
+      "examples": [
+        "By the way, did you hear about Omar?"
+      ]
+    },
+    {
+      "id": "b1_2.u04.c19",
+      "text_en": "Anyway, ...",
+      "meaning_ar": "على أي حال، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u04/c19.opus",
+      "image": null,
+      "examples": [
+        "Anyway, that's what she said."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c20",
+      "text_en": "What did he say exactly?",
+      "meaning_ar": "ماذا قال بالضبط؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u04/c20.opus",
+      "image": null,
+      "examples": [
+        "He called you? What did he say exactly?"
+      ]
+    },
+    {
+      "id": "b1_2.u04.c21",
+      "text_en": "He didn't say why.",
+      "meaning_ar": "لم يقل لماذا.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u04/c21.opus",
+      "image": null,
+      "examples": [
+        "He left early, but he didn't say why."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c22",
+      "text_en": "Word has it that ...",
+      "meaning_ar": "يُقال إنّ ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_2/u04/c22.opus",
+      "image": null,
+      "examples": [
+        "Word has it that the manager is leaving."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c23",
+      "text_en": "If I remember correctly, ...",
+      "meaning_ar": "إن كنت أتذكر جيداً، ...",
+      "function": "time_gaining",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u04/c23.opus",
+      "image": null,
+      "examples": [
+        "If I remember correctly, she said Tuesday."
+      ]
+    },
+    {
+      "id": "b1_2.u04.c24",
+      "text_en": "Sorry, who said that?",
+      "meaning_ar": "عفواً، من قال ذلك؟",
+      "function": "repair",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u04/c24.opus",
+      "image": null,
+      "examples": [
+        "Sorry, who said that? The teacher?"
+      ]
+    },
+    {
+      "id": "b1_2.u04.c25",
+      "text_en": "Keep me posted.",
+      "meaning_ar": "أبقني على اطلاع.",
+      "function": "closing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u04/c25.opus",
+      "image": null,
+      "examples": [
+        "Let me know what happens. Keep me posted."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b1_2.u04.t1",
+      "title_ar": "خبر من الجامعة",
+      "audio": "audio/b1_2/u04/t1.opus",
+      "durationSec": 80,
+      "transcript": "Sara: Did you hear about the exams?\nNour: No. What happened?\nSara: Apparently, they've been moved. It was announced that the exams were delayed by two weeks.\nNour: Are you sure? Where did you hear that?\nSara: Dr Hassan said that the new dates were on the website. And Lina told me that she saw them this morning.\nNour: What did he say exactly?\nSara: He said that the main hall was closed for repairs. He didn't say why it's taking so long.\nNour: Two more weeks to study! That's great news!\nSara: For you, maybe. I booked a trip for after the exams.\nNour: What a shame. Anyway, check the website. Keep me posted!",
+      "targetChunkIds": [
+        "b1_2.u04.c01",
+        "b1_2.u04.c02",
+        "b1_2.u04.c03",
+        "b1_2.u04.c08",
+        "b1_2.u04.c09",
+        "b1_2.u04.c12",
+        "b1_2.u04.c13",
+        "b1_2.u04.c14",
+        "b1_2.u04.c15",
+        "b1_2.u04.c19",
+        "b1_2.u04.c20",
+        "b1_2.u04.c21",
+        "b1_2.u04.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why were the exams delayed?",
+          "options": [
+            "The teachers were on strike.",
+            "The main hall was closed for repairs.",
+            "There was bad weather."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why isn't Sara happy about the news?",
+          "options": [
+            "She booked a trip after the exams.",
+            "She wanted to finish early.",
+            "She failed last time."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Nour check the news is true?",
+          "options": [
+            "She asks where Sara heard it.",
+            "She doesn't check.",
+            "She calls Dr Hassan."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u04.t2",
+      "title_ar": "حادث في الشارع",
+      "audio": "audio/b1_2/u04/t2.opus",
+      "durationSec": 85,
+      "transcript": "Omar: By the way, did you hear about the accident on Salah al-Din Street?\nHuda: No! Was anyone hurt?\nOmar: According to the radio, a bus hit a car at the traffic lights. Luckily, nobody was hurt.\nHuda: Thank God. When did it happen?\nOmar: If I remember correctly, at about eight this morning. The road was closed for two hours.\nHuda: That's why my husband was late! He told me that there was a lot of traffic, but he didn't know why.\nOmar: And word has it that they're going to put new traffic lights there.\nHuda: Sorry, who said that?\nOmar: The driver I spoke to. But it might not be true.\nHuda: New traffic lights? I'll believe it when I see it!",
+      "targetChunkIds": [
+        "b1_2.u04.c01",
+        "b1_2.u04.c06",
+        "b1_2.u04.c09",
+        "b1_2.u04.c10",
+        "b1_2.u04.c16",
+        "b1_2.u04.c17",
+        "b1_2.u04.c18",
+        "b1_2.u04.c22",
+        "b1_2.u04.c23",
+        "b1_2.u04.c24"
+      ],
+      "questions": [
+        {
+          "q": "What happened in the accident?",
+          "options": [
+            "Two cars hit a bus and people were hurt.",
+            "A man fell from a bus.",
+            "A bus hit a car, but nobody was hurt."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why was Huda's husband late?",
+          "options": [
+            "The road was closed and there was traffic.",
+            "He was in the accident.",
+            "He missed the bus."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Huda think about the new traffic lights?",
+          "options": [
+            "She's sure they'll come next week.",
+            "She doesn't want them.",
+            "She doesn't really believe it will happen."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u04.t3",
+      "title_ar": "نشرة أخبار محلية",
+      "audio": "audio/b1_2/u04/t3.opus",
+      "durationSec": 60,
+      "transcript": "Reporter: Good evening. Here is the local news. A new water station was opened in Nuseirat this morning. According to the municipality, it will give clean drinking water to about twenty thousand people. The project was paid for by local businesses and an international organisation.\nReporter: The mayor said that the station was just the beginning. He told reporters that two more stations would be built before the summer. However, some residents we spoke to were not so sure. One man told us that the same promise was made last year. \"I'll believe it when I see it,\" he said.\nReporter: In other news, the main road near the hospital was closed for three hours after a lorry lost part of its load. Nobody was hurt, but drivers were asked to use the coast road. Police said that the road was open again by midday.\nReporter: And finally, students at Al-Amal School won first prize in a national science competition. Their teacher said that she was very proud. That's all for tonight.",
+      "targetChunkIds": [
+        "b1_2.u04.c06",
+        "b1_2.u04.c09",
+        "b1_2.u04.c10",
+        "b1_2.u04.c17"
+      ],
+      "questions": [
+        {
+          "q": "Who paid for the water station?",
+          "options": [
+            "The hospital",
+            "Local businesses and an international organisation",
+            "The residents"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why are some residents doubtful about the mayor's promise?",
+          "options": [
+            "The same promise was made last year.",
+            "The station doesn't work.",
+            "The water is expensive."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What happened on the main road?",
+          "options": [
+            "There was a serious accident.",
+            "It was closed after a lorry lost part of its load.",
+            "It was closed for repairs all day."
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "municipality",
+          "ar": "البلدية"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b1_2.u04.s1",
+      "persona": "Nour, a classmate who missed an important announcement",
+      "setting_ar": "زميلتك غابت عن إعلان مهم في الدورة.",
+      "learnerGoal_ar": "انقل لها ما قاله المدرب بدقة بالكلام المنقول، وأجب عن أسئلتها عن التفاصيل.",
+      "targetChunkIds": [
+        "b1_2.u04.c03",
+        "b1_2.u04.c04",
+        "b1_2.u04.c05",
+        "b1_2.u04.c08",
+        "b1_2.u04.c21",
+        "b1_2.u04.c23",
+        "b1_2.u04.c20"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Could you replace it?",
+          "meaning_ar": "هل يمكنك استبداله؟"
+        },
+        {
+          "text_en": "I'm sorry to hear that.",
+          "meaning_ar": "يؤسفني سماع ذلك."
+        },
+        {
+          "text_en": "I'd like a refund.",
+          "meaning_ar": "أريد استرداد المال."
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u04.s2",
+      "persona": "Hassan, a neighbour who loves sharing rumours",
+      "setting_ar": "جارك يحكي لك خبراً غريباً سمعه.",
+      "learnerGoal_ar": "تفاعل مع الخبر، واسأله عن مصدره وتفاصيله، وعبّر عن شكك بأدب.",
+      "targetChunkIds": [
+        "b1_2.u04.c14",
+        "b1_2.u04.c15",
+        "b1_2.u04.c16",
+        "b1_2.u04.c17",
+        "b1_2.u04.c24",
+        "b1_2.u04.c22",
+        "b1_2.u04.c11"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "It isn't big enough.",
+          "meaning_ar": "ليست كبيرة بما يكفي."
+        },
+        {
+          "text_en": "I'd like a refund.",
+          "meaning_ar": "أريد استرداد المال."
+        },
+        {
+          "text_en": "What's he like?",
+          "meaning_ar": "كيف هي شخصيته؟"
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u04.s3",
+      "persona": "Rana, a friend you meet at a café",
+      "setting_ar": "تحكي لصديقتك خبراً محلياً سمعته اليوم.",
+      "learnerGoal_ar": "احكِ الخبر بالمجهول حيث يلزم، واذكر مصدره، وتفاعل مع ردها، واتفقا على أن تبقيا على اطلاع.",
+      "targetChunkIds": [
+        "b1_2.u04.c01",
+        "b1_2.u04.c02",
+        "b1_2.u04.c06",
+        "b1_2.u04.c09",
+        "b1_2.u04.c10",
+        "b1_2.u04.c18",
+        "b1_2.u04.c25"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "That's not good enough.",
+          "meaning_ar": "هذا غير مقبول."
+        },
+        {
+          "text_en": "I'd rather ...",
+          "meaning_ar": "أفضّل أن ..."
+        },
+        {
+          "text_en": "Do you mean ...?",
+          "meaning_ar": "هل تقصد ...؟"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1_2.u04.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b1_2.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u04.c01",
+            "b1_2.u04.c02",
+            "b1_2.u04.c03",
+            "b1_2.u04.c08",
+            "b1_2.u04.c09"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_2.u04.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's the most interesting news you heard this week?",
+            "Where did you hear it?",
+            "Do you think it's true?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b1_2.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u04.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u04.c12",
+            "b1_2.u04.c13",
+            "b1_2.u04.c14",
+            "b1_2.u04.c15",
+            "b1_2.u04.c19"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me something a friend told you recently.",
+            "What did she say exactly?",
+            "What did you say?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u04.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b1_2.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u04.c20",
+            "b1_2.u04.c21",
+            "b1_2.u04.c25",
+            "b1_2.u04.c06",
+            "b1_2.u04.c10"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_2.u04.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do you usually get your news?",
+            "Do you trust it?",
+            "Have you ever shared news that wasn't true?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b1_2.u04.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u04.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u04.c16",
+            "b1_2.u04.c17",
+            "b1_2.u04.c18",
+            "b1_2.u04.c22",
+            "b1_2.u04.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Report a conversation you had at work or at home yesterday.",
+            "Who asked what?",
+            "What did you answer?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u04.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Tell me about a piece of local news you heard recently: what happened, who told you and what you think about it."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about something that was built or opened in your city recently.",
+            "Who was it built by?",
+            "Is it useful?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u04.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u04.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u04.c24",
+            "b1_2.u04.c04",
+            "b1_2.u04.c05",
+            "b1_2.u04.c07",
+            "b1_2.u04.c11"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Did you hear about anything surprising lately?",
+            "How did you react?",
+            "Are you sure it's true?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b1_2.u04.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b1_2.u04.task",
+    "type": "final",
+    "prompt_ar": "غبت أنت وزميلك عن اجتماع مهم، وحضره صديق اتصل بك وحكى لك ما جرى. الآن اتصل بزميلك: انقل له بدقة ما قيل في الاجتماع وما تقرر، واذكر ما لست متأكداً منه، واتفقا على خطوة تالية.",
+    "prompt_en": "You and a colleague missed an important meeting. A friend who was there called you and told you what happened. Now call your colleague: report exactly what was said and decided, say what you're not sure about and agree on the next step.",
+    "timeLimitSec": 240,
+    "rubric": {
+      "id": "b1_2.u04.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر معلومة واحدة دون نقل.",
+            "2": "نقل بعض ما قيل بالمضارع ودون ترتيب.",
+            "3": "نقل ما قيل بالكلام المنقول وذكر ما تقرر.",
+            "4": "نقل ما قيل بدقة وبالكلام المنقول، وميّز المؤكد من غير المؤكد، واتفق على خطوة تالية."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع الفكرة.",
+            "2": "كلام متقطع مع إعادة بدء كثيرة.",
+            "3": "كلام متصل في معظمه مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع طبيعي، مع عبارات لكسب الوقت وإعادة الصياغة."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع الفهم.",
+            "2": "أخطاء متكررة في الأزمنة الأساسية.",
+            "3": "الأزمنة الأساسية صحيحة غالباً، مع أخطاء في الكلام المنقول والشرط.",
+            "4": "الكلام المنقول والشرط الثاني و used to صحيحة غالباً، والأخطاء لا تعيق الفهم."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع المحاور.",
+            "2": "يجيب دون أن يبني على كلام المحاور.",
+            "3": "يجيب ويعلّق ويسأل أسئلة متابعة.",
+            "4": "يدير الحديث: يقترح ويتفاوض ويوافق أو يخالف بأدب ويتأكد من الفهم."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "عند نقل الكلام نرجع الزمن خطوة: قال «المكتبة مغلقة» ← He said the library was closed. و tell يتبعها شخص (told me) أما say فلا (said that)."
+}

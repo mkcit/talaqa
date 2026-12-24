@@ -1,0 +1,125 @@
+{
+  "_doc": "B2.2: أسئلة استنتاج وموقف وقصد المتكلم.",
+  "units": {
+    "b2_2.u01": {
+      "note_ar": "العرض الإنجليزي يعلن بنيته مسبقاً (I've divided my talk into three parts) ويضع إشارة عند كل انتقال؛ أما الخطابة العربية فتميل إلى المقدمات الطويلة. ابدأ بسرعة، وكرّر الفكرة الأساسية في الخاتمة.",
+      "questions": {
+        "b2_2.u01.t1": [
+          {"q": "Why does Lina ask for a show of hands at the start?", "options": ["To show the audience that the problem affects them", "To count the parents", "To choose a volunteer"], "answer": 0},
+          {"q": "What evidence does she give for the problem?", "options": ["Only four out of thirty pupils read for fun this month.", "The school library is closed.", "Children's marks are falling."], "answer": 0},
+          {"q": "What is the point she stresses about cost?", "options": ["Parents can donate books instead of money.", "The ministry will pay.", "Shelves are free."], "answer": 0}
+        ],
+        "b2_2.u01.t2": [
+          {"q": "How does Lina deal with the question about the shelf cost?", "options": ["She promises to email the figures tomorrow.", "She guesses a number.", "She ignores it."], "answer": 0},
+          {"q": "Why doesn't Lina answer Karim's question about the curriculum?", "options": ["It's outside the topic of her talk.", "She doesn't like Karim.", "She ran out of time."], "answer": 0},
+          {"q": "What is Huda's attitude to the proposal?", "options": ["Supportive", "Doubtful", "Strongly against it"], "answer": 0}
+        ]
+      }
+    },
+    "b2_2.u02": {
+      "note_ar": "للتخمين في الماضي: must have (شبه مؤكد) و might have (ممكن) و can't have (مستحيل) ثم التصريف الثالث: He must have forgotten، لا He must forgot. والعربية تعبّر عن ذلك بـ«لا بد أنه نسي» دون تغيير الفعل.",
+      "questions": {
+        "b2_2.u02.t1": [
+          {"q": "Why does Adam doubt that the delivery company lost the orders?", "options": ["It's unlikely they lost thirty at once.", "The drivers are his friends.", "The orders arrived late."], "answer": 0},
+          {"q": "What do they now think is the root of the problem?", "options": ["The new address labels", "The drivers", "The customers' addresses"], "answer": 0},
+          {"q": "What is Rana's objection to checking every label?", "options": ["It takes hours for a small team.", "It's too expensive.", "It won't work."], "answer": 0}
+        ],
+        "b2_2.u02.t2": [
+          {"q": "What is the main downside of hiring a freelancer?", "options": ["It's expensive and they don't know the style.", "They're too slow.", "Customers won't trust them."], "answer": 0},
+          {"q": "What condition does Rana add before agreeing?", "options": ["They must tell customers that more is coming.", "The website must be perfect.", "They must hire a designer."], "answer": 0},
+          {"q": "What do they finally decide?", "options": ["Launch a simple version and add pages every week", "Delay the launch", "Hire a freelancer"], "answer": 0}
+        ]
+      }
+    },
+    "b2_2.u03": {
+      "note_ar": "wish للحاضر يتبعها الماضي البسيط (I wish I had time = ليت لدي وقتاً الآن)، وللماضي يتبعها الماضي التام (I wish I had taken a break = ليتني أخذت). ولا نستعمل will بعد wish.",
+      "questions": {
+        "b2_2.u03.t1": [
+          {"q": "Why is Omar so tired?", "options": ["He's working two jobs.", "He's ill.", "He has a new baby."], "answer": 0},
+          {"q": "Why does Omar say 'It's easier said than done'?", "options": ["He can't easily afford fewer hours.", "His manager is unkind.", "He doesn't believe Nour."], "answer": 0},
+          {"q": "How does Nour give advice?", "options": ["Gently, with suggestions rather than orders", "Strictly, telling him what to do", "She doesn't give any advice."], "answer": 0}
+        ],
+        "b2_2.u03.t2": [
+          {"q": "What made Karim change his habits?", "options": ["He got ill and had to stop for a month.", "His manager told him to.", "He read a book."], "answer": 0},
+          {"q": "What does Karim regret?", "options": ["Not learning to set boundaries earlier", "Changing his job", "Moving near the sea"], "answer": 0},
+          {"q": "What does Karim say about saying no?", "options": ["It isn't rude.", "It's always rude.", "It's only for managers."], "answer": 0}
+        ]
+      }
+    },
+    "b2_2.u04": {
+      "note_ar": "في اللغة العلمية نستعمل المجهول المحايد: It is believed that ... بدل «يقولون إن». وفرّق بين ما ثبت (Research shows) وما يُقترح فقط (Research suggests).",
+      "questions": {
+        "b2_2.u04.t1": [
+          {"q": "What comparison does Adam use to explain vaccines?", "options": ["A fire drill", "A football match", "A school exam"], "answer": 0},
+          {"q": "What are 'memory cells' compared to?", "options": ["A photo of a criminal kept at the police station", "A recipe book", "A computer file"], "answer": 0},
+          {"q": "How does Adam answer the claim Lina read online?", "options": ["He says there's no evidence for it.", "He agrees with it.", "He says he doesn't know."], "answer": 0}
+        ],
+        "b2_2.u04.t2": [
+          {"q": "How was penicillin discovered?", "options": ["Fleming noticed mould killing bacteria after a holiday.", "Fleming planned a long experiment.", "A student found it in a book."], "answer": 0},
+          {"q": "What is Sami's lesson from Fleming's story?", "options": ["Luck helps only people who pay attention.", "Holidays are good for science.", "All discoveries are accidents."], "answer": 0},
+          {"q": "Why is Sami doubtful about the coffee article?", "options": ["A link between two things doesn't prove one causes the other.", "He hates coffee.", "The article is very old."], "answer": 0}
+        ]
+      }
+    },
+    "b2_2.u05": {
+      "note_ar": "لتجنب التعميم استعمل tend to و on the whole و It varies بدل all و always. وفي المقارنة استعمل whereas بين جملتين، و unlike قبل اسم: Unlike my parents، لا Unlike my parents do.",
+      "questions": {
+        "b2_2.u05.t1": [
+          {"q": "How can a guest refuse more coffee politely?", "options": ["By shaking the cup a little", "By turning the cup over", "By leaving the room"], "answer": 0},
+          {"q": "What does offering coffee mean, according to Huda?", "options": ["You're welcome in my home.", "It's time to leave.", "Please pay for the coffee."], "answer": 0},
+          {"q": "How does Huda avoid generalising?", "options": ["She says it varies from family to family.", "She says everyone does the same.", "She refuses to answer."], "answer": 0}
+        ],
+        "b2_2.u05.t2": [
+          {"q": "Why does Nour compare the dresses to an ID card?", "options": ["The patterns show where a woman comes from.", "They have names written on them.", "They were used at borders."], "answer": 0},
+          {"q": "Why is the tradition especially important to Nour now?", "options": ["It gives a sense of belonging when many have lost their homes.", "It's fashionable.", "She sells the dresses."], "answer": 0},
+          {"q": "What does Nour say about young people today?", "options": ["Many wear it on special days, and some mix it with modern clothes.", "Nobody wears it anymore.", "Everyone wears it every day."], "answer": 0}
+        ]
+      }
+    },
+    "b2_2.u06": {
+      "note_ar": "الشرط الثالث للماضي الذي لم يحدث: If I had known, I would have come (لو كنت عرفت لأتيت). لا نضع would في جملة If. والمختلط يربط قرار الماضي بالحاضر: If I had stayed, I would be a teacher now.",
+      "questions": {
+        "b2_2.u06.t1": [
+          {"q": "Why did Mona turn down the scholarship?", "options": ["Her father was ill and she couldn't leave.", "She failed the exam.", "She didn't like Germany."], "answer": 0},
+          {"q": "What does Mona think she should have done?", "options": ["Asked to postpone the scholarship", "Gone anyway", "Studied medicine"], "answer": 0},
+          {"q": "What good result came from staying?", "options": ["She met her husband.", "She became a professor.", "She found a job in Germany."], "answer": 0}
+        ],
+        "b2_2.u06.t2": [
+          {"q": "What is Adam's dilemma?", "options": ["Whether to report a friend who is taking office money", "Whether to change jobs", "Whether to lend money to a friend"], "answer": 0},
+          {"q": "What does Lina suggest first?", "options": ["Talk to the friend and ask him to return the money", "Tell the manager immediately", "Say nothing"], "answer": 0},
+          {"q": "How does Lina show she isn't judging Adam?", "options": ["She says she'd have done the same.", "She laughs at him.", "She tells him he's wrong."], "answer": 0}
+        ]
+      }
+    },
+    "b2_2.u07": {
+      "note_ar": "في المستقبل التام: By June we will have opened (سنكون قد افتتحنا). وبعد Not only في أول الجملة نقدّم الفعل المساعد: Not only is it cheap، لا Not only it is cheap.",
+      "questions": {
+        "b2_2.u07.t1": [
+          {"q": "What gap in the market does 'Home Kitchen' fill?", "options": ["Healthy food that's cheaper than restaurants for busy families", "Luxury restaurant food", "Cooking classes"], "answer": 0},
+          {"q": "Why don't they need to rent a kitchen?", "options": ["Women cook in their own homes.", "They use a restaurant's kitchen.", "They buy ready meals."], "answer": 0},
+          {"q": "What social benefit does the investor notice?", "options": ["It gives women work.", "It cleans the streets.", "It trains students."], "answer": 0}
+        ],
+        "b2_2.u07.t2": [
+          {"q": "How do they answer the food safety concern?", "options": ["Training, health checks and monthly kitchen visits", "They buy insurance.", "They only sell drinks."], "answer": 0},
+          {"q": "What is their advantage against big companies?", "options": ["Their cooks and real home food", "Lower prices than everyone", "A famous brand"], "answer": 0},
+          {"q": "What does 'I'm sold!' mean?", "options": ["The investor is convinced.", "The investor sold his company.", "The investor wants to buy food."], "answer": 0}
+        ]
+      }
+    },
+    "b2_2.u08": {
+      "note_ar": "العربية تقبل المجاملات الطويلة قبل الطلب، بينما الإنجليزية المهنية تفضّل الطلب أولاً بلغة ملطّفة (It might be better to ...). وعبارة «إن شاء الله» قد تُفهم وعداً أو رفضاً؛ وضّح قصدك بكلمات صريحة.",
+      "questions": {
+        "b2_2.u08.t1": [
+          {"q": "Why was Rana upset by the email?", "options": ["It had no greeting and sounded cold.", "The report was rejected.", "It was in Dutch."], "answer": 0},
+          {"q": "What does Adam advise for her next email?", "options": ["Put the question first and keep the friendly part short.", "Stop writing to him.", "Write a longer introduction."], "answer": 0},
+          {"q": "What is Adam's overall view?", "options": ["Nobody was wrong; they communicate differently.", "The Dutch partner was rude.", "Rana should apologise."], "answer": 0}
+        ],
+        "b2_2.u08.t2": [
+          {"q": "What was the misunderstanding about?", "options": ["What 'the first part' included and how long it would take", "The price of the project", "The meeting time"], "answer": 0},
+          {"q": "How did Mark understand 'insha'Allah, two weeks'?", "options": ["As a promise", "As a refusal", "As a joke"], "answer": 0},
+          {"q": "What do they agree to do to avoid this in future?", "options": ["Write a short summary after each meeting", "Meet every day", "Speak only by email"], "answer": 0}
+        ]
+      }
+    }
+  }
+}

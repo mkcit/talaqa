@@ -470,6 +470,68 @@
           "ar": "أحياناً"
         }
       ]
+    },
+    {
+      "id": "a2_1.u04.t3",
+      "title_ar": "يوم طالب جامعي",
+      "audio": "audio/a2_1/u04/t3.opus",
+      "durationSec": 43,
+      "transcript": "Ahmad: I'm a university student, and on weekdays I'm always in a hurry.\nAhmad: I usually get up at six. The first thing I do is pray. Then I have a quick breakfast.\nAhmad: After having breakfast, I take the bus to the university. It takes me about forty minutes.\nAhmad: I have lectures in the morning, and I study in the library in the afternoon.\nAhmad: I get home at five. After that, I have a short nap, and then I help my father in his shop.\nAhmad: I go to the gym twice a week, and I hardly ever watch TV.\nAhmad: Finally, I read a little before going to bed. At the weekend, I sleep late!",
+      "targetChunkIds": [
+        "a2_1.u04.c01",
+        "a2_1.u04.c02",
+        "a2_1.u04.c03",
+        "a2_1.u04.c04",
+        "a2_1.u04.c05",
+        "a2_1.u04.c06",
+        "a2_1.u04.c07",
+        "a2_1.u04.c08",
+        "a2_1.u04.c09",
+        "a2_1.u04.c14",
+        "a2_1.u04.c15",
+        "a2_1.u04.c16",
+        "a2_1.u04.c17",
+        "a2_1.u04.c18"
+      ],
+      "questions": [
+        {
+          "q": "How long does the bus take?",
+          "options": [
+            "About forty minutes",
+            "Four minutes",
+            "Fourteen minutes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Ahmad do after his nap?",
+          "options": [
+            "He goes to the gym.",
+            "He helps his father in the shop.",
+            "He watches TV."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is different at the weekend?",
+          "options": [
+            "He goes to lectures.",
+            "He works all day.",
+            "He sleeps late."
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "lectures",
+          "ar": "محاضرات"
+        },
+        {
+          "en": "gym",
+          "ar": "صالة رياضة"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -831,7 +893,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a2_1.u04.t2"
+          "ref": "a2_1.u04.t3"
         },
         {
           "type": "noticing",

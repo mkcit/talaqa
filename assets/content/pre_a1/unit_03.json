@@ -462,6 +462,54 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "pre_a1.u03.t3",
+      "title_ar": "صورة العائلة",
+      "audio": "audio/pre_a1/u03/t3.opus",
+      "durationSec": 26,
+      "transcript": "Mona: This is a photo of my family. I love my family.\nMona: This is my husband. His name is Adam. He is a teacher.\nMona: These are my children, Sara and Ali. Sara is eight, and Ali is five.\nMona: This is my mother. She lives with us. My father and my brother live in Rafah.\nMona: It's a small family, but a happy family.",
+      "targetChunkIds": [
+        "pre_a1.u03.c01",
+        "pre_a1.u03.c02",
+        "pre_a1.u03.c03",
+        "pre_a1.u03.c04",
+        "pre_a1.u03.c05",
+        "pre_a1.u03.c08",
+        "pre_a1.u03.c12",
+        "pre_a1.u03.c20",
+        "pre_a1.u03.c21",
+        "pre_a1.u03.c25"
+      ],
+      "questions": [
+        {
+          "q": "ما عمل آدم؟",
+          "options": [
+            "معلم",
+            "طبيب",
+            "سائق"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "من يعيش مع منى؟",
+          "options": [
+            "أمها",
+            "أخوها",
+            "أبوها"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "أين يعيش أبوها؟",
+          "options": [
+            "في رفح",
+            "في غزة",
+            "معها"
+          ],
+          "answer": 0
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -822,7 +870,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "pre_a1.u03.t2"
+          "ref": "pre_a1.u03.t3"
         },
         {
           "type": "noticing",

@@ -504,6 +504,52 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "b1_1.u01.t3",
+      "title_ar": "حكاية: يوم الامتحان",
+      "audio": "audio/b1_1/u01/t3.opus",
+      "durationSec": 66,
+      "transcript": "Sami: I'll never forget my final exam at university. It happened in June, on the hottest day of the year.\nSami: At first, everything was fine. I had studied for weeks, and I felt ready. But when I arrived, I realised I had left my student card at home.\nSami: I was really nervous. Without the card, they wouldn't let me in. I called my brother, and he drove all the way across the city with it.\nSami: While I was waiting outside, I tried to stay calm. I read my notes again and again.\nSami: Suddenly, the doors opened, and the other students went in. I couldn't believe it. My brother still wasn't there.\nSami: After a while, a teacher came out and asked what was wrong. I explained, and she let me start the exam, as long as I showed my card later.\nSami: Twenty minutes later, my brother arrived, completely out of breath.\nSami: In the end, I passed with a very good grade. To be honest, I learned two lessons that day: check your bag the night before, and always thank your brother.",
+      "targetChunkIds": [
+        "b1_1.u01.c01",
+        "b1_1.u01.c03",
+        "b1_1.u01.c04",
+        "b1_1.u01.c05",
+        "b1_1.u01.c06",
+        "b1_1.u01.c07",
+        "b1_1.u01.c08",
+        "b1_1.u01.c17"
+      ],
+      "questions": [
+        {
+          "q": "What had Sami forgotten?",
+          "options": [
+            "His student card",
+            "His notes",
+            "His pen"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why was the teacher's decision important?",
+          "options": [
+            "She gave him extra time.",
+            "She let him start without the card.",
+            "She called his brother."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does the ending suggest about Sami?",
+          "options": [
+            "He is angry with the teacher.",
+            "He failed the exam.",
+            "He is grateful to his brother."
+          ],
+          "answer": 2
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -524,16 +570,16 @@
       "maxTurns": 12,
       "recycled": [
         {
-          "text_en": "I'll take it.",
-          "meaning_ar": "سآخذه."
+          "text_en": "Can I speak to ..., please?",
+          "meaning_ar": "هل يمكنني التحدث إلى ... من فضلك؟"
         },
         {
-          "text_en": "I'll think about it.",
-          "meaning_ar": "سأفكر في الأمر."
+          "text_en": "Who's calling, please?",
+          "meaning_ar": "من المتصل من فضلك؟"
         },
         {
-          "text_en": "Is there a discount?",
-          "meaning_ar": "هل يوجد خصم؟"
+          "text_en": "Sorry, how much did you say?",
+          "meaning_ar": "عفواً، كم قلت؟"
         }
       ]
     },
@@ -554,16 +600,16 @@
       "maxTurns": 12,
       "recycled": [
         {
-          "text_en": "It's your turn.",
-          "meaning_ar": "إنه دورك."
+          "text_en": "Can you spell that, please?",
+          "meaning_ar": "هل تتهجاه من فضلك؟"
         },
         {
-          "text_en": "Can you do a better price?",
-          "meaning_ar": "هل يمكن أن تخفض السعر؟"
+          "text_en": "Just a moment.",
+          "meaning_ar": "لحظة من فضلك."
         },
         {
-          "text_en": "What's wrong with it?",
-          "meaning_ar": "ما مشكلته؟"
+          "text_en": "How long does it take?",
+          "meaning_ar": "كم تستغرق؟"
         }
       ]
     },
@@ -583,16 +629,16 @@
       "maxTurns": 12,
       "recycled": [
         {
-          "text_en": "I can't stand ...",
-          "meaning_ar": "لا أطيق ..."
+          "text_en": "Could you repeat the number?",
+          "meaning_ar": "هل تعيد الرقم؟"
         },
         {
-          "text_en": "What's wrong with it?",
-          "meaning_ar": "ما مشكلته؟"
+          "text_en": "Could you ask him to call me back?",
+          "meaning_ar": "هل تطلب منه أن يعاود الاتصال بي؟"
         },
         {
-          "text_en": "Can you do a better price?",
-          "meaning_ar": "هل يمكن أن تخفض السعر؟"
+          "text_en": "What time does it arrive?",
+          "meaning_ar": "متى تصل؟"
         }
       ]
     }
@@ -865,7 +911,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b1_1.u01.t2"
+          "ref": "b1_1.u01.t3"
         },
         {
           "type": "noticing",

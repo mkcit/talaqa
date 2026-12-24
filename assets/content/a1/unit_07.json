@@ -473,6 +473,59 @@
           "ar": "طريق"
         }
       ]
+    },
+    {
+      "id": "a1.u07.t3",
+      "title_ar": "عطلتي الماضية",
+      "audio": "audio/a1/u07/t3.opus",
+      "durationSec": 33,
+      "transcript": "Sara: Last summer, we went to my grandmother's village in the north. We stayed with her for a week.\nSara: It was wonderful! Every morning, we walked in the fields. In the afternoon, I read books under a big tree. Reading helps me relax.\nSara: My brother loves football, so he played with the children in the village every day.\nSara: In the evening, my grandmother cooked for us, and we had a great time together.\nSara: It wasn't boring at all. Next summer, I'd like to go again!",
+      "targetChunkIds": [
+        "a1.u07.c14",
+        "a1.u07.c15",
+        "a1.u07.c19",
+        "a1.u07.c20",
+        "a1.u07.c21"
+      ],
+      "questions": [
+        {
+          "q": "كم أقامت سارة عند جدتها؟",
+          "options": [
+            "For a month",
+            "For two days",
+            "For a week"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "ماذا فعلت سارة بعد الظهر؟",
+          "options": [
+            "She cooked.",
+            "She played football.",
+            "She read books."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "ماذا تريد الصيف القادم؟",
+          "options": [
+            "To stay at home",
+            "To go to the sea",
+            "To go again"
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "village",
+          "ar": "قرية"
+        },
+        {
+          "en": "north",
+          "ar": "شمال"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -833,7 +886,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a1.u07.t2"
+          "ref": "a1.u07.t3"
         },
         {
           "type": "noticing",

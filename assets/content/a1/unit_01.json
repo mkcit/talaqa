@@ -512,6 +512,61 @@
           "answer": 0
         }
       ]
+    },
+    {
+      "id": "a1.u01.t3",
+      "title_ar": "يوم في حياة سائق",
+      "audio": "audio/a1/u01/t3.opus",
+      "durationSec": 38,
+      "transcript": "Ali: Hi, I'm Ali. I'm a bus driver, and I'm very busy.\nAli: I get up at five. That's early! I pray, and then I have breakfast with my wife.\nAli: I go to work by bus, of course. It takes twenty minutes. I start work at six.\nAli: I usually have lunch at the bus station. I finish work at three.\nAli: In the evening, I sometimes play with my children, and I sometimes watch football.\nAli: I never go to bed late. I go to bed at ten.\nAli: At the weekend, I like to visit my parents.",
+      "targetChunkIds": [
+        "a1.u01.c01",
+        "a1.u01.c02",
+        "a1.u01.c03",
+        "a1.u01.c04",
+        "a1.u01.c05",
+        "a1.u01.c07",
+        "a1.u01.c08",
+        "a1.u01.c11",
+        "a1.u01.c12",
+        "a1.u01.c13",
+        "a1.u01.c15",
+        "a1.u01.c17",
+        "a1.u01.c18",
+        "a1.u01.c20",
+        "a1.u01.c22",
+        "a1.u01.c26",
+        "a1.u01.c28"
+      ],
+      "questions": [
+        {
+          "q": "ما عمل علي؟",
+          "options": [
+            "A bus driver",
+            "A doctor",
+            "A teacher"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "متى يبدأ العمل؟",
+          "options": [
+            "At three",
+            "At six",
+            "At five"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "ماذا يفعل في عطلة الأسبوع؟",
+          "options": [
+            "He goes to the beach.",
+            "He visits his parents.",
+            "He works."
+          ],
+          "answer": 1
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -872,7 +927,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a1.u01.t2"
+          "ref": "a1.u01.t3"
         },
         {
           "type": "noticing",

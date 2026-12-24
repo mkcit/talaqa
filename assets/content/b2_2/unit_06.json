@@ -1,0 +1,953 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_2.u06",
+  "stageId": "b2_2",
+  "order": 6,
+  "topic_ar": "قرارات صعبة وندم",
+  "goals_ar": [
+    "أتحدث عن قرارات الماضي ونتائجها البديلة بالشرط الثالث",
+    "أصف الندم والرضا بلغة دقيقة",
+    "أناقش معضلة أخلاقية وأوازن بين القيم"
+  ],
+  "patterns": [
+    {
+      "id": "b2_2.u06.p1",
+      "name_ar": "الشرط الثالث",
+      "formula": "If + had + p.p., ... would have + p.p.",
+      "explanation_ar": "لماضٍ لم يحدث: نتخيل نتيجة مختلفة لو تغيّر قرار في الماضي.",
+      "examples": [
+        "If I had studied medicine, I would have become a doctor.",
+        "If we hadn't missed the bus, we would have seen the show.",
+        "Would you have stayed if they had paid more?"
+      ]
+    },
+    {
+      "id": "b2_2.u06.p2",
+      "name_ar": "الشرط المختلط",
+      "formula": "If + had + p.p., ... would + verb (now)",
+      "explanation_ar": "قرار في الماضي ونتيجته في الحاضر.",
+      "examples": [
+        "If I hadn't learned English, I wouldn't have this job now.",
+        "If she had moved abroad, she would be rich now.",
+        "If I had listened to my father, I'd be an engineer today."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_2.u06.c01",
+      "text_en": "If I had ..., I would have ...",
+      "meaning_ar": "لو كنت ...، لكنت ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c01.opus",
+      "image": null,
+      "examples": [
+        "If I had known, I would have come earlier."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c02",
+      "text_en": "If I hadn't ..., I wouldn't ...",
+      "meaning_ar": "لو لم ...، لما ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u06/c02.opus",
+      "image": null,
+      "examples": [
+        "If I hadn't met her, I wouldn't be here now."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c03",
+      "text_en": "Looking back, ...",
+      "meaning_ar": "عندما أنظر إلى الوراء، ...",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c03.opus",
+      "image": null,
+      "examples": [
+        "Looking back, it was the right decision."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c04",
+      "text_en": "I regret ...",
+      "meaning_ar": "أندم على ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c04.opus",
+      "image": null,
+      "examples": [
+        "I regret not finishing my degree."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c05",
+      "text_en": "I have no regrets.",
+      "meaning_ar": "لست نادماً على شيء.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c05.opus",
+      "image": null,
+      "examples": [
+        "It was hard, but I have no regrets."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c06",
+      "text_en": "It was a turning point.",
+      "meaning_ar": "كانت نقطة تحول.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c06.opus",
+      "image": null,
+      "examples": [
+        "Losing that job was a turning point."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c07",
+      "text_en": "at the time",
+      "meaning_ar": "في ذلك الوقت",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u06/c07.opus",
+      "image": null,
+      "examples": [
+        "At the time, it seemed like a good idea."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c08",
+      "text_en": "In hindsight, ...",
+      "meaning_ar": "بعد فوات الأوان / بنظرة لاحقة، ...",
+      "function": "linking",
+      "cefr": "C2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u06/c08.opus",
+      "image": null,
+      "examples": [
+        "In hindsight, I should have asked for help."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c09",
+      "text_en": "I should have ...",
+      "meaning_ar": "كان يجب أن ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c09.opus",
+      "image": null,
+      "examples": [
+        "I should have listened to my mother."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c10",
+      "text_en": "I shouldn't have ...",
+      "meaning_ar": "ما كان يجب أن ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c10.opus",
+      "image": null,
+      "examples": [
+        "I shouldn't have said that to him."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c11",
+      "text_en": "It's no use crying over spilt milk.",
+      "meaning_ar": "لا فائدة من البكاء على اللبن المسكوب.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u06/c11.opus",
+      "image": null,
+      "examples": [
+        "It's done. It's no use crying over spilt milk."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c12",
+      "text_en": "It was the lesser of two evils.",
+      "meaning_ar": "كان أهون الشرّين.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u06/c12.opus",
+      "image": null,
+      "examples": [
+        "Leaving my home was the lesser of two evils."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c13",
+      "text_en": "a moral dilemma",
+      "meaning_ar": "معضلة أخلاقية",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u06/c13.opus",
+      "image": null,
+      "examples": [
+        "Telling the truth or protecting a friend: that's a moral dilemma."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c14",
+      "text_en": "It goes against my principles.",
+      "meaning_ar": "يتعارض مع مبادئي.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c14.opus",
+      "image": null,
+      "examples": [
+        "I can't lie to customers. It goes against my principles."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c15",
+      "text_en": "There's no right answer.",
+      "meaning_ar": "لا توجد إجابة صحيحة.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u06/c15.opus",
+      "image": null,
+      "examples": [
+        "It's a hard choice. There's no right answer."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c16",
+      "text_en": "What would you have done?",
+      "meaning_ar": "ماذا كنت ستفعل؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c16.opus",
+      "image": null,
+      "examples": [
+        "I said nothing. What would you have done?"
+      ]
+    },
+    {
+      "id": "b2_2.u06.c17",
+      "text_en": "I'd have done the same.",
+      "meaning_ar": "كنت سأفعل الشيء نفسه.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c17.opus",
+      "image": null,
+      "examples": [
+        "You helped him? I'd have done the same."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c18",
+      "text_en": "You did what you could.",
+      "meaning_ar": "فعلت ما بوسعك.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c18.opus",
+      "image": null,
+      "examples": [
+        "Don't blame yourself. You did what you could."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c19",
+      "text_en": "Don't be so hard on yourself.",
+      "meaning_ar": "لا تقسُ على نفسك.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c19.opus",
+      "image": null,
+      "examples": [
+        "Everyone makes mistakes. Don't be so hard on yourself."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c20",
+      "text_en": "weigh the pros and cons",
+      "meaning_ar": "يزن الإيجابيات والسلبيات",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c20.opus",
+      "image": null,
+      "examples": [
+        "I weighed the pros and cons for weeks."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c21",
+      "text_en": "follow my heart",
+      "meaning_ar": "أتبع قلبي",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c21.opus",
+      "image": null,
+      "examples": [
+        "In the end, I followed my heart."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c22",
+      "text_en": "It all worked out in the end.",
+      "meaning_ar": "انتهى كل شيء على خير.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c22.opus",
+      "image": null,
+      "examples": [
+        "It was scary, but it all worked out in the end."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c23",
+      "text_en": "Things happen for a reason.",
+      "meaning_ar": "كل شيء يحدث لسبب.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c23.opus",
+      "image": null,
+      "examples": [
+        "I don't regret it. Things happen for a reason."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c24",
+      "text_en": "I'm not saying ..., but ...",
+      "meaning_ar": "لا أقول إن ...، لكن ...",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u06/c24.opus",
+      "image": null,
+      "examples": [
+        "I'm not saying you were wrong, but there was another way."
+      ]
+    },
+    {
+      "id": "b2_2.u06.c25",
+      "text_en": "It's hard to say.",
+      "meaning_ar": "من الصعب القول.",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u06/c25.opus",
+      "image": null,
+      "examples": [
+        "Would I do it again? It's hard to say."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_2.u06.t1",
+      "title_ar": "المنحة التي رفضتها",
+      "audio": "audio/b2_2/u06/t1.opus",
+      "durationSec": 115,
+      "transcript": "Karim: Do you ever think about the scholarship you turned down?\nMona: All the time. Looking back, it was a turning point. At the time, my father was ill, and I couldn't leave my family.\nKarim: If you had gone to Germany, you would have finished your PhD by now.\nMona: Maybe. If I had accepted it, I would be a professor today. But I would have missed my father's last two years.\nKarim: So do you regret it?\nMona: It's hard to say. In hindsight, I should have asked them to postpone it. I didn't even try. But I have no regrets about staying. It was the lesser of two evils.\nKarim: Don't be so hard on yourself. You did what you could.\nMona: I know. And it all worked out in the end. If I hadn't stayed, I wouldn't have met my husband!\nKarim: Things happen for a reason, then.",
+      "targetChunkIds": [
+        "b2_2.u06.c01",
+        "b2_2.u06.c02",
+        "b2_2.u06.c03",
+        "b2_2.u06.c05",
+        "b2_2.u06.c06",
+        "b2_2.u06.c07",
+        "b2_2.u06.c08",
+        "b2_2.u06.c09",
+        "b2_2.u06.c12",
+        "b2_2.u06.c18",
+        "b2_2.u06.c19",
+        "b2_2.u06.c22",
+        "b2_2.u06.c23",
+        "b2_2.u06.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why did Mona turn down the scholarship?",
+          "options": [
+            "She didn't like Germany.",
+            "Her father was ill and she couldn't leave.",
+            "She failed the exam."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Mona think she should have done?",
+          "options": [
+            "Asked to postpone the scholarship",
+            "Gone anyway",
+            "Studied medicine"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What good result came from staying?",
+          "options": [
+            "She met her husband.",
+            "She found a job in Germany.",
+            "She became a professor."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u06.t2",
+      "title_ar": "معضلة في العمل",
+      "audio": "audio/b2_2/u06/t2.opus",
+      "durationSec": 115,
+      "transcript": "Adam: I've got a moral dilemma. My best friend at work has been taking money from the office supplies budget. Not much, but every month.\nLina: Oh no. Does anyone else know?\nAdam: No. If I tell the manager, he'll lose his job. If I say nothing, I'm part of it. It goes against my principles.\nLina: That's tough. There's no right answer. Have you weighed the pros and cons?\nAdam: For a week. I'm not saying he's a bad person, but it's wrong.\nLina: What would you have done if he had told you himself?\nAdam: I would have told him to give it back.\nLina: Then do that now. Talk to him first. If he refuses, you'll have to decide.\nAdam: And if he gets angry?\nLina: At least you'll have tried. I'd have done the same, honestly. Follow your heart, but give him a chance.",
+      "targetChunkIds": [
+        "b2_2.u06.c13",
+        "b2_2.u06.c14",
+        "b2_2.u06.c15",
+        "b2_2.u06.c16",
+        "b2_2.u06.c17",
+        "b2_2.u06.c24"
+      ],
+      "questions": [
+        {
+          "q": "What is Adam's dilemma?",
+          "options": [
+            "Whether to report a friend who is taking office money",
+            "Whether to lend money to a friend",
+            "Whether to change jobs"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Lina suggest first?",
+          "options": [
+            "Tell the manager immediately",
+            "Talk to the friend and ask him to return the money",
+            "Say nothing"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Lina show she isn't judging Adam?",
+          "options": [
+            "She tells him he's wrong.",
+            "She says she'd have done the same.",
+            "She laughs at him."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u06.t3",
+      "title_ar": "مقابلة: مهندس ترك وظيفته ليصبح معلماً",
+      "audio": "audio/b2_2/u06/t3.opus",
+      "durationSec": 80,
+      "transcript": "Host: My guest today left a well-paid engineering job at forty to become a primary school teacher. Ahmad, why?\nAhmad: It's hard to say in one sentence. For years, I had everything I was supposed to want: a good salary, a car, a nice office. But every Sunday evening, I felt sick about going back to work.\nHost: Was there a turning point?\nAhmad: Yes. My son was struggling with reading, and I started helping him every night. It was the best part of my day. Looking back, that's when I realised I'd chosen engineering because my father wanted it, not because I did.\nHost: Do you regret those years?\nAhmad: Not really. If I hadn't been an engineer, I wouldn't teach maths the way I do now. I show children how bridges and buildings use the numbers they learn. In hindsight, I should have made the change earlier, but I don't think it was time wasted.\nHost: What about the money?\nAhmad: I earn less than half of what I used to. That was the lesser of two evils: less money, or a life I didn't want. We weighed the pros and cons as a family for a whole year before I resigned.\nHost: What would you say to someone in the same situation?\nAhmad: Don't follow your heart blindly, but don't ignore it either. Plan carefully, talk to the people you love, and then be brave.",
+      "targetChunkIds": [
+        "b2_2.u06.c02",
+        "b2_2.u06.c03",
+        "b2_2.u06.c08",
+        "b2_2.u06.c09",
+        "b2_2.u06.c25"
+      ],
+      "questions": [
+        {
+          "q": "What was Ahmad's turning point?",
+          "options": [
+            "Losing his engineering job",
+            "Helping his son learn to read every night",
+            "A conversation with his father"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why doesn't Ahmad regret his engineering years?",
+          "options": [
+            "He saved a lot of money.",
+            "They make his maths teaching better now.",
+            "He still works as an engineer."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Ahmad's advice?",
+          "options": [
+            "Never change careers after forty.",
+            "Always follow your heart immediately.",
+            "Plan carefully and talk to loved ones, then be brave."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_2.u06.s1",
+      "persona": "Mona, an old friend reflecting on her life",
+      "setting_ar": "صديقة قديمة تتحدث معك عن قرارات حياتكما.",
+      "learnerGoal_ar": "تحدث عن قرار مهم في ماضيك ونتائجه، وتخيّل ماذا كان سيحدث لو اخترت غيره، وعبّر عن ندمك أو رضاك.",
+      "targetChunkIds": [
+        "b2_2.u06.c01",
+        "b2_2.u06.c02",
+        "b2_2.u06.c03",
+        "b2_2.u06.c04",
+        "b2_2.u06.c06",
+        "b2_2.u06.c07",
+        "b2_2.u06.c08"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Let me put it this way.",
+          "meaning_ar": "دعني أقولها هكذا."
+        },
+        {
+          "text_en": "in the long run",
+          "meaning_ar": "على المدى البعيد"
+        },
+        {
+          "text_en": "Things are changing.",
+          "meaning_ar": "الأمور تتغير."
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u06.s2",
+      "persona": "Adam, a colleague facing an ethical problem at work",
+      "setting_ar": "زميلك في معضلة أخلاقية ويطلب رأيك.",
+      "learnerGoal_ar": "استمع، ووازن بين القيم، واسأله ماذا كان سيفعل لو..، واقترح طريقاً دون أن تحكم عليه.",
+      "targetChunkIds": [
+        "b2_2.u06.c13",
+        "b2_2.u06.c14",
+        "b2_2.u06.c15",
+        "b2_2.u06.c16",
+        "b2_2.u06.c20",
+        "b2_2.u06.c24",
+        "b2_2.u06.c17"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "correlation isn't causation",
+          "meaning_ar": "الترابط ليس سببية"
+        },
+        {
+          "text_en": "How can I put this?",
+          "meaning_ar": "كيف أقول هذا؟"
+        },
+        {
+          "text_en": "What I mean by that is ...",
+          "meaning_ar": "ما أقصده بذلك هو ..."
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u06.s3",
+      "persona": "Huda, a cousin who blames herself for a mistake",
+      "setting_ar": "قريبتك تلوم نفسها على خطأ في الماضي.",
+      "learnerGoal_ar": "خفّف عنها، وساعدها على رؤية الأمر من زاوية أخرى، وتحدثا عما تعلمته.",
+      "targetChunkIds": [
+        "b2_2.u06.c19",
+        "b2_2.u06.c18",
+        "b2_2.u06.c11",
+        "b2_2.u06.c09",
+        "b2_2.u06.c10",
+        "b2_2.u06.c22",
+        "b2_2.u06.c23",
+        "b2_2.u06.c25"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "It's not the end of the world.",
+          "meaning_ar": "ليست نهاية العالم."
+        },
+        {
+          "text_en": "Things are changing.",
+          "meaning_ar": "الأمور تتغير."
+        },
+        {
+          "text_en": "There's no evidence that ...",
+          "meaning_ar": "لا دليل على أنّ ..."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_2.u06.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b2_2.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u06.c01",
+            "b2_2.u06.c02",
+            "b2_2.u06.c03",
+            "b2_2.u06.c05",
+            "b2_2.u06.c06"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_2.u06.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about an important decision you made.",
+            "What would have happened if you had chosen differently?",
+            "Do you regret it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b2_2.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u06.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u06.c07",
+            "b2_2.u06.c08",
+            "b2_2.u06.c09",
+            "b2_2.u06.c12",
+            "b2_2.u06.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is there anything you should have done but didn't?",
+            "Why didn't you?",
+            "What would you do now?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u06.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b2_2.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u06.c19",
+            "b2_2.u06.c22",
+            "b2_2.u06.c23",
+            "b2_2.u06.c25",
+            "b2_2.u06.c13"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_2.u06.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "A shop gives you too much change. What would you do?",
+            "What would you have done ten years ago?",
+            "Why?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b2_2.u06.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u06.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u06.c14",
+            "b2_2.u06.c15",
+            "b2_2.u06.c16",
+            "b2_2.u06.c17",
+            "b2_2.u06.c24"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What was a turning point in your life?",
+            "At the time, how did you feel?",
+            "Looking back, how do you feel now?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u06.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe a decision that changed your life and imagine how your life would be now if you had chosen differently."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Do you believe things happen for a reason?",
+            "Give me an example.",
+            "Could it have gone differently?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u06.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u06.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u06.c04",
+            "b2_2.u06.c10",
+            "b2_2.u06.c11",
+            "b2_2.u06.c20",
+            "b2_2.u06.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do you make difficult decisions?",
+            "Do you weigh the pros and cons or follow your heart?",
+            "What's the downside of your way?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_2.u06.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_2.u06.task",
+    "type": "final",
+    "prompt_ar": "في جلسة إرشاد لطلاب جامعيين، يطلب منك المرشد أن تحكي عن قرار صعب اتخذته: ما الخيارات التي كانت أمامك، وكيف وزنتها، وماذا كان سيحدث لو اخترت غيره، وما الذي تندم عليه أو لا، والدرس الذي تريد أن ينقلوه.",
+    "prompt_en": "In a mentoring session for university students, the mentor asks you to talk about a difficult decision you made: the options you had, how you weighed them, what would have happened if you had chosen differently, what you do or don't regret and the lesson you want them to take away.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_2.u06.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر القرار فقط.",
+            "2": "حكى القرار دون تخيل البديل.",
+            "3": "حكى القرار وخيّاراته وتخيّل البديل بالشرط الثالث.",
+            "4": "حكى القرار وكيف وزنه، واستعمل الشرط الثالث والمختلط بدقة، وعبّر عن الندم أو الرضا، وختم بدرس واضح."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات تقطع الأفكار المجردة.",
+            "2": "كلام متصل في المألوف ومتقطع في المجرد.",
+            "3": "كلام متصل حتى في المجرد مع توقفات قليلة للبحث عن الكلمة.",
+            "4": "كلام متدفق ومنظم بإشارات انتقال، والتوقفات طبيعية."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تعيق فهم الأفكار.",
+            "2": "أخطاء متكررة في التراكيب المعقدة.",
+            "3": "التراكيب المعقدة صحيحة غالباً مع أخطاء في الشرط الثالث والتخمين في الماضي.",
+            "4": "تحكّم جيد في التخمين والشرط والتوكيد، وأخطاء نادرة لا تعيق."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع الأسئلة.",
+            "2": "يجيب دون أن يبني على كلام غيره.",
+            "3": "يتفاعل ويبني على كلام غيره ويطلب التوضيح.",
+            "4": "يدير الحوار بلباقة: يلخّص ويوجّه ويتعامل مع الاعتراض ويغيّر الأسلوب حسب الموقف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "الشرط الثالث للماضي الذي لم يحدث: If I had known, I would have come (لو كنت عرفت لأتيت). لا نضع would في جملة If. والمختلط يربط قرار الماضي بالحاضر: If I had stayed, I would be a teacher now."
+}

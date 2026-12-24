@@ -1,0 +1,965 @@
+{
+  "schemaVersion": 1,
+  "id": "a2_2.u03",
+  "stageId": "a2_2",
+  "order": 3,
+  "topic_ar": "عند الطبيب والصيدلية",
+  "goals_ar": [
+    "أصف ألماً أو مرضاً بسيطاً",
+    "أفهم نصيحة الطبيب والصيدلي",
+    "أسأل عن الدواء وطريقة استعماله"
+  ],
+  "patterns": [
+    {
+      "id": "a2_2.u03.p1",
+      "name_ar": "وصف الألم والمرض",
+      "formula": "I have a + headache / cold / fever  ·  My ... hurts  ·  I feel + sick / dizzy",
+      "explanation_ar": "مع الأمراض الشائعة نقول I have a ... ، ومع جزء من الجسم نقول My back hurts. لا نقول I am headache.",
+      "examples": [
+        "I have a bad headache.",
+        "My stomach hurts.",
+        "I feel dizzy when I stand up."
+      ]
+    },
+    {
+      "id": "a2_2.u03.p2",
+      "name_ar": "النصيحة بـ should",
+      "formula": "You should + verb  ·  You shouldn't + verb",
+      "explanation_ar": "should لإعطاء نصيحة، وبعدها الفعل في أصله بلا to.",
+      "examples": [
+        "You should drink a lot of water.",
+        "You shouldn't go to work today.",
+        "You should take this twice a day."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a2_2.u03.c01",
+      "text_en": "What's the matter?",
+      "meaning_ar": "ما الأمر؟ / مِمَّ تشكو؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u03/c01.opus",
+      "image": null,
+      "examples": [
+        "You look pale. What's the matter?"
+      ]
+    },
+    {
+      "id": "a2_2.u03.c02",
+      "text_en": "I don't feel well.",
+      "meaning_ar": "لست على ما يرام.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u03/c02.opus",
+      "image": null,
+      "examples": [
+        "I don't feel well. I think I have a cold."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c03",
+      "text_en": "I have a headache.",
+      "meaning_ar": "عندي صداع.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u03/c03.opus",
+      "image": null,
+      "examples": [
+        "I have a headache, and I can't sleep."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c04",
+      "text_en": "I have a sore throat.",
+      "meaning_ar": "عندي التهاب في الحلق.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u03/c04.opus",
+      "image": null,
+      "examples": [
+        "I have a sore throat, so I can't speak much."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c05",
+      "text_en": "I have a fever.",
+      "meaning_ar": "عندي حرارة.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u03/c05.opus",
+      "image": null,
+      "examples": [
+        "My son has a fever."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c06",
+      "text_en": "My back hurts.",
+      "meaning_ar": "ظهري يؤلمني.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u03/c06.opus",
+      "image": null,
+      "examples": [
+        "I carried heavy boxes, and now my back hurts."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c07",
+      "text_en": "I feel dizzy.",
+      "meaning_ar": "أشعر بدوار.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u03/c07.opus",
+      "image": null,
+      "examples": [
+        "I feel dizzy when I stand up."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c08",
+      "text_en": "How long have you had it?",
+      "meaning_ar": "منذ متى وأنت تشعر به؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u03/c08.opus",
+      "image": null,
+      "examples": [
+        "A cough? How long have you had it?"
+      ]
+    },
+    {
+      "id": "a2_2.u03.c09",
+      "text_en": "Since yesterday.",
+      "meaning_ar": "منذ أمس.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u03/c09.opus",
+      "image": null,
+      "examples": [
+        "I've had this pain since yesterday."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c10",
+      "text_en": "for three days",
+      "meaning_ar": "منذ ثلاثة أيام",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u03/c10.opus",
+      "image": null,
+      "examples": [
+        "I've had a cough for three days."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c11",
+      "text_en": "Let me have a look.",
+      "meaning_ar": "دعني أفحصك.",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u03/c11.opus",
+      "image": null,
+      "examples": [
+        "Open your mouth. Let me have a look."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c12",
+      "text_en": "It's nothing serious.",
+      "meaning_ar": "ليس شيئاً خطيراً.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u03/c12.opus",
+      "image": null,
+      "examples": [
+        "Don't worry. It's nothing serious."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c13",
+      "text_en": "You should rest.",
+      "meaning_ar": "يجب أن ترتاح.",
+      "function": "advice",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u03/c13.opus",
+      "image": null,
+      "examples": [
+        "You should rest for two days."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c14",
+      "text_en": "You should drink a lot of water.",
+      "meaning_ar": "يجب أن تشرب الكثير من الماء.",
+      "function": "advice",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u03/c14.opus",
+      "image": null,
+      "examples": [
+        "You have a fever. You should drink a lot of water."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c15",
+      "text_en": "You shouldn't ...",
+      "meaning_ar": "لا يجب أن ...",
+      "function": "advice",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u03/c15.opus",
+      "image": null,
+      "examples": [
+        "You shouldn't go to work tomorrow."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c16",
+      "text_en": "Take this twice a day.",
+      "meaning_ar": "خذ هذا مرتين في اليوم.",
+      "function": "advice",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u03/c16.opus",
+      "image": null,
+      "examples": [
+        "Take this twice a day, after meals."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c17",
+      "text_en": "after meals",
+      "meaning_ar": "بعد الأكل",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u03/c17.opus",
+      "image": null,
+      "examples": [
+        "Take one tablet after meals."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c18",
+      "text_en": "Do you have anything for ...?",
+      "meaning_ar": "هل عندك شيء لـ ...؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u03/c18.opus",
+      "image": null,
+      "examples": [
+        "Do you have anything for a cough?"
+      ]
+    },
+    {
+      "id": "a2_2.u03.c19",
+      "text_en": "Do I need a prescription?",
+      "meaning_ar": "هل أحتاج إلى وصفة طبية؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u03/c19.opus",
+      "image": null,
+      "examples": [
+        "This medicine? Do I need a prescription?"
+      ]
+    },
+    {
+      "id": "a2_2.u03.c20",
+      "text_en": "Are you allergic to anything?",
+      "meaning_ar": "هل عندك حساسية من شيء؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/a2_2/u03/c20.opus",
+      "image": null,
+      "examples": [
+        "Before I give you this, are you allergic to anything?"
+      ]
+    },
+    {
+      "id": "a2_2.u03.c21",
+      "text_en": "I'd like to make an appointment.",
+      "meaning_ar": "أريد أن أحجز موعداً.",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u03/c21.opus",
+      "image": null,
+      "examples": [
+        "Hello, I'd like to make an appointment with Dr Huda."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c22",
+      "text_en": "Get well soon!",
+      "meaning_ar": "سلامتك! / تمنياتي بالشفاء.",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u03/c22.opus",
+      "image": null,
+      "examples": [
+        "You're ill? Get well soon!"
+      ]
+    },
+    {
+      "id": "a2_2.u03.c23",
+      "text_en": "I hope you feel better.",
+      "meaning_ar": "أتمنى أن تتحسن.",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u03/c23.opus",
+      "image": null,
+      "examples": [
+        "Take your medicine. I hope you feel better."
+      ]
+    },
+    {
+      "id": "a2_2.u03.c24",
+      "text_en": "What does that mean?",
+      "meaning_ar": "ماذا يعني ذلك؟",
+      "function": "repair",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u03/c24.opus",
+      "image": null,
+      "examples": [
+        "Antibiotic? What does that mean?"
+      ]
+    },
+    {
+      "id": "a2_2.u03.c25",
+      "text_en": "How often should I take it?",
+      "meaning_ar": "كم مرة يجب أن آخذه؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u03/c25.opus",
+      "image": null,
+      "examples": [
+        "How often should I take it? Twice a day?"
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a2_2.u03.t1",
+      "title_ar": "عند الطبيبة",
+      "audio": "audio/a2_2/u03/t1.opus",
+      "durationSec": 55,
+      "transcript": "Doctor: Good morning. What's the matter?\nOmar: I don't feel well. I have a headache and a sore throat.\nDoctor: How long have you had it?\nOmar: Since yesterday. And last night I had a fever.\nDoctor: Let me have a look. Open your mouth, please... OK, it's nothing serious. It's a cold.\nOmar: That's good.\nDoctor: You should rest for two days, and you should drink a lot of water. You shouldn't go to work tomorrow.\nOmar: OK. Do I need a prescription?\nDoctor: Yes. Here you are. I hope you feel better.",
+      "targetChunkIds": [
+        "a2_2.u03.c01",
+        "a2_2.u03.c02",
+        "a2_2.u03.c03",
+        "a2_2.u03.c08",
+        "a2_2.u03.c09",
+        "a2_2.u03.c11",
+        "a2_2.u03.c12",
+        "a2_2.u03.c13",
+        "a2_2.u03.c14",
+        "a2_2.u03.c15",
+        "a2_2.u03.c19",
+        "a2_2.u03.c23"
+      ],
+      "questions": [
+        {
+          "q": "What is Omar's problem?",
+          "options": [
+            "A stomach ache",
+            "A headache and a sore throat",
+            "A backache"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does the doctor say it is?",
+          "options": [
+            "A cold",
+            "An allergy",
+            "Something serious"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What should Omar NOT do tomorrow?",
+          "options": [
+            "Rest",
+            "Go to work",
+            "Drink water"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u03.t2",
+      "title_ar": "في الصيدلية",
+      "audio": "audio/a2_2/u03/t2.opus",
+      "durationSec": 55,
+      "transcript": "Pharmacist: Hello. Can I help you?\nHuda: Yes, please. Do you have anything for a cough? My son has had a cough for three days.\nPharmacist: How old is he?\nHuda: He's seven.\nPharmacist: Are you allergic to anything? I mean, is he?\nHuda: No, he isn't.\nPharmacist: OK, this syrup is good. Take this twice a day, after meals.\nHuda: Sorry, how often should he take it?\nPharmacist: Twice a day. Five millilitres. Millilitres means a small spoon.\nHuda: Thank you.\nPharmacist: You're welcome. Get well soon to your son!",
+      "targetChunkIds": [
+        "a2_2.u03.c10",
+        "a2_2.u03.c16",
+        "a2_2.u03.c17",
+        "a2_2.u03.c18",
+        "a2_2.u03.c20",
+        "a2_2.u03.c22"
+      ],
+      "questions": [
+        {
+          "q": "Who is the medicine for?",
+          "options": [
+            "Huda's son",
+            "Huda's mother",
+            "Huda"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How often should he take the syrup?",
+          "options": [
+            "Three times a day",
+            "Once a day, before bed",
+            "Twice a day, after meals"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does the pharmacist ask about allergies?",
+          "options": [
+            "To make an appointment",
+            "To choose a safe medicine",
+            "To know his age"
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "syrup",
+          "ar": "شراب دواء"
+        },
+        {
+          "en": "millilitres",
+          "ar": "مليلترات"
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u03.t3",
+      "title_ar": "نصيحة من ممرضة المدرسة",
+      "audio": "audio/a2_2/u03/t3.opus",
+      "durationSec": 43,
+      "transcript": "Nurse: Good morning, everyone. It's winter now, and many students have colds. So here is some simple advice. If you have a fever, you shouldn't come to school. You should rest at home and drink a lot of water. If you have a sore throat, warm drinks with lemon and honey can help. Wash your hands often, especially before meals. When you cough, use a tissue or your arm, not your hands. If you feel dizzy or your head hurts all day, tell your teacher, and we'll call your parents. Don't take medicine from your friends. Only your doctor or a pharmacist can tell you what to take. Stay healthy, and I hope we don't meet in my office this winter!",
+      "targetChunkIds": [
+        "a2_2.u03.c13",
+        "a2_2.u03.c15"
+      ],
+      "questions": [
+        {
+          "q": "What should a student with a fever do?",
+          "options": [
+            "Take medicine from a friend",
+            "Stay at home and rest",
+            "Come to school and tell the nurse"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How should students cough?",
+          "options": [
+            "Outside the classroom",
+            "Into their hands",
+            "Into a tissue or their arm"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does the nurse mean by her last sentence?",
+          "options": [
+            "Her office is closed.",
+            "She doesn't like students.",
+            "She hopes nobody gets ill."
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "tissue",
+          "ar": "منديل ورقي"
+        },
+        {
+          "en": "pharmacist",
+          "ar": "صيدلي"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a2_2.u03.s1",
+      "persona": "Dr Huda, a kind but busy family doctor",
+      "setting_ar": "أنت عند الطبيبة وتشعر بالمرض.",
+      "learnerGoal_ar": "صف ما تشعر به ومنذ متى، وافهم نصيحتها واسألها عن الدواء.",
+      "targetChunkIds": [
+        "a2_2.u03.c02",
+        "a2_2.u03.c03",
+        "a2_2.u03.c06",
+        "a2_2.u03.c09",
+        "a2_2.u03.c19",
+        "a2_2.u03.c25",
+        "a2_2.u03.c24"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Is it far?",
+          "meaning_ar": "هل هو بعيد؟"
+        },
+        {
+          "text_en": "It wasn't very good.",
+          "meaning_ar": "لم يكن جيداً جداً."
+        },
+        {
+          "text_en": "Let's meet at ...",
+          "meaning_ar": "لنلتقِ عند ..."
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u03.s2",
+      "persona": "Sami, a pharmacist in your neighbourhood",
+      "setting_ar": "تريد دواءً لابنك في الصيدلية.",
+      "learnerGoal_ar": "اطلب دواءً مناسباً، وأجب عن أسئلته، واسأل كم مرة يؤخذ.",
+      "targetChunkIds": [
+        "a2_2.u03.c18",
+        "a2_2.u03.c10",
+        "a2_2.u03.c20",
+        "a2_2.u03.c25",
+        "a2_2.u03.c16",
+        "a2_2.u03.c17"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Did you have a good time?",
+          "meaning_ar": "هل استمتعت بوقتك؟"
+        },
+        {
+          "text_en": "That works for me.",
+          "meaning_ar": "هذا مناسب لي."
+        },
+        {
+          "text_en": "It was really nice.",
+          "meaning_ar": "كان لطيفاً جداً."
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u03.s3",
+      "persona": "Rana, a friend who is ill at home",
+      "setting_ar": "صديقتك مريضة وتتصل بها لتطمئن عليها.",
+      "learnerGoal_ar": "اسألها عما بها، وانصحها نصيحتين بـ should، وتمنَّ لها الشفاء.",
+      "targetChunkIds": [
+        "a2_2.u03.c01",
+        "a2_2.u03.c13",
+        "a2_2.u03.c14",
+        "a2_2.u03.c15",
+        "a2_2.u03.c22",
+        "a2_2.u03.c23"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "How do I get to ...?",
+          "meaning_ar": "كيف أصل إلى ...؟"
+        },
+        {
+          "text_en": "Let's meet at ...",
+          "meaning_ar": "لنلتقِ عند ..."
+        },
+        {
+          "text_en": "I can't remember.",
+          "meaning_ar": "لا أتذكر."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2_2.u03.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "a2_2.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u03.c01",
+            "a2_2.u03.c02",
+            "a2_2.u03.c03",
+            "a2_2.u03.c08",
+            "a2_2.u03.c09"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_2.u03.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you do when you have a headache?",
+            "Do you go to the doctor quickly?",
+            "What should a person do for a cold?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "a2_2.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u03.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u03.c11",
+            "a2_2.u03.c12",
+            "a2_2.u03.c13",
+            "a2_2.u03.c14",
+            "a2_2.u03.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "When were you ill last time?",
+            "How long did you have it?",
+            "What did the doctor say?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u03.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "a2_2.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u03.c19",
+            "a2_2.u03.c23",
+            "a2_2.u03.c10",
+            "a2_2.u03.c16",
+            "a2_2.u03.c17"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_2.u03.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Do you have anything for a sore throat?",
+            "How often should I take it?",
+            "Do I need a prescription?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "a2_2.u03.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u03.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u03.c18",
+            "a2_2.u03.c20",
+            "a2_2.u03.c22",
+            "a2_2.u03.c04",
+            "a2_2.u03.c05"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's the matter? You look tired.",
+            "Since when?",
+            "What should you do now?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u03.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe the last time you were ill: what the problem was, how long you had it and what you did."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Give me some advice: I can't sleep well.",
+            "What shouldn't I do?",
+            "Should I drink coffee at night?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u03.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u03.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u03.c06",
+            "a2_2.u03.c07",
+            "a2_2.u03.c21",
+            "a2_2.u03.c24",
+            "a2_2.u03.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a visit to a doctor or a pharmacy.",
+            "What was the problem?",
+            "Was it serious?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a2_2.u03.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a2_2.u03.task",
+    "type": "final",
+    "prompt_ar": "تتصل بالعيادة لتحجز موعداً، ثم تصف للممرضة ما تشعر به ومنذ متى، وتسأل ماذا يجب أن تفعل حتى موعدك.",
+    "prompt_en": "You call the clinic to make an appointment, then describe your symptoms and how long you have had them to the nurse, and ask what you should do until your appointment.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a2_2.u03.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر المرض فقط.",
+            "2": "طلب الموعد ووصف عرضاً واحداً.",
+            "3": "طلب الموعد ووصف الأعراض ومدتها وسأل سؤالاً.",
+            "4": "طلب الموعد ووصف الأعراض ومدتها بوضوح، وسأل عن النصيحة وكرر ما فهمه."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة بعد كل كلمتين.",
+            "2": "جمل قصيرة متقطعة مع إعادة كثيرة.",
+            "3": "جمل متصلة في معظمها مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع مريح، ويستعمل عبارات بسيطة لكسب الوقت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم المقصود.",
+            "2": "يستعمل المضارع بدل الماضي كثيراً.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة.",
+            "4": "الماضي البسيط و going to صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على أسئلة المحاور.",
+            "2": "يجيب بكلمة أو كلمتين.",
+            "3": "يجيب بجمل ويسأل سؤالاً واحداً على الأقل.",
+            "4": "يجيب ويسأل ويتفاعل بعبارات مثل That sounds nice ويطلب الإعادة عند الحاجة."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "نقول I have a headache لا I am headache، ومع جزء من الجسم نقول My back hurts. وبعد should يأتي الفعل بلا to: You should rest لا You should to rest."
+}

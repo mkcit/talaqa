@@ -464,6 +464,49 @@
           "ar": "يكوي"
         }
       ]
+    },
+    {
+      "id": "a2_1.u07.t3",
+      "title_ar": "شقة للإيجار",
+      "audio": "audio/a2_1/u07/t3.opus",
+      "durationSec": 41,
+      "transcript": "Rami: Hello. I'm calling about the flat for rent. I'm Rami, the owner. Let me tell you about it.\nRami: The flat is on the ground floor of a quiet building, near the market and opposite a school.\nRami: There are two bedrooms, a living room, a kitchen and a bathroom. The living room gets a lot of light, and there's a small garden behind the kitchen.\nRami: It's quite small, but cosy. The kitchen is new, but the bathroom door needs fixing. I'm going to fix it next week.\nRami: The rent is five hundred shekels a month.\nRami: You can see it on Saturday morning. Call me back. Thank you!",
+      "targetChunkIds": [
+        "a2_1.u07.c02",
+        "a2_1.u07.c03",
+        "a2_1.u07.c04",
+        "a2_1.u07.c06",
+        "a2_1.u07.c10"
+      ],
+      "questions": [
+        {
+          "q": "Which floor is the flat on?",
+          "options": [
+            "The top floor",
+            "The ground floor",
+            "The second floor"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What needs fixing?",
+          "options": [
+            "The kitchen",
+            "The garden",
+            "The bathroom door"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When can you see the flat?",
+          "options": [
+            "Tonight",
+            "On Saturday morning",
+            "Next month"
+          ],
+          "answer": 1
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -825,7 +868,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a2_1.u07.t2"
+          "ref": "a2_1.u07.t3"
         },
         {
           "type": "noticing",

@@ -17,7 +17,7 @@ import '../stages/stage_picker.dart';
 import '../streak/streak.dart';
 import 'home_screen.dart';
 
-/// المستويات كما يعرفها المتعلم. A2 وB1 وB2 تقابل أول مرحلة مكتوبة منها (A2.1، B1.1، B2.1)؛
+/// المستويات كما يعرفها المتعلم. A2 وB1 وB2 تجمع نصفيها (A2.1 ثم A2.2) في دائرة واحدة؛
 /// والمستوى بلا مرحلة مكتوبة يظهر «قريباً».
 const _levels = [
   (label: 'Pre A1', code: 'Pre-A1', nameAr: 'البداية'),
@@ -58,8 +58,23 @@ class LevelsScreen extends ConsumerStatefulWidget {
 }
 
 class _LevelsScreenState extends ConsumerState<LevelsScreen> {
-  String? _stageFor(String code, List<({String id, String code, String titleAr, double levelMin})> stages) =>
-      stages.where((s) => s.code == code || s.code.startsWith('$code.')).firstOrNull?.id;
+  /// المرحلة التي تفتحها دائرة المستوى: الحالية إن كانت منه، ثم المقترحة، ثم أول نصف لم يكتمل.
+  String _stageToOpen(
+    List<String> ids,
+    String? current,
+    String? suggested,
+    Map<String, ({int done, int total})> progress,
+  ) {
+    if (ids.contains(current)) return current!;
+    if (ids.contains(suggested)) return suggested!;
+    return ids.firstWhere(
+      (id) => switch (progress[id]) {
+        (done: final d, total: final t) => d < t,
+        _ => true,
+      },
+      orElse: () => ids.last,
+    );
+  }
 
   Future<void> _openLevel(String id, String code) async {
     if (ref.read(currentStageIdProvider).value != id) await selectStage(ref, id);
@@ -226,21 +241,28 @@ class _LevelsScreenState extends ConsumerState<LevelsScreen> {
                 runSpacing: 22,
                 children: [
                   for (final lv in _levels)
-                    if (_stageFor(lv.code, stages) case final id?)
+                    if ([for (final p in levelParts(stages, lv.code)) p.id] case final ids when ids.isNotEmpty)
                       _LevelCircle(
                         label: lv.label,
                         nameAr: lv.nameAr,
-                        progress: switch (progress[id]) {
-                          (done: final d, total: final t) when t > 0 => d / t,
+                        // تقدّم المستوى كله: دروس نصفيه معاً.
+                        progress: switch (ids.fold((
+                          d: 0,
+                          t: 0,
+                        ), (a, id) => (d: a.d + (progress[id]?.done ?? 0), t: a.t + (progress[id]?.total ?? 0)))) {
+                          (d: final d, t: final t) when t > 0 => d / t,
                           _ => 0,
                         },
-                        note: (chosen && id == current)
+                        note: (chosen && ids.contains(current))
                             ? S.levelCurrent
-                            : id == suggested
+                            : ids.contains(suggested)
                             ? S.levelSuggested
                             : null,
-                        highlighted: (chosen && id == current),
-                        onTap: () => _openLevel(id, stages.firstWhere((s) => s.id == id).code),
+                        highlighted: (chosen && ids.contains(current)),
+                        onTap: () {
+                          final id = _stageToOpen(ids, current, suggested, progress);
+                          _openLevel(id, stages.firstWhere((s) => s.id == id).code);
+                        },
                       )
                     else
                       _LevelCircle(label: lv.label, nameAr: lv.nameAr, progress: null, note: S.comingSoon),

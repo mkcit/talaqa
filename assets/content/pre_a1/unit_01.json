@@ -493,6 +493,64 @@
           "answer": 1
         }
       ]
+    },
+    {
+      "id": "pre_a1.u01.t3",
+      "title_ar": "رسالة صوتية: أنا جديدة في الصف",
+      "audio": "audio/pre_a1/u01/t3.opus",
+      "durationSec": 23,
+      "transcript": "Rana: Hello! Good morning. My name is Rana. R-A-N-A. I'm from Gaza. I'm thirty years old.\nRana: I'm new in the English class. Nice to meet you!\nRana: I don't understand a lot of English. Slowly, please. Again, please.\nRana: This is my friend, Huda. She is new too.\nRana: Thank you, and see you tomorrow. Goodbye!",
+      "targetChunkIds": [
+        "pre_a1.u01.c01",
+        "pre_a1.u01.c03",
+        "pre_a1.u01.c08",
+        "pre_a1.u01.c09",
+        "pre_a1.u01.c11",
+        "pre_a1.u01.c14",
+        "pre_a1.u01.c16",
+        "pre_a1.u01.c17",
+        "pre_a1.u01.c20",
+        "pre_a1.u01.c21",
+        "pre_a1.u01.c24",
+        "pre_a1.u01.c25",
+        "pre_a1.u01.c26",
+        "pre_a1.u01.c27"
+      ],
+      "questions": [
+        {
+          "q": "من أين رنا؟",
+          "options": [
+            "من عمّان",
+            "من غزة",
+            "من القاهرة"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "كم عمرها؟",
+          "options": [
+            "30 سنة",
+            "20 سنة",
+            "13 سنة"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "من هدى؟",
+          "options": [
+            "معلمتها",
+            "أختها",
+            "صديقتها، وهي جديدة أيضاً"
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "slowly",
+          "ar": "ببطء"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -813,7 +871,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "pre_a1.u01.t2"
+          "ref": "pre_a1.u01.t3"
         },
         {
           "type": "noticing",

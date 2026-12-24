@@ -1,0 +1,77 @@
+{
+  "_doc": "B1: نصوص ثالثة من 170 إلى 220 كلمة: حكاية، تقرير، برنامج إذاعي، نصيحة. أسئلة فيها سبب واستنتاج.",
+  "units": {
+    "b1_1.u01": {
+      "title_ar": "حكاية: يوم الامتحان",
+      "transcript": "Sami: I'll never forget my final exam at university. It happened in June, on the hottest day of the year.\nSami: At first, everything was fine. I had studied for weeks, and I felt ready. But when I arrived, I realised I had left my student card at home.\nSami: I was really nervous. Without the card, they wouldn't let me in. I called my brother, and he drove all the way across the city with it.\nSami: While I was waiting outside, I tried to stay calm. I read my notes again and again.\nSami: Suddenly, the doors opened, and the other students went in. I couldn't believe it. My brother still wasn't there.\nSami: After a while, a teacher came out and asked what was wrong. I explained, and she let me start the exam, as long as I showed my card later.\nSami: Twenty minutes later, my brother arrived, completely out of breath.\nSami: In the end, I passed with a very good grade. To be honest, I learned two lessons that day: check your bag the night before, and always thank your brother.",
+      "questions": [
+        {"q": "What had Sami forgotten?", "options": ["His student card", "His notes", "His pen"], "answer": 0},
+        {"q": "Why was the teacher's decision important?", "options": ["She let him start without the card.", "She gave him extra time.", "She called his brother."], "answer": 0},
+        {"q": "What does the ending suggest about Sami?", "options": ["He is grateful to his brother.", "He is angry with the teacher.", "He failed the exam."], "answer": 0}
+      ]
+    },
+    "b1_1.u02": {
+      "title_ar": "برنامج إذاعي: من الهواية إلى العمل",
+      "transcript": "Host: Today on \"Work Stories\", we're talking to Nour, who changed careers at thirty-five.\nNour: Thank you. I studied accounting at university and graduated in 2010. I worked in a bank for twelve years. The pay was good, but I wasn't happy.\nNour: I'd always loved drawing, so I taught myself graphic design in the evenings. I watched videos, practised every night, and picked it up quite quickly.\nHost: What made you choose to leave the bank?\nNour: The main reason was work-life balance. I was working long hours and never saw my children. Because of that, I decided to take a risk.\nNour: At first, it was hard. I didn't have much experience, so I worked for small shops for very little money to gain experience.\nNour: Now I've been working as a designer for three years, and I have my own clients.\nHost: Any advice for our listeners?\nNour: In my opinion, a career change isn't about age. It's about planning. Save some money first, and learn step by step.",
+      "questions": [
+        {"q": "Why did Nour leave the bank?", "options": ["She wanted a better work-life balance.", "The pay was bad.", "The bank closed."], "answer": 0},
+        {"q": "How did she gain experience at first?", "options": ["She worked for small shops for little money.", "She studied design at university.", "She worked for a big company."], "answer": 0},
+        {"q": "What is her main advice?", "options": ["Plan carefully and save money first.", "Change careers when you're young.", "Never take risks."], "answer": 0}
+      ]
+    },
+    "b1_1.u03": {
+      "title_ar": "تقرير سياحي: قرية في الجبال",
+      "transcript": "Reporter: If you want to see somewhere off the beaten track, this small village in the mountains of Jordan is worth visiting.\nReporter: We set off early from Amman, and after a long journey of three hours on narrow roads, we arrived just before lunch.\nReporter: The view was absolutely amazing. The houses are made of old stone, and there are olive trees everywhere.\nReporter: The locals were very friendly. A family invited us for lunch, and we ate the best maqluba I had ever tasted.\nReporter: There isn't a big hotel here, but there are small guest houses. Breakfast is included, and the rooms are clean and cheap.\nReporter: The only problem is transport. By the time we wanted to leave, the last bus had already left, so we had to stay another night. Honestly, we didn't mind.\nReporter: My advice: if I were you, I'd book a guest house before you go, and I'd plan to stay at least two nights. You should definitely try the local bread, too.",
+      "questions": [
+        {"q": "How long was the journey from Amman?", "options": ["Three hours", "One hour", "Thirty minutes"], "answer": 0},
+        {"q": "Why did they stay another night?", "options": ["The last bus had already left.", "They were ill.", "The hotel was full."], "answer": 0},
+        {"q": "What does 'we didn't mind' tell us?", "options": ["They were happy to stay longer.", "They were angry.", "They didn't notice."], "answer": 0}
+      ]
+    },
+    "b1_1.u04": {
+      "title_ar": "اجتماع أولياء الأمور: مشكلة الطريق",
+      "transcript": "Rana: Good evening, everyone. Thank you for coming. I'd like to talk about a problem that keeps happening outside our school.\nRana: Every morning, cars stop in front of the gate, and the road becomes very busy. As a result, the children have to walk between the cars. It's getting worse every week.\nRana: The main cause is simple: most parents drive to the gate because there's nowhere else to stop.\nRana: I'd like to suggest two solutions. First, why don't we use the empty land behind the mosque as a parking area? Parents could park there and walk two minutes to school.\nRana: Second, what if older students helped younger ones cross the road, with a teacher?\nRana: The good thing about the first idea is that it costs almost nothing. The downside is that some parents will say it's too far.\nRana: But if we don't do anything, someone will get hurt. It won't work unless everyone helps.\nRana: Let's vote tonight and start next week.",
+      "questions": [
+        {"q": "What is the main cause of the problem?", "options": ["Parents drive to the gate.", "There are too many students.", "The road is broken."], "answer": 0},
+        {"q": "What is the downside of the first idea?", "options": ["Some parents will think it's too far.", "It's expensive.", "The mosque doesn't agree."], "answer": 0},
+        {"q": "What does Rana want to happen tonight?", "options": ["A vote", "A party", "A meeting with the police"], "answer": 0}
+      ]
+    },
+    "b1_1.u05": {
+      "title_ar": "رسالة إلى نفسي بعد خمس سنوات",
+      "transcript": "Adam: Dear Adam, I'm writing this to you, my future self, five years from now.\nAdam: Right now, I'm thirty-two, and I work in a shop. But I've always wanted to be a nurse.\nAdam: My goal is to finish a nursing course in the next two years. The first step is to save enough money for the fees. I'm planning to save a little every month, as long as nothing unexpected happens.\nAdam: I'll definitely keep working in the shop while I study, at least at the beginning. I'll probably be very tired, but I know it's worth it.\nAdam: In the long run, I hope to work in a children's hospital. I might even study more one day and become a specialist. To be honest, I doubt I'll have much free time, but that's OK.\nAdam: If things don't go to plan, please don't give up. Try again, step by step.\nAdam: I hope you're reading this in a hospital uniform. Good luck.",
+      "questions": [
+        {"q": "What has Adam always wanted to be?", "options": ["A nurse", "A shop owner", "A teacher"], "answer": 0},
+        {"q": "What is the first step of his plan?", "options": ["Saving money for the fees", "Leaving his job", "Finding a hospital"], "answer": 0},
+        {"q": "What does Adam tell his future self to do if things go wrong?", "options": ["Not give up and try again", "Stay in the shop", "Choose another job"], "answer": 0}
+      ]
+    },
+    "b1_1.u06": {
+      "title_ar": "عمود نصائح: كيف تنام أفضل",
+      "transcript": "Huda: This week, a reader asked me: \"I always feel tired, but I can't sleep at night. What should I do?\"\nHuda: First of all, you're not alone. Many people don't get enough sleep, especially when they're stressed out.\nHuda: I used to have the same problem. I used to drink coffee in the evening and look at my phone in bed. Now I'm used to a different routine, and I feel much more energetic.\nHuda: Here's what works for me. Try going to bed at the same time every night, even at the weekend.\nHuda: It's a good idea to stop drinking coffee after lunch. I've also cut down on sugar in the evening.\nHuda: You ought to keep your phone in another room. I know it's easier said than done, but it really helps.\nHuda: Finally, try walking for twenty minutes every day. Exercise in moderation helps you sleep.\nHuda: Small changes make a big difference. Good luck, and sleep well!",
+      "questions": [
+        {"q": "What did Huda use to do in the evening?", "options": ["Drink coffee and look at her phone in bed", "Go running", "Read books"], "answer": 0},
+        {"q": "What does she say about keeping the phone in another room?", "options": ["It's hard but it really helps.", "It's easy.", "It doesn't help."], "answer": 0},
+        {"q": "What is the main message of the column?", "options": ["Small changes make a big difference.", "Sleep medicine is the best solution.", "Stop exercising."], "answer": 0}
+      ]
+    },
+    "b1_1.u07": {
+      "title_ar": "مراجعة تطبيق لتعلم الطبخ",
+      "transcript": "Ali: Today I'm reviewing an app called \"Kitchen Steps\". It's designed for people who can't cook at all, like me a year ago.\nAli: First you sign up with your email, then you choose your level. The app shows you a recipe step by step, with short videos. Just tap the screen when you finish each step.\nAli: One advantage is that it saves a lot of time. You don't need to search for recipes online. Another advantage is the shopping list: it tells you exactly what to buy.\nAli: However, there are some problems. The main drawback is that it needs the internet all the time, which is difficult when the power goes off.\nAli: Also, although the basic version is free, the best recipes cost money every month.\nAli: Personally, I mainly use it for quick dinners, and it's really handy. I can't imagine my kitchen without it now.\nAli: My rating: four out of five. Recommended, especially for beginners.",
+      "questions": [
+        {"q": "Who is the app designed for?", "options": ["People who can't cook", "Professional chefs", "Restaurant owners"], "answer": 0},
+        {"q": "What is the main drawback?", "options": ["It needs the internet all the time.", "It has no videos.", "It's only for desserts."], "answer": 0},
+        {"q": "What is Ali's overall opinion?", "options": ["It's useful, especially for beginners.", "It's useless.", "It's too expensive to use."], "answer": 0}
+      ]
+    },
+    "b1_1.u08": {
+      "title_ar": "ذكريات رمضان",
+      "transcript": "Mona: When I think of Ramadan, I remember my grandmother's house in Deir al-Balah.\nMona: Every evening, the whole family got together for iftar. My grandmother would cook for hours, and the smell of soup and fresh bread filled the street.\nMona: It's traditional to break the fast with dates and water, and then pray before the big meal. After dinner, we children would go out with lanterns and sing in the street.\nMona: People usually visit relatives during Ramadan, and it's celebrated by sharing food with neighbours. My grandmother would send a plate to every house near us.\nMona: Nowadays, things are different. Families are smaller, whereas life is busier. More and more people buy sweets instead of making them, and Ramadan isn't as simple as before.\nMona: But some things haven't changed. We still get together, we still share, and the smell of soup still brings back memories.\nMona: Ramadan means a lot to me, and I want my children to love it too.",
+      "questions": [
+        {"q": "What would Mona's grandmother do every day?", "options": ["Cook for hours and share food with neighbours", "Buy sweets", "Travel to visit relatives"], "answer": 0},
+        {"q": "How does Mona compare the past and now?", "options": ["Families are smaller and life is busier.", "Nothing has changed.", "Ramadan is simpler now."], "answer": 0},
+        {"q": "What hasn't changed, according to Mona?", "options": ["Families still get together and share.", "Grandmother still cooks.", "Children still sing with lanterns."], "answer": 0}
+      ]
+    }
+  }
+}

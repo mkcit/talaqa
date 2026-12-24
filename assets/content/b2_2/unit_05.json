@@ -1,0 +1,962 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_2.u05",
+  "stageId": "b2_2",
+  "order": 5,
+  "topic_ar": "الثقافة والهوية",
+  "goals_ar": [
+    "أصف عادات ثقافتي ومعانيها لمن لا يعرفها",
+    "أقارن بين الثقافات دون تعميم أو أحكام",
+    "أتحدث عن الهوية وما يبقى وما يتغيّر"
+  ],
+  "patterns": [
+    {
+      "id": "b2_2.u05.p1",
+      "name_ar": "الوصف العام مع التحفّظ",
+      "formula": "tend to + verb  ·  generally / on the whole  ·  It's common for ... to ...",
+      "explanation_ar": "نتجنب التعميم المطلق بكلمات تعني «غالباً» و«عموماً».",
+      "examples": [
+        "Palestinians tend to be very hospitable.",
+        "On the whole, families eat together on Fridays.",
+        "It's common for guests to bring sweets."
+      ]
+    },
+    {
+      "id": "b2_2.u05.p2",
+      "name_ar": "المقابلة بين ثقافتين",
+      "formula": "whereas ...  ·  while ...  ·  unlike ...",
+      "explanation_ar": "تربط بين أمرين مختلفين في جملة واحدة. unlike يتبعها اسم.",
+      "examples": [
+        "In my culture we eat late, whereas in Britain dinner is early.",
+        "While we greet with a kiss, they just shake hands.",
+        "Unlike my parents, I prefer small weddings."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_2.u05.c01",
+      "text_en": "In my culture, ...",
+      "meaning_ar": "في ثقافتي، ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u05/c01.opus",
+      "image": null,
+      "examples": [
+        "In my culture, the eldest son has special responsibilities."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c02",
+      "text_en": "We tend to ...",
+      "meaning_ar": "نميل إلى ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c02.opus",
+      "image": null,
+      "examples": [
+        "We tend to visit relatives every Friday."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c03",
+      "text_en": "It's common for ... to ...",
+      "meaning_ar": "من الشائع أن ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c03.opus",
+      "image": null,
+      "examples": [
+        "It's common for guests to stay for hours."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c04",
+      "text_en": "It's considered rude to ...",
+      "meaning_ar": "يُعتبر من قلة الأدب أن ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c04.opus",
+      "image": null,
+      "examples": [
+        "It's considered rude to refuse coffee."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c05",
+      "text_en": "It's a sign of respect.",
+      "meaning_ar": "إنها علامة احترام.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c05.opus",
+      "image": null,
+      "examples": [
+        "Standing up when an elder enters is a sign of respect."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c06",
+      "text_en": "whereas ...",
+      "meaning_ar": "بينما ...",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c06.opus",
+      "image": null,
+      "examples": [
+        "We eat lunch at three, whereas they eat at twelve."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c07",
+      "text_en": "Unlike ...",
+      "meaning_ar": "على عكس ...",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c07.opus",
+      "image": null,
+      "examples": [
+        "Unlike my brother, I love traditional music."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c08",
+      "text_en": "on the whole",
+      "meaning_ar": "على العموم",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c08.opus",
+      "image": null,
+      "examples": [
+        "On the whole, people here are very generous."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c09",
+      "text_en": "It varies from family to family.",
+      "meaning_ar": "يختلف من عائلة إلى أخرى.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c09.opus",
+      "image": null,
+      "examples": [
+        "Do all women cover their hair? It varies from family to family."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c10",
+      "text_en": "I wouldn't generalise.",
+      "meaning_ar": "لا أحب التعميم.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u05/c10.opus",
+      "image": null,
+      "examples": [
+        "Are all Arabs like that? I wouldn't generalise."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c11",
+      "text_en": "It's part of who I am.",
+      "meaning_ar": "إنه جزء من هويتي.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c11.opus",
+      "image": null,
+      "examples": [
+        "The olive harvest is part of who I am."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c12",
+      "text_en": "to keep traditions alive",
+      "meaning_ar": "يحافظ على التقاليد",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c12.opus",
+      "image": null,
+      "examples": [
+        "My grandmother works hard to keep traditions alive."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c13",
+      "text_en": "to pass something down",
+      "meaning_ar": "يورّث / ينقل للأجيال",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u05/c13.opus",
+      "image": null,
+      "examples": [
+        "This recipe was passed down from my great-grandmother."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c14",
+      "text_en": "a sense of belonging",
+      "meaning_ar": "إحساس بالانتماء",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u05/c14.opus",
+      "image": null,
+      "examples": [
+        "Living near family gives you a sense of belonging."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c15",
+      "text_en": "I've never thought of it that way.",
+      "meaning_ar": "لم أفكر في الأمر بهذه الطريقة من قبل.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c15.opus",
+      "image": null,
+      "examples": [
+        "Tea as a way to say welcome? I've never thought of it that way."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c16",
+      "text_en": "What's the meaning behind ...?",
+      "meaning_ar": "ما المعنى وراء ...؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c16.opus",
+      "image": null,
+      "examples": [
+        "What's the meaning behind the embroidery?"
+      ]
+    },
+    {
+      "id": "b2_2.u05.c17",
+      "text_en": "Is it the same everywhere?",
+      "meaning_ar": "هل هو نفسه في كل مكان؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u05/c17.opus",
+      "image": null,
+      "examples": [
+        "Is it the same everywhere in Palestine?"
+      ]
+    },
+    {
+      "id": "b2_2.u05.c18",
+      "text_en": "Where I come from, ...",
+      "meaning_ar": "من حيث أتيت، ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c18.opus",
+      "image": null,
+      "examples": [
+        "Where I come from, nobody eats alone."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c19",
+      "text_en": "It might seem strange, but ...",
+      "meaning_ar": "قد يبدو غريباً، لكن ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c19.opus",
+      "image": null,
+      "examples": [
+        "It might seem strange, but we shake the cup to say 'no more'."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c20",
+      "text_en": "That's interesting, because ...",
+      "meaning_ar": "هذا مثير للاهتمام، لأن ...",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u05/c20.opus",
+      "image": null,
+      "examples": [
+        "That's interesting, because we do the opposite."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c21",
+      "text_en": "the younger generation",
+      "meaning_ar": "الجيل الأصغر",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c21.opus",
+      "image": null,
+      "examples": [
+        "The younger generation prefers fast food."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c22",
+      "text_en": "Things are changing.",
+      "meaning_ar": "الأمور تتغير.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u05/c22.opus",
+      "image": null,
+      "examples": [
+        "Weddings used to last a week. Things are changing."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c23",
+      "text_en": "for that matter",
+      "meaning_ar": "وبالمثل / بل وحتى",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u05/c23.opus",
+      "image": null,
+      "examples": [
+        "Young people, and old people for that matter, love their phones."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c24",
+      "text_en": "What I mean by that is ...",
+      "meaning_ar": "ما أقصده بذلك هو ...",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c24.opus",
+      "image": null,
+      "examples": [
+        "It's 'complicated'. What I mean by that is there are many rules."
+      ]
+    },
+    {
+      "id": "b2_2.u05.c25",
+      "text_en": "How shall I put it?",
+      "meaning_ar": "كيف أعبّر عنها؟",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u05/c25.opus",
+      "image": null,
+      "examples": [
+        "How shall I put it? It's more than just food."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_2.u05.t1",
+      "title_ar": "القهوة في الضيافة",
+      "audio": "audio/b2_2/u05/t1.opus",
+      "durationSec": 110,
+      "transcript": "Emma: When I visited your family, they kept filling my coffee cup. I didn't know how to stop!\nHuda: Ha! It might seem strange, but in my culture, you shake the cup a little to say 'no more'. If you don't, we tend to keep pouring.\nEmma: That's interesting, because in England we just say 'No, thank you'.\nHuda: You can say that too, but it's considered rude to refuse the first cup. Offering coffee is a sign of respect. How shall I put it? It's more than just a drink. It's a way of saying 'you're welcome in my home'.\nEmma: I've never thought of it that way. Is it the same everywhere in Palestine?\nHuda: More or less, but it varies from family to family. Some people serve tea first, whereas others start with coffee.\nEmma: And the younger generation? Do they still follow these rules?\nHuda: On the whole, yes. Things are changing, but hospitality is part of who we are.",
+      "targetChunkIds": [
+        "b2_2.u05.c01",
+        "b2_2.u05.c02",
+        "b2_2.u05.c04",
+        "b2_2.u05.c06",
+        "b2_2.u05.c08",
+        "b2_2.u05.c09",
+        "b2_2.u05.c15",
+        "b2_2.u05.c17",
+        "b2_2.u05.c19",
+        "b2_2.u05.c20",
+        "b2_2.u05.c21",
+        "b2_2.u05.c22",
+        "b2_2.u05.c25"
+      ],
+      "questions": [
+        {
+          "q": "How can a guest refuse more coffee politely?",
+          "options": [
+            "By shaking the cup a little",
+            "By turning the cup over",
+            "By leaving the room"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does offering coffee mean, according to Huda?",
+          "options": [
+            "You're welcome in my home.",
+            "It's time to leave.",
+            "Please pay for the coffee."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Huda avoid generalising?",
+          "options": [
+            "She says it varies from family to family.",
+            "She refuses to answer.",
+            "She says everyone does the same."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u05.t2",
+      "title_ar": "التطريز والهوية",
+      "audio": "audio/b2_2/u05/t2.opus",
+      "durationSec": 120,
+      "transcript": "Rami: What's the meaning behind the embroidery on your mother's dress?\nNour: Each pattern tells you where a woman comes from. Unlike modern clothes, these dresses were like an ID card. Where I come from, near Hebron, the colours are mostly red.\nRami: So it's a kind of language.\nNour: Exactly. And it was passed down from mother to daughter. My grandmother taught my mother, and my mother taught me.\nRami: Do you think it's important to keep traditions alive?\nNour: Very. It gives me a sense of belonging, especially now, when so many people have lost their homes. It's part of who I am. What I mean by that is, when I wear it, I feel connected to my grandmother's village.\nRami: Is it common for young women to wear it today?\nNour: At weddings and on national days, yes. In daily life, not so much. But I wouldn't generalise. Some of my friends wear modern clothes with embroidery, and for that matter, so do some men!",
+      "targetChunkIds": [
+        "b2_2.u05.c07",
+        "b2_2.u05.c10",
+        "b2_2.u05.c11",
+        "b2_2.u05.c12",
+        "b2_2.u05.c14",
+        "b2_2.u05.c16",
+        "b2_2.u05.c18",
+        "b2_2.u05.c23",
+        "b2_2.u05.c24"
+      ],
+      "questions": [
+        {
+          "q": "Why does Nour compare the dresses to an ID card?",
+          "options": [
+            "The patterns show where a woman comes from.",
+            "They were used at borders.",
+            "They have names written on them."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why is the tradition especially important to Nour now?",
+          "options": [
+            "She sells the dresses.",
+            "It gives a sense of belonging when many have lost their homes.",
+            "It's fashionable."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Nour say about young people today?",
+          "options": [
+            "Everyone wears it every day.",
+            "Many wear it on special days, and some mix it with modern clothes.",
+            "Nobody wears it anymore."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u05.t3",
+      "title_ar": "مقال رأي مسموع: هل نحن ما نأكل؟",
+      "audio": "audio/b2_2/u05/t3.opus",
+      "durationSec": 79,
+      "transcript": "Sara: Whenever I meet someone from another country, the first question I'm asked is, \"What's typical Palestinian food?\" It's a simple question, but it's never had a simple answer for me.\nSara: Where I come from, food isn't just something you eat. It's a way of keeping traditions alive. The way my grandmother rolled vine leaves, quickly and tightly, was passed down to her from her mother, and to me from her. When I make them today, I'm not following a recipe; I'm remembering a kitchen I've never seen.\nSara: At the same time, I wouldn't generalise. Food in Gaza tends to be spicier than in the north, whereas families in the hills cook more with olive oil and wild herbs. Some dishes, like maqluba, are shared everywhere. Others vary from village to village, and every family is convinced that theirs is the only correct version!\nSara: The younger generation, of course, eats burgers and pizza, and for that matter, so do I. Things are changing, and that's not necessarily a bad thing. Cultures that never change don't survive.\nSara: But I've noticed something. When people are far from home, they go back to their grandmother's dishes. In difficult times, a plate of familiar food gives you a sense of belonging that nothing else can. So maybe we aren't exactly what we eat. But what we eat certainly reminds us who we are.",
+      "targetChunkIds": [
+        "b2_2.u05.c06",
+        "b2_2.u05.c10",
+        "b2_2.u05.c14",
+        "b2_2.u05.c18",
+        "b2_2.u05.c21",
+        "b2_2.u05.c22",
+        "b2_2.u05.c23"
+      ],
+      "questions": [
+        {
+          "q": "What does Sara mean by 'remembering a kitchen I've never seen'?",
+          "options": [
+            "Her cooking connects her to earlier generations.",
+            "She has forgotten her kitchen.",
+            "She cooks in other people's homes."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Sara avoid generalising?",
+          "options": [
+            "She says all Palestinians eat the same.",
+            "She avoids talking about food.",
+            "She describes regional and family differences."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is her view of change?",
+          "options": [
+            "Change destroys culture.",
+            "Change isn't necessarily bad; cultures need it to survive.",
+            "Young people should stop eating burgers."
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "vine leaves",
+          "ar": "ورق العنب"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_2.u05.s1",
+      "persona": "Emma, a British volunteer visiting your home for the first time",
+      "setting_ar": "متطوعة بريطانية تزور بيتك وتسأل عن العادات.",
+      "learnerGoal_ar": "اشرح لها عادتين ومعانيهما، وقارن بثقافتها دون تعميم، وأجب عن أسئلتها.",
+      "targetChunkIds": [
+        "b2_2.u05.c01",
+        "b2_2.u05.c02",
+        "b2_2.u05.c04",
+        "b2_2.u05.c05",
+        "b2_2.u05.c06",
+        "b2_2.u05.c19",
+        "b2_2.u05.c17"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Off the top of my head, ...",
+          "meaning_ar": "دون تفكير طويل، ..."
+        },
+        {
+          "text_en": "If only ...",
+          "meaning_ar": "ليت ..."
+        },
+        {
+          "text_en": "One option would be to ...",
+          "meaning_ar": "أحد الخيارات هو أن ..."
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u05.s2",
+      "persona": "Rami, a journalist writing about identity among young people",
+      "setting_ar": "صحفي يسألك عن الهوية والتقاليد عند الشباب.",
+      "learnerGoal_ar": "تحدث عما تعنيه لك تقاليد معينة، وما الذي يتغير ولماذا، وما يجب الحفاظ عليه.",
+      "targetChunkIds": [
+        "b2_2.u05.c11",
+        "b2_2.u05.c12",
+        "b2_2.u05.c13",
+        "b2_2.u05.c14",
+        "b2_2.u05.c21",
+        "b2_2.u05.c22",
+        "b2_2.u05.c24"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "In other words, ...",
+          "meaning_ar": "بعبارة أخرى، ..."
+        },
+        {
+          "text_en": "It's worth a try.",
+          "meaning_ar": "يستحق التجربة."
+        },
+        {
+          "text_en": "Can we agree on ...?",
+          "meaning_ar": "هل نتفق على ...؟"
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u05.s3",
+      "persona": "Sam, a foreign colleague who makes a generalisation about Arabs",
+      "setting_ar": "زميل أجنبي يعمّم حكماً عن العرب.",
+      "learnerGoal_ar": "صحّح التعميم بلباقة، وقدّم أمثلة على التنوع، واسأله عن ثقافته وقارن بينهما.",
+      "targetChunkIds": [
+        "b2_2.u05.c10",
+        "b2_2.u05.c09",
+        "b2_2.u05.c08",
+        "b2_2.u05.c07",
+        "b2_2.u05.c18",
+        "b2_2.u05.c20",
+        "b2_2.u05.c25"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'm no expert, but ...",
+          "meaning_ar": "لست خبيراً، لكن ..."
+        },
+        {
+          "text_en": "In other words, ...",
+          "meaning_ar": "بعبارة أخرى، ..."
+        },
+        {
+          "text_en": "One option would be to ...",
+          "meaning_ar": "أحد الخيارات هو أن ..."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_2.u05.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b2_2.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u05.c01",
+            "b2_2.u05.c02",
+            "b2_2.u05.c04",
+            "b2_2.u05.c06",
+            "b2_2.u05.c08"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_2.u05.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a tradition from your culture.",
+            "What's the meaning behind it?",
+            "Is it the same everywhere?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b2_2.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u05.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u05.c09",
+            "b2_2.u05.c15",
+            "b2_2.u05.c17",
+            "b2_2.u05.c19",
+            "b2_2.u05.c20"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What is considered rude in your culture but normal elsewhere?",
+            "Why?",
+            "Have you seen a misunderstanding because of it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u05.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b2_2.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u05.c21",
+            "b2_2.u05.c22",
+            "b2_2.u05.c25",
+            "b2_2.u05.c07",
+            "b2_2.u05.c10"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_2.u05.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Which traditions do you want to pass down to your children?",
+            "Why those?",
+            "Which ones would you let go?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b2_2.u05.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u05.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u05.c11",
+            "b2_2.u05.c12",
+            "b2_2.u05.c14",
+            "b2_2.u05.c16",
+            "b2_2.u05.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How is the younger generation different from yours?",
+            "Is it better or worse?",
+            "I wouldn't generalise; would you?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u05.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Talk about a tradition that is important to your identity: what it is, what it means and whether it is changing."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What gives you a sense of belonging?",
+            "Has it changed over time?",
+            "What is part of who you are?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u05.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u05.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u05.c23",
+            "b2_2.u05.c24",
+            "b2_2.u05.c03",
+            "b2_2.u05.c05",
+            "b2_2.u05.c13"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Compare a wedding in your culture with one in another country you know.",
+            "Use 'whereas' and 'unlike'.",
+            "What surprised you?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_2.u05.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_2.u05.task",
+    "type": "final",
+    "prompt_ar": "تشارك في لقاء ثقافي مع طلاب من بلدان مختلفة. عرّف بعادتين من ثقافتك ومعانيهما، وقارنهما بثقافة أحد الحاضرين دون تعميم، وتحدث عما يتغير عند الجيل الجديد، ثم صحّح سوء فهم يطرحه أحدهم بلباقة.",
+    "prompt_en": "You're at a cultural meeting with students from different countries. Present two customs from your culture and their meaning, compare them with another participant's culture without generalising, talk about what's changing with the younger generation and tactfully correct a misunderstanding someone raises.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_2.u05.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر عادة دون معنى.",
+            "2": "وصف عادتين دون مقارنة أو بتعميم.",
+            "3": "وصف العادتين ومعانيهما وقارن دون تعميم.",
+            "4": "وصف العادتين بعمق، وقارن بأدوات المقابلة دون تعميم، وتحدث عن التغير، وصحّح سوء الفهم بلباقة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات تقطع الأفكار المجردة.",
+            "2": "كلام متصل في المألوف ومتقطع في المجرد.",
+            "3": "كلام متصل حتى في المجرد مع توقفات قليلة للبحث عن الكلمة.",
+            "4": "كلام متدفق ومنظم بإشارات انتقال، والتوقفات طبيعية."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تعيق فهم الأفكار.",
+            "2": "أخطاء متكررة في التراكيب المعقدة.",
+            "3": "التراكيب المعقدة صحيحة غالباً مع أخطاء في الشرط الثالث والتخمين في الماضي.",
+            "4": "تحكّم جيد في التخمين والشرط والتوكيد، وأخطاء نادرة لا تعيق."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع الأسئلة.",
+            "2": "يجيب دون أن يبني على كلام غيره.",
+            "3": "يتفاعل ويبني على كلام غيره ويطلب التوضيح.",
+            "4": "يدير الحوار بلباقة: يلخّص ويوجّه ويتعامل مع الاعتراض ويغيّر الأسلوب حسب الموقف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "لتجنب التعميم استعمل tend to و on the whole و It varies بدل all و always. وفي المقارنة استعمل whereas بين جملتين، و unlike قبل اسم: Unlike my parents، لا Unlike my parents do."
+}

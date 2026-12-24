@@ -99,7 +99,12 @@ def main(catalog_path, model_dir, out_dir):
         return s
 
     items, measured, kept = {}, {}, set()
+    unit = None
     for i, item in enumerate(catalog, 1):
+        # المقاطع تُعاد في النص الكامل للوحدة نفسها فقط: نفرّغ الذاكرة عند كل وحدة جديدة.
+        if item["unitId"] != unit:
+            unit = item["unitId"]
+            cache.clear()
         prof = profiles["stages"][item["stageCode"]]
         lines = item["lines"]
         entry, wpm = {}, {}
@@ -144,6 +149,10 @@ def main(catalog_path, model_dir, out_dir):
         if item["kind"] == "segment":
             items.setdefault(re.sub(r"\s+", " ", lines[0]["text"].strip()), entry)
 
+    if os.environ.get("TTS_PARTIAL") == "1":
+        # عامل من عدة عمال على أجزاء الفهرس: لا حذف ولا بيان، يكتبهما تشغيل أخير على الفهرس كاملاً.
+        print("partial run done:", len(items), "keys")
+        return
     for d in (out_dir, os.path.join(HERE, "measure")):
         for root, _, files in os.walk(d):
             for f in files:

@@ -1,0 +1,77 @@
+{
+  "_doc": "A2: نصوص ثالثة من 120 إلى 150 كلمة، بأنواع مختلفة (بودكاست، مدونة، مقابلة إذاعية، وصفة، قصة). الأسئلة بالإنجليزية.",
+  "units": {
+    "a2_1.u01": {
+      "title_ar": "بودكاست: ضيفة الحلقة تعرّف بنفسها",
+      "transcript": "Host: Welcome to our podcast, \"New Voices\". Today's guest is Rana. Rana, tell us about yourself.\nRana: Thank you! Let me introduce myself. My name is Rana, and I'm from Khan Younis, but I live in Gaza City now.\nRana: I work as a pharmacist in a small pharmacy. I'm married with two children, a boy and a girl.\nRana: In my free time, I really like reading and cooking. I'm not very good at sport, but I walk every evening.\nRana: I'm learning English because many of the medicines have English instructions, and I want to understand them well.\nHost: That's a great reason. Is it difficult?\nRana: Speaking is hard for me, but I practise every day.",
+      "questions": [
+        {"q": "Where does Rana live now?", "options": ["In Gaza City", "In Khan Younis", "In Rafah"], "answer": 0},
+        {"q": "Why is she learning English?", "options": ["To understand medicine instructions", "To travel", "For her children's school"], "answer": 0},
+        {"q": "What is difficult for her?", "options": ["Speaking", "Reading", "Writing"], "answer": 0}
+      ]
+    },
+    "a2_1.u02": {
+      "title_ar": "مدونة: عائلتي الكبيرة",
+      "transcript": "Karim: I come from a big family. There are seven of us, and I'm the oldest.\nKarim: My brother Sami is two years younger than me. We get on very well, but we don't see each other often because he lives in Qatar now.\nKarim: My sister Huda takes after our mother: she's kind and very organised. At the moment, she's studying medicine.\nKarim: My youngest brother, Ali, is looking for a job. He's very good with computers.\nKarim: Every Friday, we usually get together at my parents' house with our uncles and cousins. It's noisy, but I love it.\nKarim: Next month, my cousin Adam is getting married, so the whole family is busy. Family is very important to me.",
+      "questions": [
+        {"q": "Why doesn't Karim see Sami often?", "options": ["Sami lives in Qatar.", "They don't get on.", "Sami is always busy."], "answer": 0},
+        {"q": "Who does Huda take after?", "options": ["Her mother", "Her father", "Her uncle"], "answer": 0},
+        {"q": "What is happening next month?", "options": ["Adam's wedding", "Huda's graduation", "A family trip"], "answer": 0}
+      ]
+    },
+    "a2_1.u03": {
+      "title_ar": "مقابلة إذاعية: ممرضة ليلية",
+      "transcript": "Host: Mona, you work at the hospital. What does your job involve?\nMona: I'm a nurse, and I've worked there for eight years. I'm responsible for the children's ward at night.\nMona: I work full-time, three nights a week. I have to check every child and give them their medicine.\nHost: Is it stressful?\nMona: Yes, it's quite stressful, and I work long hours. Sometimes I don't sleep much.\nHost: What's the best part?\nMona: The best part is when a sick child goes home happy. The worst part is the long nights in winter.\nMona: My colleagues are wonderful, and my boss is fair. I really enjoy my job.",
+      "questions": [
+        {"q": "How long has Mona worked at the hospital?", "options": ["Eight years", "Three years", "Eighteen years"], "answer": 0},
+        {"q": "How often does she work?", "options": ["Three nights a week", "Every night", "Only at the weekend"], "answer": 0},
+        {"q": "What is the best part of her job?", "options": ["When a sick child goes home happy", "The long nights", "The money"], "answer": 0}
+      ]
+    },
+    "a2_1.u04": {
+      "title_ar": "يوم طالب جامعي",
+      "transcript": "Ahmad: I'm a university student, and on weekdays I'm always in a hurry.\nAhmad: I usually get up at six. The first thing I do is pray. Then I have a quick breakfast.\nAhmad: After having breakfast, I take the bus to the university. It takes me about forty minutes.\nAhmad: I have lectures in the morning, and I study in the library in the afternoon.\nAhmad: I get home at five. After that, I have a short nap, and then I help my father in his shop.\nAhmad: I go to the gym twice a week, and I hardly ever watch TV.\nAhmad: Finally, I read a little before going to bed. At the weekend, I sleep late!",
+      "questions": [
+        {"q": "How long does the bus take?", "options": ["About forty minutes", "Four minutes", "Fourteen minutes"], "answer": 0},
+        {"q": "What does Ahmad do after his nap?", "options": ["He helps his father in the shop.", "He goes to the gym.", "He watches TV."], "answer": 0},
+        {"q": "What is different at the weekend?", "options": ["He sleeps late.", "He works all day.", "He goes to lectures."], "answer": 0}
+      ]
+    },
+    "a2_1.u05": {
+      "title_ar": "فيديو وصفة: سلطة فتوش",
+      "transcript": "Huda: Hello, and welcome back to my kitchen! Today, we're making fattoush. It's quick, healthy, and it tastes delicious.\nHuda: You need two tomatoes, one cucumber, a few onions, some mint, and a little bread.\nHuda: First, cut the vegetables into small pieces. Then toast the bread for five minutes, and break it into small pieces.\nHuda: After that, add a little salt, some lemon juice and olive oil.\nHuda: How much oil do we need? Not a lot: about two spoons.\nHuda: Finally, mix everything and add the bread at the end, so it stays crunchy.\nHuda: I prefer fattoush to other salads because it's so fresh. Help yourself!",
+      "questions": [
+        {"q": "How long do you toast the bread?", "options": ["Five minutes", "Fifteen minutes", "One minute"], "answer": 0},
+        {"q": "How much oil does Huda add?", "options": ["About two spoons", "A cup", "No oil"], "answer": 0},
+        {"q": "Why do you add the bread at the end?", "options": ["So it stays crunchy", "So it gets soft", "Because it's hot"], "answer": 0}
+      ]
+    },
+    "a2_1.u06": {
+      "title_ar": "قصة: هدية لأمي",
+      "transcript": "Sara: Last week, I wanted to buy a present for my mother's birthday. I went to a clothes shop in the city centre.\nSara: The shop assistant asked, \"Can I help you?\" I said, \"I'm looking for a scarf for my mother.\"\nSara: She showed me a beautiful green scarf, but it was a bit expensive: seventy shekels. I asked, \"Is there a discount?\" She said, \"Not today, sorry.\"\nSara: Then I saw a blue one. It was cheaper than the green one, only fifty shekels, and it was good quality.\nSara: I paid by card and asked for a receipt, so my mother can exchange it.\nSara: She loved it. Blue really suits her!",
+      "questions": [
+        {"q": "Why didn't Sara buy the green scarf?", "options": ["It was expensive.", "It didn't suit her mother.", "It was broken."], "answer": 0},
+        {"q": "How much was the blue scarf?", "options": ["Fifty shekels", "Seventy shekels", "Fifteen shekels"], "answer": 0},
+        {"q": "Why did Sara ask for a receipt?", "options": ["So her mother can exchange it", "To get a discount", "For her boss"], "answer": 0}
+      ]
+    },
+    "a2_1.u07": {
+      "title_ar": "شقة للإيجار",
+      "transcript": "Rami: Hello. I'm calling about the flat for rent. I'm Rami, the owner. Let me tell you about it.\nRami: The flat is on the ground floor of a quiet building, near the market and opposite a school.\nRami: There are two bedrooms, a living room, a kitchen and a bathroom. The living room gets a lot of light, and there's a small garden behind the kitchen.\nRami: It's quite small, but cosy. The kitchen is new, but the bathroom door needs fixing. I'm going to fix it next week.\nRami: The rent is five hundred shekels a month.\nRami: You can see it on Saturday morning. Call me back. Thank you!",
+      "questions": [
+        {"q": "Which floor is the flat on?", "options": ["The ground floor", "The second floor", "The top floor"], "answer": 0},
+        {"q": "What needs fixing?", "options": ["The bathroom door", "The kitchen", "The garden"], "answer": 0},
+        {"q": "When can you see the flat?", "options": ["On Saturday morning", "Tonight", "Next month"], "answer": 0}
+      ]
+    },
+    "a2_1.u08": {
+      "title_ar": "رسالة صوتية: تغيير موعد",
+      "transcript": "Lina: Hi Omar, it's Lina. I'm sorry, but I have a problem with our meeting on Thursday.\nLina: I'm meeting my manager on Thursday morning, and in the afternoon I'm going to visit my mother in hospital.\nLina: Can we make it another day? How about Saturday? I'm free in the morning, after ten.\nLina: Shall we say eleven o'clock, at the café next to the library? If Saturday doesn't work for you, we can put it off until next week.\nLina: Please send me a message and tell me what suits you.\nLina: And don't worry, I'm going to bring the project notes. See you soon!",
+      "questions": [
+        {"q": "Why can't Lina meet on Thursday?", "options": ["She's meeting her manager and visiting her mother.", "She's travelling.", "She's ill."], "answer": 0},
+        {"q": "What time does she suggest on Saturday?", "options": ["Eleven o'clock", "Ten o'clock", "Two o'clock"], "answer": 0},
+        {"q": "What is she going to bring?", "options": ["The project notes", "Her laptop", "Some coffee"], "answer": 0}
+      ]
+    }
+  }
+}

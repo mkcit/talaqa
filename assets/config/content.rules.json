@@ -5,7 +5,7 @@
     "max": 35
   },
   "patternsPerUnit": 2,
-  "inputTextsPerUnit": 2,
+  "inputTextsPerUnit": 3,
   "scenariosPerUnit": 3,
   "lessonsPerUnit": 6,
   "lessonMinutes": 40,

@@ -1,0 +1,986 @@
+{
+  "schemaVersion": 1,
+  "id": "b1_2.u05",
+  "stageId": "b1_2",
+  "order": 5,
+  "topic_ar": "الضيافة والطبخ",
+  "goals_ar": [
+    "أستضيف ضيفاً وأقدّم له بلباقة",
+    "أشرح طريقة تحضير طبق خطوة بخطوة",
+    "أمدح الطعام وأعتذر عن رفض شيء بأدب"
+  ],
+  "patterns": [
+    {
+      "id": "b1_2.u05.p1",
+      "name_ar": "وصف طريقة التحضير",
+      "formula": "First, ...  ·  Once it's ..., add ...  ·  Leave it for ...  ·  It's made with ...",
+      "explanation_ar": "في الوصفة نستعمل الأمر مع روابط الترتيب، و It's made with للمكونات (مبني للمجهول).",
+      "examples": [
+        "First, chop the onions.",
+        "Once the water boils, add the rice.",
+        "Maqluba is made with rice, vegetables and meat."
+      ]
+    },
+    {
+      "id": "b1_2.u05.p2",
+      "name_ar": "العرض والقبول والرفض",
+      "formula": "Would you like ...?  ·  Help yourself.  ·  I'd love some.  ·  I'm fine, thanks.",
+      "explanation_ar": "Help yourself تعني «تفضل وخذ بنفسك». والرفض المهذب يأتي مع شكر وسبب.",
+      "examples": [
+        "Would you like some more tea?",
+        "Please help yourself to the salad.",
+        "I'm fine, thanks. I'm really full."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b1_2.u05.c01",
+      "text_en": "Make yourself at home.",
+      "meaning_ar": "البيت بيتك.",
+      "function": "greeting",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u05/c01.opus",
+      "image": null,
+      "examples": [
+        "Come in, come in. Make yourself at home."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c02",
+      "text_en": "Would you like something to drink?",
+      "meaning_ar": "هل تحب أن تشرب شيئاً؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u05/c02.opus",
+      "image": null,
+      "examples": [
+        "Please sit down. Would you like something to drink?"
+      ]
+    },
+    {
+      "id": "b1_2.u05.c03",
+      "text_en": "Help yourself.",
+      "meaning_ar": "تفضّل وخذ بنفسك.",
+      "function": "request",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u05/c03.opus",
+      "image": null,
+      "examples": [
+        "The food is on the table. Help yourself."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c04",
+      "text_en": "I'd love some.",
+      "meaning_ar": "يسعدني بعضه.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u05/c04.opus",
+      "image": null,
+      "examples": [
+        "Mint tea? I'd love some."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c05",
+      "text_en": "I'm fine, thanks.",
+      "meaning_ar": "شكراً، لا أريد.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u05/c05.opus",
+      "image": null,
+      "examples": [
+        "More rice? I'm fine, thanks."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c06",
+      "text_en": "I'm really full.",
+      "meaning_ar": "أنا شبعان جداً.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u05/c06.opus",
+      "image": null,
+      "examples": [
+        "It was delicious, but I'm really full."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c07",
+      "text_en": "This is delicious!",
+      "meaning_ar": "هذا لذيذ جداً!",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u05/c07.opus",
+      "image": null,
+      "examples": [
+        "Mmm, this is delicious! What's in it?"
+      ]
+    },
+    {
+      "id": "b1_2.u05.c08",
+      "text_en": "What's in it?",
+      "meaning_ar": "ما مكوناته؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u05/c08.opus",
+      "image": null,
+      "examples": [
+        "This soup is amazing. What's in it?"
+      ]
+    },
+    {
+      "id": "b1_2.u05.c09",
+      "text_en": "It's made with ...",
+      "meaning_ar": "يُصنع من ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u05/c09.opus",
+      "image": null,
+      "examples": [
+        "It's made with lentils and cumin."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c10",
+      "text_en": "Could you give me the recipe?",
+      "meaning_ar": "هل تعطيني الوصفة؟",
+      "function": "request",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u05/c10.opus",
+      "image": null,
+      "examples": [
+        "I love it. Could you give me the recipe?"
+      ]
+    },
+    {
+      "id": "b1_2.u05.c11",
+      "text_en": "First, ...",
+      "meaning_ar": "أولاً، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u05/c11.opus",
+      "image": null,
+      "examples": [
+        "First, wash the rice."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c12",
+      "text_en": "Once it's ...",
+      "meaning_ar": "بمجرد أن يصبح ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_2/u05/c12.opus",
+      "image": null,
+      "examples": [
+        "Once it's golden, add the tomatoes."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c13",
+      "text_en": "Leave it for ...",
+      "meaning_ar": "اتركه لمدة ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u05/c13.opus",
+      "image": null,
+      "examples": [
+        "Leave it for twenty minutes on a low heat."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c14",
+      "text_en": "a pinch of salt",
+      "meaning_ar": "رشة ملح",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u05/c14.opus",
+      "image": null,
+      "examples": [
+        "Add a pinch of salt and some pepper."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c15",
+      "text_en": "until it's soft",
+      "meaning_ar": "حتى يطرى",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u05/c15.opus",
+      "image": null,
+      "examples": [
+        "Cook the rice until it's soft."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c16",
+      "text_en": "Don't let it burn.",
+      "meaning_ar": "لا تدعه يحترق.",
+      "function": "advice",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u05/c16.opus",
+      "image": null,
+      "examples": [
+        "Stir it all the time. Don't let it burn."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c17",
+      "text_en": "The secret is ...",
+      "meaning_ar": "السر هو ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u05/c17.opus",
+      "image": null,
+      "examples": [
+        "The secret is fresh lemon juice."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c18",
+      "text_en": "Thank you for having me.",
+      "meaning_ar": "شكراً لاستضافتي.",
+      "function": "closing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u05/c18.opus",
+      "image": null,
+      "examples": [
+        "What a lovely evening. Thank you for having me."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c19",
+      "text_en": "You shouldn't have!",
+      "meaning_ar": "ما كان عليك أن تتعب نفسك!",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_2/u05/c19.opus",
+      "image": null,
+      "examples": [
+        "Flowers for me? You shouldn't have!"
+      ]
+    },
+    {
+      "id": "b1_2.u05.c20",
+      "text_en": "I hope you like it.",
+      "meaning_ar": "أتمنى أن يعجبك.",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u05/c20.opus",
+      "image": null,
+      "examples": [
+        "I made it myself. I hope you like it."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c21",
+      "text_en": "Is there anything you don't eat?",
+      "meaning_ar": "هل هناك شيء لا تأكله؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u05/c21.opus",
+      "image": null,
+      "examples": [
+        "Before I cook, is there anything you don't eat?"
+      ]
+    },
+    {
+      "id": "b1_2.u05.c22",
+      "text_en": "I'm not keen on ...",
+      "meaning_ar": "لا أحب كثيراً ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u05/c22.opus",
+      "image": null,
+      "examples": [
+        "I'm not keen on spicy food."
+      ]
+    },
+    {
+      "id": "b1_2.u05.c23",
+      "text_en": "How long does it take to make?",
+      "meaning_ar": "كم يستغرق تحضيره؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u05/c23.opus",
+      "image": null,
+      "examples": [
+        "It looks hard. How long does it take to make?"
+      ]
+    },
+    {
+      "id": "b1_2.u05.c24",
+      "text_en": "Sorry, how much did you say?",
+      "meaning_ar": "عفواً، كم قلت؟",
+      "function": "repair",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u05/c24.opus",
+      "image": null,
+      "examples": [
+        "Sorry, how much did you say? Two cups?"
+      ]
+    },
+    {
+      "id": "b1_2.u05.c25",
+      "text_en": "Let me see ...",
+      "meaning_ar": "دعني أرى ...",
+      "function": "time_gaining",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u05/c25.opus",
+      "image": null,
+      "examples": [
+        "The recipe? Let me see... I never measure!"
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b1_2.u05.t1",
+      "title_ar": "ضيف على العشاء",
+      "audio": "audio/b1_2/u05/t1.opus",
+      "durationSec": 80,
+      "transcript": "Mona: Welcome! Come in. Make yourself at home.\nAdam: Thank you. These are for you.\nMona: Flowers! You shouldn't have! Would you like something to drink?\nAdam: Some tea would be nice.\nMona: Here you are. Dinner is ready. It's maqluba. I hope you like it. Is there anything you don't eat?\nAdam: No, I eat everything. I'm just not keen on very spicy food.\nMona: Don't worry. Please, help yourself.\nAdam: This is delicious! What's in it?\nMona: It's made with rice, aubergine, chicken and lots of spices. More?\nAdam: I'd love some... Thank you, but now I'm fine, thanks. I'm really full.\nMona: There's dessert, too!\nAdam: Thank you for having me. It was a wonderful evening.",
+      "targetChunkIds": [
+        "b1_2.u05.c01",
+        "b1_2.u05.c02",
+        "b1_2.u05.c03",
+        "b1_2.u05.c04",
+        "b1_2.u05.c05",
+        "b1_2.u05.c06",
+        "b1_2.u05.c07",
+        "b1_2.u05.c08",
+        "b1_2.u05.c09",
+        "b1_2.u05.c18",
+        "b1_2.u05.c19",
+        "b1_2.u05.c20",
+        "b1_2.u05.c21"
+      ],
+      "questions": [
+        {
+          "q": "What did Adam bring?",
+          "options": [
+            "Flowers",
+            "Sweets",
+            "A cake"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What kind of food isn't Adam keen on?",
+          "options": [
+            "Very spicy food",
+            "Chicken",
+            "Rice"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does 'You shouldn't have!' show?",
+          "options": [
+            "Mona didn't like the flowers.",
+            "Mona is angry.",
+            "Mona is happy and surprised by the gift."
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "aubergine",
+          "ar": "باذنجان"
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u05.t2",
+      "title_ar": "وصفة الشوربة",
+      "audio": "audio/b1_2/u05/t2.opus",
+      "durationSec": 80,
+      "transcript": "Karim: Your lentil soup is the best. Could you give me the recipe?\nHuda: It's easy. Let me see... First, chop two onions and fry them in a little oil. Once it's all golden, add two cups of red lentils and six cups of water.\nKarim: Sorry, how much did you say? Six cups?\nHuda: Six. Then add cumin, a pinch of salt and some pepper. Leave it for about thirty minutes on a low heat, until it's soft. Stir it sometimes. Don't let it burn.\nKarim: How long does it take to make, then?\nHuda: About forty minutes. The secret is fresh lemon juice at the end, and good bread.\nKarim: I'm going to try it tonight!",
+      "targetChunkIds": [
+        "b1_2.u05.c10",
+        "b1_2.u05.c11",
+        "b1_2.u05.c12",
+        "b1_2.u05.c13",
+        "b1_2.u05.c14",
+        "b1_2.u05.c15",
+        "b1_2.u05.c16",
+        "b1_2.u05.c17",
+        "b1_2.u05.c23",
+        "b1_2.u05.c24",
+        "b1_2.u05.c25"
+      ],
+      "questions": [
+        {
+          "q": "How many cups of water are in the soup?",
+          "options": [
+            "Six",
+            "Four",
+            "Two"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Huda's secret?",
+          "options": [
+            "Fresh lemon juice and good bread",
+            "Cooking it for two hours",
+            "A lot of salt"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How long does the soup take in total?",
+          "options": [
+            "About forty minutes",
+            "About ten minutes",
+            "About two hours"
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "chop",
+          "ar": "يقطّع"
+        },
+        {
+          "en": "lentils",
+          "ar": "عدس"
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u05.t3",
+      "title_ar": "برنامج طبخ: المسخّن",
+      "audio": "audio/b1_2/u05/t3.opus",
+      "durationSec": 61,
+      "transcript": "Host: Welcome back to \"Kitchen Stories\". Today we're making musakhan, a dish that's made with chicken, onions, bread and lots of sumac. My grandmother used to make it every olive season, when the new oil was ready.\nHost: First, cut a big chicken into four pieces and cook it in water with salt, pepper and cardamom. Leave it for about forty minutes, until it's soft.\nHost: While the chicken is cooking, slice six large onions. Yes, six! The secret is the onions. Cook them slowly in a lot of olive oil. Don't let them burn. Once they're soft and sweet, add three big spoons of sumac and a pinch of salt.\nHost: Now take the flat bread, put some onions on each piece, and put the chicken on top. Bake everything in the oven for fifteen minutes.\nHost: Musakhan is a dish for sharing, so everyone eats from the same plate, with their hands. When guests come, tell them, \"Help yourself!\" And if they say they're really full, don't believe them the first time!",
+      "targetChunkIds": [
+        "b1_2.u05.c03",
+        "b1_2.u05.c11",
+        "b1_2.u05.c13",
+        "b1_2.u05.c14",
+        "b1_2.u05.c15",
+        "b1_2.u05.c17"
+      ],
+      "questions": [
+        {
+          "q": "When did the host's grandmother use to make musakhan?",
+          "options": [
+            "Every Friday",
+            "Only at weddings",
+            "Every olive season"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the secret of the dish?",
+          "options": [
+            "The onions, cooked slowly in olive oil",
+            "The type of chicken",
+            "A lot of water"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does the joke at the end mean?",
+          "options": [
+            "You should stop offering food.",
+            "Guests are never full.",
+            "Hosts usually offer food again, even after guests refuse."
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "sumac",
+          "ar": "سمّاق"
+        },
+        {
+          "en": "cardamom",
+          "ar": "هيل"
+        },
+        {
+          "en": "olive season",
+          "ar": "موسم الزيتون"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b1_2.u05.s1",
+      "persona": "Adam, a polite guest visiting your home for the first time",
+      "setting_ar": "يزورك ضيف لأول مرة على العشاء.",
+      "learnerGoal_ar": "رحّب به، واعرض عليه الشراب والطعام، واسأله عمّا لا يأكله، وتفاعل مع مدحه.",
+      "targetChunkIds": [
+        "b1_2.u05.c01",
+        "b1_2.u05.c02",
+        "b1_2.u05.c03",
+        "b1_2.u05.c20",
+        "b1_2.u05.c21",
+        "b1_2.u05.c19"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Are you sure?",
+          "meaning_ar": "هل أنت متأكد؟"
+        },
+        {
+          "text_en": "For example, ...",
+          "meaning_ar": "على سبيل المثال، ..."
+        },
+        {
+          "text_en": "That doesn't sound like her.",
+          "meaning_ar": "هذا لا يشبهها."
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u05.s2",
+      "persona": "Mona, a host who keeps offering you more food",
+      "setting_ar": "أنت ضيف والمضيفة تصرّ أن تأكل المزيد.",
+      "learnerGoal_ar": "امدح الطعام واسأل عن مكوناته، وارفض المزيد بأدب مع سبب، واشكرها على الاستضافة.",
+      "targetChunkIds": [
+        "b1_2.u05.c07",
+        "b1_2.u05.c08",
+        "b1_2.u05.c05",
+        "b1_2.u05.c06",
+        "b1_2.u05.c04",
+        "b1_2.u05.c18",
+        "b1_2.u05.c22"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "It's too small.",
+          "meaning_ar": "إنها صغيرة جداً."
+        },
+        {
+          "text_en": "How do you mean?",
+          "meaning_ar": "ماذا تقصد؟"
+        },
+        {
+          "text_en": "Anyway, ...",
+          "meaning_ar": "على أي حال، ..."
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u05.s3",
+      "persona": "Karim, a friend who has never cooked before",
+      "setting_ar": "صديقك يريد أن يطبخ طبقاً تعرفه.",
+      "learnerGoal_ar": "اشرح له الوصفة خطوة بخطوة بالروابط، وأعطه نصائح، وأجب عن أسئلته عن الكميات والوقت.",
+      "targetChunkIds": [
+        "b1_2.u05.c11",
+        "b1_2.u05.c12",
+        "b1_2.u05.c13",
+        "b1_2.u05.c14",
+        "b1_2.u05.c16",
+        "b1_2.u05.c17",
+        "b1_2.u05.c23"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "It isn't big enough.",
+          "meaning_ar": "ليست كبيرة بما يكفي."
+        },
+        {
+          "text_en": "Anyway, ...",
+          "meaning_ar": "على أي حال، ..."
+        },
+        {
+          "text_en": "It might not be true.",
+          "meaning_ar": "قد لا يكون صحيحاً."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1_2.u05.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b1_2.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u05.c01",
+            "b1_2.u05.c02",
+            "b1_2.u05.c03",
+            "b1_2.u05.c04",
+            "b1_2.u05.c05"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_2.u05.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What dish are you famous for in your family?",
+            "What's in it?",
+            "How long does it take to make?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b1_2.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u05.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u05.c06",
+            "b1_2.u05.c07",
+            "b1_2.u05.c08",
+            "b1_2.u05.c09",
+            "b1_2.u05.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you usually offer guests in your home?",
+            "What do you say when they arrive?",
+            "What if they say no?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u05.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b1_2.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u05.c19",
+            "b1_2.u05.c20",
+            "b1_2.u05.c21",
+            "b1_2.u05.c10",
+            "b1_2.u05.c11"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_2.u05.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Explain how to make tea the way you like it.",
+            "What's the secret?",
+            "What mustn't you do?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b1_2.u05.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u05.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u05.c12",
+            "b1_2.u05.c13",
+            "b1_2.u05.c14",
+            "b1_2.u05.c15",
+            "b1_2.u05.c16"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a dinner invitation you enjoyed.",
+            "What did you eat?",
+            "What did you say to the host?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u05.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Explain how to make your favourite dish from the beginning to the end."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is there anything you don't eat?",
+            "Why?",
+            "How do you refuse food politely?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u05.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u05.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u05.c17",
+            "b1_2.u05.c23",
+            "b1_2.u05.c24",
+            "b1_2.u05.c25",
+            "b1_2.u05.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Give me the recipe for a dish from your country.",
+            "Sorry, how much did you say?",
+            "What do I do once it's ready?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b1_2.u05.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b1_2.u05.task",
+    "type": "final",
+    "prompt_ar": "تستضيف زميلاً أجنبياً في بيتك على العشاء. رحّب به، واعرض عليه الطعام، واشرح له طريقة تحضير الطبق الرئيسي عندما يسألك، وتعامل بلباقة عندما يرفض شيئاً لا يأكله.",
+    "prompt_en": "You're hosting a colleague from abroad for dinner at home. Welcome them, offer food, explain how the main dish is made when they ask and deal politely with something they don't eat.",
+    "timeLimitSec": 240,
+    "rubric": {
+      "id": "b1_2.u05.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "رحّب فقط.",
+            "2": "رحّب وعرض الطعام دون شرح.",
+            "3": "رحّب وعرض وشرح طريقة التحضير بخطوات.",
+            "4": "رحّب وعرض بلباقة، وشرح الوصفة بخطوات وروابط، وتعامل مع الرفض بأسلوب مناسب."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع الفكرة.",
+            "2": "كلام متقطع مع إعادة بدء كثيرة.",
+            "3": "كلام متصل في معظمه مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع طبيعي، مع عبارات لكسب الوقت وإعادة الصياغة."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع الفهم.",
+            "2": "أخطاء متكررة في الأزمنة الأساسية.",
+            "3": "الأزمنة الأساسية صحيحة غالباً، مع أخطاء في الكلام المنقول والشرط.",
+            "4": "الكلام المنقول والشرط الثاني و used to صحيحة غالباً، والأخطاء لا تعيق الفهم."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع المحاور.",
+            "2": "يجيب دون أن يبني على كلام المحاور.",
+            "3": "يجيب ويعلّق ويسأل أسئلة متابعة.",
+            "4": "يدير الحديث: يقترح ويتفاوض ويوافق أو يخالف بأدب ويتأكد من الفهم."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "حين نرفض طعاماً نشكر ونذكر سبباً: I'm fine, thanks. I'm really full. أما No فقط فقد تبدو جافة. و Help yourself دعوة لطيفة لأخذ الطعام بنفسك."
+}

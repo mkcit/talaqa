@@ -449,6 +449,51 @@
           "answer": 1
         }
       ]
+    },
+    {
+      "id": "b2_1.u05.t3",
+      "title_ar": "بودكاست: كيف تتحقق من خبر قبل نشره",
+      "audio": "audio/b2_1/u05/t3.opus",
+      "durationSec": 68,
+      "transcript": "Sami: Welcome back to \"Clear Facts\". Last week, a video went viral claiming that the city's water was dangerous to drink. Thousands of people shared it in a day.\nSami: According to the water authority, the claim was false. They admitted that one pipe had been damaged, but they denied that the water was unsafe, and they published test results the next morning.\nSami: So how could you have checked it yourself? Here are three simple steps.\nSami: First, ask who's behind it. The video came from an account with no name and no history. That doesn't prove it's fake news, but you should take it with a pinch of salt.\nSami: Second, separate fact from opinion. \"A pipe was damaged\" was a fact. \"The water will make your children ill\" was an opinion presented as a fact.\nSami: Third, check the facts with a reliable source, one that names its sources and corrects its mistakes publicly.\nSami: It is said that a lie travels around the world while the truth is putting on its shoes. We can't stop every lie, but we can stop sharing them.\nSami: Next week: why misleading headlines work so well on our brains.",
+      "targetChunkIds": [
+        "b2_1.u05.c01",
+        "b2_1.u05.c06",
+        "b2_1.u05.c07",
+        "b2_1.u05.c08",
+        "b2_1.u05.c12",
+        "b2_1.u05.c13",
+        "b2_1.u05.c15"
+      ],
+      "questions": [
+        {
+          "q": "What did the water authority admit?",
+          "options": [
+            "One pipe had been damaged.",
+            "They made the video.",
+            "The water was dangerous."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why should the viral video be taken with a pinch of salt?",
+          "options": [
+            "It was too short.",
+            "It was in English.",
+            "It came from an account with no name or history."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does the saying about the lie and the truth mean?",
+          "options": [
+            "Shoes are important.",
+            "The truth always wins quickly.",
+            "False stories spread faster than corrections."
+          ],
+          "answer": 2
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -810,7 +855,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b2_1.u05.t2"
+          "ref": "b2_1.u05.t3"
         },
         {
           "type": "noticing",

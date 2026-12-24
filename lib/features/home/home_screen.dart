@@ -4,6 +4,9 @@ import 'package:material_ui/material_ui.dart';
 import 'package:session_engine/session_engine.dart';
 
 import '../../core/audio/audio_providers.dart';
+import '../../core/providers.dart';
+import '../audio/audio_packs_screen.dart';
+import '../stages/stage_picker.dart';
 import '../evaluation/evaluation_providers.dart';
 import '../../core/ui/strings.dart';
 import '../session/session_providers.dart';
@@ -40,19 +43,33 @@ class _LevelScreenState extends ConsumerState<LevelScreen> {
     final resume = h?.resumable;
     final caption = switch (state) {
       AsyncError() => S.failed,
-      AsyncData() when resume != null => S.unitLesson(h!.stageCode, resume.unit.order, resume.unit.topicAr,
-          resume.unit.lessons.indexOf(resume.lesson) + 1, resume.unit.lessons.length, resume.lesson.titleAr),
+      AsyncData() when resume != null => S.unitLesson(
+        h!.stageCode,
+        resume.unit.order,
+        resume.unit.topicAr,
+        resume.unit.lessons.indexOf(resume.lesson) + 1,
+        resume.unit.lessons.length,
+        resume.lesson.titleAr,
+      ),
       AsyncData() when next != null => S.unitLesson(
-          h!.stageCode, next.unit.order, next.unit.topicAr, next.lessonNumber, next.lessonCount, next.lesson.titleAr),
+        h!.stageCode,
+        next.unit.order,
+        next.unit.topicAr,
+        next.lessonNumber,
+        next.lessonCount,
+        next.lesson.titleAr,
+      ),
       AsyncData() => S.stageFinished,
       _ => S.loading,
     };
     final String mainLabel;
     if (resume != null) {
       final total = planSession(
-              unit: resume.unit, lesson: resume.lesson, mode: resume.session.mode, config: h!.config)
-          .steps
-          .length;
+        unit: resume.unit,
+        lesson: resume.lesson,
+        mode: resume.session.mode,
+        config: h!.config,
+      ).steps.length;
       mainLabel = '${S.resumeSession} · ${S.stepOf(resume.session.cursor.stepIndex + 1, total)}';
     } else if (next != null) {
       mainLabel = '${S.startToday} · ${S.minutes(next.lesson.totalMinutes)}';
@@ -77,7 +94,10 @@ class _LevelScreenState extends ConsumerState<LevelScreen> {
                 child: FilledButton.icon(
                   onPressed: canStart ? () => openSession(context, ref, h, SessionMode.full) : null,
                   icon: Icon(resume != null ? Icons.replay_rounded : Icons.play_arrow_rounded, size: 32),
-                  label: Text(mainLabel, style: theme.textTheme.titleLarge?.copyWith(color: theme.colorScheme.onPrimary)),
+                  label: Text(
+                    mainLabel,
+                    style: theme.textTheme.titleLarge?.copyWith(color: theme.colorScheme.onPrimary),
+                  ),
                 ),
               ),
               const SizedBox(height: 8),
@@ -85,10 +105,30 @@ class _LevelScreenState extends ConsumerState<LevelScreen> {
                 style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(52)),
                 onPressed: h != null && next != null ? () => openSession(context, ref, h, SessionMode.minimum) : null,
                 icon: const Icon(Icons.timer_outlined),
-                label: Text(minimumMinutes == null ? S.minimumSession : '${SessionMode.minimum.labelAr} · ${S.minutes(minimumMinutes)}'),
+                label: Text(
+                  minimumMinutes == null
+                      ? S.minimumSession
+                      : '${SessionMode.minimum.labelAr} · ${S.minutes(minimumMinutes)}',
+                ),
               ),
               const SizedBox(height: 24),
               if (h != null) ...[
+                // المستوى المكتوب في نصفين (A2.1 وA2.2): اختيار الجزء يغيّر المرحلة الحالية.
+                if (levelParts(ref.watch(availableStagesProvider).value ?? const [], h.stageCode) case final parts
+                    when parts.length > 1) ...[
+                  SegmentedButton<String>(
+                    segments: [
+                      for (final (i, p) in parts.indexed) ButtonSegment(value: p.id, label: Text(S.levelPart(i + 1))),
+                    ],
+                    selected: {parts.firstWhere((p) => p.code == h.stageCode).id},
+                    onSelectionChanged: (sel) async {
+                      final p = parts.firstWhere((p) => p.id == sel.first);
+                      await selectStage(ref, p.id);
+                      if (context.mounted) await offerStagePack(context, ref, p.id, p.code);
+                    },
+                  ),
+                  const SizedBox(height: 16),
+                ],
                 Text(S.levelUnits, style: theme.textTheme.titleMedium),
                 const SizedBox(height: 8),
                 for (final u in h.content.units)
@@ -96,9 +136,10 @@ class _LevelScreenState extends ConsumerState<LevelScreen> {
                     child: ExpansionTile(
                       // الوحدة الحالية مفتوحة، والباقي مطوي.
                       initiallyExpanded: u.id == (resume?.unit.id ?? next?.unit.id),
-                      title: Text(S.unitTitle(u.order, u.topicAr)),
-                      subtitle: Text(S.lessonsDone(
-                          u.lessons.where((l) => h.completed.contains(l.id)).length, u.lessons.length)),
+                      title: Text(S.unitTitle(h.stageCode, u.order, u.topicAr)),
+                      subtitle: Text(
+                        S.lessonsDone(u.lessons.where((l) => h.completed.contains(l.id)).length, u.lessons.length),
+                      ),
                       children: [
                         for (final (i, l) in u.lessons.indexed)
                           ListTile(
@@ -107,8 +148,8 @@ class _LevelScreenState extends ConsumerState<LevelScreen> {
                               h.completed.contains(l.id)
                                   ? Icons.check_circle_rounded
                                   : l.id == (resume?.lesson.id ?? next?.lesson.id)
-                                      ? Icons.play_circle_outline_rounded
-                                      : Icons.radio_button_unchecked_rounded,
+                                  ? Icons.play_circle_outline_rounded
+                                  : Icons.radio_button_unchecked_rounded,
                               color: h.completed.contains(l.id) ? theme.colorScheme.primary : null,
                             ),
                             title: Text('${i + 1}. ${l.titleAr}'),

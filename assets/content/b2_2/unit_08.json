@@ -1,0 +1,966 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_2.u08",
+  "stageId": "b2_2",
+  "order": 8,
+  "topic_ar": "التواصل بين الثقافات",
+  "goals_ar": [
+    "أتعرّف على أسباب سوء الفهم بين الثقافات",
+    "أصلح سوء فهم بلباقة دون أن أُحرج أحداً",
+    "أكيّف أسلوبي بين المباشر وغير المباشر حسب المحاور"
+  ],
+  "patterns": [
+    {
+      "id": "b2_2.u08.p1",
+      "name_ar": "تلطيف الكلام",
+      "formula": "I'm not sure that's quite ...  ·  It might be better to ...  ·  Perhaps we could ...",
+      "explanation_ar": "الإنجليزية في المواقف المهنية تفضّل التلطيف: نقول «ربما» و«قد يكون» بدل الرفض المباشر.",
+      "examples": [
+        "I'm not sure that's quite right.",
+        "It might be better to wait.",
+        "Perhaps we could discuss it later."
+      ]
+    },
+    {
+      "id": "b2_2.u08.p2",
+      "name_ar": "الإصلاح وإعادة الصياغة",
+      "formula": "What I meant was ...  ·  I didn't mean to ...  ·  I think we're talking about different things.",
+      "explanation_ar": "حين يحدث سوء فهم، نصحّح قصدنا ونعترف بأثر كلامنا دون اتهام الآخر.",
+      "examples": [
+        "What I meant was that we need more time.",
+        "I didn't mean to sound rude.",
+        "I think we're talking about different things."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_2.u08.c01",
+      "text_en": "I didn't mean to ...",
+      "meaning_ar": "لم أقصد أن ...",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u08/c01.opus",
+      "image": null,
+      "examples": [
+        "I'm sorry. I didn't mean to offend you."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c02",
+      "text_en": "What I meant was ...",
+      "meaning_ar": "ما قصدته هو ...",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u08/c02.opus",
+      "image": null,
+      "examples": [
+        "What I meant was that the price is high, not that it's bad."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c03",
+      "text_en": "I think there's been a misunderstanding.",
+      "meaning_ar": "أظن أن هناك سوء فهم.",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c03.opus",
+      "image": null,
+      "examples": [
+        "I think there's been a misunderstanding about the date."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c04",
+      "text_en": "I think we're talking about different things.",
+      "meaning_ar": "أظن أننا نتحدث عن أمرين مختلفين.",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u08/c04.opus",
+      "image": null,
+      "examples": [
+        "Wait, I think we're talking about different things."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c05",
+      "text_en": "It's a cultural thing.",
+      "meaning_ar": "إنها مسألة ثقافية.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c05.opus",
+      "image": null,
+      "examples": [
+        "Don't take it personally. It's a cultural thing."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c06",
+      "text_en": "Don't take it personally.",
+      "meaning_ar": "لا تأخذه على محمل شخصي.",
+      "function": "advice",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c06.opus",
+      "image": null,
+      "examples": [
+        "He's direct with everyone. Don't take it personally."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c07",
+      "text_en": "direct",
+      "meaning_ar": "مباشر",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u08/c07.opus",
+      "image": null,
+      "examples": [
+        "Germans tend to be very direct in meetings."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c08",
+      "text_en": "It might be better to ...",
+      "meaning_ar": "قد يكون من الأفضل أن ...",
+      "function": "advice",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c08.opus",
+      "image": null,
+      "examples": [
+        "It might be better to send an email first."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c09",
+      "text_en": "I'm not sure that's quite right.",
+      "meaning_ar": "لست متأكداً أن ذلك دقيق تماماً.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c09.opus",
+      "image": null,
+      "examples": [
+        "Three days? I'm not sure that's quite right."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c10",
+      "text_en": "Perhaps we could ...",
+      "meaning_ar": "ربما يمكننا أن ...",
+      "function": "request",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c10.opus",
+      "image": null,
+      "examples": [
+        "Perhaps we could meet halfway."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c11",
+      "text_en": "read between the lines",
+      "meaning_ar": "يقرأ ما بين السطور",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u08/c11.opus",
+      "image": null,
+      "examples": [
+        "When he says 'interesting', you need to read between the lines."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c12",
+      "text_en": "lost in translation",
+      "meaning_ar": "ضاع في الترجمة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u08/c12.opus",
+      "image": null,
+      "examples": [
+        "The joke got lost in translation."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c13",
+      "text_en": "body language",
+      "meaning_ar": "لغة الجسد",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c13.opus",
+      "image": null,
+      "examples": [
+        "His body language said he wasn't happy."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c14",
+      "text_en": "small talk",
+      "meaning_ar": "حديث المجاملة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c14.opus",
+      "image": null,
+      "examples": [
+        "In Britain, people start meetings with small talk about the weather."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c15",
+      "text_en": "get straight to the point",
+      "meaning_ar": "يدخل في الموضوع مباشرة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c15.opus",
+      "image": null,
+      "examples": [
+        "My manager likes to get straight to the point."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c16",
+      "text_en": "It's considered polite to ...",
+      "meaning_ar": "يُعتبر من الأدب أن ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c16.opus",
+      "image": null,
+      "examples": [
+        "In Japan, it's considered polite to bow."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c17",
+      "text_en": "How would you say that in ...?",
+      "meaning_ar": "كيف تقول ذلك في ...؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u08/c17.opus",
+      "image": null,
+      "examples": [
+        "How would you say that in your language?"
+      ]
+    },
+    {
+      "id": "b2_2.u08.c18",
+      "text_en": "Could you clarify what you mean by ...?",
+      "meaning_ar": "هل توضح ما تقصده بـ ...؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c18.opus",
+      "image": null,
+      "examples": [
+        "Could you clarify what you mean by 'soon'?"
+      ]
+    },
+    {
+      "id": "b2_2.u08.c19",
+      "text_en": "No offence taken.",
+      "meaning_ar": "لم أنزعج أبداً.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c19.opus",
+      "image": null,
+      "examples": [
+        "Don't worry. No offence taken."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c20",
+      "text_en": "That explains a lot!",
+      "meaning_ar": "هذا يفسّر الكثير!",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c20.opus",
+      "image": null,
+      "examples": [
+        "So 'maybe' means 'no'? That explains a lot!"
+      ]
+    },
+    {
+      "id": "b2_2.u08.c21",
+      "text_en": "I can see why you thought that.",
+      "meaning_ar": "أفهم لماذا ظننت ذلك.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c21.opus",
+      "image": null,
+      "examples": [
+        "I can see why you thought that, but it's a compliment."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c22",
+      "text_en": "to be on the same page",
+      "meaning_ar": "أن نكون متفاهمين",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u08/c22.opus",
+      "image": null,
+      "examples": [
+        "Let's write it down to be on the same page."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c23",
+      "text_en": "to break the ice",
+      "meaning_ar": "يكسر الجليد",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c23.opus",
+      "image": null,
+      "examples": [
+        "He told a joke to break the ice."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c24",
+      "text_en": "The way I see it, ...",
+      "meaning_ar": "كما أرى الأمر، ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c24.opus",
+      "image": null,
+      "examples": [
+        "The way I see it, nobody was wrong."
+      ]
+    },
+    {
+      "id": "b2_2.u08.c25",
+      "text_en": "Let me rephrase that.",
+      "meaning_ar": "دعني أعيد صياغة ذلك.",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u08/c25.opus",
+      "image": null,
+      "examples": [
+        "That came out wrong. Let me rephrase that."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_2.u08.t1",
+      "title_ar": "بريد إلكتروني مزعج",
+      "audio": "audio/b2_2/u08/t1.opus",
+      "durationSec": 125,
+      "transcript": "Rana: I got an email from our new partner in Holland. It just says, 'The report is late. Send it today.' No 'hello', nothing. I'm really upset.\nAdam: Don't take it personally. It's a cultural thing. In the Netherlands, people tend to be very direct. They get straight to the point.\nRana: But here, we always start with small talk. Asking about family is considered polite.\nAdam: Exactly, and for them, that can feel like wasting time. I can see why you thought it was rude, but he probably just meant 'it's urgent'.\nRana: That explains a lot! Last month, I wrote three paragraphs before the question, and he replied, 'What do you need exactly?'\nAdam: Ha! So it might be better to put your question first next time, and keep the friendly part short.\nRana: And should I tell him that his emails sound cold?\nAdam: Perhaps you could do it gently, in a video call. The way I see it, nobody was wrong. You just need to be on the same page.",
+      "targetChunkIds": [
+        "b2_2.u08.c05",
+        "b2_2.u08.c06",
+        "b2_2.u08.c07",
+        "b2_2.u08.c08",
+        "b2_2.u08.c14",
+        "b2_2.u08.c15",
+        "b2_2.u08.c20",
+        "b2_2.u08.c22",
+        "b2_2.u08.c24"
+      ],
+      "questions": [
+        {
+          "q": "Why was Rana upset by the email?",
+          "options": [
+            "It was in Dutch.",
+            "It had no greeting and sounded cold.",
+            "The report was rejected."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Adam advise for her next email?",
+          "options": [
+            "Stop writing to him.",
+            "Put the question first and keep the friendly part short.",
+            "Write a longer introduction."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Adam's overall view?",
+          "options": [
+            "Nobody was wrong; they communicate differently.",
+            "The Dutch partner was rude.",
+            "Rana should apologise."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u08.t2",
+      "title_ar": "سوء فهم في الاجتماع",
+      "audio": "audio/b2_2/u08/t2.opus",
+      "durationSec": 120,
+      "transcript": "Mark: So, we'll deliver the first part in two weeks, as agreed.\nOmar: Hmm, I'm not sure that's quite right. I think there's been a misunderstanding. We said 'two weeks' for the design, not for the whole first part.\nMark: Oh. I think we're talking about different things. Could you clarify what you mean by 'the first part'?\nOmar: Of course. Let me rephrase that. The design takes two weeks. The first part includes the design and the testing, so four weeks.\nMark: I see. Sorry, I didn't mean to push you.\nOmar: No offence taken. And sorry if I wasn't clear. When I said 'insha'Allah, two weeks', what I meant was 'we'll do our best'. I guess that got lost in translation.\nMark: That explains a lot! In English, it sounded like a promise.\nOmar: Perhaps we could write everything in a short summary after each meeting, so we're on the same page.\nMark: Good idea.",
+      "targetChunkIds": [
+        "b2_2.u08.c01",
+        "b2_2.u08.c02",
+        "b2_2.u08.c03",
+        "b2_2.u08.c04",
+        "b2_2.u08.c09",
+        "b2_2.u08.c10",
+        "b2_2.u08.c12",
+        "b2_2.u08.c18",
+        "b2_2.u08.c19",
+        "b2_2.u08.c20",
+        "b2_2.u08.c25"
+      ],
+      "questions": [
+        {
+          "q": "What was the misunderstanding about?",
+          "options": [
+            "The price of the project",
+            "The meeting time",
+            "What 'the first part' included and how long it would take"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How did Mark understand 'insha'Allah, two weeks'?",
+          "options": [
+            "As a joke",
+            "As a refusal",
+            "As a promise"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do they agree to do to avoid this in future?",
+          "options": [
+            "Meet every day",
+            "Speak only by email",
+            "Write a short summary after each meeting"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u08.t3",
+      "title_ar": "محاضرة: «نعم» التي تعني «لا»",
+      "audio": "audio/b2_2/u08/t3.opus",
+      "durationSec": 83,
+      "transcript": "Teacher: Imagine this. A Palestinian engineer asks a British colleague, \"Could you possibly have a look at my report when you have a moment?\" The British colleague reads it a week later. The engineer is upset: in her mind, she had asked for something urgent, politely. In his mind, she had told him it wasn't urgent at all.\nTeacher: Neither of them was wrong. They were simply using different codes. Some cultures, like the Dutch or the Germans, tend to be direct: words mean exactly what they say. Others, including many Arab and Asian cultures, are more indirect: the real message is often in the context, the relationship or the tone. You need to read between the lines.\nTeacher: British English is a strange case, because it's indirect in a very particular way. \"That's an interesting idea\" can mean \"I disagree.\" \"I'm sure it's my fault\" usually means \"It's your fault.\" For learners, a lot gets lost in translation.\nTeacher: So what can we do? First, don't take it personally. When something feels rude, ask yourself whether it might be a cultural thing. Second, when the stakes are high, check. A simple \"Just to be on the same page, could you clarify what you mean by soon?\" can save weeks of frustration.\nTeacher: And finally, be aware of your own code. The way I see it, good intercultural communication isn't about changing who you are. It's about making sure your message arrives the way you meant it.",
+      "targetChunkIds": [
+        "b2_2.u08.c06",
+        "b2_2.u08.c07",
+        "b2_2.u08.c11",
+        "b2_2.u08.c12",
+        "b2_2.u08.c18",
+        "b2_2.u08.c22",
+        "b2_2.u08.c24"
+      ],
+      "questions": [
+        {
+          "q": "Why did the British colleague read the report a week later?",
+          "options": [
+            "He understood the polite request as not urgent.",
+            "He didn't like the report.",
+            "He was on holiday."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is special about British indirectness, according to the speaker?",
+          "options": [
+            "Polite phrases can mean the opposite of their words.",
+            "It's the same as Dutch directness.",
+            "British people never say what they think."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does the speaker say good intercultural communication is about?",
+          "options": [
+            "Changing who you are",
+            "Always being direct",
+            "Making sure your message arrives as you meant it"
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "intercultural",
+          "ar": "بين الثقافات"
+        },
+        {
+          "en": "the stakes are high",
+          "ar": "حين يكون الأمر مهماً جداً"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_2.u08.s1",
+      "persona": "Rana, a colleague upset by a foreign partner's direct email",
+      "setting_ar": "زميلتك منزعجة من رسالة مباشرة من شريك أجنبي.",
+      "learnerGoal_ar": "اشرح لها الفرق الثقافي، وساعدها على رؤية الأمر من زاوية أخرى، واقترح كيف ترد.",
+      "targetChunkIds": [
+        "b2_2.u08.c05",
+        "b2_2.u08.c06",
+        "b2_2.u08.c07",
+        "b2_2.u08.c14",
+        "b2_2.u08.c15",
+        "b2_2.u08.c21",
+        "b2_2.u08.c24"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "at the time",
+          "meaning_ar": "في ذلك الوقت"
+        },
+        {
+          "text_en": "I wouldn't generalise.",
+          "meaning_ar": "لا أحب التعميم."
+        },
+        {
+          "text_en": "In hindsight, ...",
+          "meaning_ar": "بعد فوات الأوان / بنظرة لاحقة، ..."
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u08.s2",
+      "persona": "Mark, a British client who misunderstood your deadline",
+      "setting_ar": "عميل أجنبي فهم موعد التسليم خطأ.",
+      "learnerGoal_ar": "أصلح سوء الفهم بلباقة، واطلب التوضيح، وأعد صياغة ما قصدته، واقترح طريقة تمنع تكراره.",
+      "targetChunkIds": [
+        "b2_2.u08.c09",
+        "b2_2.u08.c03",
+        "b2_2.u08.c04",
+        "b2_2.u08.c18",
+        "b2_2.u08.c02",
+        "b2_2.u08.c25",
+        "b2_2.u08.c22",
+        "b2_2.u08.c10"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "What if it doesn't work?",
+          "meaning_ar": "ماذا لو لم ينجح؟"
+        },
+        {
+          "text_en": "In hindsight, ...",
+          "meaning_ar": "بعد فوات الأوان / بنظرة لاحقة، ..."
+        },
+        {
+          "text_en": "How do you plan to ...?",
+          "meaning_ar": "كيف تخططون لـ ...؟"
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u08.s3",
+      "persona": "Yuki, a new Japanese colleague at a welcome lunch",
+      "setting_ar": "زميلة جديدة من ثقافة مختلفة في غداء ترحيبي.",
+      "learnerGoal_ar": "اكسر الجليد، واسألها عن عادات التواصل في ثقافتها، وقارن بثقافتك، واعتذر إن أخطأت دون قصد.",
+      "targetChunkIds": [
+        "b2_2.u08.c23",
+        "b2_2.u08.c16",
+        "b2_2.u08.c17",
+        "b2_2.u08.c13",
+        "b2_2.u08.c11",
+        "b2_2.u08.c01",
+        "b2_2.u08.c19",
+        "b2_2.u08.c20"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "It's part of who I am.",
+          "meaning_ar": "إنه جزء من هويتي."
+        },
+        {
+          "text_en": "In hindsight, ...",
+          "meaning_ar": "بعد فوات الأوان / بنظرة لاحقة، ..."
+        },
+        {
+          "text_en": "How do you plan to ...?",
+          "meaning_ar": "كيف تخططون لـ ...؟"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_2.u08.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b2_2.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u08.c05",
+            "b2_2.u08.c06",
+            "b2_2.u08.c07",
+            "b2_2.u08.c08",
+            "b2_2.u08.c14"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_2.u08.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Have you ever had a misunderstanding with someone from another culture?",
+            "What happened?",
+            "How did you fix it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b2_2.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u08.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u08.c15",
+            "b2_2.u08.c20",
+            "b2_2.u08.c22",
+            "b2_2.u08.c24",
+            "b2_2.u08.c01"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Are people in your culture direct or indirect?",
+            "Give me an example.",
+            "Is that good in business?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u08.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b2_2.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u08.c02",
+            "b2_2.u08.c03",
+            "b2_2.u08.c04",
+            "b2_2.u08.c09",
+            "b2_2.u08.c10"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_2.u08.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What small talk is normal in your culture?",
+            "What topics should people avoid?",
+            "How do you break the ice?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b2_2.u08.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u08.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u08.c12",
+            "b2_2.u08.c18",
+            "b2_2.u08.c19",
+            "b2_2.u08.c25",
+            "b2_2.u08.c11"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Someone thinks your joke was rude. What do you say?",
+            "How do you rephrase it?",
+            "What if they're still upset?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u08.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Talk about the differences in communication styles between your culture and another culture you know, and how people can avoid misunderstandings."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Which words or expressions from your language get lost in translation?",
+            "How would you explain them?",
+            "Why are they hard?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u08.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u08.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u08.c13",
+            "b2_2.u08.c16",
+            "b2_2.u08.c17",
+            "b2_2.u08.c21",
+            "b2_2.u08.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How can international teams stay on the same page?",
+            "What works?",
+            "What doesn't?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_2.u08.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_2.u08.task",
+    "type": "final",
+    "prompt_ar": "في اجتماع عبر الإنترنت مع فريق دولي، فُهمت ملاحظة قلتها على أنها هجوم على زميل أجنبي. أصلح الموقف: اعتذر عن الأثر دون أن تتراجع عن فكرتك، وأعد صياغة ما قصدته، واشرح الفرق الثقافي باختصار، واقترح طريقة عمل تمنع تكرار ذلك.",
+    "prompt_en": "In an online meeting with an international team, a comment you made was taken as an attack on a foreign colleague. Fix the situation: apologise for the effect without dropping your idea, rephrase what you meant, briefly explain the cultural difference and suggest a way of working that prevents it from happening again.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_2.u08.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "اعتذر بكلمة دون إصلاح.",
+            "2": "اعتذر وأعاد الصياغة جزئياً.",
+            "3": "اعتذر وأعاد الصياغة وشرح الفرق الثقافي.",
+            "4": "اعتذر عن الأثر مع الحفاظ على فكرته، وأعاد الصياغة بدقة ولطف، وشرح الفرق دون تعميم، واقترح طريقة عمل واضحة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات تقطع الأفكار المجردة.",
+            "2": "كلام متصل في المألوف ومتقطع في المجرد.",
+            "3": "كلام متصل حتى في المجرد مع توقفات قليلة للبحث عن الكلمة.",
+            "4": "كلام متدفق ومنظم بإشارات انتقال، والتوقفات طبيعية."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تعيق فهم الأفكار.",
+            "2": "أخطاء متكررة في التراكيب المعقدة.",
+            "3": "التراكيب المعقدة صحيحة غالباً مع أخطاء في الشرط الثالث والتخمين في الماضي.",
+            "4": "تحكّم جيد في التخمين والشرط والتوكيد، وأخطاء نادرة لا تعيق."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع الأسئلة.",
+            "2": "يجيب دون أن يبني على كلام غيره.",
+            "3": "يتفاعل ويبني على كلام غيره ويطلب التوضيح.",
+            "4": "يدير الحوار بلباقة: يلخّص ويوجّه ويتعامل مع الاعتراض ويغيّر الأسلوب حسب الموقف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "العربية تقبل المجاملات الطويلة قبل الطلب، بينما الإنجليزية المهنية تفضّل الطلب أولاً بلغة ملطّفة (It might be better to ...). وعبارة «إن شاء الله» قد تُفهم وعداً أو رفضاً؛ وضّح قصدك بكلمات صريحة."
+}

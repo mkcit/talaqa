@@ -454,6 +454,51 @@
           "answer": 1
         }
       ]
+    },
+    {
+      "id": "pre_a1.u07.t3",
+      "title_ar": "إعلان: موعد الصف",
+      "audio": "audio/pre_a1/u07/t3.opus",
+      "durationSec": 21,
+      "transcript": "Teacher: Hello, everyone. The English class is on Monday and on Friday.\nTeacher: It starts at five o'clock in the evening. It finishes at half past six.\nTeacher: Please be on time. Don't be late!\nTeacher: There is no class at the weekend.\nTeacher: See you on Monday at five. Thank you!",
+      "targetChunkIds": [
+        "pre_a1.u07.c03",
+        "pre_a1.u07.c09",
+        "pre_a1.u07.c10",
+        "pre_a1.u07.c12",
+        "pre_a1.u07.c15",
+        "pre_a1.u07.c16",
+        "pre_a1.u07.c19"
+      ],
+      "questions": [
+        {
+          "q": "في أي يومين الصف؟",
+          "options": [
+            "السبت والأحد",
+            "الاثنين والجمعة",
+            "كل يوم"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "متى يبدأ الصف؟",
+          "options": [
+            "الساعة الخامسة مساءً",
+            "الساعة الخامسة صباحاً",
+            "الساعة السادسة والنصف"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "متى ينتهي؟",
+          "options": [
+            "السادسة والنصف",
+            "السابعة",
+            "الخامسة"
+          ],
+          "answer": 0
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -813,7 +858,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "pre_a1.u07.t2"
+          "ref": "pre_a1.u07.t3"
         },
         {
           "type": "noticing",

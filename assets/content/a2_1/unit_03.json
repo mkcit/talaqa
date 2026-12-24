@@ -474,6 +474,64 @@
           "ar": "يتضمّن"
         }
       ]
+    },
+    {
+      "id": "a2_1.u03.t3",
+      "title_ar": "مقابلة إذاعية: ممرضة ليلية",
+      "audio": "audio/a2_1/u03/t3.opus",
+      "durationSec": 40,
+      "transcript": "Host: Mona, you work at the hospital. What does your job involve?\nMona: I'm a nurse, and I've worked there for eight years. I'm responsible for the children's ward at night.\nMona: I work full-time, three nights a week. I have to check every child and give them their medicine.\nHost: Is it stressful?\nMona: Yes, it's quite stressful, and I work long hours. Sometimes I don't sleep much.\nHost: What's the best part?\nMona: The best part is when a sick child goes home happy. The worst part is the long nights in winter.\nMona: My colleagues are wonderful, and my boss is fair. I really enjoy my job.",
+      "targetChunkIds": [
+        "a2_1.u03.c04",
+        "a2_1.u03.c06",
+        "a2_1.u03.c07",
+        "a2_1.u03.c11",
+        "a2_1.u03.c12",
+        "a2_1.u03.c14",
+        "a2_1.u03.c15",
+        "a2_1.u03.c16",
+        "a2_1.u03.c18",
+        "a2_1.u03.c19"
+      ],
+      "questions": [
+        {
+          "q": "How long has Mona worked at the hospital?",
+          "options": [
+            "Eighteen years",
+            "Eight years",
+            "Three years"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How often does she work?",
+          "options": [
+            "Only at the weekend",
+            "Every night",
+            "Three nights a week"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the best part of her job?",
+          "options": [
+            "When a sick child goes home happy",
+            "The money",
+            "The long nights"
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "ward",
+          "ar": "قسم في المستشفى"
+        },
+        {
+          "en": "involve",
+          "ar": "يتضمّن"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -835,7 +893,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a2_1.u03.t2"
+          "ref": "a2_1.u03.t3"
         },
         {
           "type": "noticing",

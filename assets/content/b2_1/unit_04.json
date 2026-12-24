@@ -456,6 +456,63 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "b2_1.u04.t3",
+      "title_ar": "خطاب قصير: الطاقة الشمسية للحي",
+      "audio": "audio/b2_1/u04/t3.opus",
+      "durationSec": 72,
+      "transcript": "Omar: Friends and neighbours, thank you for coming tonight. I want to talk about electricity, the problem that affects every family in this street.\nOmar: We all know the situation. Power cuts lead to long hours without light, and the generators we depend on are expensive and noisy. Worse, their smoke contributes to air pollution, which is caused mostly by burning diesel in small spaces.\nOmar: Imagine a street where every roof has a solar panel. In the long term, renewable energy would cut our bills, our noise and our pollution.\nOmar: I know what some of you are thinking: it's easy to say, but who's going to pay? That's precisely the point. Individually, a panel is expensive. Together, it isn't. If twenty families share the cost, the price per family falls sharply, and we can negotiate a better deal with suppliers.\nOmar: Granted, it won't solve everything in the short term. Batteries are still costly, and we'll need someone to maintain the system.\nOmar: But it's essential that we start somewhere. What needs to happen first is simple: a list of families who are interested.\nOmar: To sum up: lower bills, cleaner air, and a project we own together. Please write your name on the list before you leave.",
+      "targetChunkIds": [
+        "b2_1.u04.c04",
+        "b2_1.u04.c06",
+        "b2_1.u04.c11",
+        "b2_1.u04.c13",
+        "b2_1.u04.c14",
+        "b2_1.u04.c21",
+        "b2_1.u04.c22",
+        "b2_1.u04.c23",
+        "b2_1.u04.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why are generators a problem, according to Omar?",
+          "options": [
+            "They're too small.",
+            "They're illegal.",
+            "They're expensive, noisy and pollute the air."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Omar answer the question of cost?",
+          "options": [
+            "Families share the cost and negotiate a better deal.",
+            "Panels are cheap for everyone.",
+            "The government will pay."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does he ask people to do now?",
+          "options": [
+            "Buy batteries",
+            "Stop using generators",
+            "Write their names on a list"
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "diesel",
+          "ar": "سولار (ديزل)"
+        },
+        {
+          "en": "individually",
+          "ar": "كلٌّ بمفرده"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -818,7 +875,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b2_1.u04.t2"
+          "ref": "b2_1.u04.t3"
         },
         {
           "type": "noticing",

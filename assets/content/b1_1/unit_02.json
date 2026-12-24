@@ -457,6 +457,64 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "b1_1.u02.t3",
+      "title_ar": "برنامج إذاعي: من الهواية إلى العمل",
+      "audio": "audio/b1_1/u02/t3.opus",
+      "durationSec": 61,
+      "transcript": "Host: Today on \"Work Stories\", we're talking to Nour, who changed careers at thirty-five.\nNour: Thank you. I studied accounting at university and graduated in 2010. I worked in a bank for twelve years. The pay was good, but I wasn't happy.\nNour: I'd always loved drawing, so I taught myself graphic design in the evenings. I watched videos, practised every night, and picked it up quite quickly.\nHost: What made you choose to leave the bank?\nNour: The main reason was work-life balance. I was working long hours and never saw my children. Because of that, I decided to take a risk.\nNour: At first, it was hard. I didn't have much experience, so I worked for small shops for very little money to gain experience.\nNour: Now I've been working as a designer for three years, and I have my own clients.\nHost: Any advice for our listeners?\nNour: In my opinion, a career change isn't about age. It's about planning. Save some money first, and learn step by step.",
+      "targetChunkIds": [
+        "b1_1.u02.c01",
+        "b1_1.u02.c03",
+        "b1_1.u02.c04",
+        "b1_1.u02.c06",
+        "b1_1.u02.c09",
+        "b1_1.u02.c13",
+        "b1_1.u02.c15",
+        "b1_1.u02.c16",
+        "b1_1.u02.c17",
+        "b1_1.u02.c18"
+      ],
+      "questions": [
+        {
+          "q": "Why did Nour leave the bank?",
+          "options": [
+            "The bank closed.",
+            "The pay was bad.",
+            "She wanted a better work-life balance."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How did she gain experience at first?",
+          "options": [
+            "She worked for small shops for little money.",
+            "She studied design at university.",
+            "She worked for a big company."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is her main advice?",
+          "options": [
+            "Change careers when you're young.",
+            "Never take risks.",
+            "Plan carefully and save money first."
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "clients",
+          "ar": "زبائن"
+        },
+        {
+          "en": "listeners",
+          "ar": "مستمعون"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -477,16 +535,16 @@
       "maxTurns": 12,
       "recycled": [
         {
+          "text_en": "Could you ask him to call me back?",
+          "meaning_ar": "هل تطلب منه أن يعاود الاتصال بي؟"
+        },
+        {
           "text_en": "I learned a lot from it.",
           "meaning_ar": "تعلّمت منه الكثير."
         },
         {
           "text_en": "How did you feel?",
           "meaning_ar": "كيف شعرت؟"
-        },
-        {
-          "text_en": "Make yourself at home.",
-          "meaning_ar": "خذ راحتك، البيت بيتك."
         }
       ]
     },
@@ -506,16 +564,16 @@
       "maxTurns": 12,
       "recycled": [
         {
-          "text_en": "I can't stand ...",
-          "meaning_ar": "لا أطيق ..."
+          "text_en": "Could you repeat the number?",
+          "meaning_ar": "هل تعيد الرقم؟"
+        },
+        {
+          "text_en": "Can I take a message?",
+          "meaning_ar": "هل أوصل له رسالة؟"
         },
         {
           "text_en": "Luckily, ...",
           "meaning_ar": "لحسن الحظ، ..."
-        },
-        {
-          "text_en": "It was worth it.",
-          "meaning_ar": "كان يستحق ذلك."
         }
       ]
     },
@@ -536,8 +594,8 @@
       "maxTurns": 12,
       "recycled": [
         {
-          "text_en": "Can we put it off until ...?",
-          "meaning_ar": "هل يمكن تأجيله إلى ...؟"
+          "text_en": "I hope so.",
+          "meaning_ar": "أتمنى ذلك."
         },
         {
           "text_en": "How can I put it?",
@@ -818,7 +876,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b1_1.u02.t2"
+          "ref": "b1_1.u02.t3"
         },
         {
           "type": "noticing",

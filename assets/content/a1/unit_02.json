@@ -470,6 +470,49 @@
           "answer": 1
         }
       ]
+    },
+    {
+      "id": "a1.u02.t3",
+      "title_ar": "رسالة صوتية إلى صديق قديم",
+      "audio": "audio/a1/u02/t3.opus",
+      "durationSec": 33,
+      "transcript": "Huda: Hi Mona! It's Huda. I miss you!\nHuda: Do you remember Sara, my best friend from school? We met at school twenty years ago.\nHuda: She's tall, and she has got long black hair and brown eyes. She's very kind and very funny.\nHuda: She lives near me now, so we talk every day. We often have coffee together.\nHuda: She works as a nurse. She always helps me.\nHuda: She's married, and she has got two children.\nHuda: Come and see us next week! Call me. Bye!",
+      "targetChunkIds": [
+        "a1.u02.c02",
+        "a1.u02.c14",
+        "a1.u02.c15",
+        "a1.u02.c17",
+        "a1.u02.c20"
+      ],
+      "questions": [
+        {
+          "q": "متى تعرّفت هدى على سارة؟",
+          "options": [
+            "Two years ago",
+            "Last year",
+            "Twenty years ago"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "ماذا تعمل سارة؟",
+          "options": [
+            "A driver",
+            "A nurse",
+            "A teacher"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "ماذا تطلب هدى من منى؟",
+          "options": [
+            "To visit them next week",
+            "To call Sara",
+            "To send a photo"
+          ],
+          "answer": 0
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -830,7 +873,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a1.u02.t2"
+          "ref": "a1.u02.t3"
         },
         {
           "type": "noticing",

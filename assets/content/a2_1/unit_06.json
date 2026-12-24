@@ -452,6 +452,47 @@
           "ar": "غلاية"
         }
       ]
+    },
+    {
+      "id": "a2_1.u06.t3",
+      "title_ar": "قصة: هدية لأمي",
+      "audio": "audio/a2_1/u06/t3.opus",
+      "durationSec": 42,
+      "transcript": "Sara: Last week, I wanted to buy a present for my mother's birthday. I went to a clothes shop in the city centre.\nSara: The shop assistant asked, \"Can I help you?\" I said, \"I'm looking for a scarf for my mother.\"\nSara: She showed me a beautiful green scarf, but it was a bit expensive: seventy shekels. I asked, \"Is there a discount?\" She said, \"Not today, sorry.\"\nSara: Then I saw a blue one. It was cheaper than the green one, only fifty shekels, and it was good quality.\nSara: I paid by card and asked for a receipt, so my mother can exchange it.\nSara: She loved it. Blue really suits her!",
+      "targetChunkIds": [
+        "a2_1.u06.c02",
+        "a2_1.u06.c11",
+        "a2_1.u06.c12"
+      ],
+      "questions": [
+        {
+          "q": "Why didn't Sara buy the green scarf?",
+          "options": [
+            "It didn't suit her mother.",
+            "It was expensive.",
+            "It was broken."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much was the blue scarf?",
+          "options": [
+            "Seventy shekels",
+            "Fifteen shekels",
+            "Fifty shekels"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why did Sara ask for a receipt?",
+          "options": [
+            "For her boss",
+            "To get a discount",
+            "So her mother can exchange it"
+          ],
+          "answer": 2
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -812,7 +853,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a2_1.u06.t2"
+          "ref": "a2_1.u06.t3"
         },
         {
           "type": "noticing",

@@ -465,6 +465,54 @@
           "ar": "مئة"
         }
       ]
+    },
+    {
+      "id": "a1.u03.t3",
+      "title_ar": "رأيي في مطعم جديد",
+      "audio": "audio/a1/u03/t3.opus",
+      "durationSec": 36,
+      "transcript": "Omar: Last Friday, I went to a new restaurant near the sea with my wife.\nOmar: We asked for a table for two. The waiter was very nice. I asked, \"What do you recommend?\" He said, \"The fish soup.\"\nOmar: My wife had grilled chicken without onions. I had the fish soup. It was a bit spicy, but it was delicious.\nOmar: We had some water and a glass of orange juice.\nOmar: We were full, so we didn't have dessert.\nOmar: The bill was eighty shekels. Service was included. I want to go again!",
+      "targetChunkIds": [
+        "a1.u03.c07",
+        "a1.u03.c10",
+        "a1.u03.c11",
+        "a1.u03.c21"
+      ],
+      "questions": [
+        {
+          "q": "بماذا نصح النادل؟",
+          "options": [
+            "Dessert",
+            "The fish soup",
+            "Grilled chicken"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "كيف كانت الشوربة؟",
+          "options": [
+            "Very sweet",
+            "Cold",
+            "A bit spicy but delicious"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "لماذا لم يأكلا الحلوى؟",
+          "options": [
+            "They were full.",
+            "They didn't have any.",
+            "It was expensive."
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "a bit",
+          "ar": "قليلاً"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -825,7 +873,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a1.u03.t2"
+          "ref": "a1.u03.t3"
         },
         {
           "type": "noticing",

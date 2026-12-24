@@ -1,0 +1,77 @@
+{
+  "_doc": "A2.2: نصوص ثالثة من 100 إلى 130 كلمة بأنواع مختلفة: رسالة صوتية، قصة، حديث فردي، إعلان، مقابلة قصيرة.",
+  "units": {
+    "a2_2.u01": {
+      "title_ar": "رسالة صوتية: يوم لم يسر كما خططت",
+      "transcript": "Huda: Hi, Lina, it's Huda. Sorry I didn't call you yesterday. It was a long day! In the morning, I went to the market with my mother. It was really crowded, and we didn't find any tomatoes. After that, we visited my uncle. He wasn't at home, so we waited for an hour. At first, I was angry, but then his wife made us tea and we talked a lot. It was really nice in the end. In the evening, I wanted to call you, but I was very tired and I fell asleep on the sofa! So, what did you do at the weekend? Call me back when you can. Bye!",
+      "questions": [
+        {"q": "Why didn't Huda call Lina yesterday?", "options": ["She was very tired and fell asleep.", "She lost her phone.", "She was at work."], "answer": 0},
+        {"q": "What happened at her uncle's house?", "options": ["He wasn't there, so they waited and had tea with his wife.", "He made them lunch.", "Nobody opened the door, so they left."], "answer": 0},
+        {"q": "How did Huda feel at the end of the visit?", "options": ["Happy; it was really nice.", "Still angry", "Bored"], "answer": 0}
+      ]
+    },
+    "a2_2.u02": {
+      "title_ar": "رسالة صوتية: كيف تصل إلى بيتنا",
+      "transcript": "Omar: Hi, Sami! It's Omar. Here's the way to our new flat for the party tonight. Take bus number three and get off at the main square. Then go straight on past the big mosque. At the traffic lights, turn right. Walk for about five minutes. You'll see a small park on your left. Take the second street on the left after the park. Our building is on the corner, opposite a blue pharmacy. It's next to a bakery, so it smells great! We're on the third floor, flat number six. It's about fifteen minutes from the square on foot. If you get lost, call me. See you at eight!",
+      "questions": [
+        {"q": "Where should Sami get off the bus?", "options": ["At the main square", "Next to the park", "At the hospital"], "answer": 0},
+        {"q": "What is opposite Omar's building?", "options": ["A blue pharmacy", "A big mosque", "A small park"], "answer": 0},
+        {"q": "Why does Omar mention the bakery?", "options": ["It's next to his building and helps Sami find it.", "He wants Sami to buy bread.", "The party is there."], "answer": 0}
+      ]
+    },
+    "a2_2.u03": {
+      "title_ar": "نصيحة من ممرضة المدرسة",
+      "transcript": "Nurse: Good morning, everyone. It's winter now, and many students have colds. So here is some simple advice. If you have a fever, you shouldn't come to school. You should rest at home and drink a lot of water. If you have a sore throat, warm drinks with lemon and honey can help. Wash your hands often, especially before meals. When you cough, use a tissue or your arm, not your hands. If you feel dizzy or your head hurts all day, tell your teacher, and we'll call your parents. Don't take medicine from your friends. Only your doctor or a pharmacist can tell you what to take. Stay healthy, and I hope we don't meet in my office this winter!",
+      "questions": [
+        {"q": "What should a student with a fever do?", "options": ["Stay at home and rest", "Come to school and tell the nurse", "Take medicine from a friend"], "answer": 0},
+        {"q": "How should students cough?", "options": ["Into a tissue or their arm", "Into their hands", "Outside the classroom"], "answer": 0},
+        {"q": "What does the nurse mean by her last sentence?", "options": ["She hopes nobody gets ill.", "She doesn't like students.", "Her office is closed."], "answer": 0}
+      ]
+    },
+    "a2_2.u04": {
+      "title_ar": "النشرة الجوية في الإذاعة",
+      "transcript": "Reporter: And now, the weather for the weekend. Tomorrow, Friday, it's going to be sunny in the morning, with temperatures of about twenty degrees. In the afternoon, it's going to be cloudy and very windy by the sea, so be careful if you go fishing. On Saturday, it's going to rain in the north and in the centre. Take an umbrella if you go out. At night, it gets colder, about eight degrees, so you should wear a warm jacket. In the south, it's going to be drier and a little hotter than in the north. On Sunday, the sun is back! It's going to be a lovely day, perfect for a picnic. That's all from us. Have a good weekend!",
+      "questions": [
+        {"q": "What is the weather going to be like on Saturday in the north?", "options": ["Rainy", "Sunny and hot", "Very windy and dry"], "answer": 0},
+        {"q": "Why should people be careful by the sea on Friday afternoon?", "options": ["It's going to be very windy.", "It's going to be very hot.", "It's going to snow."], "answer": 0},
+        {"q": "Which day is best for a picnic?", "options": ["Sunday", "Saturday", "Friday afternoon"], "answer": 0}
+      ]
+    },
+    "a2_2.u05": {
+      "title_ar": "إعلان: نادي الحي",
+      "transcript": "Host: Are you interested in something new? Do you want to meet people in your neighbourhood? Then join the Al-Nour Community Club! We're open every day from four to nine in the evening. On Sundays, there's a chess club. Don't worry if you're not very good at it; our teachers are very patient. On Tuesdays and Thursdays, we have football for boys and girls under fifteen. Once a week, on Wednesdays, there's a photography class for adults. And on Saturdays, you can enjoy cooking with Mona, our famous cook. It's fun and relaxing. Have you never tried any of these? Now is your chance! The first week is free. Would you like to join us? Come and visit, or send us a message.",
+      "questions": [
+        {"q": "When is the photography class?", "options": ["Once a week, on Wednesdays", "Every day", "On Sundays"], "answer": 0},
+        {"q": "Who is football for?", "options": ["Boys and girls under fifteen", "Adults only", "Teachers"], "answer": 0},
+        {"q": "Why does the advert say 'Now is your chance'?", "options": ["The first week is free.", "The club is closing soon.", "There's a competition."], "answer": 0}
+      ]
+    },
+    "a2_2.u06": {
+      "title_ar": "قصة قصيرة: الحافلة الخاطئة",
+      "transcript": "Adam: Last month, I had a job interview in Gaza City. I was in a hurry, so I took the first bus at the station. I didn't ask the driver anything. After twenty minutes, I looked out of the window, and I didn't know the street. I asked the man next to me, 'Is this the bus to Gaza City?' He laughed and said, 'No, this bus goes to Rafah!' I got off at the next stop and took a taxi back. The driver asked, 'How much time do you have?' I said, 'Fifteen minutes!' He drove very fast, and I arrived on time. I got the job. Now, I always ask, 'Which bus goes to the city centre?'",
+      "questions": [
+        {"q": "What was Adam's mistake?", "options": ["He took a bus without asking where it was going.", "He missed the bus.", "He forgot his ticket."], "answer": 0},
+        {"q": "How did Adam get to the interview in the end?", "options": ["By taxi", "By the same bus", "On foot"], "answer": 0},
+        {"q": "What did Adam learn?", "options": ["Always check which bus goes where.", "Never take a taxi.", "Interviews are easy."], "answer": 0}
+      ]
+    },
+    "a2_2.u07": {
+      "title_ar": "رسالة على المجيب الآلي",
+      "transcript": "Woman: Hello, this is a message for Mr Karim Hassan. This is Rana from the Al-Shifa Dental Clinic. I'm calling about your appointment on Tuesday at ten. I'm afraid Dr Sami is ill and can't come to the clinic on Tuesday. We're very sorry. Could you come on Wednesday at the same time instead? Or Thursday at four in the afternoon? Please call us back to tell us which day is better for you. Our number is 08 284 6321. I'll repeat that: 08 284 6321. We're open from eight to two every day except Friday. You can also send us a message on the same number. Thank you, and sorry again. Goodbye.",
+      "questions": [
+        {"q": "Why is Rana calling Karim?", "options": ["His appointment must change because the doctor is ill.", "He forgot to pay.", "To remind him about Tuesday."], "answer": 0},
+        {"q": "Which new times does she offer?", "options": ["Wednesday at ten or Thursday at four", "Tuesday at four or Friday at ten", "Monday at eight"], "answer": 0},
+        {"q": "When is the clinic closed?", "options": ["On Fridays", "On Tuesdays", "In the mornings"], "answer": 0}
+      ]
+    },
+    "a2_2.u08": {
+      "title_ar": "حديث فردي: سنة جديدة وخطط جديدة",
+      "transcript": "Nour: This is a new year for me, and I have some big plans. First, I'm going to finish my nursing course. My exams are in June, and I'm a little nervous, but I'm looking forward to working in a hospital. After that, I'm planning to save some money. I'd like to buy a small car, because the buses are always late. Maybe I'll take driving lessons in the summer; I'm not sure yet. It depends on my exams. I've also decided to learn English better, so I'm going to practise every day for twenty minutes. And one day, I'm going to visit my aunt in Jordan. What about you? What are you going to do this year?",
+      "questions": [
+        {"q": "What is Nour going to do first?", "options": ["Finish her nursing course", "Buy a car", "Visit Jordan"], "answer": 0},
+        {"q": "Why does Nour want a car?", "options": ["The buses are always late.", "Her job is far away.", "Her aunt has one."], "answer": 0},
+        {"q": "What does the driving lessons plan depend on?", "options": ["Her exams", "The weather", "Her aunt"], "answer": 0}
+      ]
+    }
+  }
+}

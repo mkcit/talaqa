@@ -1,0 +1,125 @@
+{
+  "_doc": "A2.2: السؤال والخيارات بالإنجليزية البسيطة.",
+  "units": {
+    "a2_2.u01": {
+      "note_ar": "العربية تستعمل الماضي في السؤال نفسه («هل ذهبتَ؟»)، أما الإنجليزية فتضع الماضي في did ويعود الفعل لأصله: Did you go? لا Did you went?. وكلمة ago تأتي بعد المدة: two days ago.",
+      "questions": {
+        "a2_2.u01.t1": [
+          {"q": "Who did Sara visit on Friday?", "options": ["Her aunt", "Her cousin", "Her grandmother"], "answer": 0},
+          {"q": "Why was Omar tired on Friday?", "options": ["He came home late from a wedding.", "He worked all night.", "He was ill."], "answer": 0},
+          {"q": "What did Sara do after lunch?", "options": ["She walked by the sea with her sister.", "She went to a wedding.", "She stayed at home."], "answer": 0}
+        ],
+        "a2_2.u01.t2": [
+          {"q": "Why is Karim tired?", "options": ["He started a new job and he's nervous.", "He went to a party.", "He is ill."], "answer": 0},
+          {"q": "Who helped Karim today?", "options": ["His manager", "Rana", "His brother"], "answer": 0},
+          {"q": "When did Karim start his job?", "options": ["On Tuesday", "On Monday", "Last week"], "answer": 0}
+        ]
+      }
+    },
+    "a2_2.u02": {
+      "note_ar": "في الاتجاهات نبدأ بالفعل مباشرة (Turn left) وهذا مهذب في الإنجليزية. و opposite تعني «مقابل»، أما next to فتعني «بجانب» لا «بعد».",
+      "questions": {
+        "a2_2.u02.t1": [
+          {"q": "Where is the pharmacy?", "options": ["On the corner, next to a bakery", "Opposite the mosque", "At the traffic lights"], "answer": 0},
+          {"q": "How long does it take on foot?", "options": ["About ten minutes", "About two minutes", "About an hour"], "answer": 0},
+          {"q": "Why does Lina repeat the directions?", "options": ["To check that she understood", "Because the man didn't hear her", "Because she is a teacher"], "answer": 0}
+        ],
+        "a2_2.u02.t2": [
+          {"q": "Why can't the woman help Adam?", "options": ["She isn't from this area.", "She is in a hurry.", "She doesn't know English."], "answer": 0},
+          {"q": "Where is the hospital?", "options": ["At the end of the street, opposite the mosque", "Next to the bus station", "On the left, near the school"], "answer": 0},
+          {"q": "Which bus goes to the hospital?", "options": ["Number five", "Number nine", "Number two"], "answer": 0}
+        ]
+      }
+    },
+    "a2_2.u03": {
+      "note_ar": "نقول I have a headache لا I am headache، ومع جزء من الجسم نقول My back hurts. وبعد should يأتي الفعل بلا to: You should rest لا You should to rest.",
+      "questions": {
+        "a2_2.u03.t1": [
+          {"q": "What is Omar's problem?", "options": ["A headache and a sore throat", "A backache", "A stomach ache"], "answer": 0},
+          {"q": "What does the doctor say it is?", "options": ["A cold", "Something serious", "An allergy"], "answer": 0},
+          {"q": "What should Omar NOT do tomorrow?", "options": ["Go to work", "Drink water", "Rest"], "answer": 0}
+        ],
+        "a2_2.u03.t2": [
+          {"q": "Who is the medicine for?", "options": ["Huda's son", "Huda", "Huda's mother"], "answer": 0},
+          {"q": "How often should he take the syrup?", "options": ["Twice a day, after meals", "Once a day, before bed", "Three times a day"], "answer": 0},
+          {"q": "Why does the pharmacist ask about allergies?", "options": ["To choose a safe medicine", "To know his age", "To make an appointment"], "answer": 0}
+        ]
+      }
+    },
+    "a2_2.u04": {
+      "note_ar": "في الطقس نبدأ بـ It: It's raining، لأن الإنجليزية تحتاج فاعلاً دائماً. وللمقارنة: hotter than لا more hot، و than بعد الصفة مباشرة.",
+      "questions": {
+        "a2_2.u04.t1": [
+          {"q": "What's the weather like in London?", "options": ["Rainy, windy and cold", "Sunny and warm", "Hot and dry"], "answer": 0},
+          {"q": "Why is spring Lina's favourite season?", "options": ["It isn't too hot or too cold.", "It rains a lot.", "The days are very long."], "answer": 0},
+          {"q": "What does Karim mean by 'Lucky you!'?", "options": ["He wishes he had Lina's weather.", "He thinks Lina won a prize.", "He is angry with Lina."], "answer": 0}
+        ],
+        "a2_2.u04.t2": [
+          {"q": "Why does Nour need a jacket?", "options": ["It's going to rain and she's new in a cold city.", "Her old jacket is too big.", "She is going to a wedding."], "answer": 0},
+          {"q": "What was the problem with the first jacket?", "options": ["It was a little big.", "It was too expensive.", "It wasn't warm."], "answer": 0},
+          {"q": "What does Nour buy in the end?", "options": ["A jacket and a scarf", "Only a jacket", "An umbrella"], "answer": 0}
+        ]
+      }
+    },
+    "a2_2.u05": {
+      "note_ar": "بعد enjoy يأتي الفعل بـ ing: I enjoy reading لا I enjoy to read. وللقبول نقول I'd love to مع to في آخرها دون أن نكرر الفعل.",
+      "questions": {
+        "a2_2.u05.t1": [
+          {"q": "How often does Adam play football?", "options": ["Once a week", "Every day", "Twice a month"], "answer": 0},
+          {"q": "What is Mona interested in?", "options": ["Photography", "Football", "Swimming"], "answer": 0},
+          {"q": "What is their plan for Friday?", "options": ["Taking photos at the match", "Cooking together", "Going to a course"], "answer": 0}
+        ],
+        "a2_2.u05.t2": [
+          {"q": "Why can't Huda go on Friday?", "options": ["She has to visit her grandmother.", "She has to work.", "She is ill."], "answer": 0},
+          {"q": "Where are they going to meet?", "options": ["At the bus station", "At the beach", "At Huda's house"], "answer": 0},
+          {"q": "What does Sami do when Huda says no?", "options": ["He suggests another day.", "He cancels the picnic.", "He invites someone else."], "answer": 0}
+        ]
+      }
+    },
+    "a2_2.u06": {
+      "note_ar": "للمواعيد الثابتة نستعمل المضارع البسيط حتى للمستقبل: The bus leaves at ten. و How long does it take? للسؤال عن مدة الرحلة لا How much time is it?.",
+      "questions": {
+        "a2_2.u06.t1": [
+          {"q": "What kind of ticket does Omar buy?", "options": ["A return ticket", "A single ticket", "A weekly ticket"], "answer": 0},
+          {"q": "How much is the ticket?", "options": ["Twelve shekels", "Twenty shekels", "Two shekels"], "answer": 0},
+          {"q": "Does Omar need to change buses?", "options": ["No, the bus goes direct.", "Yes, once.", "Yes, twice."], "answer": 0}
+        ],
+        "a2_2.u06.t2": [
+          {"q": "Why is Lina in a hurry?", "options": ["She missed the bus and has an exam.", "She is late for work.", "Her plane leaves soon."], "answer": 0},
+          {"q": "How much does Lina give the driver?", "options": ["Twenty-five shekels", "Twenty shekels", "Fifteen shekels"], "answer": 0},
+          {"q": "Why is the driver sure they'll be on time?", "options": ["There's no traffic today.", "He drives very fast.", "The university is near."], "answer": 0}
+        ]
+      }
+    },
+    "a2_2.u07": {
+      "note_ar": "على الهاتف نقول This is Omar لا I am Omar، ونقول Can I speak to ... لا Can I talk with you Omar?. و I'll call back للوعد الآن بالاتصال لاحقاً.",
+      "questions": {
+        "a2_2.u07.t1": [
+          {"q": "Why is Omar calling the school?", "options": ["About his son, Adam", "About a job", "About a wedding"], "answer": 0},
+          {"q": "Why can't Ms Rana speak to him?", "options": ["She is teaching a class.", "She is ill.", "She is on holiday."], "answer": 0},
+          {"q": "What is Omar's message?", "options": ["Please call me back.", "I'm coming to the school.", "Adam is ill today."], "answer": 0}
+        ],
+        "a2_2.u07.t2": [
+          {"q": "What's the problem during the call?", "options": ["The line is bad and Mona is on the bus.", "Mona is angry.", "Karim's phone is broken."], "answer": 0},
+          {"q": "What is Karim inviting Mona to?", "options": ["His brother's wedding", "His birthday", "A picnic"], "answer": 0},
+          {"q": "How will Mona get the address?", "options": ["Karim will send it in a message.", "She will call the hotel.", "Karim will tell her on the bus."], "answer": 0}
+        ]
+      }
+    },
+    "a2_2.u08": {
+      "note_ar": "في going to لا ننسى am / is / are: I'm going to visit لا I going to visit. وللخطة غير المحسومة نقول Maybe I'll ... أو I'm not sure yet بدل «إن شاء الله سأفعل» وحدها.",
+      "questions": {
+        "a2_2.u08.t1": [
+          {"q": "What is Nour going to do first this weekend?", "options": ["Clean the house", "Visit her grandmother", "Go to the beach"], "answer": 0},
+          {"q": "Why isn't Nour sure about the beach?", "options": ["It depends on the weather.", "She has no time.", "Her grandmother is ill."], "answer": 0},
+          {"q": "What is Rami going to start next week?", "options": ["A cooking course", "A new job", "Football training"], "answer": 0}
+        ],
+        "a2_2.u08.t2": [
+          {"q": "What is Omar's big plan for the future?", "options": ["To open his own company", "To teach at a university", "To live in Canada"], "answer": 0},
+          {"q": "Why does Omar want to work for a big company first?", "options": ["He needs experience.", "He needs a lot of money.", "His father wants it."], "answer": 0},
+          {"q": "How does Omar feel about working abroad?", "options": ["He isn't sure; he loves his city.", "He really wants to go.", "He will never go."], "answer": 0}
+        ]
+      }
+    }
+  }
+}

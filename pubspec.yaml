@@ -60,6 +60,9 @@ flutter:
     - assets/content/a1/
     - assets/content/b1_1/
     - assets/content/b2_1/
+    - assets/content/a2_2/
+    - assets/content/b1_2/
+    - assets/content/b2_2/
     - assets/prompts/
     # فهرس المقاطع فقط؛ المقاطع نفسها تُجلب من الموقع (الويب) أو تُنزَّل حزمةً لكل مرحلة (التطبيق المثبّت).
     - assets/audio/manifest.json

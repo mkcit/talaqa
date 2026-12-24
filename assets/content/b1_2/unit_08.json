@@ -1,0 +1,962 @@
+{
+  "schemaVersion": 1,
+  "id": "b1_2.u08",
+  "stageId": "b1_2",
+  "order": 8,
+  "topic_ar": "ماذا لو؟",
+  "goals_ar": [
+    "أتحدث عن مواقف خيالية أو غير مرجحة",
+    "أقدّم نصيحة بـ If I were you",
+    "أشرح ما سأفعله في موقف صعب وأبرّر اختياري"
+  ],
+  "patterns": [
+    {
+      "id": "b1_2.u08.p1",
+      "name_ar": "الشرط الثاني",
+      "formula": "If + past simple, ... would + verb",
+      "explanation_ar": "للمواقف غير الحقيقية أو البعيدة الاحتمال: الماضي هنا لا يعني الماضي بل «لو». ومع I/he/she نقول were في If I were.",
+      "examples": [
+        "If I had more time, I would learn to swim.",
+        "If I won a lot of money, I'd build a school.",
+        "What would you do if you lost your phone?"
+      ]
+    },
+    {
+      "id": "b1_2.u08.p2",
+      "name_ar": "النصيحة بالشرط",
+      "formula": "If I were you, I'd ...  ·  I wouldn't ... if I were you",
+      "explanation_ar": "طريقة لطيفة للنصيحة: تضع نفسك مكان الآخر.",
+      "examples": [
+        "If I were you, I'd talk to him first.",
+        "I wouldn't sign it if I were you.",
+        "If I were in your shoes, I'd wait."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b1_2.u08.c01",
+      "text_en": "What would you do if ...?",
+      "meaning_ar": "ماذا كنت ستفعل لو ...؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u08/c01.opus",
+      "image": null,
+      "examples": [
+        "What would you do if you found a wallet in the street?"
+      ]
+    },
+    {
+      "id": "b1_2.u08.c02",
+      "text_en": "If I had ..., I would ...",
+      "meaning_ar": "لو كان عندي ...، لكنت ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u08/c02.opus",
+      "image": null,
+      "examples": [
+        "If I had a car, I would visit my family more."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c03",
+      "text_en": "If I were you, I'd ...",
+      "meaning_ar": "لو كنت مكانك، لـ ...",
+      "function": "advice",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u08/c03.opus",
+      "image": null,
+      "examples": [
+        "If I were you, I'd apologise."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c04",
+      "text_en": "I wouldn't ... if I were you.",
+      "meaning_ar": "لو كنت مكانك لما ...",
+      "function": "advice",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u08/c04.opus",
+      "image": null,
+      "examples": [
+        "I wouldn't buy it if I were you."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c05",
+      "text_en": "I'd probably ...",
+      "meaning_ar": "على الأرجح سـ ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u08/c05.opus",
+      "image": null,
+      "examples": [
+        "I'd probably call the police."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c06",
+      "text_en": "It depends.",
+      "meaning_ar": "هذا يعتمد.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u08/c06.opus",
+      "image": null,
+      "examples": [
+        "Would I move abroad? It depends."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c07",
+      "text_en": "I'd never ...",
+      "meaning_ar": "لن ... أبداً",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u08/c07.opus",
+      "image": null,
+      "examples": [
+        "I'd never leave my family."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c08",
+      "text_en": "in your shoes",
+      "meaning_ar": "مكانك",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_2/u08/c08.opus",
+      "image": null,
+      "examples": [
+        "If I were in your shoes, I'd say yes."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c09",
+      "text_en": "Imagine you ...",
+      "meaning_ar": "تخيّل أنك ...",
+      "function": "request",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u08/c09.opus",
+      "image": null,
+      "examples": [
+        "Imagine you could live anywhere. Where would you go?"
+      ]
+    },
+    {
+      "id": "b1_2.u08.c10",
+      "text_en": "That's a tough question.",
+      "meaning_ar": "هذا سؤال صعب.",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u08/c10.opus",
+      "image": null,
+      "examples": [
+        "One wish? That's a tough question."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c11",
+      "text_en": "I've never thought about it.",
+      "meaning_ar": "لم أفكر في ذلك من قبل.",
+      "function": "time_gaining",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u08/c11.opus",
+      "image": null,
+      "examples": [
+        "Living on the moon? I've never thought about it."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c12",
+      "text_en": "The first thing I'd do is ...",
+      "meaning_ar": "أول شيء سأفعله هو ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u08/c12.opus",
+      "image": null,
+      "examples": [
+        "The first thing I'd do is buy my mother a house."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c13",
+      "text_en": "It would be amazing.",
+      "meaning_ar": "سيكون ذلك مذهلاً.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u08/c13.opus",
+      "image": null,
+      "examples": [
+        "Travelling around the world? It would be amazing."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c14",
+      "text_en": "It wouldn't be easy.",
+      "meaning_ar": "لن يكون ذلك سهلاً.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u08/c14.opus",
+      "image": null,
+      "examples": [
+        "Starting again in a new country wouldn't be easy."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c15",
+      "text_en": "on the other hand",
+      "meaning_ar": "من ناحية أخرى",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u08/c15.opus",
+      "image": null,
+      "examples": [
+        "I'd earn more. On the other hand, I'd see my family less."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c16",
+      "text_en": "What if ...?",
+      "meaning_ar": "ماذا لو ...؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u08/c16.opus",
+      "image": null,
+      "examples": [
+        "What if they say no?"
+      ]
+    },
+    {
+      "id": "b1_2.u08.c17",
+      "text_en": "I'd rather ... than ...",
+      "meaning_ar": "أفضّل ... على ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u08/c17.opus",
+      "image": null,
+      "examples": [
+        "I'd rather have time than money."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c18",
+      "text_en": "as long as ...",
+      "meaning_ar": "طالما أنّ ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_2/u08/c18.opus",
+      "image": null,
+      "examples": [
+        "I'd move, as long as my family came with me."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c19",
+      "text_en": "That makes sense.",
+      "meaning_ar": "هذا منطقي.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u08/c19.opus",
+      "image": null,
+      "examples": [
+        "You'd save first? That makes sense."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c20",
+      "text_en": "I see your point, but ...",
+      "meaning_ar": "أفهم وجهة نظرك، لكن ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u08/c20.opus",
+      "image": null,
+      "examples": [
+        "I see your point, but I'd still try."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c21",
+      "text_en": "Are you serious?",
+      "meaning_ar": "هل أنت جاد؟",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u08/c21.opus",
+      "image": null,
+      "examples": [
+        "You'd give it all away? Are you serious?"
+      ]
+    },
+    {
+      "id": "b1_2.u08.c22",
+      "text_en": "Let me put it another way.",
+      "meaning_ar": "دعني أقولها بطريقة أخرى.",
+      "function": "repair",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u08/c22.opus",
+      "image": null,
+      "examples": [
+        "Let me put it another way: would you take the risk?"
+      ]
+    },
+    {
+      "id": "b1_2.u08.c23",
+      "text_en": "Hypothetically, ...",
+      "meaning_ar": "افتراضياً، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_2/u08/c23.opus",
+      "image": null,
+      "examples": [
+        "Hypothetically, if they offered you double, would you go?"
+      ]
+    },
+    {
+      "id": "b1_2.u08.c24",
+      "text_en": "If I could choose, ...",
+      "meaning_ar": "لو استطعت أن أختار، ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u08/c24.opus",
+      "image": null,
+      "examples": [
+        "If I could choose, I'd work from home."
+      ]
+    },
+    {
+      "id": "b1_2.u08.c25",
+      "text_en": "I'd think twice.",
+      "meaning_ar": "سأفكر ملياً.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u08/c25.opus",
+      "image": null,
+      "examples": [
+        "Lend him money again? I'd think twice."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b1_2.u08.t1",
+      "title_ar": "لو ربحت جائزة",
+      "audio": "audio/b1_2/u08/t1.opus",
+      "durationSec": 85,
+      "transcript": "Rami: Imagine you won a hundred thousand dollars tomorrow. What would you do?\nMona: Wow. That's a tough question. The first thing I'd do is pay for my brother's university.\nRami: That makes sense. And then?\nMona: If I had more money left, I would open a small bakery. I've always wanted one.\nRami: Would you stop working at the bank?\nMona: It depends. I'd rather work for myself than for someone else. On the other hand, a bakery wouldn't be easy.\nRami: What if it failed?\nMona: I'd probably go back to the bank! And you?\nRami: If I could choose, I'd travel for a year. It would be amazing.\nMona: Are you serious? With a family?\nRami: As long as they came with me!",
+      "targetChunkIds": [
+        "b1_2.u08.c02",
+        "b1_2.u08.c05",
+        "b1_2.u08.c06",
+        "b1_2.u08.c09",
+        "b1_2.u08.c10",
+        "b1_2.u08.c12",
+        "b1_2.u08.c13",
+        "b1_2.u08.c15",
+        "b1_2.u08.c16",
+        "b1_2.u08.c17",
+        "b1_2.u08.c18",
+        "b1_2.u08.c19",
+        "b1_2.u08.c21",
+        "b1_2.u08.c24"
+      ],
+      "questions": [
+        {
+          "q": "What is the first thing Mona would do with the money?",
+          "options": [
+            "Pay for her brother's university",
+            "Open a bakery",
+            "Travel for a year"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does Mona hesitate about the bakery?",
+          "options": [
+            "Her family doesn't agree.",
+            "She hates baking.",
+            "It wouldn't be easy and it might fail."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is Rami's condition for travelling?",
+          "options": [
+            "His family would come with him.",
+            "He would need a lot of money.",
+            "He would travel alone."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u08.t2",
+      "title_ar": "نصيحة صعبة",
+      "audio": "audio/b1_2/u08/t2.opus",
+      "durationSec": 90,
+      "transcript": "Omar: I need your advice. My company wants to send me to Dubai for two years. The salary is double, but my wife doesn't want to move.\nLina: If I were you, I'd talk to her again, calmly. What exactly is she worried about?\nOmar: Her parents are old, and she'd be far from them.\nLina: I see your point, but two years isn't forever. Let me put it another way: would she be happy if you went alone?\nOmar: No! And I'd never go without them.\nLina: Then I wouldn't accept it if I were you. Not now. Hypothetically, if they offered you a job here with a better salary, would you take it?\nOmar: Of course.\nLina: Then ask for that. If I were in your shoes, I'd think twice before saying yes to Dubai.",
+      "targetChunkIds": [
+        "b1_2.u08.c03",
+        "b1_2.u08.c04",
+        "b1_2.u08.c07",
+        "b1_2.u08.c08",
+        "b1_2.u08.c20",
+        "b1_2.u08.c22",
+        "b1_2.u08.c23",
+        "b1_2.u08.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why doesn't Omar's wife want to move?",
+          "options": [
+            "Her parents are old and she'd be far from them.",
+            "She has a new job.",
+            "She doesn't like Dubai."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Lina's advice?",
+          "options": [
+            "Don't accept now; ask for a better job here.",
+            "Go alone to Dubai.",
+            "Leave the company."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does Lina ask the 'hypothetical' question?",
+          "options": [
+            "To change the subject.",
+            "To show that money isn't the only reason to go.",
+            "To test his English."
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "salary",
+          "ar": "راتب"
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u08.t3",
+      "title_ar": "برنامج إذاعي: سؤال المستمعين",
+      "audio": "audio/b1_2/u08/t3.opus",
+      "durationSec": 63,
+      "transcript": "Host: This week we asked our listeners one question: \"If you had one day with no responsibilities, what would you do?\" Here are some of your answers.\nHost: Lina from Khan Younis says that the first thing she'd do is sleep until ten! Then she'd go to the beach with a good book and no phone. \"It would be amazing,\" she says.\nHost: Omar, a taxi driver, told us that he'd rather spend the day at home than go anywhere. \"I drive all day. If I had a free day, I'd never get into a car!\"\nHost: Mona had a different idea. She said that she'd visit her old school and thank her teachers, as long as they still remembered her.\nHost: And Rami asked a very good question: \"What if we did these things on a normal day, too?\" That's a tough question. Maybe we don't need a free day to read, rest or say thank you.\nHost: If I were you, I'd try one of these ideas this week. Write to us and tell us how it went.",
+      "targetChunkIds": [
+        "b1_2.u08.c02",
+        "b1_2.u08.c03",
+        "b1_2.u08.c07",
+        "b1_2.u08.c10",
+        "b1_2.u08.c13",
+        "b1_2.u08.c16",
+        "b1_2.u08.c18"
+      ],
+      "questions": [
+        {
+          "q": "Why wouldn't Omar get into a car on his free day?",
+          "options": [
+            "He doesn't have a car.",
+            "He drives all day for work.",
+            "He hates the beach."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What condition does Mona give for her plan?",
+          "options": [
+            "She'd have a car.",
+            "The school would be open.",
+            "Her teachers would still remember her."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the main idea of Rami's question?",
+          "options": [
+            "We can do these good things on normal days too.",
+            "Free days are useless.",
+            "Everybody should take a holiday."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b1_2.u08.s1",
+      "persona": "Rami, a friend who loves 'what if' questions",
+      "setting_ar": "صديقك يطرح عليك أسئلة «ماذا لو» على سبيل التسلية.",
+      "learnerGoal_ar": "أجب عن أسئلته الافتراضية بالشرط الثاني مع أسباب، واطرح عليه أسئلة مثلها.",
+      "targetChunkIds": [
+        "b1_2.u08.c01",
+        "b1_2.u08.c02",
+        "b1_2.u08.c10",
+        "b1_2.u08.c11",
+        "b1_2.u08.c12",
+        "b1_2.u08.c13",
+        "b1_2.u08.c09"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "First, ...",
+          "meaning_ar": "أولاً، ..."
+        },
+        {
+          "text_en": "What's in it?",
+          "meaning_ar": "ما مكوناته؟"
+        },
+        {
+          "text_en": "We could really use your help.",
+          "meaning_ar": "نحن بحاجة حقيقية إلى مساعدتك."
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u08.s2",
+      "persona": "Omar, a colleague who has a difficult decision to make",
+      "setting_ar": "زميلك محتار في قرار صعب ويطلب نصيحتك.",
+      "learnerGoal_ar": "اسأله عن التفاصيل، وانصحه بـ If I were you، وناقش الإيجابيات والسلبيات.",
+      "targetChunkIds": [
+        "b1_2.u08.c03",
+        "b1_2.u08.c04",
+        "b1_2.u08.c08",
+        "b1_2.u08.c15",
+        "b1_2.u08.c20",
+        "b1_2.u08.c22",
+        "b1_2.u08.c25"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Don't let it burn.",
+          "meaning_ar": "لا تدعه يحترق."
+        },
+        {
+          "text_en": "What does it involve?",
+          "meaning_ar": "ماذا يتضمن؟"
+        },
+        {
+          "text_en": "I'm fine, thanks.",
+          "meaning_ar": "شكراً، لا أريد."
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u08.s3",
+      "persona": "Lina, a friend who disagrees with your choice",
+      "setting_ar": "تحكي لصديقتك ماذا كنت ستفعل في موقف، فتخالفك.",
+      "learnerGoal_ar": "اشرح ما كنت ستفعله ولماذا، واستمع لاعتراضها، وأجب بـ What if و as long as.",
+      "targetChunkIds": [
+        "b1_2.u08.c05",
+        "b1_2.u08.c06",
+        "b1_2.u08.c07",
+        "b1_2.u08.c16",
+        "b1_2.u08.c17",
+        "b1_2.u08.c18",
+        "b1_2.u08.c21"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Every little helps.",
+          "meaning_ar": "كل مساعدة مهما صغرت مهمة."
+        },
+        {
+          "text_en": "Do you mean when you were young?",
+          "meaning_ar": "هل تقصد عندما كنت صغيراً؟"
+        },
+        {
+          "text_en": "Those were the days!",
+          "meaning_ar": "كانت أياماً جميلة!"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1_2.u08.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b1_2.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u08.c02",
+            "b1_2.u08.c05",
+            "b1_2.u08.c06",
+            "b1_2.u08.c09",
+            "b1_2.u08.c10"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_2.u08.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What would you do if you had a free year?",
+            "Where would you go?",
+            "Who would you take with you?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b1_2.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u08.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u08.c12",
+            "b1_2.u08.c13",
+            "b1_2.u08.c15",
+            "b1_2.u08.c16",
+            "b1_2.u08.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "If you could change one thing in your city, what would it be?",
+            "Why?",
+            "What would happen then?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u08.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b1_2.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u08.c18",
+            "b1_2.u08.c19",
+            "b1_2.u08.c21",
+            "b1_2.u08.c24",
+            "b1_2.u08.c03"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_2.u08.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "My friend never returns the money I lend him. What should I do?",
+            "What would you do in my shoes?",
+            "What if he gets angry?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b1_2.u08.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u08.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u08.c04",
+            "b1_2.u08.c07",
+            "b1_2.u08.c08",
+            "b1_2.u08.c20",
+            "b1_2.u08.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Would you rather live in a big city or a village?",
+            "Why?",
+            "What wouldn't be easy?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u08.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Imagine you could start your life again at twenty. What would you do differently, and why?"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Imagine you could speak perfect English tomorrow. What would change?",
+            "What's the first thing you'd do?",
+            "Would it be amazing?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u08.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u08.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u08.c23",
+            "b1_2.u08.c25",
+            "b1_2.u08.c01",
+            "b1_2.u08.c11",
+            "b1_2.u08.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What would you never do, even for a lot of money?",
+            "Why not?",
+            "Hypothetically, what if it was for your family?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b1_2.u08.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b1_2.u08.task",
+    "type": "final",
+    "prompt_ar": "صديقك عُرض عليه عمل براتب أعلى في مدينة بعيدة، وهو محتار. ساعده على القرار: اسأله عن ظروفه، وقل ماذا كنت ستفعل مكانه ولماذا، وناقش احتمالين («ماذا لو...»)، واختم بنصيحة واضحة.",
+    "prompt_en": "Your friend has been offered a better-paid job in a city far away, and he can't decide. Help him: ask about his situation, say what you'd do in his place and why, discuss two 'what if' possibilities and finish with clear advice.",
+    "timeLimitSec": 240,
+    "rubric": {
+      "id": "b1_2.u08.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "قدّم نصيحة بكلمة.",
+            "2": "قدّم نصيحة دون أسباب أو أسئلة.",
+            "3": "سأل عن ظروفه وقدّم نصيحة بالشرط مع سبب.",
+            "4": "سأل بتفصيل، واستعمل الشرط الثاني و If I were you بدقة، وناقش احتمالين، وختم بنصيحة واضحة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع الفكرة.",
+            "2": "كلام متقطع مع إعادة بدء كثيرة.",
+            "3": "كلام متصل في معظمه مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع طبيعي، مع عبارات لكسب الوقت وإعادة الصياغة."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع الفهم.",
+            "2": "أخطاء متكررة في الأزمنة الأساسية.",
+            "3": "الأزمنة الأساسية صحيحة غالباً، مع أخطاء في الكلام المنقول والشرط.",
+            "4": "الكلام المنقول والشرط الثاني و used to صحيحة غالباً، والأخطاء لا تعيق الفهم."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع المحاور.",
+            "2": "يجيب دون أن يبني على كلام المحاور.",
+            "3": "يجيب ويعلّق ويسأل أسئلة متابعة.",
+            "4": "يدير الحديث: يقترح ويتفاوض ويوافق أو يخالف بأدب ويتأكد من الفهم."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "في «لو» غير الحقيقية نستعمل الماضي بعد If وwould في الجواب: If I had time, I would ...، لا If I have time, I will (فهذه لما هو محتمل فعلاً). ونقول If I were you حتى مع I."
+}

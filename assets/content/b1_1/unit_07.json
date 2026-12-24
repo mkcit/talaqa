@@ -463,6 +463,63 @@
           "ar": "تسجيل الدخول"
         }
       ]
+    },
+    {
+      "id": "b1_1.u07.t3",
+      "title_ar": "مراجعة تطبيق لتعلم الطبخ",
+      "audio": "audio/b1_1/u07/t3.opus",
+      "durationSec": 57,
+      "transcript": "Ali: Today I'm reviewing an app called \"Kitchen Steps\". It's designed for people who can't cook at all, like me a year ago.\nAli: First you sign up with your email, then you choose your level. The app shows you a recipe step by step, with short videos. Just tap the screen when you finish each step.\nAli: One advantage is that it saves a lot of time. You don't need to search for recipes online. Another advantage is the shopping list: it tells you exactly what to buy.\nAli: However, there are some problems. The main drawback is that it needs the internet all the time, which is difficult when the power goes off.\nAli: Also, although the basic version is free, the best recipes cost money every month.\nAli: Personally, I mainly use it for quick dinners, and it's really handy. I can't imagine my kitchen without it now.\nAli: My rating: four out of five. Recommended, especially for beginners.",
+      "targetChunkIds": [
+        "b1_1.u07.c03",
+        "b1_1.u07.c04",
+        "b1_1.u07.c05",
+        "b1_1.u07.c06",
+        "b1_1.u07.c09",
+        "b1_1.u07.c11",
+        "b1_1.u07.c12",
+        "b1_1.u07.c13",
+        "b1_1.u07.c14"
+      ],
+      "questions": [
+        {
+          "q": "Who is the app designed for?",
+          "options": [
+            "Professional chefs",
+            "Restaurant owners",
+            "People who can't cook"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the main drawback?",
+          "options": [
+            "It's only for desserts.",
+            "It has no videos.",
+            "It needs the internet all the time."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is Ali's overall opinion?",
+          "options": [
+            "It's useless.",
+            "It's too expensive to use.",
+            "It's useful, especially for beginners."
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "recipe",
+          "ar": "وصفة طبخ"
+        },
+        {
+          "en": "version",
+          "ar": "نسخة"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -824,7 +881,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b1_1.u07.t2"
+          "ref": "b1_1.u07.t3"
         },
         {
           "type": "noticing",

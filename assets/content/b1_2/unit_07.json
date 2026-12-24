@@ -1,0 +1,962 @@
+{
+  "schemaVersion": 1,
+  "id": "b1_2.u07",
+  "stageId": "b1_2",
+  "order": 7,
+  "topic_ar": "الذكريات وكيف تغيّرنا",
+  "goals_ar": [
+    "أتحدث عن عادات الماضي بـ used to",
+    "أقارن الماضي بالحاضر",
+    "أعبّر عن الحنين أو الرضا بالتغيير"
+  ],
+  "patterns": [
+    {
+      "id": "b1_2.u07.p1",
+      "name_ar": "العادة في الماضي",
+      "formula": "I used to + verb  ·  I didn't use to ...  ·  Did you use to ...?",
+      "explanation_ar": "used to لعادة أو حالة في الماضي انتهت الآن. في النفي والسؤال تصبح use to بلا d.",
+      "examples": [
+        "I used to walk to school every day.",
+        "We didn't use to have a car.",
+        "Did you use to play outside?"
+      ]
+    },
+    {
+      "id": "b1_2.u07.p2",
+      "name_ar": "المقارنة بين الماضي والحاضر",
+      "formula": "not as ... as  ·  much + -er than  ·  Compared to ..., ...",
+      "explanation_ar": "not as ... as لنفي التساوي، و much لتقوية المقارنة.",
+      "examples": [
+        "Life isn't as simple as it used to be.",
+        "Phones are much smaller than before.",
+        "Compared to my childhood, children today have less freedom."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b1_2.u07.c01",
+      "text_en": "I used to ...",
+      "meaning_ar": "كنت معتاداً أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u07/c01.opus",
+      "image": null,
+      "examples": [
+        "I used to play football in the street."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c02",
+      "text_en": "We didn't use to ...",
+      "meaning_ar": "لم نكن معتادين أن ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u07/c02.opus",
+      "image": null,
+      "examples": [
+        "We didn't use to have the internet at home."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c03",
+      "text_en": "Did you use to ...?",
+      "meaning_ar": "هل كنت معتاداً أن ...؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u07/c03.opus",
+      "image": null,
+      "examples": [
+        "Did you use to walk to school?"
+      ]
+    },
+    {
+      "id": "b1_2.u07.c04",
+      "text_en": "When I was a kid, ...",
+      "meaning_ar": "عندما كنت صغيراً، ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u07/c04.opus",
+      "image": null,
+      "examples": [
+        "When I was a kid, I spent every summer at the beach."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c05",
+      "text_en": "Back then, ...",
+      "meaning_ar": "في ذلك الوقت، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u07/c05.opus",
+      "image": null,
+      "examples": [
+        "Back then, nobody had a mobile phone."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c06",
+      "text_en": "These days, ...",
+      "meaning_ar": "هذه الأيام، ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u07/c06.opus",
+      "image": null,
+      "examples": [
+        "These days, everyone is always busy."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c07",
+      "text_en": "It's not as ... as it used to be.",
+      "meaning_ar": "لم يعد ... كما كان.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u07/c07.opus",
+      "image": null,
+      "examples": [
+        "The market's not as busy as it used to be."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c08",
+      "text_en": "much ... than before",
+      "meaning_ar": "أكثر ... بكثير من قبل",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u07/c08.opus",
+      "image": null,
+      "examples": [
+        "Life is much faster than before."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c09",
+      "text_en": "Compared to ...",
+      "meaning_ar": "مقارنةً بـ ...",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u07/c09.opus",
+      "image": null,
+      "examples": [
+        "Compared to my father, I have an easy life."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c10",
+      "text_en": "I miss ...",
+      "meaning_ar": "أشتاق إلى ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u07/c10.opus",
+      "image": null,
+      "examples": [
+        "I miss my grandmother's bread."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c11",
+      "text_en": "Those were the days!",
+      "meaning_ar": "كانت أياماً جميلة!",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u07/c11.opus",
+      "image": null,
+      "examples": [
+        "Playing until sunset with no homework... Those were the days!"
+      ]
+    },
+    {
+      "id": "b1_2.u07.c12",
+      "text_en": "Things have changed a lot.",
+      "meaning_ar": "تغيّرت الأمور كثيراً.",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u07/c12.opus",
+      "image": null,
+      "examples": [
+        "My old school is a hospital now. Things have changed a lot."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c13",
+      "text_en": "I've become more ...",
+      "meaning_ar": "أصبحت أكثر ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u07/c13.opus",
+      "image": null,
+      "examples": [
+        "Since I became a father, I've become more patient."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c14",
+      "text_en": "I'm glad that ...",
+      "meaning_ar": "أنا سعيد أنّ ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u07/c14.opus",
+      "image": null,
+      "examples": [
+        "I'm glad that I learned to cook."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c15",
+      "text_en": "I wish I had ...",
+      "meaning_ar": "ليتني ...",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_2/u07/c15.opus",
+      "image": null,
+      "examples": [
+        "I wish I had studied harder at school."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c16",
+      "text_en": "It reminds me of ...",
+      "meaning_ar": "هذا يذكّرني بـ ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u07/c16.opus",
+      "image": null,
+      "examples": [
+        "This song reminds me of my university days."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c17",
+      "text_en": "I'll never forget ...",
+      "meaning_ar": "لن أنسى أبداً ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u07/c17.opus",
+      "image": null,
+      "examples": [
+        "I'll never forget my first teacher."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c18",
+      "text_en": "as far as I remember",
+      "meaning_ar": "على حد ما أتذكر",
+      "function": "time_gaining",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u07/c18.opus",
+      "image": null,
+      "examples": [
+        "As far as I remember, it was in 2005."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c19",
+      "text_en": "in those days",
+      "meaning_ar": "في تلك الأيام",
+      "function": "linking",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u07/c19.opus",
+      "image": null,
+      "examples": [
+        "In those days, a phone call was expensive."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c20",
+      "text_en": "Not really.",
+      "meaning_ar": "ليس تماماً.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u07/c20.opus",
+      "image": null,
+      "examples": [
+        "Do you miss school? Not really."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c21",
+      "text_en": "What was it like?",
+      "meaning_ar": "كيف كان الأمر؟",
+      "function": "asking",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u07/c21.opus",
+      "image": null,
+      "examples": [
+        "You grew up in a village? What was it like?"
+      ]
+    },
+    {
+      "id": "b1_2.u07.c22",
+      "text_en": "for better or worse",
+      "meaning_ar": "للأفضل أو للأسوأ",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 3,
+      "audio": "audio/b1_2/u07/c22.opus",
+      "image": null,
+      "examples": [
+        "Technology has changed us, for better or worse."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c23",
+      "text_en": "Do you mean when you were young?",
+      "meaning_ar": "هل تقصد عندما كنت صغيراً؟",
+      "function": "repair",
+      "cefr": "B1",
+      "freqBand": 2,
+      "audio": "audio/b1_2/u07/c23.opus",
+      "image": null,
+      "examples": [
+        "Your old house? Do you mean when you were young?"
+      ]
+    },
+    {
+      "id": "b1_2.u07.c24",
+      "text_en": "I grew up in ...",
+      "meaning_ar": "نشأت في ...",
+      "function": "describing",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u07/c24.opus",
+      "image": null,
+      "examples": [
+        "I grew up in Nuseirat camp."
+      ]
+    },
+    {
+      "id": "b1_2.u07.c25",
+      "text_en": "That's so true.",
+      "meaning_ar": "هذا صحيح تماماً.",
+      "function": "reacting",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/b1_2/u07/c25.opus",
+      "image": null,
+      "examples": [
+        "Children don't play outside anymore. That's so true."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b1_2.u07.t1",
+      "title_ar": "أيام الطفولة",
+      "audio": "audio/b1_2/u07/t1.opus",
+      "durationSec": 85,
+      "transcript": "Ali: Where did you grow up, Sara?\nSara: I grew up in a village near Rafah. When I was a kid, I used to help my grandfather in the fields every morning.\nAli: What was it like?\nSara: Hard, but happy. We didn't use to have a TV, so we played outside until it got dark. Those were the days!\nAli: Did you use to walk to school?\nSara: Yes, three kilometres! Back then, nobody had a car in our street. These days, my children take the bus.\nAli: Things have changed a lot.\nSara: They have. The village? It's not as quiet as it used to be. Compared to my childhood, my children have much more, but I think they have less freedom.\nAli: That's so true.",
+      "targetChunkIds": [
+        "b1_2.u07.c01",
+        "b1_2.u07.c02",
+        "b1_2.u07.c03",
+        "b1_2.u07.c04",
+        "b1_2.u07.c05",
+        "b1_2.u07.c06",
+        "b1_2.u07.c07",
+        "b1_2.u07.c08",
+        "b1_2.u07.c09",
+        "b1_2.u07.c11",
+        "b1_2.u07.c12",
+        "b1_2.u07.c21",
+        "b1_2.u07.c24",
+        "b1_2.u07.c25"
+      ],
+      "questions": [
+        {
+          "q": "What did Sara use to do every morning?",
+          "options": [
+            "Watch TV",
+            "Help her grandfather in the fields",
+            "Take the bus to school"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How is the village different now?",
+          "options": [
+            "Nobody lives there.",
+            "It's much quieter.",
+            "It's not as quiet as it used to be."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Sara think about her children's lives?",
+          "options": [
+            "They are much happier.",
+            "They have more things but less freedom.",
+            "They walk too much."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u07.t2",
+      "title_ar": "كيف تغيرت",
+      "audio": "audio/b1_2/u07/t2.opus",
+      "durationSec": 85,
+      "transcript": "Huda: You've changed, Karim. Compared to ten years ago, you're much calmer than before.\nKarim: Really? Well, I've become more patient since my daughter was born.\nHuda: I remember you used to lose your temper over everything!\nKarim: Don't remind me! As far as I remember, I once argued with a bus driver about one shekel.\nHuda: Ha! Do you miss your student days?\nKarim: Not really. I miss my friends, but I'm glad that I have a stable job now. I wish I had travelled more, though.\nHuda: Do you mean when you were young?\nKarim: Yes. In those days, I had time but no money. Now I have money but no time!\nHuda: Look at this photo. It reminds me of our first class together.\nKarim: I'll never forget that day.",
+      "targetChunkIds": [
+        "b1_2.u07.c08",
+        "b1_2.u07.c09",
+        "b1_2.u07.c10",
+        "b1_2.u07.c13",
+        "b1_2.u07.c14",
+        "b1_2.u07.c15",
+        "b1_2.u07.c16",
+        "b1_2.u07.c17",
+        "b1_2.u07.c18",
+        "b1_2.u07.c19",
+        "b1_2.u07.c20",
+        "b1_2.u07.c23"
+      ],
+      "questions": [
+        {
+          "q": "How has Karim changed?",
+          "options": [
+            "He's richer and lazier.",
+            "He's angrier.",
+            "He's calmer and more patient."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Karim regret?",
+          "options": [
+            "Not travelling more",
+            "Studying too much",
+            "Leaving his job"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Karim's joke about time and money?",
+          "options": [
+            "Money is more important than time.",
+            "He never had time or money.",
+            "When he was young he had time but no money; now it's the opposite."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u07.t3",
+      "title_ar": "حديث فردي: رسالة إلى نفسي قبل عشرين عاماً",
+      "audio": "audio/b1_2/u07/t3.opus",
+      "durationSec": 60,
+      "transcript": "Sami: If I could talk to myself twenty years ago, this is what I'd say.\nSami: Back then, you used to worry about everything: exams, what people thought, whether you were good enough. You didn't use to sleep before tests. Relax. Most of those things didn't matter in the end.\nSami: You used to think that a good life meant a big house and an expensive car. These days, I know that's not true. Compared to then, I have less money, but I'm much happier than before, because I spend time with people I love.\nSami: I'm glad that you kept reading, and that you learned English, even when it was hard. It opened doors you can't imagine yet.\nSami: But I wish I had called Grandma more often. In those days, a phone call felt like a waste of time. Now I'd give anything to hear her voice again.\nSami: Things have changed a lot, for better or worse. But one thing hasn't: you're still the same curious person. Don't lose that.",
+      "targetChunkIds": [
+        "b1_2.u07.c05",
+        "b1_2.u07.c06",
+        "b1_2.u07.c08",
+        "b1_2.u07.c09",
+        "b1_2.u07.c12",
+        "b1_2.u07.c14",
+        "b1_2.u07.c15",
+        "b1_2.u07.c19",
+        "b1_2.u07.c22"
+      ],
+      "questions": [
+        {
+          "q": "What did young Sami use to believe about a good life?",
+          "options": [
+            "That it meant travelling",
+            "That it meant a big house and an expensive car",
+            "That it meant studying all the time"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Sami regret?",
+          "options": [
+            "Reading too much",
+            "Not calling his grandmother more often",
+            "Learning English"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What hasn't changed about Sami?",
+          "options": [
+            "He still worries about everything.",
+            "He still has no money.",
+            "He's still curious."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b1_2.u07.s1",
+      "persona": "Sara, an older neighbour who loves talking about the past",
+      "setting_ar": "جارتك الكبيرة تحكي لك عن حياتها قديماً.",
+      "learnerGoal_ar": "اسألها عن عادات الماضي وكيف كانت الحياة، وقارنها بحياتك، وتفاعل مع ذكرياتها.",
+      "targetChunkIds": [
+        "b1_2.u07.c03",
+        "b1_2.u07.c21",
+        "b1_2.u07.c11",
+        "b1_2.u07.c25",
+        "b1_2.u07.c04",
+        "b1_2.u07.c05",
+        "b1_2.u07.c06"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Let's divide the work.",
+          "meaning_ar": "لنوزّع العمل."
+        },
+        {
+          "text_en": "The thing is, ...",
+          "meaning_ar": "المسألة هي أن ..."
+        },
+        {
+          "text_en": "Count me in!",
+          "meaning_ar": "اعتبرني معكم!"
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u07.s2",
+      "persona": "Karim, an old classmate you meet after many years",
+      "setting_ar": "تلتقي زميل دراسة قديماً بعد سنوات طويلة.",
+      "learnerGoal_ar": "تحدثا عن كيف كنتما وكيف تغيرتما، وعبّر عن رضاك أو ندمك على أشياء.",
+      "targetChunkIds": [
+        "b1_2.u07.c01",
+        "b1_2.u07.c13",
+        "b1_2.u07.c14",
+        "b1_2.u07.c15",
+        "b1_2.u07.c17",
+        "b1_2.u07.c10",
+        "b1_2.u07.c23"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "What does it involve?",
+          "meaning_ar": "ماذا يتضمن؟"
+        },
+        {
+          "text_en": "Could you give me the recipe?",
+          "meaning_ar": "هل تعطيني الوصفة؟"
+        },
+        {
+          "text_en": "It's very rewarding.",
+          "meaning_ar": "إنه مُجزٍ جداً."
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u07.s3",
+      "persona": "Rana, a young cousin who thinks life was boring in the past",
+      "setting_ar": "قريبتك الصغيرة تظن أن الماضي كان مملاً.",
+      "learnerGoal_ar": "صف لها حياتك عندما كنت صغيراً، وقارنها بحياتها، وأقنعها بأن لكل زمن مزاياه.",
+      "targetChunkIds": [
+        "b1_2.u07.c24",
+        "b1_2.u07.c02",
+        "b1_2.u07.c07",
+        "b1_2.u07.c08",
+        "b1_2.u07.c09",
+        "b1_2.u07.c19",
+        "b1_2.u07.c22"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'm fine, thanks.",
+          "meaning_ar": "شكراً، لا أريد."
+        },
+        {
+          "text_en": "I'll believe it when I see it.",
+          "meaning_ar": "لن أصدق حتى أرى بعيني."
+        },
+        {
+          "text_en": "You shouldn't have!",
+          "meaning_ar": "ما كان عليك أن تتعب نفسك!"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1_2.u07.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b1_2.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u07.c01",
+            "b1_2.u07.c02",
+            "b1_2.u07.c03",
+            "b1_2.u07.c04",
+            "b1_2.u07.c05"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_2.u07.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Where did you grow up?",
+            "What was it like?",
+            "Is it the same now?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b1_2.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u07.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u07.c06",
+            "b1_2.u07.c07",
+            "b1_2.u07.c08",
+            "b1_2.u07.c09",
+            "b1_2.u07.c11"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What did you use to do when you were a kid?",
+            "What didn't you use to do?",
+            "Do you miss it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u07.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b1_2.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u07.c12",
+            "b1_2.u07.c21",
+            "b1_2.u07.c24",
+            "b1_2.u07.c25",
+            "b1_2.u07.c10"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b1_2.u07.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How have you changed in the last ten years?",
+            "What have you become more of?",
+            "Are you glad?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b1_2.u07.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u07.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u07.c13",
+            "b1_2.u07.c14",
+            "b1_2.u07.c15",
+            "b1_2.u07.c16",
+            "b1_2.u07.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Compare shopping now and when you were young.",
+            "What's much better than before?",
+            "What isn't as good as it used to be?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u07.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe how life in your city or village has changed since you were a child, for better or worse."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a song or a smell that reminds you of the past.",
+            "What does it remind you of?",
+            "Why?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b1_2.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b1_2.u07.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b1_2.u07.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b1_2.u07.c18",
+            "b1_2.u07.c19",
+            "b1_2.u07.c20",
+            "b1_2.u07.c23",
+            "b1_2.u07.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b1_2.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is there anything you wish you had done differently?",
+            "Why?",
+            "What would you tell your younger self?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b1_2.u07.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b1_2.u07.task",
+    "type": "final",
+    "prompt_ar": "مشروع مدرسي يطلب من الطلاب مقابلة شخص كبير عن «الحياة قديماً». أنت الضيف: صف ثلاث عادات من طفولتك، وقارنها بحياة الأطفال اليوم، وعبّر عن رأيك في التغيير بالأمثلة، وأجب عن أسئلة الطالب.",
+    "prompt_en": "A school project asks students to interview an older person about 'life in the past'. You are the guest: describe three habits from your childhood, compare them with children's lives today, give your opinion on the change with examples and answer the student's questions.",
+    "timeLimitSec": 240,
+    "rubric": {
+      "id": "b1_2.u07.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر عادة واحدة دون مقارنة.",
+            "2": "ذكر عادات دون used to أو مقارنة واضحة.",
+            "3": "وصف عادات بـ used to وقارنها بالحاضر.",
+            "4": "وصف ثلاث عادات بدقة، وقارن بأدوات المقارنة، وعبّر عن رأيه بأمثلة، وأجاب بتفصيل."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة تقطع الفكرة.",
+            "2": "كلام متقطع مع إعادة بدء كثيرة.",
+            "3": "كلام متصل في معظمه مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع طبيعي، مع عبارات لكسب الوقت وإعادة الصياغة."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع الفهم.",
+            "2": "أخطاء متكررة في الأزمنة الأساسية.",
+            "3": "الأزمنة الأساسية صحيحة غالباً، مع أخطاء في الكلام المنقول والشرط.",
+            "4": "الكلام المنقول والشرط الثاني و used to صحيحة غالباً، والأخطاء لا تعيق الفهم."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع المحاور.",
+            "2": "يجيب دون أن يبني على كلام المحاور.",
+            "3": "يجيب ويعلّق ويسأل أسئلة متابعة.",
+            "4": "يدير الحديث: يقترح ويتفاوض ويوافق أو يخالف بأدب ويتأكد من الفهم."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "للعادة المنتهية نقول I used to play، وفي النفي والسؤال: didn't use to و Did you use to بلا d. ولا نستعمل used to للحاضر: «أنا معتاد على» تصبح I'm used to + ing وهذا معنى آخر."
+}

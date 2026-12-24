@@ -535,6 +535,68 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "a2_1.u01.t3",
+      "title_ar": "بودكاست: ضيفة الحلقة تعرّف بنفسها",
+      "audio": "audio/a2_1/u01/t3.opus",
+      "durationSec": 43,
+      "transcript": "Host: Welcome to our podcast, \"New Voices\". Today's guest is Rana. Rana, tell us about yourself.\nRana: Thank you! Let me introduce myself. My name is Rana, and I'm from Khan Younis, but I live in Gaza City now.\nRana: I work as a pharmacist in a small pharmacy. I'm married with two children, a boy and a girl.\nRana: In my free time, I really like reading and cooking. I'm not very good at sport, but I walk every evening.\nRana: I'm learning English because many of the medicines have English instructions, and I want to understand them well.\nHost: That's a great reason. Is it difficult?\nRana: Speaking is hard for me, but I practise every day.",
+      "targetChunkIds": [
+        "a2_1.u01.c03",
+        "a2_1.u01.c04",
+        "a2_1.u01.c05",
+        "a2_1.u01.c08",
+        "a2_1.u01.c10",
+        "a2_1.u01.c12",
+        "a2_1.u01.c14",
+        "a2_1.u01.c15",
+        "a2_1.u01.c16",
+        "a2_1.u01.c17"
+      ],
+      "questions": [
+        {
+          "q": "Where does Rana live now?",
+          "options": [
+            "In Khan Younis",
+            "In Gaza City",
+            "In Rafah"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is she learning English?",
+          "options": [
+            "To understand medicine instructions",
+            "To travel",
+            "For her children's school"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is difficult for her?",
+          "options": [
+            "Writing",
+            "Reading",
+            "Speaking"
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "podcast",
+          "ar": "بودكاست: برنامج صوتي"
+        },
+        {
+          "en": "pharmacist",
+          "ar": "صيدلانية"
+        },
+        {
+          "en": "instructions",
+          "ar": "تعليمات"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -895,7 +957,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a2_1.u01.t2"
+          "ref": "a2_1.u01.t3"
         },
         {
           "type": "noticing",

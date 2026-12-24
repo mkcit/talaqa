@@ -7,7 +7,9 @@
    تأخذ 4 دقائق من الإحماء والاستماع والمحادثة فيبقى الدرس 40 دقيقة.
 4. معجم الكلمات الجديدة تحت النص (extras/glossary.json)، ومستوى العبارة الحقيقي
    حسب CEFR-J (extras/chunk_levels.json، يولّده level_check.py).
-5. تدوير: لكل محادثة 3 عبارات عامة من الوحدات الثلاث السابقة (ومن المستوى السابق لأول وحداته).
+5. نص ثالث أطول ومن نوع مختلف (حديث فردي، تقرير، بودكاست...) من extras/<stage>_long.json،
+   بأسئلته، يُستمع إليه في الدرس السادس قبل مهمة الوحدة.
+6. تدوير: لكل محادثة 3 عبارات عامة من الوحدات الثلاث السابقة (ومن المستوى السابق لأول وحداته).
 
 الاستعمال: python3 tool/content/enrich.py pre_a1 a1 a2_1 b1_1 b2_1
 """
@@ -20,7 +22,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-STAGES = ["pre_a1", "a1", "a2_1", "b1_1", "b2_1"]
+STAGES = ["pre_a1", "a1", "a2_1", "a2_2", "b1_1", "b1_2", "b2_1", "b2_2"]
 # عبارات تصلح في أي موضوع، فتُدوَّر بين الوحدات.
 GENERAL = {"asking", "reacting", "linking", "opinion", "closing", "repair", "time_gaining", "request", "advice", "greeting"}
 GRAMMAR_MIN = 4
@@ -37,7 +39,7 @@ def units_of(sid):
 
 def add_questions(u, extra):
     for t in u["inputTexts"]:
-        qs = extra.get("questions", {}).get(t["id"])
+        qs = extra.get("questions", {}).get(t["id"]) or (t.get("questions") if t["id"].endswith(".t3") else None)
         if not qs:
             continue
         out = []
@@ -59,6 +61,31 @@ def add_levels(u, glossary, chunk_levels):
         lv = chunk_levels.get(c["id"])
         if lv and lv > c["cefr"]:  # A1 < A2 < B1 أبجدياً أيضاً
             c["cefr"] = lv
+
+
+# سرعة الكلام الطبيعية التقريبية لكل مستوى (لمدة النص التقديرية فقط).
+WPM = {"pre_a1": 150, "a1": 160, "a2_1": 165, "a2_2": 168, "b1_1": 170, "b1_2": 172, "b2_1": 175, "b2_2": 178}
+
+
+def add_long_text(u, sid, long):
+    from build_unit import contains  # المطابقة نفسها التي يستعملها المولّد
+    item = long.get(u["id"])
+    if not item:
+        return
+    tid = f"{u['id']}.t3"
+    words = len(item["transcript"].split())
+    text = {
+        "id": tid, "title_ar": item["title_ar"], "audio": f"audio/{sid}/{u['id'].split('.')[1]}/t3.opus",
+        "durationSec": round(words / WPM[sid] * 60),
+        "transcript": item["transcript"],
+        "targetChunkIds": [c["id"] for c in u["chunks"] if contains(item["transcript"], c["text_en"])],
+        "questions": item["questions"],
+    }
+    u["inputTexts"] = [t for t in u["inputTexts"] if t["id"] != tid] + [text]
+    # الدرس السادس يستمع إلى النص الطويل قبل مهمة الوحدة.
+    for st in u["lessons"][5]["steps"]:
+        if st["type"] == "comprehensible_input":
+            st["ref"] = tid
 
 
 def add_grammar(u):
@@ -96,8 +123,11 @@ def enrich(sid):
     glossary = json.load(open(os.path.join(HERE, "extras", "glossary.json"), encoding="utf-8"))["texts"]
     levels_path = os.path.join(HERE, "extras", "chunk_levels.json")
     chunk_levels = json.load(open(levels_path, encoding="utf-8"))["levels"] if os.path.exists(levels_path) else {}
+    long_path = os.path.join(HERE, "extras", f"{sid}_long.json")
+    long = json.load(open(long_path, encoding="utf-8"))["units"] if os.path.exists(long_path) else {}
     done = []
     for f, u in units:
+        add_long_text(u, sid, long)  # قبل الأسئلة: أسئلته تُخلط معها
         add_questions(u, extras.get(u["id"], {}))
         add_grammar(u)
         add_levels(u, glossary, chunk_levels)

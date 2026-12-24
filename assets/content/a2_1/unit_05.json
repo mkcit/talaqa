@@ -473,6 +473,70 @@
           "ar": "عدس"
         }
       ]
+    },
+    {
+      "id": "a2_1.u05.t3",
+      "title_ar": "فيديو وصفة: سلطة فتوش",
+      "audio": "audio/a2_1/u05/t3.opus",
+      "durationSec": 40,
+      "transcript": "Huda: Hello, and welcome back to my kitchen! Today, we're making fattoush. It's quick, healthy, and it tastes delicious.\nHuda: You need two tomatoes, one cucumber, a few onions, some mint, and a little bread.\nHuda: First, cut the vegetables into small pieces. Then toast the bread for five minutes, and break it into small pieces.\nHuda: After that, add a little salt, some lemon juice and olive oil.\nHuda: How much oil do we need? Not a lot: about two spoons.\nHuda: Finally, mix everything and add the bread at the end, so it stays crunchy.\nHuda: I prefer fattoush to other salads because it's so fresh. Help yourself!",
+      "targetChunkIds": [
+        "a2_1.u05.c01",
+        "a2_1.u05.c04",
+        "a2_1.u05.c05",
+        "a2_1.u05.c07",
+        "a2_1.u05.c09",
+        "a2_1.u05.c10",
+        "a2_1.u05.c11",
+        "a2_1.u05.c17"
+      ],
+      "questions": [
+        {
+          "q": "How long do you toast the bread?",
+          "options": [
+            "One minute",
+            "Fifteen minutes",
+            "Five minutes"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much oil does Huda add?",
+          "options": [
+            "A cup",
+            "About two spoons",
+            "No oil"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why do you add the bread at the end?",
+          "options": [
+            "Because it's hot",
+            "So it gets soft",
+            "So it stays crunchy"
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "cucumber",
+          "ar": "خيار"
+        },
+        {
+          "en": "mint",
+          "ar": "نعناع"
+        },
+        {
+          "en": "olive oil",
+          "ar": "زيت زيتون"
+        },
+        {
+          "en": "crunchy",
+          "ar": "مقرمش"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -834,7 +898,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a2_1.u05.t2"
+          "ref": "a2_1.u05.t3"
         },
         {
           "type": "noticing",

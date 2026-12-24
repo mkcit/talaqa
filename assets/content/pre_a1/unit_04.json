@@ -461,6 +461,52 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "pre_a1.u04.t3",
+      "title_ar": "أين أشيائي؟",
+      "audio": "audio/pre_a1/u04/t3.opus",
+      "durationSec": 26,
+      "transcript": "Karim: Oh no! Where is my phone? It's not in my bag.\nKarim: My bag is black and small. My keys are in the bag. My pen is in the bag. But my phone? No!\nKarim: Is it on the table? No. Is it under the book? Yes! Here it is. It's under the big blue book.\nKarim: My new phone. I like it.",
+      "targetChunkIds": [
+        "pre_a1.u04.c06",
+        "pre_a1.u04.c09",
+        "pre_a1.u04.c10",
+        "pre_a1.u04.c13",
+        "pre_a1.u04.c15",
+        "pre_a1.u04.c16",
+        "pre_a1.u04.c21",
+        "pre_a1.u04.c24"
+      ],
+      "questions": [
+        {
+          "q": "ما لون حقيبة كريم؟",
+          "options": [
+            "أزرق",
+            "أحمر",
+            "أسود"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "أين وجد الهاتف؟",
+          "options": [
+            "على الطاولة",
+            "تحت الكتاب",
+            "في الحقيبة"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "هل الهاتف قديم؟",
+          "options": [
+            "لا نعرف",
+            "نعم، قديم",
+            "لا، جديد"
+          ],
+          "answer": 2
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -822,7 +868,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "pre_a1.u04.t2"
+          "ref": "pre_a1.u04.t3"
         },
         {
           "type": "noticing",

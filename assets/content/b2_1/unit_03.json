@@ -466,6 +466,58 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "b2_1.u03.t3",
+      "title_ar": "تقرير: مدرسة تجرّب التعلم بالمشاريع",
+      "audio": "audio/b2_1/u03/t3.opus",
+      "durationSec": 65,
+      "transcript": "Reporter: At a primary school in central Gaza, students haven't opened a textbook for a month, and their teachers say it's the best month of the year.\nReporter: The school is trying project-based learning. Instead of rote learning, students work in groups on real problems. This term, Grade 6 is designing a small garden that can grow vegetables with very little water.\nReporter: \"From my experience, children learn far more when they can see why it matters,\" says Rana, a science teacher. \"To put it simply, the garden is a means to an end. It teaches maths, science and teamwork at the same time.\"\nReporter: Not everyone is convinced. Some parents worry that their children will fall behind in exams. One father told us, \"If they had given us more information at the start, we would have felt more comfortable.\"\nReporter: The head teacher admits that a one-size-fits-all approach doesn't work. Lessons will be tailored to each class, and exams will continue, provided that the projects cover the curriculum.\nReporter: It remains to be seen whether results improve. But walking through the garden today, the students' pride is clear.",
+      "targetChunkIds": [
+        "b2_1.u03.c01",
+        "b2_1.u03.c03",
+        "b2_1.u03.c05",
+        "b2_1.u03.c07",
+        "b2_1.u03.c08",
+        "b2_1.u03.c11",
+        "b2_1.u03.c14",
+        "b2_1.u03.c18"
+      ],
+      "questions": [
+        {
+          "q": "What are Grade 6 students designing?",
+          "options": [
+            "A new classroom",
+            "A computer game",
+            "A garden that needs little water"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is some parents' concern?",
+          "options": [
+            "The projects are too expensive.",
+            "The garden is too small.",
+            "Their children will fall behind in exams."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does the father's comment suggest?",
+          "options": [
+            "He is happy with everything.",
+            "He wants the project to stop.",
+            "The school should have explained more at the start."
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "tailored",
+          "ar": "مُكيَّف حسب الحاجة"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -486,8 +538,8 @@
       "maxTurns": 14,
       "recycled": [
         {
-          "text_en": "I think it's a shame that ...",
-          "meaning_ar": "أرى أنه من المؤسف أن ..."
+          "text_en": "Hypothetically, ...",
+          "meaning_ar": "افتراضياً، ..."
         },
         {
           "text_en": "That's a fair point.",
@@ -827,7 +879,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b2_1.u03.t2"
+          "ref": "b2_1.u03.t3"
         },
         {
           "type": "noticing",

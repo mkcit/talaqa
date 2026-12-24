@@ -461,6 +461,56 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "a2_1.u08.t3",
+      "title_ar": "رسالة صوتية: تغيير موعد",
+      "audio": "audio/a2_1/u08/t3.opus",
+      "durationSec": 39,
+      "transcript": "Lina: Hi Omar, it's Lina. I'm sorry, but I have a problem with our meeting on Thursday.\nLina: I'm meeting my manager on Thursday morning, and in the afternoon I'm going to visit my mother in hospital.\nLina: Can we make it another day? How about Saturday? I'm free in the morning, after ten.\nLina: Shall we say eleven o'clock, at the café next to the library? If Saturday doesn't work for you, we can put it off until next week.\nLina: Please send me a message and tell me what suits you.\nLina: And don't worry, I'm going to bring the project notes. See you soon!",
+      "targetChunkIds": [
+        "a2_1.u08.c03",
+        "a2_1.u08.c04",
+        "a2_1.u08.c05",
+        "a2_1.u08.c06",
+        "a2_1.u08.c12",
+        "a2_1.u08.c17"
+      ],
+      "questions": [
+        {
+          "q": "Why can't Lina meet on Thursday?",
+          "options": [
+            "She's ill.",
+            "She's meeting her manager and visiting her mother.",
+            "She's travelling."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time does she suggest on Saturday?",
+          "options": [
+            "Ten o'clock",
+            "Eleven o'clock",
+            "Two o'clock"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is she going to bring?",
+          "options": [
+            "Her laptop",
+            "Some coffee",
+            "The project notes"
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "project",
+          "ar": "مشروع"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -822,7 +872,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "a2_1.u08.t2"
+          "ref": "a2_1.u08.t3"
         },
         {
           "type": "noticing",

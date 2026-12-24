@@ -1,0 +1,958 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_2.u03",
+  "stageId": "b2_2",
+  "order": 3,
+  "topic_ar": "الضغط والتوازن في الحياة",
+  "goals_ar": [
+    "أصف الضغط وأسبابه وأثره بلغة دقيقة",
+    "أعبّر عن الأمنيات والندم بـ wish و if only",
+    "أقدّم نصيحة لبقة دون أن أفرض رأيي"
+  ],
+  "patterns": [
+    {
+      "id": "b2_2.u03.p1",
+      "name_ar": "الأمنية والندم",
+      "formula": "I wish I had ... (الحاضر)  ·  I wish I had + p.p. (الماضي)  ·  If only ...",
+      "explanation_ar": "wish مع الماضي البسيط لأمنية في الحاضر، ومع الماضي التام لندم على ما فات. If only أقوى عاطفياً.",
+      "examples": [
+        "I wish I had more free time.",
+        "I wish I had taken a break earlier.",
+        "If only I could sleep a bit more!"
+      ]
+    },
+    {
+      "id": "b2_2.u03.p2",
+      "name_ar": "النصيحة اللبقة",
+      "formula": "Have you thought about + verb-ing?  ·  It might help to ...  ·  You could always ...",
+      "explanation_ar": "هذه الصيغ تقترح ولا تأمر، فتناسب المواضيع الشخصية الحساسة.",
+      "examples": [
+        "Have you thought about talking to your manager?",
+        "It might help to switch off your phone at night.",
+        "You could always ask for a day off."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_2.u03.c01",
+      "text_en": "I've been under a lot of pressure.",
+      "meaning_ar": "أنا تحت ضغط كبير.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c01.opus",
+      "image": null,
+      "examples": [
+        "I've been under a lot of pressure at work lately."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c02",
+      "text_en": "I'm completely worn out.",
+      "meaning_ar": "أنا منهك تماماً.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u03/c02.opus",
+      "image": null,
+      "examples": [
+        "Two jobs and three kids. I'm completely worn out."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c03",
+      "text_en": "It's getting on top of me.",
+      "meaning_ar": "الأمر يفوق طاقتي.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u03/c03.opus",
+      "image": null,
+      "examples": [
+        "All this work is getting on top of me."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c04",
+      "text_en": "I can't switch off.",
+      "meaning_ar": "لا أستطيع أن أفصل ذهني.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u03/c04.opus",
+      "image": null,
+      "examples": [
+        "Even at home, I can't switch off."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c05",
+      "text_en": "I wish I had ...",
+      "meaning_ar": "ليت لدي ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c05.opus",
+      "image": null,
+      "examples": [
+        "I wish I had more time for my children."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c06",
+      "text_en": "If only ...",
+      "meaning_ar": "ليت ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c06.opus",
+      "image": null,
+      "examples": [
+        "If only the day had thirty hours!"
+      ]
+    },
+    {
+      "id": "b2_2.u03.c07",
+      "text_en": "work-life balance",
+      "meaning_ar": "التوازن بين العمل والحياة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c07.opus",
+      "image": null,
+      "examples": [
+        "My work-life balance is terrible this year."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c08",
+      "text_en": "take a break",
+      "meaning_ar": "يأخذ استراحة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u03/c08.opus",
+      "image": null,
+      "examples": [
+        "You should take a break every two hours."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c09",
+      "text_en": "set boundaries",
+      "meaning_ar": "يضع حدوداً",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u03/c09.opus",
+      "image": null,
+      "examples": [
+        "I've learned to set boundaries with my clients."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c10",
+      "text_en": "Have you thought about ...?",
+      "meaning_ar": "هل فكّرت في ...؟",
+      "function": "advice",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c10.opus",
+      "image": null,
+      "examples": [
+        "Have you thought about working from home one day a week?"
+      ]
+    },
+    {
+      "id": "b2_2.u03.c11",
+      "text_en": "It might help to ...",
+      "meaning_ar": "قد يفيد أن ...",
+      "function": "advice",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c11.opus",
+      "image": null,
+      "examples": [
+        "It might help to write a list every morning."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c12",
+      "text_en": "You could always ...",
+      "meaning_ar": "يمكنك دائماً أن ...",
+      "function": "advice",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c12.opus",
+      "image": null,
+      "examples": [
+        "You could always say no."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c13",
+      "text_en": "That sounds really tough.",
+      "meaning_ar": "يبدو ذلك صعباً حقاً.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u03/c13.opus",
+      "image": null,
+      "examples": [
+        "Night shifts and exams? That sounds really tough."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c14",
+      "text_en": "I know how you feel.",
+      "meaning_ar": "أعرف شعورك.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u03/c14.opus",
+      "image": null,
+      "examples": [
+        "I know how you feel. I was the same last year."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c15",
+      "text_en": "It's not the end of the world.",
+      "meaning_ar": "ليست نهاية العالم.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c15.opus",
+      "image": null,
+      "examples": [
+        "You failed one exam. It's not the end of the world."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c16",
+      "text_en": "Look after yourself.",
+      "meaning_ar": "اعتنِ بنفسك.",
+      "function": "closing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u03/c16.opus",
+      "image": null,
+      "examples": [
+        "Don't work too late. Look after yourself."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c17",
+      "text_en": "It takes its toll.",
+      "meaning_ar": "يترك أثره.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u03/c17.opus",
+      "image": null,
+      "examples": [
+        "Working nights for years takes its toll."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c18",
+      "text_en": "I find it hard to ...",
+      "meaning_ar": "أجد صعوبة في ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c18.opus",
+      "image": null,
+      "examples": [
+        "I find it hard to say no to people."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c19",
+      "text_en": "What helps me is ...",
+      "meaning_ar": "ما يساعدني هو ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c19.opus",
+      "image": null,
+      "examples": [
+        "What helps me is a long walk by the sea."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c20",
+      "text_en": "prioritise",
+      "meaning_ar": "يرتب الأولويات",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c20.opus",
+      "image": null,
+      "examples": [
+        "You can't do everything. You have to prioritise."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c21",
+      "text_en": "in the long run",
+      "meaning_ar": "على المدى البعيد",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c21.opus",
+      "image": null,
+      "examples": [
+        "Sleep is more important in the long run."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c22",
+      "text_en": "It's easier said than done.",
+      "meaning_ar": "القول أسهل من الفعل.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c22.opus",
+      "image": null,
+      "examples": [
+        "Just relax? It's easier said than done."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c23",
+      "text_en": "Don't get me wrong, ...",
+      "meaning_ar": "لا تفهمني خطأ، ...",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c23.opus",
+      "image": null,
+      "examples": [
+        "Don't get me wrong, I love my job."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c24",
+      "text_en": "How can I put this?",
+      "meaning_ar": "كيف أقول هذا؟",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c24.opus",
+      "image": null,
+      "examples": [
+        "How can I put this? I feel empty."
+      ]
+    },
+    {
+      "id": "b2_2.u03.c25",
+      "text_en": "Just a thought, but ...",
+      "meaning_ar": "مجرد فكرة، لكن ...",
+      "function": "advice",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u03/c25.opus",
+      "image": null,
+      "examples": [
+        "Just a thought, but maybe you need a holiday."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_2.u03.t1",
+      "title_ar": "صديق مرهق",
+      "audio": "audio/b2_2/u03/t1.opus",
+      "durationSec": 95,
+      "transcript": "Nour: You look exhausted, Omar. Is everything OK?\nOmar: Not really. I've been under a lot of pressure. I'm working two jobs, and I'm completely worn out.\nNour: That sounds really tough.\nOmar: Don't get me wrong, I need the money. But it's getting on top of me. Even at night, I can't switch off. I keep thinking about work.\nNour: I know how you feel. Last year I was the same. Have you thought about talking to your manager? You could always ask for fewer hours in the evening job.\nOmar: It's easier said than done. If only I could afford it!\nNour: Just a thought, but it might help to look at your budget together with your wife. In the long run, your health is more important.\nOmar: You're right. Working like this takes its toll.\nNour: Look after yourself, OK?",
+      "targetChunkIds": [
+        "b2_2.u03.c01",
+        "b2_2.u03.c02",
+        "b2_2.u03.c03",
+        "b2_2.u03.c04",
+        "b2_2.u03.c06",
+        "b2_2.u03.c10",
+        "b2_2.u03.c11",
+        "b2_2.u03.c12",
+        "b2_2.u03.c13",
+        "b2_2.u03.c14",
+        "b2_2.u03.c16",
+        "b2_2.u03.c21",
+        "b2_2.u03.c22",
+        "b2_2.u03.c23",
+        "b2_2.u03.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why is Omar so tired?",
+          "options": [
+            "He's ill.",
+            "He has a new baby.",
+            "He's working two jobs."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does Omar say 'It's easier said than done'?",
+          "options": [
+            "He can't easily afford fewer hours.",
+            "He doesn't believe Nour.",
+            "His manager is unkind."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Nour give advice?",
+          "options": [
+            "Gently, with suggestions rather than orders",
+            "She doesn't give any advice.",
+            "Strictly, telling him what to do"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u03.t2",
+      "title_ar": "ما تعلمته عن التوازن",
+      "audio": "audio/b2_2/u03/t2.opus",
+      "durationSec": 100,
+      "transcript": "Rana: You always seem so calm, Karim. What's your secret?\nKarim: Ha! I wasn't always like this. Five years ago, my work-life balance was terrible. I answered emails at midnight. I wish I had learned to set boundaries earlier.\nRana: What changed?\nKarim: I got ill, and I had to stop for a month. How can I put this? It was a wake-up call. Now I prioritise. I take a break every two hours, and my phone goes off at nine.\nRana: I find it hard to say no to people. I always feel guilty.\nKarim: So did I. But saying no isn't rude. And if you make a mistake, it's not the end of the world.\nRana: What helps you most?\nKarim: What helps me is a walk by the sea every Friday. No phone, no work, just the sea.\nRana: I wish I had a sea near my house!",
+      "targetChunkIds": [
+        "b2_2.u03.c05",
+        "b2_2.u03.c07",
+        "b2_2.u03.c08",
+        "b2_2.u03.c09",
+        "b2_2.u03.c15",
+        "b2_2.u03.c18",
+        "b2_2.u03.c19",
+        "b2_2.u03.c20",
+        "b2_2.u03.c24"
+      ],
+      "questions": [
+        {
+          "q": "What made Karim change his habits?",
+          "options": [
+            "He got ill and had to stop for a month.",
+            "His manager told him to.",
+            "He read a book."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Karim regret?",
+          "options": [
+            "Changing his job",
+            "Moving near the sea",
+            "Not learning to set boundaries earlier"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Karim say about saying no?",
+          "options": [
+            "It isn't rude.",
+            "It's always rude.",
+            "It's only for managers."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u03.t3",
+      "title_ar": "حديث فردي: رسالة طبيبة إلى زملائها",
+      "audio": "audio/b2_2/u03/t3.opus",
+      "durationSec": 78,
+      "transcript": "Huda: When I started working in the emergency department eight years ago, I thought being a good doctor meant never saying \"I'm tired.\" I worked double shifts, skipped meals and answered my phone at midnight. At the time, I was proud of it.\nHuda: Looking back, I can see what it was doing to me. I couldn't switch off, even on holiday. I became impatient with my family. And, if I'm honest, I made more mistakes at work, not fewer. Exhaustion takes its toll, and in medicine, other people pay for it.\nHuda: I wish someone had told me earlier that rest is part of the job, not a break from it. If only I had learned to set boundaries in my first year!\nHuda: So here is what I'd like to share with younger colleagues. It might help to treat sleep like a medicine: not optional. You could always swap a shift rather than doing two in a row. And have you thought about having one person you can talk to honestly, someone who will notice when you're not OK?\nHuda: Don't get me wrong. Our work is hard, and some days will always be terrible. But in the long run, a doctor who looks after herself looks after her patients better.\nHuda: Be kind to yourselves. You deserve it, and so do the people who depend on you.",
+      "targetChunkIds": [
+        "b2_2.u03.c06",
+        "b2_2.u03.c09",
+        "b2_2.u03.c10",
+        "b2_2.u03.c11",
+        "b2_2.u03.c12",
+        "b2_2.u03.c21",
+        "b2_2.u03.c23"
+      ],
+      "questions": [
+        {
+          "q": "How did Huda use to see working without rest?",
+          "options": [
+            "She didn't notice it.",
+            "She hated it.",
+            "She was proud of it."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What effect did exhaustion have on her work?",
+          "options": [
+            "She made more mistakes.",
+            "She was promoted.",
+            "She became faster."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is her main message to younger doctors?",
+          "options": [
+            "Rest is part of the job and helps patients too.",
+            "Leave emergency medicine.",
+            "Work harder while you're young."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_2.u03.s1",
+      "persona": "Omar, a close friend who is exhausted and stressed",
+      "setting_ar": "صديقك منهك بسبب الضغط.",
+      "learnerGoal_ar": "استمع وتعاطف، واسأل عن الأسباب، وقدّم نصيحتين لبقتين دون أن تفرض رأيك.",
+      "targetChunkIds": [
+        "b2_2.u03.c13",
+        "b2_2.u03.c14",
+        "b2_2.u03.c10",
+        "b2_2.u03.c11",
+        "b2_2.u03.c12",
+        "b2_2.u03.c25",
+        "b2_2.u03.c16"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Can I just clarify ...?",
+          "meaning_ar": "هل يمكنني توضيح ...؟"
+        },
+        {
+          "text_en": "I'd like to start by ...",
+          "meaning_ar": "أود أن أبدأ بـ ..."
+        },
+        {
+          "text_en": "What went wrong?",
+          "meaning_ar": "ما الذي حدث بشكل خاطئ؟"
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u03.s2",
+      "persona": "Karim, a colleague interviewing you for the company newsletter",
+      "setting_ar": "زميل يكتب عن التوازن بين العمل والحياة ويسألك عن تجربتك.",
+      "learnerGoal_ar": "صف ما يسبب لك الضغط، وما يساعدك، وما تتمنى لو فعلته من قبل.",
+      "targetChunkIds": [
+        "b2_2.u03.c01",
+        "b2_2.u03.c07",
+        "b2_2.u03.c05",
+        "b2_2.u03.c19",
+        "b2_2.u03.c09",
+        "b2_2.u03.c20",
+        "b2_2.u03.c18"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'll get back to you on that.",
+          "meaning_ar": "سأعود إليك بخصوص ذلك."
+        },
+        {
+          "text_en": "I'll come back to that later.",
+          "meaning_ar": "سأعود إلى ذلك لاحقاً."
+        },
+        {
+          "text_en": "To sum up, ...",
+          "meaning_ar": "باختصار، ..."
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u03.s3",
+      "persona": "Rana, a student before exams who thinks she will fail",
+      "setting_ar": "طالبة قلقة جداً قبل امتحاناتها.",
+      "learnerGoal_ar": "طمئنها، وساعدها على ترتيب أولوياتها، وتحدث عن المدى البعيد.",
+      "targetChunkIds": [
+        "b2_2.u03.c03",
+        "b2_2.u03.c15",
+        "b2_2.u03.c21",
+        "b2_2.u03.c22",
+        "b2_2.u03.c08",
+        "b2_2.u03.c06",
+        "b2_2.u03.c24"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Let's weigh up the options.",
+          "meaning_ar": "لنوازن بين الخيارات."
+        },
+        {
+          "text_en": "Bear with me.",
+          "meaning_ar": "تحمّلوني قليلاً."
+        },
+        {
+          "text_en": "That's a deal-breaker for us.",
+          "meaning_ar": "هذا شرط لا يمكن تجاوزه لنا."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_2.u03.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b2_2.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u03.c01",
+            "b2_2.u03.c02",
+            "b2_2.u03.c03",
+            "b2_2.u03.c04",
+            "b2_2.u03.c06"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_2.u03.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What puts you under pressure these days?",
+            "How does it affect you?",
+            "What helps you?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b2_2.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u03.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u03.c10",
+            "b2_2.u03.c11",
+            "b2_2.u03.c12",
+            "b2_2.u03.c13",
+            "b2_2.u03.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is your work-life balance good?",
+            "What do you wish you had more time for?",
+            "What would you change?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u03.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b2_2.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u03.c16",
+            "b2_2.u03.c21",
+            "b2_2.u03.c22",
+            "b2_2.u03.c23",
+            "b2_2.u03.c25"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_2.u03.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "My friend works twelve hours a day. What should I tell him?",
+            "Have you thought about other ways to say it?",
+            "What if he gets angry?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b2_2.u03.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u03.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u03.c05",
+            "b2_2.u03.c07",
+            "b2_2.u03.c08",
+            "b2_2.u03.c09",
+            "b2_2.u03.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What do you wish you had done differently last year?",
+            "Why?",
+            "What have you learned?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u03.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Talk about stress in modern life: what causes it, how it affects people and what can help."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is it easy for you to say no to people?",
+            "Why or why not?",
+            "Give me an example."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u03.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u03.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u03.c18",
+            "b2_2.u03.c19",
+            "b2_2.u03.c20",
+            "b2_2.u03.c24",
+            "b2_2.u03.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do people in your community deal with stress?",
+            "Does it work in the long run?",
+            "What would you recommend?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_2.u03.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_2.u03.task",
+    "type": "final",
+    "prompt_ar": "أخوك الأصغر يعمل ويدرس معاً ويبدو منهكاً منذ أسابيع. تحدث معه: صف ما لاحظته بلطف، واسأله عن أسبابه، وتحدث عن تجربة لك تندم فيها على شيء، واقترح عليه حلولاً لبقة، واتفقا على خطوة أولى.",
+    "prompt_en": "Your younger brother is working and studying at the same time and has looked exhausted for weeks. Talk to him: gently describe what you've noticed, ask about the reasons, share an experience you regret, suggest solutions tactfully and agree on a first step.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_2.u03.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "قدّم نصيحة مباشرة دون استماع.",
+            "2": "سأل وقدّم نصيحة عامة.",
+            "3": "سأل وتعاطف وقدّم نصائح لبقة.",
+            "4": "وصف ما لاحظه بلطف، وسأل وتعاطف، واستعمل wish للندم، وقدّم نصائح لبقة، واتفقا على خطوة أولى."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات تقطع الأفكار المجردة.",
+            "2": "كلام متصل في المألوف ومتقطع في المجرد.",
+            "3": "كلام متصل حتى في المجرد مع توقفات قليلة للبحث عن الكلمة.",
+            "4": "كلام متدفق ومنظم بإشارات انتقال، والتوقفات طبيعية."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تعيق فهم الأفكار.",
+            "2": "أخطاء متكررة في التراكيب المعقدة.",
+            "3": "التراكيب المعقدة صحيحة غالباً مع أخطاء في الشرط الثالث والتخمين في الماضي.",
+            "4": "تحكّم جيد في التخمين والشرط والتوكيد، وأخطاء نادرة لا تعيق."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع الأسئلة.",
+            "2": "يجيب دون أن يبني على كلام غيره.",
+            "3": "يتفاعل ويبني على كلام غيره ويطلب التوضيح.",
+            "4": "يدير الحوار بلباقة: يلخّص ويوجّه ويتعامل مع الاعتراض ويغيّر الأسلوب حسب الموقف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "wish للحاضر يتبعها الماضي البسيط (I wish I had time = ليت لدي وقتاً الآن)، وللماضي يتبعها الماضي التام (I wish I had taken a break = ليتني أخذت). ولا نستعمل will بعد wish."
+}

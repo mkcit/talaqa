@@ -26,7 +26,19 @@
     "Woman": "af_bella",
     "Man": "am_michael",
     "Old Man": "am_fenrir",
-    "Receptionist": "af_kore"
+    "Receptionist": "af_kore",
+    "Host": "am_michael",
+    "Reporter": "af_kore",
+    "Nurse": "af_sarah",
+    "Agent": "am_puck",
+    "Assistant": "af_bella",
+    "Driver": "am_fenrir",
+    "Emma": "af_sarah",
+    "Investor": "am_michael",
+    "Manager": "af_kore",
+    "Mark": "am_puck",
+    "Owner": "am_fenrir",
+    "Pharmacist": "am_michael"
   },
   "mp3Bitrate": "48k"
 }

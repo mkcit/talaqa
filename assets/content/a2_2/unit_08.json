@@ -1,0 +1,965 @@
+{
+  "schemaVersion": 1,
+  "id": "a2_2.u08",
+  "stageId": "a2_2",
+  "order": 8,
+  "topic_ar": "خطط قريبة",
+  "goals_ar": [
+    "أتحدث عن خططي القريبة بـ going to",
+    "أسأل غيري عن خططه",
+    "أتحدث عمّا هو محتمل وغير مؤكد"
+  ],
+  "patterns": [
+    {
+      "id": "a2_2.u08.p1",
+      "name_ar": "الخطط بـ going to",
+      "formula": "I'm going to + verb  ·  Are you going to ...?  ·  I'm not going to ...",
+      "explanation_ar": "going to لخطة قررناها قبل الكلام. لا ننسى am / is / are قبلها.",
+      "examples": [
+        "I'm going to visit my uncle next week.",
+        "Are you going to study tonight?",
+        "We're not going to travel this year."
+      ]
+    },
+    {
+      "id": "a2_2.u08.p2",
+      "name_ar": "المؤكد وغير المؤكد",
+      "formula": "I'm sure ... · Maybe I'll ... · I'm not sure yet.",
+      "explanation_ar": "maybe و I'm not sure للخطط غير المحسومة، و I'll لقرار لحظي أو توقع.",
+      "examples": [
+        "Maybe I'll stay at home.",
+        "I'm not sure yet. It depends on the weather.",
+        "I'm sure it's going to be fun."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a2_2.u08.c01",
+      "text_en": "What are you going to do ...?",
+      "meaning_ar": "ماذا ستفعل ...؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c01.opus",
+      "image": null,
+      "examples": [
+        "What are you going to do this weekend?"
+      ]
+    },
+    {
+      "id": "a2_2.u08.c02",
+      "text_en": "I'm going to ...",
+      "meaning_ar": "سوف ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c02.opus",
+      "image": null,
+      "examples": [
+        "I'm going to paint my room."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c03",
+      "text_en": "next week",
+      "meaning_ar": "الأسبوع القادم",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c03.opus",
+      "image": null,
+      "examples": [
+        "My cousin is coming next week."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c04",
+      "text_en": "this weekend",
+      "meaning_ar": "في عطلة نهاية الأسبوع هذه",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c04.opus",
+      "image": null,
+      "examples": [
+        "Are you free this weekend?"
+      ]
+    },
+    {
+      "id": "a2_2.u08.c05",
+      "text_en": "Are you going to ...?",
+      "meaning_ar": "هل ستـ ...؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c05.opus",
+      "image": null,
+      "examples": [
+        "Are you going to travel in the summer?"
+      ]
+    },
+    {
+      "id": "a2_2.u08.c06",
+      "text_en": "Maybe I'll ...",
+      "meaning_ar": "ربما سـ ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c06.opus",
+      "image": null,
+      "examples": [
+        "Maybe I'll go to the beach."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c07",
+      "text_en": "I'm not sure yet.",
+      "meaning_ar": "لست متأكداً بعد.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c07.opus",
+      "image": null,
+      "examples": [
+        "Next summer? I'm not sure yet."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c08",
+      "text_en": "It depends on ...",
+      "meaning_ar": "هذا يعتمد على ...",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u08/c08.opus",
+      "image": null,
+      "examples": [
+        "It depends on the weather."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c09",
+      "text_en": "I'd like to ...",
+      "meaning_ar": "أود أن ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c09.opus",
+      "image": null,
+      "examples": [
+        "I'd like to learn to drive."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c10",
+      "text_en": "I'm planning to ...",
+      "meaning_ar": "أخطط لأن ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u08/c10.opus",
+      "image": null,
+      "examples": [
+        "I'm planning to open a small shop."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c11",
+      "text_en": "I'm looking forward to it.",
+      "meaning_ar": "أنا متشوق لذلك.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u08/c11.opus",
+      "image": null,
+      "examples": [
+        "The trip is on Friday. I'm looking forward to it."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c12",
+      "text_en": "Sounds great!",
+      "meaning_ar": "يبدو رائعاً!",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c12.opus",
+      "image": null,
+      "examples": [
+        "You're going to Egypt? Sounds great!"
+      ]
+    },
+    {
+      "id": "a2_2.u08.c13",
+      "text_en": "Good luck!",
+      "meaning_ar": "بالتوفيق!",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c13.opus",
+      "image": null,
+      "examples": [
+        "Your exam is tomorrow? Good luck!"
+      ]
+    },
+    {
+      "id": "a2_2.u08.c14",
+      "text_en": "Have fun!",
+      "meaning_ar": "استمتع!",
+      "function": "closing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c14.opus",
+      "image": null,
+      "examples": [
+        "You're going to the wedding? Have fun!"
+      ]
+    },
+    {
+      "id": "a2_2.u08.c15",
+      "text_en": "What are your plans for ...?",
+      "meaning_ar": "ما خططك لـ ...؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c15.opus",
+      "image": null,
+      "examples": [
+        "What are your plans for the holiday?"
+      ]
+    },
+    {
+      "id": "a2_2.u08.c16",
+      "text_en": "Nothing special.",
+      "meaning_ar": "لا شيء مميز.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c16.opus",
+      "image": null,
+      "examples": [
+        "My plans? Nothing special. I'm going to rest."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c17",
+      "text_en": "first ..., then ...",
+      "meaning_ar": "أولاً ...، ثم ...",
+      "function": "linking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c17.opus",
+      "image": null,
+      "examples": [
+        "First I'm going to clean the house, then I'm going to cook."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c18",
+      "text_en": "I'm going to stay in.",
+      "meaning_ar": "سأبقى في البيت.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u08/c18.opus",
+      "image": null,
+      "examples": [
+        "It's cold. I'm going to stay in."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c19",
+      "text_en": "in the future",
+      "meaning_ar": "في المستقبل",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c19.opus",
+      "image": null,
+      "examples": [
+        "In the future, I want to work abroad."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c20",
+      "text_en": "one day",
+      "meaning_ar": "يوماً ما",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c20.opus",
+      "image": null,
+      "examples": [
+        "One day, I'm going to visit Jerusalem."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c21",
+      "text_en": "I hope so.",
+      "meaning_ar": "أتمنى ذلك.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c21.opus",
+      "image": null,
+      "examples": [
+        "Are you going to pass? I hope so."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c22",
+      "text_en": "Why not?",
+      "meaning_ar": "لِمَ لا؟",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c22.opus",
+      "image": null,
+      "examples": [
+        "Come with us! Why not?"
+      ]
+    },
+    {
+      "id": "a2_2.u08.c23",
+      "text_en": "Let me think about it.",
+      "meaning_ar": "دعني أفكر في الأمر.",
+      "function": "time_gaining",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c23.opus",
+      "image": null,
+      "examples": [
+        "A trip to Jericho? Let me think about it."
+      ]
+    },
+    {
+      "id": "a2_2.u08.c24",
+      "text_en": "Do you mean ...?",
+      "meaning_ar": "هل تقصد ...؟",
+      "function": "repair",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u08/c24.opus",
+      "image": null,
+      "examples": [
+        "Do you mean this Friday or next Friday?"
+      ]
+    },
+    {
+      "id": "a2_2.u08.c25",
+      "text_en": "I've decided to ...",
+      "meaning_ar": "قررت أن ...",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u08/c25.opus",
+      "image": null,
+      "examples": [
+        "I've decided to start a diet."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a2_2.u08.t1",
+      "title_ar": "خطط نهاية الأسبوع",
+      "audio": "audio/a2_2/u08/t1.opus",
+      "durationSec": 55,
+      "transcript": "Rami: What are you going to do this weekend, Nour?\nNour: Nothing special. First I'm going to clean the house, then I'm going to visit my grandmother.\nRami: Are you going to go to the beach?\nNour: Maybe I'll go on Saturday. I'm not sure yet. It depends on the weather. What are your plans for the weekend?\nRami: I'm going to watch the match with my brothers. And next week, I'm going to start a cooking course!\nNour: A cooking course? Sounds great!\nRami: Yes, I'm looking forward to it.\nNour: Have fun!",
+      "targetChunkIds": [
+        "a2_2.u08.c01",
+        "a2_2.u08.c02",
+        "a2_2.u08.c03",
+        "a2_2.u08.c04",
+        "a2_2.u08.c05",
+        "a2_2.u08.c06",
+        "a2_2.u08.c07",
+        "a2_2.u08.c08",
+        "a2_2.u08.c11",
+        "a2_2.u08.c12",
+        "a2_2.u08.c14",
+        "a2_2.u08.c15",
+        "a2_2.u08.c16",
+        "a2_2.u08.c17"
+      ],
+      "questions": [
+        {
+          "q": "What is Nour going to do first this weekend?",
+          "options": [
+            "Clean the house",
+            "Visit her grandmother",
+            "Go to the beach"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why isn't Nour sure about the beach?",
+          "options": [
+            "Her grandmother is ill.",
+            "It depends on the weather.",
+            "She has no time."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Rami going to start next week?",
+          "options": [
+            "A cooking course",
+            "Football training",
+            "A new job"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u08.t2",
+      "title_ar": "حلم كبير",
+      "audio": "audio/a2_2/u08/t2.opus",
+      "durationSec": 60,
+      "transcript": "Lina: What are you going to do after university, Omar?\nOmar: I'd like to work as an engineer. But in the future, I'm planning to open my own company.\nLina: Your own company? Why not?\nOmar: I hope so. First I need experience. I've decided to work for a big company for five years.\nLina: And one day, are you going to work abroad?\nOmar: Let me think about it... Maybe. Do you mean far away, like Canada?\nLina: Yes.\nOmar: I'm not sure yet. I love my city. What about you?\nLina: I'm going to stay here and teach.\nOmar: Good luck!",
+      "targetChunkIds": [
+        "a2_2.u08.c01",
+        "a2_2.u08.c02",
+        "a2_2.u08.c05",
+        "a2_2.u08.c07",
+        "a2_2.u08.c09",
+        "a2_2.u08.c10",
+        "a2_2.u08.c13",
+        "a2_2.u08.c17",
+        "a2_2.u08.c19",
+        "a2_2.u08.c20",
+        "a2_2.u08.c21",
+        "a2_2.u08.c22",
+        "a2_2.u08.c23",
+        "a2_2.u08.c24",
+        "a2_2.u08.c25"
+      ],
+      "questions": [
+        {
+          "q": "What is Omar's big plan for the future?",
+          "options": [
+            "To open his own company",
+            "To live in Canada",
+            "To teach at a university"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does Omar want to work for a big company first?",
+          "options": [
+            "He needs a lot of money.",
+            "His father wants it.",
+            "He needs experience."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Omar feel about working abroad?",
+          "options": [
+            "He really wants to go.",
+            "He will never go.",
+            "He isn't sure; he loves his city."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u08.t3",
+      "title_ar": "حديث فردي: سنة جديدة وخطط جديدة",
+      "audio": "audio/a2_2/u08/t3.opus",
+      "durationSec": 42,
+      "transcript": "Nour: This is a new year for me, and I have some big plans. First, I'm going to finish my nursing course. My exams are in June, and I'm a little nervous, but I'm looking forward to working in a hospital. After that, I'm planning to save some money. I'd like to buy a small car, because the buses are always late. Maybe I'll take driving lessons in the summer; I'm not sure yet. It depends on my exams. I've also decided to learn English better, so I'm going to practise every day for twenty minutes. And one day, I'm going to visit my aunt in Jordan. What about you? What are you going to do this year?",
+      "targetChunkIds": [
+        "a2_2.u08.c01",
+        "a2_2.u08.c02",
+        "a2_2.u08.c05",
+        "a2_2.u08.c06",
+        "a2_2.u08.c07",
+        "a2_2.u08.c08",
+        "a2_2.u08.c09",
+        "a2_2.u08.c10",
+        "a2_2.u08.c17",
+        "a2_2.u08.c20"
+      ],
+      "questions": [
+        {
+          "q": "What is Nour going to do first?",
+          "options": [
+            "Visit Jordan",
+            "Finish her nursing course",
+            "Buy a car"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Nour want a car?",
+          "options": [
+            "Her aunt has one.",
+            "The buses are always late.",
+            "Her job is far away."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does the driving lessons plan depend on?",
+          "options": [
+            "The weather",
+            "Her exams",
+            "Her aunt"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a2_2.u08.s1",
+      "persona": "Rami, a friend who wants to make weekend plans with you",
+      "setting_ar": "صديقك يسألك عن خططك لنهاية الأسبوع.",
+      "learnerGoal_ar": "تحدث عن خططك المؤكدة وغير المؤكدة، واسأله عن خططه، واتفقا على شيء مشترك.",
+      "targetChunkIds": [
+        "a2_2.u08.c01",
+        "a2_2.u08.c02",
+        "a2_2.u08.c04",
+        "a2_2.u08.c06",
+        "a2_2.u08.c07",
+        "a2_2.u08.c08",
+        "a2_2.u08.c15"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Maybe next time.",
+          "meaning_ar": "ربما في المرة القادمة."
+        },
+        {
+          "text_en": "Would you like to ...?",
+          "meaning_ar": "هل تحب أن ...؟"
+        },
+        {
+          "text_en": "What was your name again?",
+          "meaning_ar": "ما اسمك مرة أخرى؟"
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u08.s2",
+      "persona": "Lina, a careers adviser at a training centre",
+      "setting_ar": "مرشدة مهنية تسألك عن مستقبلك.",
+      "learnerGoal_ar": "تحدث عن خطتك للسنة القادمة وحلمك في المستقبل، وأجب عن أسئلتها.",
+      "targetChunkIds": [
+        "a2_2.u08.c09",
+        "a2_2.u08.c10",
+        "a2_2.u08.c19",
+        "a2_2.u08.c20",
+        "a2_2.u08.c25",
+        "a2_2.u08.c17"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Which platform?",
+          "meaning_ar": "أي رصيف؟"
+        },
+        {
+          "text_en": "Could you repeat the number?",
+          "meaning_ar": "هل تعيد الرقم؟"
+        },
+        {
+          "text_en": "Thanks for inviting me.",
+          "meaning_ar": "شكراً لدعوتك لي."
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u08.s3",
+      "persona": "Omar, a cousin who is travelling soon",
+      "setting_ar": "قريبك سيسافر قريباً ويحكي لك خطته.",
+      "learnerGoal_ar": "اسأله عن خطته يوماً بيوم، وتفاعل معها بعبارات مناسبة، وتمنَّ له التوفيق.",
+      "targetChunkIds": [
+        "a2_2.u08.c05",
+        "a2_2.u08.c12",
+        "a2_2.u08.c11",
+        "a2_2.u08.c13",
+        "a2_2.u08.c14",
+        "a2_2.u08.c24",
+        "a2_2.u08.c21"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Just a moment.",
+          "meaning_ar": "لحظة من فضلك."
+        },
+        {
+          "text_en": "What time does it leave?",
+          "meaning_ar": "متى تنطلق؟"
+        },
+        {
+          "text_en": "I'm afraid he's not here.",
+          "meaning_ar": "للأسف هو ليس هنا."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2_2.u08.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "a2_2.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u08.c01",
+            "a2_2.u08.c02",
+            "a2_2.u08.c03",
+            "a2_2.u08.c04",
+            "a2_2.u08.c05"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_2.u08.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are you going to do this weekend?",
+            "Are you sure?",
+            "What does it depend on?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "a2_2.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u08.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u08.c06",
+            "a2_2.u08.c07",
+            "a2_2.u08.c08",
+            "a2_2.u08.c11",
+            "a2_2.u08.c12"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What are your plans for next week?",
+            "What are you going to do first?",
+            "And then?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u08.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "a2_2.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u08.c14",
+            "a2_2.u08.c15",
+            "a2_2.u08.c16",
+            "a2_2.u08.c17",
+            "a2_2.u08.c09"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_2.u08.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What would you like to learn this year?",
+            "Are you planning to start soon?",
+            "Why?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "a2_2.u08.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u08.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u08.c10",
+            "a2_2.u08.c13",
+            "a2_2.u08.c19",
+            "a2_2.u08.c20",
+            "a2_2.u08.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Where are you going to be in five years?",
+            "What have you decided to do?",
+            "What do you hope?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u08.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Talk about your plans: this weekend, next month and one day in the future."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Are you going to travel this year?",
+            "Where?",
+            "Are you looking forward to it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u08.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u08.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u08.c22",
+            "a2_2.u08.c23",
+            "a2_2.u08.c24",
+            "a2_2.u08.c25",
+            "a2_2.u08.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about something you're going to do one day.",
+            "Why is it important to you?",
+            "What are you going to do first?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a2_2.u08.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a2_2.u08.task",
+    "type": "final",
+    "prompt_ar": "في آخر جلسة مع مجموعة تعلّم الإنجليزية، يتحدث كل شخص عن خطته. تحدث عن خططك للأسبوع القادم والشهر القادم، وما الذي لم تقرره بعد ولماذا، ثم اسأل زميلك عن خططه.",
+    "prompt_en": "In the last session of your English group, everyone talks about their plans. Talk about your plans for next week and next month, what you haven't decided yet and why, then ask a classmate about their plans.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a2_2.u08.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر خطة واحدة بالمضارع.",
+            "2": "ذكر خطتين بـ going to دون تفاصيل.",
+            "3": "تحدث عن خطط الأسبوع والشهر وما لم يقرره.",
+            "4": "تحدث عن خططه بترتيب وبـ going to و maybe، وشرح ما يعتمد عليه قراره، وسأل زميله وتفاعل معه."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة بعد كل كلمتين.",
+            "2": "جمل قصيرة متقطعة مع إعادة كثيرة.",
+            "3": "جمل متصلة في معظمها مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع مريح، ويستعمل عبارات بسيطة لكسب الوقت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم المقصود.",
+            "2": "يستعمل المضارع بدل الماضي كثيراً.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة.",
+            "4": "الماضي البسيط و going to صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على أسئلة المحاور.",
+            "2": "يجيب بكلمة أو كلمتين.",
+            "3": "يجيب بجمل ويسأل سؤالاً واحداً على الأقل.",
+            "4": "يجيب ويسأل ويتفاعل بعبارات مثل That sounds nice ويطلب الإعادة عند الحاجة."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "في going to لا ننسى am / is / are: I'm going to visit لا I going to visit. وللخطة غير المحسومة نقول Maybe I'll ... أو I'm not sure yet بدل «إن شاء الله سأفعل» وحدها."
+}

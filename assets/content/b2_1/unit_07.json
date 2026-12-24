@@ -463,6 +463,53 @@
           "ar": "مؤقّت"
         }
       ]
+    },
+    {
+      "id": "b2_1.u07.t3",
+      "title_ar": "مقالة نصائح: حين يبتعد الأصدقاء",
+      "audio": "audio/b2_1/u07/t3.opus",
+      "durationSec": 72,
+      "transcript": "Huda: A listener wrote to me this week: \"My best friend and I used to talk every day. Now she hardly replies to my messages. Did I do something wrong?\"\nHuda: First, I want to say that this is very common. Friends often drift apart, not because of a fight, but because life changes: a new job, a baby, moving to another city.\nHuda: Before you decide what happened, be careful with your guesses. She might have been very busy. She can't have forgotten you after so many years. And if something did upset her, she must have had her reasons, even if you don't know them yet.\nHuda: Instead of waiting, I'd suggest a gentle message. Something like: \"I was wondering if everything's OK. I miss our chats.\" It might be worth suggesting a short meeting, too, rather than a long phone call.\nHuda: If she says you hurt her feelings, listen first. You can say, \"That wasn't my intention,\" but don't argue about the details. Trust is earned slowly, and it can be rebuilt slowly too.\nHuda: And if the friendship has changed for good, that's sad but not a failure. Some friends are for a season, others for life. Either way, let's clear the air rather than guess.",
+      "targetChunkIds": [
+        "b2_1.u07.c04",
+        "b2_1.u07.c06",
+        "b2_1.u07.c07",
+        "b2_1.u07.c08",
+        "b2_1.u07.c09",
+        "b2_1.u07.c10",
+        "b2_1.u07.c12",
+        "b2_1.u07.c15",
+        "b2_1.u07.c16"
+      ],
+      "questions": [
+        {
+          "q": "Why do friends often drift apart, according to Huda?",
+          "options": [
+            "They always have a big fight",
+            "Life changes, not always a fight",
+            "They live too close"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What kind of message does Huda suggest?",
+          "options": [
+            "A gentle message saying you miss your chats",
+            "An angry message",
+            "No message at all"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Huda's view if the friendship has changed for good?",
+          "options": [
+            "It's sad but not a failure.",
+            "You must force it to continue.",
+            "It's always your fault."
+          ],
+          "answer": 0
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -825,7 +872,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b2_1.u07.t2"
+          "ref": "b2_1.u07.t3"
         },
         {
           "type": "noticing",

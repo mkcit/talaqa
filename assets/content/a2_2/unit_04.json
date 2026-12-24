@@ -1,0 +1,957 @@
+{
+  "schemaVersion": 1,
+  "id": "a2_2.u04",
+  "stageId": "a2_2",
+  "order": 4,
+  "topic_ar": "الطقس والملابس",
+  "goals_ar": [
+    "أتحدث عن الطقس اليوم وفي الفصول",
+    "أختار ملابس مناسبة وأنصح بها",
+    "أقارن بين طقس مكانين أو فصلين"
+  ],
+  "patterns": [
+    {
+      "id": "a2_2.u04.p1",
+      "name_ar": "وصف الطقس",
+      "formula": "It's + sunny / cold / windy  ·  It's raining  ·  It's going to rain",
+      "explanation_ar": "في الطقس نبدأ بـ It لأن الإنجليزية تحتاج فاعلاً، ولا نقول The weather is raining.",
+      "examples": [
+        "It's very windy today.",
+        "It's raining in Gaza.",
+        "Take an umbrella. It's going to rain."
+      ]
+    },
+    {
+      "id": "a2_2.u04.p2",
+      "name_ar": "المقارنة بـ -er و more",
+      "formula": "hotter than · colder than · more comfortable than",
+      "explanation_ar": "الصفة القصيرة نضيف لها er، والطويلة نسبقها بـ more، وبعدهما than.",
+      "examples": [
+        "Summer is hotter than spring.",
+        "This coat is warmer than that one.",
+        "Cotton is more comfortable than wool in summer."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "a2_2.u04.c01",
+      "text_en": "What's the weather like?",
+      "meaning_ar": "كيف الطقس؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c01.opus",
+      "image": null,
+      "examples": [
+        "What's the weather like in your city today?"
+      ]
+    },
+    {
+      "id": "a2_2.u04.c02",
+      "text_en": "It's sunny.",
+      "meaning_ar": "الجو مشمس.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c02.opus",
+      "image": null,
+      "examples": [
+        "It's sunny, so let's go to the beach."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c03",
+      "text_en": "It's raining.",
+      "meaning_ar": "إنها تمطر.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c03.opus",
+      "image": null,
+      "examples": [
+        "Don't go out now. It's raining."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c04",
+      "text_en": "It's very windy.",
+      "meaning_ar": "الجو عاصف جداً.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c04.opus",
+      "image": null,
+      "examples": [
+        "It's very windy by the sea."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c05",
+      "text_en": "It's freezing!",
+      "meaning_ar": "الجو بارد جداً!",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u04/c05.opus",
+      "image": null,
+      "examples": [
+        "Close the window. It's freezing!"
+      ]
+    },
+    {
+      "id": "a2_2.u04.c06",
+      "text_en": "It's going to rain.",
+      "meaning_ar": "ستمطر.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u04/c06.opus",
+      "image": null,
+      "examples": [
+        "Look at the clouds. It's going to rain."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c07",
+      "text_en": "hotter than",
+      "meaning_ar": "أحرّ من",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c07.opus",
+      "image": null,
+      "examples": [
+        "July is hotter than May."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c08",
+      "text_en": "I prefer ...",
+      "meaning_ar": "أفضّل ...",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c08.opus",
+      "image": null,
+      "examples": [
+        "I prefer winter. I love the rain."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c09",
+      "text_en": "my favourite season",
+      "meaning_ar": "فصلي المفضّل",
+      "function": "opinion",
+      "cefr": "B1",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c09.opus",
+      "image": null,
+      "examples": [
+        "Spring is my favourite season."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c10",
+      "text_en": "in the summer",
+      "meaning_ar": "في الصيف",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c10.opus",
+      "image": null,
+      "examples": [
+        "In the summer, we go to the beach every week."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c11",
+      "text_en": "in the winter",
+      "meaning_ar": "في الشتاء",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c11.opus",
+      "image": null,
+      "examples": [
+        "In the winter, it gets dark early."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c12",
+      "text_en": "You should wear ...",
+      "meaning_ar": "يجب أن تلبس ...",
+      "function": "advice",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c12.opus",
+      "image": null,
+      "examples": [
+        "It's cold. You should wear a jacket."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c13",
+      "text_en": "Take an umbrella.",
+      "meaning_ar": "خذ مظلة.",
+      "function": "advice",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c13.opus",
+      "image": null,
+      "examples": [
+        "Take an umbrella. It's going to rain."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c14",
+      "text_en": "a warm jacket",
+      "meaning_ar": "سترة دافئة",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c14.opus",
+      "image": null,
+      "examples": [
+        "I need a warm jacket for the winter."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c15",
+      "text_en": "light clothes",
+      "meaning_ar": "ملابس خفيفة",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u04/c15.opus",
+      "image": null,
+      "examples": [
+        "In August, I only wear light clothes."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c16",
+      "text_en": "It suits you.",
+      "meaning_ar": "يليق بك.",
+      "function": "reacting",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u04/c16.opus",
+      "image": null,
+      "examples": [
+        "I like your new scarf. It suits you."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c17",
+      "text_en": "Is it too big?",
+      "meaning_ar": "هل هو كبير جداً؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c17.opus",
+      "image": null,
+      "examples": [
+        "What do you think of this coat? Is it too big?"
+      ]
+    },
+    {
+      "id": "a2_2.u04.c18",
+      "text_en": "Can I try it on?",
+      "meaning_ar": "هل يمكنني أن أجرّبه؟",
+      "function": "request",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c18.opus",
+      "image": null,
+      "examples": [
+        "I like this jacket. Can I try it on?"
+      ]
+    },
+    {
+      "id": "a2_2.u04.c19",
+      "text_en": "It gets very hot.",
+      "meaning_ar": "يصبح الجو حاراً جداً.",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u04/c19.opus",
+      "image": null,
+      "examples": [
+        "In August, it gets very hot."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c20",
+      "text_en": "What's the temperature?",
+      "meaning_ar": "كم درجة الحرارة؟",
+      "function": "asking",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u04/c20.opus",
+      "image": null,
+      "examples": [
+        "What's the temperature today?"
+      ]
+    },
+    {
+      "id": "a2_2.u04.c21",
+      "text_en": "about twenty degrees",
+      "meaning_ar": "حوالي عشرين درجة",
+      "function": "describing",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u04/c21.opus",
+      "image": null,
+      "examples": [
+        "Today it's about twenty degrees."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c22",
+      "text_en": "I hate the cold.",
+      "meaning_ar": "أكره البرد.",
+      "function": "opinion",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c22.opus",
+      "image": null,
+      "examples": [
+        "I hate the cold. I want summer!"
+      ]
+    },
+    {
+      "id": "a2_2.u04.c23",
+      "text_en": "Lovely day, isn't it?",
+      "meaning_ar": "يوم جميل، أليس كذلك؟",
+      "function": "greeting",
+      "cefr": "A2",
+      "freqBand": 2,
+      "audio": "audio/a2_2/u04/c23.opus",
+      "image": null,
+      "examples": [
+        "Good morning! Lovely day, isn't it?"
+      ]
+    },
+    {
+      "id": "a2_2.u04.c24",
+      "text_en": "What do you mean?",
+      "meaning_ar": "ماذا تقصد؟",
+      "function": "repair",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c24.opus",
+      "image": null,
+      "examples": [
+        "Freezing? What do you mean? It's only cold."
+      ]
+    },
+    {
+      "id": "a2_2.u04.c25",
+      "text_en": "Well, ...",
+      "meaning_ar": "حسناً، ...",
+      "function": "time_gaining",
+      "cefr": "A2",
+      "freqBand": 1,
+      "audio": "audio/a2_2/u04/c25.opus",
+      "image": null,
+      "examples": [
+        "Well, I think spring is the best."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "a2_2.u04.t1",
+      "title_ar": "كيف الطقس عندكم؟",
+      "audio": "audio/a2_2/u04/t1.opus",
+      "durationSec": 60,
+      "transcript": "Karim: Hi, Lina! What's the weather like in Gaza today?\nLina: It's sunny and warm. About twenty degrees. And in London?\nKarim: It's raining, of course! And it's very windy. It's freezing!\nLina: Oh no. I hate the cold.\nKarim: Me too. In the winter, it gets dark at four o'clock here.\nLina: Really? Well, in the summer here, it gets very hot. July is hotter than June.\nKarim: What's your favourite season?\nLina: Spring is my favourite season. It isn't too hot or too cold. I prefer light clothes and sunshine.\nKarim: Lucky you!",
+      "targetChunkIds": [
+        "a2_2.u04.c01",
+        "a2_2.u04.c02",
+        "a2_2.u04.c03",
+        "a2_2.u04.c04",
+        "a2_2.u04.c05",
+        "a2_2.u04.c07",
+        "a2_2.u04.c08",
+        "a2_2.u04.c09",
+        "a2_2.u04.c10",
+        "a2_2.u04.c11",
+        "a2_2.u04.c15",
+        "a2_2.u04.c19",
+        "a2_2.u04.c21",
+        "a2_2.u04.c22",
+        "a2_2.u04.c25"
+      ],
+      "questions": [
+        {
+          "q": "What's the weather like in London?",
+          "options": [
+            "Rainy, windy and cold",
+            "Sunny and warm",
+            "Hot and dry"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why is spring Lina's favourite season?",
+          "options": [
+            "The days are very long.",
+            "It isn't too hot or too cold.",
+            "It rains a lot."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Karim mean by 'Lucky you!'?",
+          "options": [
+            "He thinks Lina won a prize.",
+            "He wishes he had Lina's weather.",
+            "He is angry with Lina."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u04.t2",
+      "title_ar": "في محل الملابس",
+      "audio": "audio/a2_2/u04/t2.opus",
+      "durationSec": 60,
+      "transcript": "Seller: Good morning. Lovely day, isn't it?\nNour: Yes, but it's going to rain this afternoon. I need a warm jacket.\nSeller: How about this one? It's very warm.\nNour: Can I try it on?\nSeller: Of course... It suits you.\nNour: Thanks. Is it too big?\nSeller: A little. Here's a smaller one.\nNour: That's better. What's the temperature in the winter here? I'm new in this city.\nSeller: About five degrees at night. You should wear a scarf, too. And take an umbrella!\nNour: OK, I'll take the jacket and the scarf.",
+      "targetChunkIds": [
+        "a2_2.u04.c06",
+        "a2_2.u04.c11",
+        "a2_2.u04.c12",
+        "a2_2.u04.c13",
+        "a2_2.u04.c14",
+        "a2_2.u04.c16",
+        "a2_2.u04.c17",
+        "a2_2.u04.c18",
+        "a2_2.u04.c20",
+        "a2_2.u04.c23"
+      ],
+      "questions": [
+        {
+          "q": "Why does Nour need a jacket?",
+          "options": [
+            "Her old jacket is too big.",
+            "She is going to a wedding.",
+            "It's going to rain and she's new in a cold city."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What was the problem with the first jacket?",
+          "options": [
+            "It wasn't warm.",
+            "It was a little big.",
+            "It was too expensive."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Nour buy in the end?",
+          "options": [
+            "Only a jacket",
+            "A jacket and a scarf",
+            "An umbrella"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u04.t3",
+      "title_ar": "النشرة الجوية في الإذاعة",
+      "audio": "audio/a2_2/u04/t3.opus",
+      "durationSec": 43,
+      "transcript": "Reporter: And now, the weather for the weekend. Tomorrow, Friday, it's going to be sunny in the morning, with temperatures of about twenty degrees. In the afternoon, it's going to be cloudy and very windy by the sea, so be careful if you go fishing. On Saturday, it's going to rain in the north and in the centre. Take an umbrella if you go out. At night, it gets colder, about eight degrees, so you should wear a warm jacket. In the south, it's going to be drier and a little hotter than in the north. On Sunday, the sun is back! It's going to be a lovely day, perfect for a picnic. That's all from us. Have a good weekend!",
+      "targetChunkIds": [
+        "a2_2.u04.c06",
+        "a2_2.u04.c07",
+        "a2_2.u04.c12",
+        "a2_2.u04.c13",
+        "a2_2.u04.c14",
+        "a2_2.u04.c21"
+      ],
+      "questions": [
+        {
+          "q": "What is the weather going to be like on Saturday in the north?",
+          "options": [
+            "Rainy",
+            "Very windy and dry",
+            "Sunny and hot"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why should people be careful by the sea on Friday afternoon?",
+          "options": [
+            "It's going to be very hot.",
+            "It's going to snow.",
+            "It's going to be very windy."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which day is best for a picnic?",
+          "options": [
+            "Saturday",
+            "Sunday",
+            "Friday afternoon"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "a2_2.u04.s1",
+      "persona": "Karim, a friend who lives in a cold country",
+      "setting_ar": "صديقك يعيش في بلد بارد ويتصل بك.",
+      "learnerGoal_ar": "قارن الطقس عندك بالطقس عنده، وتحدث عن فصلك المفضل وسبب اختياره.",
+      "targetChunkIds": [
+        "a2_2.u04.c01",
+        "a2_2.u04.c02",
+        "a2_2.u04.c07",
+        "a2_2.u04.c09",
+        "a2_2.u04.c22",
+        "a2_2.u04.c08",
+        "a2_2.u04.c19"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "I had a great time.",
+          "meaning_ar": "استمتعت كثيراً."
+        },
+        {
+          "text_en": "Do I need a prescription?",
+          "meaning_ar": "هل أحتاج إلى وصفة طبية؟"
+        },
+        {
+          "text_en": "That sounds nice.",
+          "meaning_ar": "يبدو ذلك لطيفاً."
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u04.s2",
+      "persona": "A seller in a clothes shop",
+      "setting_ar": "تريد شراء ملابس للشتاء.",
+      "learnerGoal_ar": "اطلب ما تريد، واطلب أن تجربه، واسأل عن المقاس، ثم قرر.",
+      "targetChunkIds": [
+        "a2_2.u04.c14",
+        "a2_2.u04.c18",
+        "a2_2.u04.c17",
+        "a2_2.u04.c16",
+        "a2_2.u04.c15",
+        "a2_2.u04.c24"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "You're welcome.",
+          "meaning_ar": "عفواً."
+        },
+        {
+          "text_en": "I'd like to make an appointment.",
+          "meaning_ar": "أريد أن أحجز موعداً."
+        },
+        {
+          "text_en": "Are you allergic to anything?",
+          "meaning_ar": "هل عندك حساسية من شيء؟"
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u04.s3",
+      "persona": "Your neighbour Mona, who likes to chat in the morning",
+      "setting_ar": "جارتك تتحدث معك عن طقس اليوم.",
+      "learnerGoal_ar": "ابدأ الحديث عن الطقس، وانصحها بما تلبس، وأخبرها بما سيحدث للطقس لاحقاً.",
+      "targetChunkIds": [
+        "a2_2.u04.c23",
+        "a2_2.u04.c06",
+        "a2_2.u04.c12",
+        "a2_2.u04.c13",
+        "a2_2.u04.c20",
+        "a2_2.u04.c21",
+        "a2_2.u04.c25"
+      ],
+      "maxTurns": 10,
+      "recycled": [
+        {
+          "text_en": "Can you show me on the map?",
+          "meaning_ar": "هل تريني على الخريطة؟"
+        },
+        {
+          "text_en": "Not bad, thanks.",
+          "meaning_ar": "ليس سيئاً، شكراً."
+        },
+        {
+          "text_en": "You're welcome.",
+          "meaning_ar": "عفواً."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2_2.u04.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "a2_2.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u04.c01",
+            "a2_2.u04.c02",
+            "a2_2.u04.c03",
+            "a2_2.u04.c04",
+            "a2_2.u04.c05"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_2.u04.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's the weather like today?",
+            "What's the temperature?",
+            "Is it going to rain?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "a2_2.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u04.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u04.c07",
+            "a2_2.u04.c08",
+            "a2_2.u04.c09",
+            "a2_2.u04.c10",
+            "a2_2.u04.c11"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's your favourite season? Why?",
+            "What do you do in the summer?",
+            "Do you hate the cold?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u04.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "a2_2.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u04.c15",
+            "a2_2.u04.c19",
+            "a2_2.u04.c21",
+            "a2_2.u04.c22",
+            "a2_2.u04.c25"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "a2_2.u04.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What should I wear today?",
+            "Should I take an umbrella?",
+            "Is this jacket too big for me?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "a2_2.u04.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u04.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u04.c06",
+            "a2_2.u04.c12",
+            "a2_2.u04.c13",
+            "a2_2.u04.c14",
+            "a2_2.u04.c16"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is summer hotter than spring in your city?",
+            "When does it get very hot?",
+            "What do you wear then?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u04.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe the four seasons in your city and say which one you prefer and why."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe the winter in your city.",
+            "Is it very windy?",
+            "What do you prefer: winter or summer?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "a2_2.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "a2_2.u04.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "a2_2.u04.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "a2_2.u04.c17",
+            "a2_2.u04.c18",
+            "a2_2.u04.c20",
+            "a2_2.u04.c23",
+            "a2_2.u04.c24"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "a2_2.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about the worst weather you remember.",
+            "What did you do?",
+            "What do you mean by 'very bad'?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "a2_2.u04.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "a2_2.u04.task",
+    "type": "final",
+    "prompt_ar": "صديق أجنبي سيزور مدينتك الشهر القادم ويسألك: ماذا أحمل معي؟ صف له الطقس في ذلك الوقت، وقارنه بطقس بلده، وانصحه بالملابس المناسبة.",
+    "prompt_en": "A friend from abroad is visiting your city next month and asks: what should I pack? Describe the weather then, compare it with their country and advise them on clothes.",
+    "timeLimitSec": 180,
+    "rubric": {
+      "id": "a2_2.u04.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر كلمة واحدة عن الطقس.",
+            "2": "وصف الطقس دون نصيحة أو مقارنة.",
+            "3": "وصف الطقس ونصحه بالملابس.",
+            "4": "وصف الطقس وقارنه بطقس بلده، ونصحه بالملابس مع السبب، وأجاب عن سؤاله."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات طويلة بعد كل كلمتين.",
+            "2": "جمل قصيرة متقطعة مع إعادة كثيرة.",
+            "3": "جمل متصلة في معظمها مع توقفات للتفكير.",
+            "4": "كلام متصل بإيقاع مريح، ويستعمل عبارات بسيطة لكسب الوقت."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تمنع فهم المقصود.",
+            "2": "يستعمل المضارع بدل الماضي كثيراً.",
+            "3": "الماضي البسيط صحيح غالباً مع أخطاء في الأفعال الشاذة.",
+            "4": "الماضي البسيط و going to صحيحان، والأفعال الشاذة الشائعة صحيحة."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يرد على أسئلة المحاور.",
+            "2": "يجيب بكلمة أو كلمتين.",
+            "3": "يجيب بجمل ويسأل سؤالاً واحداً على الأقل.",
+            "4": "يجيب ويسأل ويتفاعل بعبارات مثل That sounds nice ويطلب الإعادة عند الحاجة."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "في الطقس نبدأ بـ It: It's raining، لأن الإنجليزية تحتاج فاعلاً دائماً. وللمقارنة: hotter than لا more hot، و than بعد الصفة مباشرة."
+}

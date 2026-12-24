@@ -454,6 +454,66 @@
           "answer": 1
         }
       ]
+    },
+    {
+      "id": "b2_1.u08.t3",
+      "title_ar": "محاضرة قصيرة: أسرار التفاوض الناجح",
+      "audio": "audio/b2_1/u08/t3.opus",
+      "durationSec": 68,
+      "transcript": "Karim: Most people think negotiation is about winning. In my experience, the best negotiators think about it differently: they look for a solution that works for both sides.\nKarim: Let me give you three practical rules.\nKarim: Rule one: before talking about price, ask, \"What matters most to you?\" Very often, the other side cares about something you can easily give, like faster payment or a longer contract. Finding common ground first makes everything else easier.\nKarim: Rule two: make your offers conditional. Don't just say, \"I'll pay more.\" Say, \"We'd be willing to pay more, provided that you deliver every week.\" That way, every concession you make brings something back.\nKarim: Rule three: learn to say no politely. \"I'm afraid that's not something we can accept\" is firm but respectful. And if you need time, say, \"Let me get back to you on that.\" Never decide under pressure.\nKarim: One more thing: when emotions rise, don't get personal. Focus on the problem, not the person.\nKarim: Finally, always recap at the end: \"So, if I've understood correctly, we've agreed on three things.\" Then put it in writing. A deal that isn't written down is just a conversation.",
+      "targetChunkIds": [
+        "b2_1.u08.c02",
+        "b2_1.u08.c04",
+        "b2_1.u08.c05",
+        "b2_1.u08.c09",
+        "b2_1.u08.c11",
+        "b2_1.u08.c13",
+        "b2_1.u08.c15",
+        "b2_1.u08.c23"
+      ],
+      "questions": [
+        {
+          "q": "What should you ask before talking about price?",
+          "options": [
+            "What matters most to the other side",
+            "Their lowest price",
+            "Their name"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why make offers conditional?",
+          "options": [
+            "It's faster.",
+            "Every concession brings something back.",
+            "It confuses the other side."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does 'a deal that isn't written down is just a conversation' mean?",
+          "options": [
+            "Agreements must be written to be reliable.",
+            "Never talk before writing.",
+            "Conversations are useless."
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "negotiators",
+          "ar": "المفاوضون"
+        },
+        {
+          "en": "conditional",
+          "ar": "مشروط"
+        },
+        {
+          "en": "respectful",
+          "ar": "محترم"
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -818,7 +878,7 @@
         {
           "type": "comprehensible_input",
           "minutes": 8,
-          "ref": "b2_1.u08.t2"
+          "ref": "b2_1.u08.t3"
         },
         {
           "type": "noticing",

@@ -1,0 +1,77 @@
+{
+  "_doc": "النص الثالث لكل وحدة: نوع مختلف عن الحوار (حديث فردي، رسالة صوتية، قصة، إعلان). يُستمع إليه في الدرس السادس قبل مهمة الوحدة.",
+  "units": {
+    "pre_a1.u01": {
+      "title_ar": "رسالة صوتية: أنا جديدة في الصف",
+      "transcript": "Rana: Hello! Good morning. My name is Rana. R-A-N-A. I'm from Gaza. I'm thirty years old.\nRana: I'm new in the English class. Nice to meet you!\nRana: I don't understand a lot of English. Slowly, please. Again, please.\nRana: This is my friend, Huda. She is new too.\nRana: Thank you, and see you tomorrow. Goodbye!",
+      "questions": [
+        {"q": "من أين رنا؟", "options": ["من غزة", "من القاهرة", "من عمّان"], "answer": 0},
+        {"q": "كم عمرها؟", "options": ["30 سنة", "13 سنة", "20 سنة"], "answer": 0},
+        {"q": "من هدى؟", "options": ["صديقتها، وهي جديدة أيضاً", "أختها", "معلمتها"], "answer": 0}
+      ]
+    },
+    "pre_a1.u02": {
+      "title_ar": "يعرّف بنفسه وأرقامه",
+      "transcript": "Ahmad: Hi! I'm Ahmad. I'm forty years old.\nAhmad: I have two children. My son is ten, and my daughter is six.\nAhmad: I have three brothers and one sister. A big family!\nAhmad: My birthday is in May. My phone number is 059 214 7836. I repeat: 059 214 7836.\nAhmad: Thank you!",
+      "questions": [
+        {"q": "كم عمر أحمد؟", "options": ["40", "14", "4"], "answer": 0},
+        {"q": "كم عمر ابنه؟", "options": ["عشر سنوات", "ست سنوات", "سنتان"], "answer": 0},
+        {"q": "متى عيد ميلاده؟", "options": ["في مايو", "في مارس", "في مارس وفي مايو"], "answer": 0}
+      ]
+    },
+    "pre_a1.u03": {
+      "title_ar": "صورة العائلة",
+      "transcript": "Mona: This is a photo of my family. I love my family.\nMona: This is my husband. His name is Adam. He is a teacher.\nMona: These are my children, Sara and Ali. Sara is eight, and Ali is five.\nMona: This is my mother. She lives with us. My father and my brother live in Rafah.\nMona: It's a small family, but a happy family.",
+      "questions": [
+        {"q": "ما عمل آدم؟", "options": ["معلم", "طبيب", "سائق"], "answer": 0},
+        {"q": "من يعيش مع منى؟", "options": ["أمها", "أبوها", "أخوها"], "answer": 0},
+        {"q": "أين يعيش أبوها؟", "options": ["في رفح", "في غزة", "معها"], "answer": 0}
+      ]
+    },
+    "pre_a1.u04": {
+      "title_ar": "أين أشيائي؟",
+      "transcript": "Karim: Oh no! Where is my phone? It's not in my bag.\nKarim: My bag is black and small. My keys are in the bag. My pen is in the bag. But my phone? No!\nKarim: Is it on the table? No. Is it under the book? Yes! Here it is. It's under the big blue book.\nKarim: My new phone. I like it.",
+      "questions": [
+        {"q": "ما لون حقيبة كريم؟", "options": ["أسود", "أزرق", "أحمر"], "answer": 0},
+        {"q": "أين وجد الهاتف؟", "options": ["تحت الكتاب", "في الحقيبة", "على الطاولة"], "answer": 0},
+        {"q": "هل الهاتف قديم؟", "options": ["لا، جديد", "نعم، قديم", "لا نعرف"], "answer": 0}
+      ]
+    },
+    "pre_a1.u05": {
+      "title_ar": "ماذا آكل في اليوم؟",
+      "transcript": "Nour: I'm Nour. I like food!\nNour: For breakfast, I have bread and falafel, and a cup of tea. No sugar, thanks.\nNour: For lunch, I have rice and chicken. It's delicious! My favourite food is rice and chicken.\nNour: I don't like coffee. I like water and tea.\nNour: In the evening, I have an apple. That's all!",
+      "questions": [
+        {"q": "ماذا تشرب نور في الفطور؟", "options": ["شاي بلا سكر", "قهوة", "عصير"], "answer": 0},
+        {"q": "ما أكلتها المفضلة؟", "options": ["الأرز والدجاج", "الفلافل", "التفاح"], "answer": 0},
+        {"q": "ماذا لا تحب؟", "options": ["القهوة", "الشاي", "الماء"], "answer": 0}
+      ]
+    },
+    "pre_a1.u06": {
+      "title_ar": "بيتي",
+      "transcript": "Sami: Welcome to my home! Come in. I live in a flat near the sea.\nSami: It's on the second floor. It's small but nice.\nSami: There is a kitchen, a living room and a bathroom. There are two bedrooms.\nSami: There is a balcony, but there isn't a garden.\nSami: The kitchen is next to the living room. Please sit down!",
+      "questions": [
+        {"q": "أين شقة سامي؟", "options": ["قرب البحر", "قرب السوق", "في الطابق الأرضي"], "answer": 0},
+        {"q": "كم غرفة نوم فيها؟", "options": ["اثنتان", "واحدة", "ثلاث"], "answer": 0},
+        {"q": "ماذا لا يوجد في شقته؟", "options": ["حديقة", "شرفة", "مطبخ"], "answer": 0}
+      ]
+    },
+    "pre_a1.u07": {
+      "title_ar": "إعلان: موعد الصف",
+      "transcript": "Teacher: Hello, everyone. The English class is on Monday and on Friday.\nTeacher: It starts at five o'clock in the evening. It finishes at half past six.\nTeacher: Please be on time. Don't be late!\nTeacher: There is no class at the weekend.\nTeacher: See you on Monday at five. Thank you!",
+      "questions": [
+        {"q": "في أي يومين الصف؟", "options": ["الاثنين والجمعة", "السبت والأحد", "كل يوم"], "answer": 0},
+        {"q": "متى يبدأ الصف؟", "options": ["الساعة الخامسة مساءً", "الساعة السادسة والنصف", "الساعة الخامسة صباحاً"], "answer": 0},
+        {"q": "متى ينتهي؟", "options": ["السادسة والنصف", "الخامسة", "السابعة"], "answer": 0}
+      ]
+    },
+    "pre_a1.u08": {
+      "title_ar": "في السوق",
+      "transcript": "Hassan: Today, I'm at the market. I'm looking for tomatoes and bread.\nHassan: A kilo of tomatoes is five shekels. That's cheap!\nHassan: A bottle of water is two shekels. Bread is three shekels.\nHassan: I'm looking for a bag too. The black bag is sixty shekels. That's expensive! I don't take it.\nHassan: I pay cash. That's all. Have a nice day!",
+      "questions": [
+        {"q": "كم سعر كيلو الطماطم؟", "options": ["5 شيكلات", "2 شيكل", "60 شيكلاً"], "answer": 0},
+        {"q": "لماذا لم يأخذ الحقيبة؟", "options": ["لأنها غالية", "لأنها صغيرة", "لأنها مكسورة"], "answer": 0},
+        {"q": "كيف دفع؟", "options": ["نقداً", "بالبطاقة", "لم يدفع"], "answer": 0}
+      ]
+    }
+  }
+}

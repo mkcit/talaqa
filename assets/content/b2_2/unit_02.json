@@ -1,0 +1,973 @@
+{
+  "schemaVersion": 1,
+  "id": "b2_2.u02",
+  "stageId": "b2_2",
+  "order": 2,
+  "topic_ar": "العمل الجماعي وحل المشكلات",
+  "goals_ar": [
+    "أخمّن أسباب مشكلة حدثت بدرجات يقين مختلفة",
+    "أوازن بين الخيارات وأشارك في قرار جماعي",
+    "أوجّه النقاش وألخّص ما اتفقنا عليه"
+  ],
+  "patterns": [
+    {
+      "id": "b2_2.u02.p1",
+      "name_ar": "التخمين في الماضي",
+      "formula": "must have + p.p. (شبه مؤكد)  ·  might / could have + p.p. (ممكن)  ·  can't have + p.p. (مستحيل)",
+      "explanation_ar": "نختار الفعل المساعد حسب درجة يقيننا من سبب ما حدث في الماضي.",
+      "examples": [
+        "Someone must have left the door open.",
+        "The email might have gone to spam.",
+        "He can't have finished already; it's a huge job."
+      ]
+    },
+    {
+      "id": "b2_2.u02.p2",
+      "name_ar": "اقتراح الخيارات وموازنتها",
+      "formula": "One option would be to ...  ·  The downside is that ...  ·  On balance, ...",
+      "explanation_ar": "نعرض الخيار بـ would لأنه افتراضي، ثم نزن عيوبه، ثم نحسم بـ On balance.",
+      "examples": [
+        "One option would be to hire a temporary worker.",
+        "The downside is that it's expensive.",
+        "On balance, I think we should wait."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "b2_2.u02.c01",
+      "text_en": "must have ...",
+      "meaning_ar": "لا بد أنه ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c01.opus",
+      "image": null,
+      "examples": [
+        "The system must have crashed during the night."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c02",
+      "text_en": "might have ...",
+      "meaning_ar": "ربما ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c02.opus",
+      "image": null,
+      "examples": [
+        "The order might have gone to the wrong address."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c03",
+      "text_en": "can't have ...",
+      "meaning_ar": "لا يمكن أن يكون ...",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c03.opus",
+      "image": null,
+      "examples": [
+        "She can't have forgotten; I reminded her twice."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c04",
+      "text_en": "What went wrong?",
+      "meaning_ar": "ما الذي حدث بشكل خاطئ؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u02/c04.opus",
+      "image": null,
+      "examples": [
+        "The project failed. What went wrong?"
+      ]
+    },
+    {
+      "id": "b2_2.u02.c05",
+      "text_en": "Let's not jump to conclusions.",
+      "meaning_ar": "لا نتسرّع في الاستنتاج.",
+      "function": "advice",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c05.opus",
+      "image": null,
+      "examples": [
+        "Let's not jump to conclusions. We need the facts first."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c06",
+      "text_en": "the root of the problem",
+      "meaning_ar": "أصل المشكلة",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u02/c06.opus",
+      "image": null,
+      "examples": [
+        "Poor communication is the root of the problem."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c07",
+      "text_en": "One option would be to ...",
+      "meaning_ar": "أحد الخيارات هو أن ...",
+      "function": "request",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c07.opus",
+      "image": null,
+      "examples": [
+        "One option would be to delay the launch."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c08",
+      "text_en": "Another possibility is ...",
+      "meaning_ar": "احتمال آخر هو ...",
+      "function": "request",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c08.opus",
+      "image": null,
+      "examples": [
+        "Another possibility is to split the team."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c09",
+      "text_en": "The downside is that ...",
+      "meaning_ar": "العيب هو أن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c09.opus",
+      "image": null,
+      "examples": [
+        "The downside is that it takes longer."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c10",
+      "text_en": "The upside is that ...",
+      "meaning_ar": "الميزة هي أن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u02/c10.opus",
+      "image": null,
+      "examples": [
+        "The upside is that it's cheaper."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c11",
+      "text_en": "On balance, ...",
+      "meaning_ar": "بعد الموازنة، ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u02/c11.opus",
+      "image": null,
+      "examples": [
+        "On balance, the first option is safer."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c12",
+      "text_en": "Let's weigh up the options.",
+      "meaning_ar": "لنوازن بين الخيارات.",
+      "function": "request",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u02/c12.opus",
+      "image": null,
+      "examples": [
+        "Before we decide, let's weigh up the options."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c13",
+      "text_en": "We're running out of time.",
+      "meaning_ar": "الوقت ينفد منا.",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c13.opus",
+      "image": null,
+      "examples": [
+        "We're running out of time. We need a decision."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c14",
+      "text_en": "Can we agree on ...?",
+      "meaning_ar": "هل نتفق على ...؟",
+      "function": "request",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c14.opus",
+      "image": null,
+      "examples": [
+        "Can we agree on a deadline?"
+      ]
+    },
+    {
+      "id": "b2_2.u02.c15",
+      "text_en": "So, to recap, ...",
+      "meaning_ar": "إذن، للتلخيص، ...",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c15.opus",
+      "image": null,
+      "examples": [
+        "So, to recap, Sami will call the client."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c16",
+      "text_en": "Who's going to follow up on ...?",
+      "meaning_ar": "من سيتابع ...؟",
+      "function": "asking",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u02/c16.opus",
+      "image": null,
+      "examples": [
+        "Who's going to follow up on the budget?"
+      ]
+    },
+    {
+      "id": "b2_2.u02.c17",
+      "text_en": "I'll get back to you on that.",
+      "meaning_ar": "سأعود إليك بخصوص ذلك.",
+      "function": "closing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c17.opus",
+      "image": null,
+      "examples": [
+        "I'm not sure. I'll get back to you on that."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c18",
+      "text_en": "Let's get back to the point.",
+      "meaning_ar": "لنعد إلى صلب الموضوع.",
+      "function": "linking",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c18.opus",
+      "image": null,
+      "examples": [
+        "That's interesting, but let's get back to the point."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c19",
+      "text_en": "I take your point, but ...",
+      "meaning_ar": "أفهم قصدك، لكن ...",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c19.opus",
+      "image": null,
+      "examples": [
+        "I take your point, but it's too risky."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c20",
+      "text_en": "It's worth a try.",
+      "meaning_ar": "يستحق التجربة.",
+      "function": "opinion",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u02/c20.opus",
+      "image": null,
+      "examples": [
+        "It may not work, but it's worth a try."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c21",
+      "text_en": "from now on",
+      "meaning_ar": "من الآن فصاعداً",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u02/c21.opus",
+      "image": null,
+      "examples": [
+        "From now on, we'll check every order twice."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c22",
+      "text_en": "to prevent it from happening again",
+      "meaning_ar": "لمنع تكراره",
+      "function": "describing",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c22.opus",
+      "image": null,
+      "examples": [
+        "We need a new rule to prevent it from happening again."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c23",
+      "text_en": "Correct me if I'm wrong, but ...",
+      "meaning_ar": "صححني إن كنت مخطئاً، لكن ...",
+      "function": "repair",
+      "cefr": "B2",
+      "freqBand": 2,
+      "audio": "audio/b2_2/u02/c23.opus",
+      "image": null,
+      "examples": [
+        "Correct me if I'm wrong, but wasn't the deadline Friday?"
+      ]
+    },
+    {
+      "id": "b2_2.u02.c24",
+      "text_en": "Off the top of my head, ...",
+      "meaning_ar": "دون تفكير طويل، ...",
+      "function": "time_gaining",
+      "cefr": "B2",
+      "freqBand": 3,
+      "audio": "audio/b2_2/u02/c24.opus",
+      "image": null,
+      "examples": [
+        "Off the top of my head, I'd say about fifty."
+      ]
+    },
+    {
+      "id": "b2_2.u02.c25",
+      "text_en": "That's a fair point.",
+      "meaning_ar": "هذه نقطة وجيهة.",
+      "function": "reacting",
+      "cefr": "B2",
+      "freqBand": 1,
+      "audio": "audio/b2_2/u02/c25.opus",
+      "image": null,
+      "examples": [
+        "We should ask the customers? That's a fair point."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "b2_2.u02.t1",
+      "title_ar": "أين ذهبت الطلبيات؟",
+      "audio": "audio/b2_2/u02/t1.opus",
+      "durationSec": 110,
+      "transcript": "Sami: OK, everyone. Thirty orders didn't arrive last week. What went wrong?\nRana: The delivery company must have lost them. It's happened before.\nAdam: Let's not jump to conclusions. They can't have lost thirty orders at once. Correct me if I'm wrong, but we changed the address labels on Monday, didn't we?\nRana: Yes, we did. So the labels might have had the wrong addresses.\nSami: That's a fair point. Off the top of my head, all thirty were sent on Tuesday. So the root of the problem could be the new labels, not the drivers.\nAdam: Exactly. And if that's true, we need to check every label from now on to prevent it from happening again.\nRana: I take your point, but checking every label takes hours. We're a small team.\nSami: Let's get back to the point. First, we call the thirty customers. Who's going to follow up on that?\nRana: I will.\nSami: Great. I'll get back to you on the label problem tomorrow.",
+      "targetChunkIds": [
+        "b2_2.u02.c01",
+        "b2_2.u02.c02",
+        "b2_2.u02.c03",
+        "b2_2.u02.c04",
+        "b2_2.u02.c05",
+        "b2_2.u02.c06",
+        "b2_2.u02.c16",
+        "b2_2.u02.c18",
+        "b2_2.u02.c19",
+        "b2_2.u02.c21",
+        "b2_2.u02.c22",
+        "b2_2.u02.c23",
+        "b2_2.u02.c24",
+        "b2_2.u02.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why does Adam doubt that the delivery company lost the orders?",
+          "options": [
+            "It's unlikely they lost thirty at once.",
+            "The drivers are his friends.",
+            "The orders arrived late."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What do they now think is the root of the problem?",
+          "options": [
+            "The new address labels",
+            "The drivers",
+            "The customers' addresses"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Rana's objection to checking every label?",
+          "options": [
+            "It's too expensive.",
+            "It won't work.",
+            "It takes hours for a small team."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u02.t2",
+      "title_ar": "قرار صعب",
+      "audio": "audio/b2_2/u02/t2.opus",
+      "durationSec": 105,
+      "transcript": "Sami: We're running out of time, so let's weigh up the options. The website must be ready by the first of the month, and our designer is ill.\nRana: One option would be to hire a freelancer for three weeks. The upside is that we'd finish on time. The downside is that it's expensive, and they don't know our style.\nAdam: Another possibility is to launch a simple version now and add the rest later.\nRana: The customers might not like a half-finished website.\nAdam: Maybe, but it's worth a try. A simple version is better than nothing.\nSami: On balance, I prefer Adam's idea. It's cheaper and safer. Can we agree on that?\nRana: OK, but only if we tell the customers that more is coming.\nSami: Fair enough. So, to recap: we launch a simple version on the first, Rana writes a message to the customers, and Adam and I add new pages every week.",
+      "targetChunkIds": [
+        "b2_2.u02.c07",
+        "b2_2.u02.c08",
+        "b2_2.u02.c09",
+        "b2_2.u02.c10",
+        "b2_2.u02.c11",
+        "b2_2.u02.c12",
+        "b2_2.u02.c13",
+        "b2_2.u02.c14",
+        "b2_2.u02.c15",
+        "b2_2.u02.c20"
+      ],
+      "questions": [
+        {
+          "q": "What is the main downside of hiring a freelancer?",
+          "options": [
+            "Customers won't trust them.",
+            "It's expensive and they don't know the style.",
+            "They're too slow."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What condition does Rana add before agreeing?",
+          "options": [
+            "They must tell customers that more is coming.",
+            "The website must be perfect.",
+            "They must hire a designer."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What do they finally decide?",
+          "options": [
+            "Delay the launch",
+            "Hire a freelancer",
+            "Launch a simple version and add pages every week"
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "freelancer",
+          "ar": "عامل مستقل"
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u02.t3",
+      "title_ar": "بودكاست: لماذا تفشل الفرق الذكية؟",
+      "audio": "audio/b2_2/u02/t3.opus",
+      "durationSec": 78,
+      "transcript": "Host: Welcome back to \"Work Smarter\". Here's a puzzle: why do teams full of clever people sometimes make terrible decisions?\nHost: Researchers who studied hundreds of teams found that intelligence wasn't the key factor. What mattered most was something called psychological safety, the feeling that you can say \"I think we're wrong\" without being punished.\nHost: Think about a meeting you've been in where a plan was obviously failing, yet nobody said anything. Someone must have noticed. In fact, several people probably did. But they might have been afraid of looking stupid, or they might have thought that the boss had already decided. So the team kept going in the wrong direction.\nHost: The upside is that psychological safety can be built. Leaders can admit their own mistakes first. They can ask, \"What am I missing?\" instead of \"Does everyone agree?\" And when someone brings bad news, they can thank them rather than blame them.\nHost: One manager I interviewed now starts every project with a \"pre-mortem\". Before anything begins, the team imagines that the project has failed and asks, \"What went wrong?\" It sounds negative, but it turns out that people are much more honest about risks when they're imagining the future rather than criticising the present.\nHost: On balance, the smartest team isn't the one with the smartest people. It's the one where people feel safe enough to speak.",
+      "targetChunkIds": [
+        "b2_2.u02.c01",
+        "b2_2.u02.c02",
+        "b2_2.u02.c04",
+        "b2_2.u02.c10",
+        "b2_2.u02.c11"
+      ],
+      "questions": [
+        {
+          "q": "According to the research, what mattered most for good team decisions?",
+          "options": [
+            "The size of the team",
+            "The intelligence of members",
+            "Feeling safe to disagree"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why might people stay silent when a plan is failing?",
+          "options": [
+            "They don't notice the problem.",
+            "They want the plan to fail.",
+            "They fear looking stupid or think the boss has decided."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does a 'pre-mortem' help?",
+          "options": [
+            "People speak more honestly about risks when imagining a future failure.",
+            "It makes projects shorter.",
+            "It replaces the leader."
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "pre-mortem",
+          "ar": "تحليل مسبق لأسباب الفشل المحتمل"
+        },
+        {
+          "en": "psychological safety",
+          "ar": "الأمان النفسي"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "b2_2.u02.s1",
+      "persona": "Sami, a team leader trying to understand a failure",
+      "setting_ar": "فشل حدث في مشروع فريقك والقائد يسأل عن السبب.",
+      "learnerGoal_ar": "خمّن أسباب الفشل بدرجات يقين مختلفة، ولا تتسرع، واقترح ما يمنع تكراره.",
+      "targetChunkIds": [
+        "b2_2.u02.c01",
+        "b2_2.u02.c02",
+        "b2_2.u02.c03",
+        "b2_2.u02.c05",
+        "b2_2.u02.c06",
+        "b2_2.u02.c22",
+        "b2_2.u02.c23"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Let me give you an example.",
+          "meaning_ar": "دعوني أعطيكم مثالاً."
+        },
+        {
+          "text_en": "give someone the benefit of the doubt",
+          "meaning_ar": "يحسن الظن بأحد"
+        },
+        {
+          "text_en": "That's our final offer.",
+          "meaning_ar": "هذا عرضنا الأخير."
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u02.s2",
+      "persona": "Rana and Adam, two colleagues with opposite ideas",
+      "setting_ar": "زميلان مختلفان حول خطة، وعليكم قرار اليوم.",
+      "learnerGoal_ar": "اعرض الخيارات وزن إيجابياتها وسلبياتها، واقترح حلاً وسطاً، وتوصلوا إلى قرار.",
+      "targetChunkIds": [
+        "b2_2.u02.c07",
+        "b2_2.u02.c08",
+        "b2_2.u02.c09",
+        "b2_2.u02.c10",
+        "b2_2.u02.c11",
+        "b2_2.u02.c12",
+        "b2_2.u02.c19",
+        "b2_2.u02.c14"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "provided that",
+          "meaning_ar": "شريطة أن"
+        },
+        {
+          "text_en": "I understand your frustration.",
+          "meaning_ar": "أتفهم انزعاجك."
+        },
+        {
+          "text_en": "If you could ..., we could ...",
+          "meaning_ar": "لو استطعتم ...، لاستطعنا ..."
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u02.s3",
+      "persona": "A team meeting that keeps going off topic",
+      "setting_ar": "اجتماع يخرج عن موضوعه والوقت ينفد.",
+      "learnerGoal_ar": "أعد النقاش إلى صلبه، ووزّع المتابعة، ولخّص ما اتفقتم عليه.",
+      "targetChunkIds": [
+        "b2_2.u02.c13",
+        "b2_2.u02.c18",
+        "b2_2.u02.c16",
+        "b2_2.u02.c15",
+        "b2_2.u02.c17",
+        "b2_2.u02.c21",
+        "b2_2.u02.c24"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Are there any questions?",
+          "meaning_ar": "هل هناك أي أسئلة؟"
+        },
+        {
+          "text_en": "in return",
+          "meaning_ar": "في المقابل"
+        },
+        {
+          "text_en": "That's our final offer.",
+          "meaning_ar": "هذا عرضنا الأخير."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2_2.u02.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b2_2.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u02.c01",
+            "b2_2.u02.c02",
+            "b2_2.u02.c03",
+            "b2_2.u02.c04",
+            "b2_2.u02.c05"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_2.u02.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Think of a plan that went wrong. What might have caused it?",
+            "What must have happened?",
+            "What can't have been the reason?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b2_2.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u02.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u02.c06",
+            "b2_2.u02.c16",
+            "b2_2.u02.c18",
+            "b2_2.u02.c19",
+            "b2_2.u02.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Your friend didn't come to an important meeting. Why not?",
+            "Speculate: what might have happened?",
+            "What would you say to him?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u02.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "b2_2.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u02.c22",
+            "b2_2.u02.c23",
+            "b2_2.u02.c24",
+            "b2_2.u02.c25",
+            "b2_2.u02.c07"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "b2_2.u02.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How does your team make decisions?",
+            "Is it fast or slow?",
+            "What's the downside of your way?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "b2_2.u02.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u02.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u02.c08",
+            "b2_2.u02.c09",
+            "b2_2.u02.c10",
+            "b2_2.u02.c11",
+            "b2_2.u02.c12"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "You have to choose between two jobs. Weigh up the options.",
+            "What's the upside of each?",
+            "On balance, which one?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u02.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe a problem at work, at school or in your community: what probably caused it and how you would solve it."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do you bring a meeting back to the point?",
+            "What if someone talks too much?",
+            "How do you end a meeting?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "b2_2.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "b2_2.u02.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "b2_2.u02.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "b2_2.u02.c13",
+            "b2_2.u02.c14",
+            "b2_2.u02.c15",
+            "b2_2.u02.c20",
+            "b2_2.u02.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "b2_2.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a problem you solved with other people.",
+            "What was the root of the problem?",
+            "What did you do to prevent it from happening again?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "b2_2.u02.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "b2_2.u02.task",
+    "type": "final",
+    "prompt_ar": "في اجتماع طارئ: الحافلة التي تنقل الموظفين لم تصل ثلاثة أيام متتالية. خمّن الأسباب المحتملة بدرجات يقين، واعرض خيارين للحل مع إيجابيات وسلبيات كل منهما، وقُد الفريق إلى قرار، ولخّص من سيفعل ماذا.",
+    "prompt_en": "In an urgent meeting: the staff bus hasn't arrived for three days in a row. Speculate about the possible causes with different degrees of certainty, present two solutions with pros and cons, lead the team to a decision and summarise who will do what.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "b2_2.u02.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر سبباً واحداً دون تخمين.",
+            "2": "خمّن الأسباب واقترح حلاً واحداً.",
+            "3": "خمّن بدقة وعرض خيارين ووزنهما.",
+            "4": "خمّن بدرجات يقين دقيقة، ووازن بين الخيارين، وقاد إلى قرار، ولخّص المهام بوضوح."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "توقفات تقطع الأفكار المجردة.",
+            "2": "كلام متصل في المألوف ومتقطع في المجرد.",
+            "3": "كلام متصل حتى في المجرد مع توقفات قليلة للبحث عن الكلمة.",
+            "4": "كلام متدفق ومنظم بإشارات انتقال، والتوقفات طبيعية."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء تعيق فهم الأفكار.",
+            "2": "أخطاء متكررة في التراكيب المعقدة.",
+            "3": "التراكيب المعقدة صحيحة غالباً مع أخطاء في الشرط الثالث والتخمين في الماضي.",
+            "4": "تحكّم جيد في التخمين والشرط والتوكيد، وأخطاء نادرة لا تعيق."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "لا يتفاعل مع الأسئلة.",
+            "2": "يجيب دون أن يبني على كلام غيره.",
+            "3": "يتفاعل ويبني على كلام غيره ويطلب التوضيح.",
+            "4": "يدير الحوار بلباقة: يلخّص ويوجّه ويتعامل مع الاعتراض ويغيّر الأسلوب حسب الموقف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "للتخمين في الماضي: must have (شبه مؤكد) و might have (ممكن) و can't have (مستحيل) ثم التصريف الثالث: He must have forgotten، لا He must forgot. والعربية تعبّر عن ذلك بـ«لا بد أنه نسي» دون تغيير الفعل."
+}
