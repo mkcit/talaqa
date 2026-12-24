@@ -31,6 +31,19 @@ class Learners extends Table {
   TextColumn get sessionTime => text().nullable()();
   DateTimeColumn get createdAt => dateTime()();
 
+  /// رمز الحساب في شاشة «من يتعلّم الآن؟» (إيموجي).
+  TextColumn get avatar => text().nullable()();
+
+  /// حساب أحد الوالدين: يتعلّم مثل غيره، ويفتح لوحة المتابعة برمز.
+  BoolColumn get isParent => boolean().withDefault(const Constant(false))();
+
+  /// الجهاز الذي أُنشئ عليه الحساب. حساب من جهاز آخر (وصل بالمزامنة) يظهر في لوحة الوالدين فقط.
+  /// فارغ في الحسابات القديمة: تُعد من هذا الجهاز.
+  TextColumn get homeDeviceId => text().nullable()();
+
+  /// حساب مخفي: سجله يبقى (السجل لا يُحذف) ولا يظهر في الاختيار.
+  BoolColumn get archived => boolean().withDefault(const Constant(false))();
+
   @override
   Set<Column> get primaryKey => {id};
 }
@@ -242,20 +255,22 @@ class LevelSnapshots extends Table {
   Set<Column> get primaryKey => {id};
 }
 
-@DriftDatabase(tables: [
-  AppSettings,
-  Learners,
-  Events,
-  Recordings,
-  RecordingData,
-  SessionProgress,
-  Cards,
-  ReviewLogs,
-  PendingEvaluations,
-  MetricSamples,
-  DimensionScores,
-  LevelSnapshots,
-])
+@DriftDatabase(
+  tables: [
+    AppSettings,
+    Learners,
+    Events,
+    Recordings,
+    RecordingData,
+    SessionProgress,
+    Cards,
+    ReviewLogs,
+    PendingEvaluations,
+    MetricSamples,
+    DimensionScores,
+    LevelSnapshots,
+  ],
+)
 class AppDatabase extends _$AppDatabase {
   AppDatabase(super.executor);
 
@@ -264,51 +279,72 @@ class AppDatabase extends _$AppDatabase {
   ///   (لا يمسحه النظام عند تنظيف الذاكرة المؤقتة).
   /// - المتصفح (ومنه الآيفون قبل بناء تطبيقه الأصلي): SQLite مترجمة إلى
   ///   WebAssembly، تحفظ في تخزين المتصفح الدائم.
-  factory AppDatabase.open() => AppDatabase(driftDatabase(
-        name: 'talaqa',
-        native: const DriftNativeOptions(
-          databaseDirectory: getApplicationSupportDirectory,
-          setup: configureNativeSqlite,
-        ),
-        web: DriftWebOptions(
-          sqlite3Wasm: Uri.parse('sqlite3.wasm'),
-          driftWorker: Uri.parse('drift_worker.js'),
-        ),
-      ));
+  factory AppDatabase.open() => AppDatabase(
+    driftDatabase(
+      name: 'talaqa',
+      native: const DriftNativeOptions(databaseDirectory: getApplicationSupportDirectory, setup: configureNativeSqlite),
+      web: DriftWebOptions(sqlite3Wasm: Uri.parse('sqlite3.wasm'), driftWorker: Uri.parse('drift_worker.js')),
+    ),
+  );
 
   @override
   /// 1: الأساس (المرحلة 0). 2: موضع الجلسة الجارية. 3: البطاقات والمراجعات.
-  int get schemaVersion => 4;
+  /// 5: حسابات الأسرة (أعمدة الحساب، ومعرّف البطاقة والإعدادات لكل متعلم).
+  int get schemaVersion => 5;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
-        onCreate: (m) async {
-          await m.createAll();
-          // سجل الأحداث يُضاف إليه فقط: لا تعديل (عدا syncedAt) ولا حذف.
-          await customStatement('''
+    onCreate: (m) async {
+      await m.createAll();
+      // سجل الأحداث يُضاف إليه فقط: لا تعديل (عدا syncedAt) ولا حذف.
+      await customStatement('''
             CREATE TRIGGER events_append_only_update
             BEFORE UPDATE OF id, learner_id, type, payload, created_at, device_id ON events
             BEGIN SELECT RAISE(ABORT, 'events are append-only'); END;
           ''');
-          await customStatement('''
+      await customStatement('''
             CREATE TRIGGER events_append_only_delete
             BEFORE DELETE ON events
             BEGIN SELECT RAISE(ABORT, 'events are append-only'); END;
           ''');
-        },
-        onUpgrade: (m, from, to) async {
-          if (from < 2) await m.createTable(sessionProgress);
-          if (from < 3) {
-            await m.createTable(cards);
-            await m.createTable(reviewLogs);
-          }
-          if (from < 4) await m.createTable(recordingData);
-        },
-        // المفاتيح الأجنبية على كل الأنظمة، ومنها المتصفح.
-        beforeOpen: (details) async {
-          await customStatement('PRAGMA foreign_keys = ON');
-        },
-      );
+    },
+    onUpgrade: (m, from, to) async {
+      if (from < 2) await m.createTable(sessionProgress);
+      if (from < 3) {
+        await m.createTable(cards);
+        await m.createTable(reviewLogs);
+      }
+      if (from < 4) await m.createTable(recordingData);
+      if (from < 5) {
+        await m.addColumn(learners, learners.avatar);
+        await m.addColumn(learners, learners.isParent);
+        await m.addColumn(learners, learners.homeDeviceId);
+        await m.addColumn(learners, learners.archived);
+        // صاحب البيانات الحالية هو أحد الوالدين.
+        await customStatement(
+          'UPDATE learners SET is_parent = 1 WHERE id = (SELECT id FROM learners ORDER BY created_at LIMIT 1)',
+        );
+        // معرّف البطاقة مأخوذ من العبارة، فيتكرر بين أفراد الأسرة: يُسبق بمعرّف المتعلم.
+        // المراجعات أولاً ثم البطاقات (المفاتيح الأجنبية لا تُفعَّل إلا بعد الترحيل).
+        await customStatement(
+          'UPDATE review_logs SET card_id = '
+          '(SELECT learner_id FROM cards WHERE cards.id = review_logs.card_id) || \':\' || card_id',
+        );
+        await customStatement("UPDATE cards SET id = learner_id || ':' || id");
+        // إعدادات المتعلم صارت لكل حساب: تُنسب القيم الحالية إلى صاحبها.
+        await customStatement(
+          "UPDATE app_settings SET key = key || '@' || "
+          "(SELECT id FROM learners ORDER BY created_at LIMIT 1) "
+          "WHERE key IN ('currentStage', 'speechRate.v2', 'reminderTime') "
+          'AND EXISTS (SELECT 1 FROM learners)',
+        );
+      }
+    },
+    // المفاتيح الأجنبية على كل الأنظمة، ومنها المتصفح.
+    beforeOpen: (details) async {
+      await customStatement('PRAGMA foreign_keys = ON');
+    },
+  );
 }
 
 /// إعدادات SQLite الأصلية لظروف الكهرباء المتقطعة:

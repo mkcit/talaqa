@@ -18,10 +18,12 @@ final placementConfigProvider = FutureProvider<PlacementConfig>((ref) async {
 /// آخر نتيجة لاختبار المستوى (من سجل الأحداث)، أو null إن لم يُجرَ.
 final placementResultProvider = FutureProvider<Map<String, dynamic>?>((ref) async {
   final db = ref.watch(databaseProvider);
-  final row = await (db.select(db.events)
-        ..where((e) => e.type.equals(PlacementEvents.completed))
-        ..orderBy([(e) => OrderingTerm.desc(e.createdAt)])
-        ..limit(1))
-      .getSingleOrNull();
+  final learner = await ref.watch(learnerIdProvider.future);
+  final row =
+      await (db.select(db.events)
+            ..where((e) => e.type.equals(PlacementEvents.completed) & e.learnerId.equals(learner))
+            ..orderBy([(e) => OrderingTerm.desc(e.createdAt)])
+            ..limit(1))
+          .getSingleOrNull();
   return row == null ? null : jsonDecode(row.payload) as Map<String, dynamic>;
 });

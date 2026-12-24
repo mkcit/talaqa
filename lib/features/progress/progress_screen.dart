@@ -12,6 +12,7 @@ import '../evaluation/evaluation_providers.dart';
 import '../memory/memory_providers.dart';
 import '../session/session_providers.dart';
 import '../streak/streak.dart';
+import '../family/stats_widgets.dart';
 import 'charts.dart';
 import 'progress_data.dart';
 
@@ -30,19 +31,19 @@ class ProgressData {
   final Future<Uint8List?> Function(String recordingId) audio;
 }
 
-final progressRepositoryProvider = Provider<ProgressRepository>(
-  (ref) => ProgressRepository(ref.watch(databaseProvider)),
+final progressRepositoryProvider = FutureProvider<ProgressRepository>(
+  (ref) async => ProgressRepository(ref.watch(databaseProvider), await ref.watch(learnerIdProvider.future)),
 );
 
 /// يُحسب من السجل في كل مرة: لا جدول مشتق يتأخر عن الإعدادات (FR-32).
 final progressProvider = FutureProvider<ProgressData>((ref) async {
-  final repo = ref.watch(progressRepositoryProvider);
+  final repo = await ref.watch(progressRepositoryProvider.future);
   final config = await ref.watch(assessmentConfigProvider.future);
   final evaluations = await (await ref.watch(evaluationStoreProvider.future)).done();
   final recordings = await repo.recordings();
   final days = buildDaySamples(
     metrics: await repo.metrics(),
-    evaluations: evaluations,
+    evaluations: [for (final e in evaluations) aiScoreOf(e)],
     recordings: recordings,
     config: config,
   );
@@ -84,7 +85,13 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 720),
             child: switch (state) {
-              AsyncData(:final value) => ProgressView(data: value, header: const _ActivitySummary()),
+              AsyncData(:final value) => ProgressView(
+                data: value,
+                header: const Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [MyTrainingSummary(), _ActivitySummary()],
+                ),
+              ),
               AsyncError() => const Center(child: Text(S.failed)),
               _ => const Center(child: CircularProgressIndicator()),
             },

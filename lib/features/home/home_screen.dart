@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -7,6 +9,7 @@ import '../../core/audio/audio_providers.dart';
 import '../../core/providers.dart';
 import '../audio/audio_packs_screen.dart';
 import '../stages/stage_picker.dart';
+import '../family/github_sync.dart';
 import '../evaluation/evaluation_providers.dart';
 import '../../core/ui/strings.dart';
 import '../session/session_providers.dart';
@@ -217,4 +220,6 @@ Future<void> openSession(BuildContext context, WidgetRef ref, HomeState h, Sessi
   await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => screen));
   ref.invalidate(homeStateProvider);
   ref.invalidate(reviewCountsProvider);
+  // التقدّم يصل إلى لوحة الوالدين بعد الجلسة مباشرة.
+  unawaited(autoSync(ref));
 }

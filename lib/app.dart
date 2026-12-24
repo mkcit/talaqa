@@ -4,7 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'core/ui/strings.dart';
 import 'core/ui/theme.dart';
-import 'features/shell/adaptive_shell.dart';
+import 'features/family/profile_screens.dart';
 
 /// جذر التطبيق: عربي فقط، فيصبح الاتجاه من اليمين لليسار تلقائياً في كل
 /// الودجات، بما فيها الجداول وأشرطة التنقل.
@@ -22,14 +22,14 @@ class TalaqaApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-        title: S.appName,
-        debugShowCheckedModeBanner: false,
-        locale: locale,
-        supportedLocales: const [locale],
-        localizationsDelegates: localizationsDelegates,
-        theme: buildTheme(Brightness.light),
-        darkTheme: buildTheme(Brightness.dark),
-        themeMode: ThemeMode.system,
-        home: const AdaptiveShell(),
-      );
+    title: S.appName,
+    debugShowCheckedModeBanner: false,
+    locale: locale,
+    supportedLocales: const [locale],
+    localizationsDelegates: localizationsDelegates,
+    theme: buildTheme(Brightness.light),
+    darkTheme: buildTheme(Brightness.dark),
+    themeMode: ThemeMode.system,
+    home: const ProfileGate(),
+  );
 }

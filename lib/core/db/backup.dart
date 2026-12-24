@@ -16,9 +16,24 @@ abstract final class Backup {
   static const format = 'talaqa-backup';
   static const formatVersion = 1;
 
-  /// إعدادات تخص هذا الجهاز فلا تُنسخ ولا تُستبدل.
-  static const localSettings = {'deviceId', 'reminderTime', lastBackupKey};
+  /// إعدادات تخص هذا الجهاز فلا تُنسخ ولا تُستبدل: معرّفه، والتذكير، والحساب المفتوح،
+  /// ورمز الوالدين، وبيانات المزامنة (الرمز السري لا يخرج من الجهاز في ملف نسخة).
+  static const localSettings = {
+    'deviceId',
+    'reminderTime',
+    lastBackupKey,
+    'activeLearner',
+    'parentPin',
+    'syncRepo',
+    'syncToken',
+    'syncLastAt',
+    'syncPushedSig',
+    'syncSeen',
+  };
   static const lastBackupKey = 'lastBackupAt';
+
+  /// المفتاح المحلي قد يكون لحساب بعينه (`reminderTime@id`).
+  static bool isLocal(String key) => localSettings.contains(key.split('@').first);
 
   static Future<Map<String, dynamic>> export(AppDatabase db) async {
     List<Map<String, dynamic>> rows<T extends DataClass>(List<T> list) => [for (final r in list) r.toJson()];
@@ -30,7 +45,10 @@ abstract final class Backup {
       'schemaVersion': db.schemaVersion,
       'exportedAt': DateTime.now().toUtc().toIso8601String(),
       'tables': {
-        'appSettings': rows([for (final s in settings) if (!localSettings.contains(s.key)) s]),
+        'appSettings': rows([
+          for (final s in settings)
+            if (!isLocal(s.key)) s,
+        ]),
         'learners': rows(await db.select(db.learners).get()),
         'events': rows(await db.select(db.events).get()),
         'recordings': rows(await db.select(db.recordings).get()),
@@ -49,10 +67,44 @@ abstract final class Backup {
 
   static Map<String, dynamic> _tables(Map<String, dynamic> json, AppDatabase db) {
     if (json['format'] != format) throw const BackupException('هذا الملف ليس نسخة احتياطية من «طلاقة».');
-    if ((json['formatVersion'] as int? ?? 0) > formatVersion || (json['schemaVersion'] as int? ?? 0) > db.schemaVersion) {
+    if ((json['formatVersion'] as int? ?? 0) > formatVersion ||
+        (json['schemaVersion'] as int? ?? 0) > db.schemaVersion) {
       throw const BackupException('هذه النسخة من إصدار أحدث من التطبيق. حدّث التطبيق على هذا الجهاز أولاً.');
     }
-    return json['tables'] as Map<String, dynamic>;
+    final tables = json['tables'] as Map<String, dynamic>;
+    return (json['schemaVersion'] as int? ?? 0) < 5 ? _upgradeTo5(tables) : tables;
+  }
+
+  /// نسخة من قبل حسابات الأسرة: نطبّق عليها ترحيل القاعدة نفسه (الإصدار 5) قبل الاستعادة.
+  static Map<String, dynamic> _upgradeTo5(Map<String, dynamic> t) {
+    List<Map<String, dynamic>> list(String k) => [
+      for (final r in (t[k] as List<dynamic>? ?? const [])) Map<String, dynamic>.from(r as Map),
+    ];
+    final learners = list('learners');
+    if (learners.isEmpty) return t;
+    final first = learners.first['id'] as String;
+    final cards = list('cards');
+    final owner = {for (final c in cards) c['id'] as String: c['learnerId'] as String};
+    return {
+      ...t,
+      'learners': [
+        for (final l in learners)
+          {...l, 'avatar': l['avatar'], 'isParent': l['id'] == first, 'homeDeviceId': null, 'archived': false},
+      ],
+      'cards': [
+        for (final c in cards) {...c, 'id': '${c['learnerId']}:${c['id']}'},
+      ],
+      'reviewLogs': [
+        for (final r in list('reviewLogs')) {...r, 'cardId': '${owner[r['cardId']] ?? first}:${r['cardId']}'},
+      ],
+      'appSettings': [
+        for (final s in list('appSettings'))
+          {
+            ...s,
+            'key': const {'currentStage', 'speechRate.v2'}.contains(s['key']) ? '${s['key']}@$first' : s['key'],
+          },
+      ],
+    };
   }
 
   static BackupSummary summarize(Map<String, dynamic> json, AppDatabase db) {
@@ -73,16 +125,30 @@ abstract final class Backup {
     await db.transaction(() async {
       // الأبناء قبل الآباء، حتى لا تعترض المفاتيح الأجنبية.
       for (final table in <TableInfo>[
-        db.recordingData, db.reviewLogs, db.pendingEvaluations, db.metricSamples, db.dimensionScores,
-        db.levelSnapshots, db.cards, db.sessionProgress, db.events, db.recordings, db.learners,
+        db.recordingData,
+        db.reviewLogs,
+        db.pendingEvaluations,
+        db.metricSamples,
+        db.dimensionScores,
+        db.levelSnapshots,
+        db.cards,
+        db.sessionProgress,
+        db.events,
+        db.recordings,
+        db.learners,
       ]) {
         await db.delete(table).go();
       }
-      await (db.delete(db.appSettings)..where((s) => s.key.isNotIn(localSettings))).go();
+      final keep = [
+        for (final s in await db.select(db.appSettings).get())
+          if (isLocal(s.key)) s.key,
+      ];
+      await (db.delete(db.appSettings)..where((s) => s.key.isNotIn(keep))).go();
 
       await db.batch((b) {
         b.insertAll(db.appSettings, [
-          for (final r in list('appSettings').map(SettingRow.fromJson)) if (!localSettings.contains(r.key)) r,
+          for (final r in list('appSettings').map(SettingRow.fromJson))
+            if (!isLocal(r.key)) r,
         ]);
         b.insertAll(db.learners, list('learners').map(LearnerRow.fromJson));
         b.insertAll(db.events, list('events').map(EventRow.fromJson));
@@ -99,8 +165,9 @@ abstract final class Backup {
     });
   }
 
-  static Future<void> markExported(AppDatabase db) => db.into(db.appSettings).insertOnConflictUpdate(
-      SettingRow(key: lastBackupKey, value: DateTime.now().toUtc().toIso8601String()));
+  static Future<void> markExported(AppDatabase db) => db
+      .into(db.appSettings)
+      .insertOnConflictUpdate(SettingRow(key: lastBackupKey, value: DateTime.now().toUtc().toIso8601String()));
 
   static Future<DateTime?> lastExport(AppDatabase db) async {
     final row = await (db.select(db.appSettings)..where((s) => s.key.equals(lastBackupKey))).getSingleOrNull();

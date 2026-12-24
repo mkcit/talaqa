@@ -39,6 +39,8 @@ dependencies:
   archive: ^4.7.1
   web: ^1.1.2
   file_picker: ^13.6.3
+  crypto: ^3.0.8
+  http: ^1.7.0
 
 dev_dependencies:
   flutter_test:

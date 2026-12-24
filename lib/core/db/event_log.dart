@@ -5,8 +5,8 @@ import 'package:uuid/uuid.dart';
 
 import 'database.dart';
 
-/// متعلم واحد في هذا الإصدار: صاحب المشروع. يُنشأ تلقائياً عند أول تشغيل.
-const singleLearnerName = 'المتعلم';
+/// اسم الحساب الأول قبل أن يسمّيه صاحبه.
+const singleLearnerName = 'أنا';
 
 /// المدخل الوحيد للكتابة في سجل الأحداث.
 class EventLog {
@@ -18,24 +18,35 @@ class EventLog {
   /// معرّف هذا الجهاز؛ يُولَّد مرة واحدة ويُحفظ.
   Future<String> deviceId() async {
     const key = 'deviceId';
-    final row = await (_db.select(_db.appSettings)..where((s) => s.key.equals(key)))
-        .getSingleOrNull();
+    final row = await (_db.select(_db.appSettings)..where((s) => s.key.equals(key))).getSingleOrNull();
     if (row != null) return row.value;
     final id = _uuid.v4();
     await _db.into(_db.appSettings).insert(AppSettingsCompanion.insert(key: key, value: id));
     return id;
   }
 
-  /// معرّف المتعلم الوحيد، ويُنشئه إن لم يوجد.
+  /// أول حساب على الجهاز، ويُنشئه إن لم يوجد حساب لهذا الجهاز. صاحبه يسمّيه ويحدد إن كان لأحد الوالدين.
   Future<String> ensureLearner() async {
-    final existing = await (_db.select(_db.learners)..limit(1)).getSingleOrNull();
+    final device = await deviceId();
+    final existing =
+        await (_db.select(_db.learners)
+              ..where((l) => (l.homeDeviceId.isNull() | l.homeDeviceId.equals(device)) & l.archived.equals(false))
+              ..orderBy([(l) => OrderingTerm.asc(l.createdAt)])
+              ..limit(1))
+            .getSingleOrNull();
     if (existing != null) return existing.id;
     final id = _uuid.v4();
-    await _db.into(_db.learners).insert(LearnersCompanion.insert(
-          id: id,
-          name: singleLearnerName,
-          createdAt: DateTime.now().toUtc(),
-        ));
+    await _db
+        .into(_db.learners)
+        .insert(
+          LearnersCompanion.insert(
+            id: id,
+            name: singleLearnerName,
+            createdAt: DateTime.now().toUtc(),
+            avatar: const Value('lion'),
+            homeDeviceId: Value(device),
+          ),
+        );
     return id;
   }
 
@@ -46,14 +57,18 @@ class EventLog {
     Map<String, Object?> payload = const {},
   }) async {
     final id = _uuid.v4();
-    await _db.into(_db.events).insert(EventsCompanion.insert(
-          id: id,
-          learnerId: learnerId,
-          type: type,
-          payload: jsonEncode(payload),
-          createdAt: DateTime.now().toUtc(),
-          deviceId: await deviceId(),
-        ));
+    await _db
+        .into(_db.events)
+        .insert(
+          EventsCompanion.insert(
+            id: id,
+            learnerId: learnerId,
+            type: type,
+            payload: jsonEncode(payload),
+            createdAt: DateTime.now().toUtc(),
+            deviceId: await deviceId(),
+          ),
+        );
     return id;
   }
 

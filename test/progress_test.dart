@@ -47,7 +47,7 @@ void main() {
           (metricKey: 'responseLatencySec', levelValue: 2.5, recordedAt: at(2)),
           (metricKey: 'notInConfig', levelValue: 9, recordedAt: at(2)),
         ],
-        evaluations: [evaluation(2), evaluation(2)],
+        evaluations: [aiScoreOf(evaluation(2)), aiScoreOf(evaluation(2))],
         recordings: [rec('a', 'shadowing', 1, sec: 30), rec('b', 'task', 2), rec('c', 'card', 2), rec('d', 'conversation', 2, sec: 0)],
         config: config,
       );

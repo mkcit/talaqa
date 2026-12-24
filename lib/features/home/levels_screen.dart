@@ -16,6 +16,7 @@ import '../session/session_providers.dart';
 import '../stages/stage_picker.dart';
 import '../streak/streak.dart';
 import 'home_screen.dart';
+import '../family/profile_screens.dart';
 
 /// المستويات كما يعرفها المتعلم. A2 وB1 وB2 تجمع نصفيها (A2.1 ثم A2.2) في دائرة واحدة؛
 /// والمستوى بلا مرحلة مكتوبة يظهر «قريباً».
@@ -154,7 +155,7 @@ class _LevelsScreenState extends ConsumerState<LevelsScreen> {
     };
 
     return Scaffold(
-      appBar: AppBar(title: const Text(S.appName)),
+      appBar: AppBar(title: const Text(S.appName), actions: const [ProfileButton()]),
       body: Center(
         child: ConstrainedBox(
           // على اللابتوب تتسع الدوائر لصف واحد بدل عمود ضيق.

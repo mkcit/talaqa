@@ -37,8 +37,9 @@ final speechManifestProvider = FutureProvider<SpeechManifest>((ref) async {
 });
 
 /// مكان المقاطع: الموقع على الويب، وحزم المراحل المنزّلة في التطبيق المثبّت.
-final audioPackStoreProvider = FutureProvider<AudioPackStore>((ref) async =>
-    createAudioPackStore(await ref.watch(audioConfigProvider.future)));
+final audioPackStoreProvider = FutureProvider<AudioPackStore>(
+  (ref) async => createAudioPackStore(await ref.watch(audioConfigProvider.future)),
+);
 
 /// حالة حزمة صوت مرحلة؛ null إن لم يكن لها صوت مولَّد.
 final packStateProvider = FutureProvider.family<({AudioPack pack, PackState state})?, String>((ref, stageId) async {
@@ -87,15 +88,15 @@ abstract final class SettingKeys {
 final speechRateProvider = FutureProvider<SpeechRate>((ref) async {
   final config = await ref.watch(audioConfigProvider.future);
   final db = ref.watch(databaseProvider);
-  final row = await (db.select(db.appSettings)..where((s) => s.key.equals(SettingKeys.speechRate))).getSingleOrNull();
+  final key = learnerKey(SettingKeys.speechRate, await ref.watch(learnerIdProvider.future));
+  final row = await (db.select(db.appSettings)..where((s) => s.key.equals(key))).getSingleOrNull();
   return SpeechRate(
     double.tryParse(row?.value ?? '') ?? config.rateDefault,
     min: config.rateMin,
     max: config.rateMax,
     step: config.rateStep,
-    save: (v) => db.into(db.appSettings).insertOnConflictUpdate(
-          AppSettingsCompanion.insert(key: SettingKeys.speechRate, value: v.toString()),
-        ),
+    save: (v) =>
+        db.into(db.appSettings).insertOnConflictUpdate(AppSettingsCompanion.insert(key: key, value: v.toString())),
   );
 });
 

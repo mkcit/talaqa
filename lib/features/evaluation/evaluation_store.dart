@@ -43,38 +43,38 @@ class EvalRequest {
   final double? durationSec;
 
   Map<String, Object?> toJson() => {
-        'recordingId': recordingId,
-        'unitId': unitId,
-        'contextType': contextType,
-        'stageCode': stageCode,
-        'taskPrompt': taskPrompt,
-        'targetChunks': targetChunks,
-        'rubric': rubric,
-        'transcript': transcript,
-        'durationSec': durationSec,
-      };
+    'recordingId': recordingId,
+    'unitId': unitId,
+    'contextType': contextType,
+    'stageCode': stageCode,
+    'taskPrompt': taskPrompt,
+    'targetChunks': targetChunks,
+    'rubric': rubric,
+    'transcript': transcript,
+    'durationSec': durationSec,
+  };
 
   factory EvalRequest.fromJson(Map<String, dynamic> j) => EvalRequest(
-        recordingId: j['recordingId'] as String,
-        unitId: j['unitId'] as String,
-        contextType: j['contextType'] as String,
-        stageCode: j['stageCode'] as String,
-        taskPrompt: j['taskPrompt'] as String,
-        targetChunks: [for (final c in j['targetChunks'] as List) c as String],
-        rubric: j['rubric'] as String,
-        transcript: j['transcript'] as String,
-        durationSec: (j['durationSec'] as num?)?.toDouble(),
-      );
+    recordingId: j['recordingId'] as String,
+    unitId: j['unitId'] as String,
+    contextType: j['contextType'] as String,
+    stageCode: j['stageCode'] as String,
+    taskPrompt: j['taskPrompt'] as String,
+    targetChunks: [for (final c in j['targetChunks'] as List) c as String],
+    rubric: j['rubric'] as String,
+    transcript: j['transcript'] as String,
+    durationSec: (j['durationSec'] as num?)?.toDouble(),
+  );
 
   EvalItem toItem(String itemId) => EvalItem(
-        itemId: itemId,
-        stageCode: stageCode,
-        taskPrompt: taskPrompt,
-        targetChunks: targetChunks,
-        transcript: transcript,
-        rubric: rubric,
-        durationSec: durationSec,
-      );
+    itemId: itemId,
+    stageCode: stageCode,
+    taskPrompt: taskPrompt,
+    targetChunks: targetChunks,
+    transcript: transcript,
+    rubric: rubric,
+    durationSec: durationSec,
+  );
 }
 
 class QueuedEvaluation {
@@ -127,28 +127,36 @@ class DriftEvaluationStore implements EvaluationStore {
   Future<String> enqueue(EvalRequest request) async {
     final id = _shortId();
     await _db.transaction(() async {
-      await _db.into(_db.pendingEvaluations).insert(PendingEvaluationsCompanion.insert(
-            id: id,
-            role: 'evaluator',
-            sourceId: request.recordingId,
-            promptText: jsonEncode(request.toJson()),
-            createdAt: DateTime.now().toUtc(),
-          ));
-      await _log.append(learnerId: _learnerId, type: EvaluationEvents.queued, payload: {
-        'evaluationId': id,
-        'recordingId': request.recordingId,
-        'contextType': request.contextType,
-      });
+      await _db
+          .into(_db.pendingEvaluations)
+          .insert(
+            PendingEvaluationsCompanion.insert(
+              id: id,
+              role: 'evaluator',
+              sourceId: request.recordingId,
+              promptText: jsonEncode(request.toJson()),
+              createdAt: DateTime.now().toUtc(),
+            ),
+          );
+      await _log.append(
+        learnerId: _learnerId,
+        type: EvaluationEvents.queued,
+        payload: {'evaluationId': id, 'recordingId': request.recordingId, 'contextType': request.contextType},
+      );
     });
     return id;
   }
 
   @override
   Future<List<QueuedEvaluation>> open() async {
-    final rows = await (_db.select(_db.pendingEvaluations)
-          ..where((p) => p.status.isIn(_open))
-          ..orderBy([(p) => OrderingTerm.asc(p.createdAt)]))
-        .get();
+    // طابور الحساب المفتوح فقط: كل تقييم مرتبط بتسجيل صاحبه.
+    final q =
+        _db.select(_db.pendingEvaluations).join([
+            innerJoin(_db.recordings, _db.recordings.id.equalsExp(_db.pendingEvaluations.sourceId)),
+          ])
+          ..where(_db.pendingEvaluations.status.isIn(_open) & _db.recordings.learnerId.equals(_learnerId))
+          ..orderBy([OrderingTerm.asc(_db.pendingEvaluations.createdAt)]);
+    final rows = [for (final j in await q.get()) j.readTable(_db.pendingEvaluations)];
     return [
       for (final r in rows)
         QueuedEvaluation(
@@ -164,8 +172,9 @@ class DriftEvaluationStore implements EvaluationStore {
   Future<void> markCopied(List<String> ids) async {
     if (ids.isEmpty) return;
     await _db.transaction(() async {
-      await (_db.update(_db.pendingEvaluations)..where((p) => p.id.isIn(ids) & p.status.equals('pending')))
-          .write(const PendingEvaluationsCompanion(status: Value('copied')));
+      await (_db.update(_db.pendingEvaluations)..where((p) => p.id.isIn(ids) & p.status.equals('pending'))).write(
+        const PendingEvaluationsCompanion(status: Value('copied')),
+      );
       await _log.append(learnerId: _learnerId, type: EvaluationEvents.copied, payload: {'evaluationIds': ids});
     });
   }
@@ -182,17 +191,23 @@ class DriftEvaluationStore implements EvaluationStore {
         if (q == null) continue;
         final metrics = metricsFromEvaluation(r, durationSec: q.request.durationSec);
         await insertMetricSamples(_db, q.request.recordingId, metrics, _assessment);
-        await (_db.update(_db.pendingEvaluations)..where((p) => p.id.equals(q.id))).write(PendingEvaluationsCompanion(
-          status: const Value('done'),
-          resultJson: Value(jsonEncode(r.raw)),
-          completedAt: Value(now),
-        ));
-        await _log.append(learnerId: _learnerId, type: EvaluationEvents.applied, payload: {
-          'evaluationId': q.id,
-          'recordingId': q.request.recordingId,
-          'metrics': metrics,
-          'dimensions': {for (final e in r.dimensions.entries) e.key.key: e.value.score},
-        });
+        await (_db.update(_db.pendingEvaluations)..where((p) => p.id.equals(q.id))).write(
+          PendingEvaluationsCompanion(
+            status: const Value('done'),
+            resultJson: Value(jsonEncode(r.raw)),
+            completedAt: Value(now),
+          ),
+        );
+        await _log.append(
+          learnerId: _learnerId,
+          type: EvaluationEvents.applied,
+          payload: {
+            'evaluationId': q.id,
+            'recordingId': q.request.recordingId,
+            'metrics': metrics,
+            'dimensions': {for (final e in r.dimensions.entries) e.key.key: e.value.score},
+          },
+        );
         applied.add(q.id);
         cards.addAll(errorCards(q.id, q.request.unitId, r, now));
       }
@@ -200,29 +215,35 @@ class DriftEvaluationStore implements EvaluationStore {
     final added = cards.isEmpty ? 0 : await _cards.addCards(cards);
     return ApplyOutcome(
       applied: applied,
-      unknown: [for (final r in results) if (!open.containsKey(r.itemId)) r.itemId],
+      unknown: [
+        for (final r in results)
+          if (!open.containsKey(r.itemId)) r.itemId,
+      ],
       cardsAdded: added,
     );
   }
 
   @override
   Future<List<DoneEvaluation>> done() async {
-    final q = _db.select(_db.pendingEvaluations).join([
-      innerJoin(_db.recordings, _db.recordings.id.equalsExp(_db.pendingEvaluations.sourceId)),
-    ])
-      ..where(_db.pendingEvaluations.status.equals('done'))
-      ..orderBy([OrderingTerm.asc(_db.recordings.createdAt)]);
+    final q =
+        _db.select(_db.pendingEvaluations).join([
+            innerJoin(_db.recordings, _db.recordings.id.equalsExp(_db.pendingEvaluations.sourceId)),
+          ])
+          ..where(_db.pendingEvaluations.status.equals('done') & _db.recordings.learnerId.equals(_learnerId))
+          ..orderBy([OrderingTerm.asc(_db.recordings.createdAt)]);
     final out = <DoneEvaluation>[];
     for (final row in await q.get()) {
       final p = row.readTable(_db.pendingEvaluations);
       final parsed = parseEvaluatorOutput(p.resultJson!);
       if (!parsed.ok) continue;
-      out.add(DoneEvaluation(
-        id: p.id,
-        request: EvalRequest.fromJson(jsonDecode(p.promptText) as Map<String, dynamic>),
-        result: parsed.results.single,
-        recordedAt: row.readTable(_db.recordings).createdAt,
-      ));
+      out.add(
+        DoneEvaluation(
+          id: p.id,
+          request: EvalRequest.fromJson(jsonDecode(p.promptText) as Map<String, dynamic>),
+          result: parsed.results.single,
+          recordedAt: row.readTable(_db.recordings).createdAt,
+        ),
+      );
     }
     return out;
   }
@@ -233,7 +254,10 @@ class DriftEvaluationStore implements EvaluationStore {
 List<StudyCard> errorCards(String evaluationId, String unitId, EvaluatorResult r, DateTime now) {
   final picked = r.topErrors.isNotEmpty
       ? [for (final i in r.topErrors) (i, r.errors[i])]
-      : [for (final (i, e) in r.errors.indexed) if (e.major) (i, e)];
+      : [
+          for (final (i, e) in r.errors.indexed)
+            if (e.major) (i, e),
+        ];
   return [
     for (final (i, e) in picked.where((x) => !x.$2.asrSuspect).take(3))
       cardForError(

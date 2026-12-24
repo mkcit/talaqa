@@ -416,4 +416,74 @@ abstract final class S {
   static const packRemoved = 'حُذف صوت المستوى.';
   static String startAtStage(String code) => 'ابدأ من المستوى ${level(code)}';
   static const stageUnitsNote = 'الوحدة الأولى من كل مرحلة جاهزة الآن، وتُضاف الوحدات الباقية تباعاً.';
+  // حسابات الأسرة
+  static const whoIsLearning = 'من يتعلّم الآن؟';
+  static const addProfile = 'إضافة حساب';
+  static const editProfile = 'تعديل الحساب';
+  static const switchProfile = 'تبديل الحساب';
+  static const profileName = 'الاسم';
+  static const profileAvatar = 'اختر رمزاً';
+  static const profileIsParent = 'حساب أحد الوالدين';
+  static const profileIsParentHint = 'يتعلّم مثل غيره، ويفتح لوحة متابعة الأبناء برمز.';
+  static const profileHide = 'إخفاء الحساب';
+  static const profileHideHint = 'يبقى سجله محفوظاً، ولا يظهر في الاختيار.';
+  static const profileHidden = 'أُخفي الحساب.';
+  static const save = 'حفظ';
+  static const edit = 'تعديل';
+  static const parentBadge = 'أحد الوالدين';
+  static String learningAs(String name) => 'يتعلّم الآن: $name';
+
+  // وقت التدريب والأنشطة
+  static const trainingTime = 'وقت التدريب';
+  static const today = 'اليوم';
+  static const thisWeek = 'آخر 7 أيام';
+  static const activitiesDone = 'الأنشطة التي أنجزتها';
+  static const activitiesOf = 'الأنشطة المنجزة';
+  static const cardsReviewedLabel = 'مراجعة بطاقات';
+  static const comprehensionLabel = 'أسئلة الفهم';
+  static String comprehensionCorrect(int c, int t) => '$c من $t صحيحة';
+  static const noActivityYet = 'لم يبدأ التدريب بعد.';
+  static const weekdaysShort = ['ن', 'ث', 'ر', 'خ', 'ج', 'س', 'ح'];
+
+  // لوحة الوالدين
+  static const parentDashboard = 'لوحة الوالدين';
+  static const parentDashboardSubtitle = 'وقت التدريب والإنجاز والمهارات لكل فرد';
+  static const enterPin = 'أدخل رمز الوالدين';
+  static const createPin = 'اختر رمزاً من 4 أرقام للوالدين';
+  static const confirmPin = 'أعد إدخال الرمز';
+  static const pinMismatch = 'الرمزان غير متطابقين.';
+  static const pinWrong = 'الرمز غير صحيح.';
+  static const changePin = 'تغيير رمز الوالدين';
+  static const pinChanged = 'تغيّر الرمز.';
+  static const levelNow = 'المستوى';
+  static const lessonsDoneLabel = 'دروس مكتملة';
+  static const streakLabel = 'أيام متتالية';
+  static const skillsLabel = 'المهارات';
+  static const skillsNotYet = 'تظهر بعد أول تسجيلات وتقييمات.';
+  static const neverActive = 'لم يبدأ بعد';
+  static String lastActiveDays(int d) => switch (d) {
+    0 => 'تدرّب اليوم',
+    1 => 'آخر تدريب أمس',
+    2 => 'آخر تدريب قبل يومين',
+    _ => 'آخر تدريب قبل $d أيام',
+  };
+  static String inactiveAlert(String name, int d) => '$name لم يتدرّب منذ $d أيام.';
+  static const otherDevice = 'على جهاز آخر';
+  static const membersOnThisDevice = 'أفراد الأسرة';
+
+  // المزامنة عبر GitHub
+  static const syncTitle = 'مزامنة الأسرة عبر GitHub';
+  static const syncSubtitle = 'لمتابعة أبناء يتعلّمون على أجهزة أخرى';
+  static const syncRepo = 'المستودع الخاص (owner/name)';
+  static const syncToken = 'رمز الوصول (fine-grained token)';
+  static const syncTokenHint = 'يُحفظ على هذا الجهاز فقط، ولا يدخل في النسخة الاحتياطية.';
+  static const syncNow = 'زامن الآن';
+  static const syncSaved = 'حُفظت إعدادات المزامنة.';
+  static const syncOff = 'المزامنة غير مفعّلة على هذا الجهاز.';
+  static String syncLast(String when) => 'آخر مزامنة: $when';
+  static String syncDone(int up, int down) => 'رُفع $up حدثاً، ووصل $down حدثاً جديداً.';
+  static String syncFailed(String why) => 'تعذّرت المزامنة: $why';
+  static const syncRemove = 'إيقاف المزامنة على هذا الجهاز';
+  static const syncHelp =
+      'أنشئ مستودعاً خاصاً على GitHub، ثم رمز وصول محدوداً بهذا المستودع وحده بصلاحية Contents: Read and write. أدخلهما هنا في كل جهاز من أجهزة الأسرة.';
 }

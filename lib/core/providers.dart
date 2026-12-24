@@ -1,3 +1,5 @@
+export 'profiles.dart';
+
 import 'dart:convert';
 
 import 'package:assessment_engine/assessment_engine.dart';
@@ -7,6 +9,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'db/database.dart';
 import 'db/event_log.dart';
+import 'profiles.dart';
 import 'platform/platform_services.dart';
 
 /// مسارات الأصول المضمّنة في التطبيق.
@@ -19,16 +22,12 @@ abstract final class AssetPaths {
 }
 
 /// قارئ الأصول؛ يُستبدل في الاختبارات.
-final assetReaderProvider = Provider<Future<String> Function(String)>(
-  (ref) => rootBundle.loadString,
-);
+final assetReaderProvider = Provider<Future<String> Function(String)>((ref) => rootBundle.loadString);
 
 Future<Map<String, dynamic>> _json(Ref ref, String path) async =>
     jsonDecode(await ref.read(assetReaderProvider)(path)) as Map<String, dynamic>;
 
-final platformServicesProvider = Provider<PlatformServices>(
-  (ref) => const DefaultPlatformServices(),
-);
+final platformServicesProvider = Provider<PlatformServices>((ref) => const DefaultPlatformServices());
 
 final assessmentConfigProvider = FutureProvider<AssessmentConfig>(
   (ref) async => AssessmentConfig.fromJson(await _json(ref, AssetPaths.assessmentConfig)),
@@ -36,12 +35,7 @@ final assessmentConfigProvider = FutureProvider<AssessmentConfig>(
 
 /// نتيجة تحميل محتوى مرحلة وفحصه.
 class ContentStatus {
-  const ContentStatus({
-    required this.stage,
-    required this.units,
-    required this.errors,
-    required this.warnings,
-  });
+  const ContentStatus({required this.stage, required this.units, required this.errors, required this.warnings});
 
   final Stage? stage;
   final List<Unit> units;
@@ -58,16 +52,20 @@ final stagesIndexProvider = FutureProvider<({List<String> ids, String defaultId}
 });
 
 /// ملخص كل مرحلة متاحة لشاشة الاختيار.
-final availableStagesProvider = FutureProvider<List<({String id, String code, String titleAr, double levelMin})>>((ref) async {
+final availableStagesProvider = FutureProvider<List<({String id, String code, String titleAr, double levelMin})>>((
+  ref,
+) async {
   final index = await ref.watch(stagesIndexProvider.future);
   return [
     for (final id in index.ids)
-      await _json(ref, AssetPaths.stageFile(id)).then((j) => (
-            id: id,
-            code: j['code'] as String,
-            titleAr: j['title_ar'] as String,
-            levelMin: (j['levelMin'] as num).toDouble(),
-          )),
+      await _json(ref, AssetPaths.stageFile(id)).then(
+        (j) => (
+          id: id,
+          code: j['code'] as String,
+          titleAr: j['title_ar'] as String,
+          levelMin: (j['levelMin'] as num).toDouble(),
+        ),
+      ),
   ];
 });
 
@@ -76,11 +74,12 @@ abstract final class StageSettings {
   static const selectedEvent = 'stage_selected';
 }
 
-/// المرحلة التي يتعلم منها المتعلم الآن (من إعدادات الجهاز، وإلا الافتراضية).
+/// المرحلة التي يتعلم منها الحساب المفتوح الآن (من إعداداته، وإلا الافتراضية).
 final currentStageIdProvider = FutureProvider<String>((ref) async {
   final index = await ref.watch(stagesIndexProvider.future);
   final db = ref.watch(databaseProvider);
-  final row = await (db.select(db.appSettings)..where((s) => s.key.equals(StageSettings.key))).getSingleOrNull();
+  final key = learnerKey(StageSettings.key, await ref.watch(learnerIdProvider.future));
+  final row = await (db.select(db.appSettings)..where((s) => s.key.equals(key))).getSingleOrNull();
   final saved = row?.value;
   return saved != null && index.ids.contains(saved) ? saved : index.defaultId;
 });
@@ -89,15 +88,19 @@ final currentStageIdProvider = FutureProvider<String>((ref) async {
 final stageChosenProvider = FutureProvider<bool>((ref) async {
   ref.watch(currentStageIdProvider);
   final db = ref.watch(databaseProvider);
-  return await (db.select(db.appSettings)..where((s) => s.key.equals(StageSettings.key))).getSingleOrNull() != null;
+  final key = learnerKey(StageSettings.key, await ref.watch(learnerIdProvider.future));
+  return await (db.select(db.appSettings)..where((s) => s.key.equals(key))).getSingleOrNull() != null;
 });
 
 /// يغيّر المرحلة ويسجّل ذلك؛ كل ما يعتمد على المحتوى يُعاد تحميله.
 Future<void> selectStage(WidgetRef ref, String stageId) async {
   final db = ref.read(databaseProvider);
-  await db.into(db.appSettings).insertOnConflictUpdate(AppSettingsCompanion.insert(key: StageSettings.key, value: stageId));
+  final learner = await ref.read(learnerIdProvider.future);
+  await db
+      .into(db.appSettings)
+      .insertOnConflictUpdate(AppSettingsCompanion.insert(key: learnerKey(StageSettings.key, learner), value: stageId));
   final log = ref.read(eventLogProvider);
-  await log.append(learnerId: await ref.read(learnerIdProvider.future), type: StageSettings.selectedEvent, payload: {'stageId': stageId});
+  await log.append(learnerId: learner, type: StageSettings.selectedEvent, payload: {'stageId': stageId});
   ref.invalidate(currentStageIdProvider);
 }
 
@@ -131,8 +134,3 @@ final databaseProvider = Provider<AppDatabase>((ref) {
 });
 
 final eventLogProvider = Provider<EventLog>((ref) => EventLog(ref.watch(databaseProvider)));
-
-/// معرّف المتعلم الوحيد، ويُنشأ عند أول تشغيل.
-final learnerIdProvider = FutureProvider<String>(
-  (ref) => ref.watch(eventLogProvider).ensureLearner(),
-);

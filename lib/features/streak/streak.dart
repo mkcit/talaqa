@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:drift/drift.dart' show BooleanExpressionOperators;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/providers.dart';
@@ -39,7 +40,10 @@ Set<DateTime> activeDaysFrom(Iterable<({String type, DateTime at})> events, Map<
     final k = (_day(e.at.toLocal()), e.type);
     counts[k] = (counts[k] ?? 0) + 1;
   }
-  return {for (final e in counts.entries) if (e.value >= (minPerDay[e.key.$2] ?? 1 << 30)) e.key.$1};
+  return {
+    for (final e in counts.entries)
+      if (e.value >= (minPerDay[e.key.$2] ?? 1 << 30)) e.key.$1,
+  };
 }
 
 /// أيام النشاط (بتوقيت الجهاز)، أساس السلسلة وملخص التقدّم.
@@ -47,17 +51,20 @@ final activeDaysProvider = FutureProvider<Set<DateTime>>((ref) async {
   // يُعاد الحساب كلما تحدّثت الصفحة الرئيسية أو عدّاد المراجعات (بعد جلسة أو مراجعة).
   ref.watch(homeStateProvider);
   ref.watch(reviewCountsProvider);
-  final config = jsonDecode(await ref.read(assetReaderProvider)('assets/config/streak.config.json'))
-      as Map<String, dynamic>;
+  final config =
+      jsonDecode(await ref.read(assetReaderProvider)('assets/config/streak.config.json')) as Map<String, dynamic>;
   final minPerDay = (config['minEventsPerDay'] as Map<String, dynamic>).cast<String, int>();
   final db = ref.watch(databaseProvider);
-  final rows = await (db.selectOnly(db.events)
-        ..addColumns([db.events.type, db.events.createdAt])
-        ..where(db.events.type.isIn(minPerDay.keys)))
-      .get();
+  final learner = await ref.watch(learnerIdProvider.future);
+  final rows =
+      await (db.selectOnly(db.events)
+            ..addColumns([db.events.type, db.events.createdAt])
+            ..where(db.events.type.isIn(minPerDay.keys) & db.events.learnerId.equals(learner)))
+          .get();
   final events = [for (final r in rows) (type: r.read(db.events.type)!, at: r.read(db.events.createdAt)!)];
   return activeDaysFrom(events, minPerDay);
 });
 
 final streakProvider = FutureProvider<Streak>(
-    (ref) async => computeStreak(await ref.watch(activeDaysProvider.future), DateTime.now()));
+  (ref) async => computeStreak(await ref.watch(activeDaysProvider.future), DateTime.now()),
+);
