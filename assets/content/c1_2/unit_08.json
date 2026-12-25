@@ -1,0 +1,959 @@
+{
+  "schemaVersion": 1,
+  "id": "c1_2.u08",
+  "stageId": "c1_2",
+  "order": 8,
+  "topic_ar": "القيادة والخطابة",
+  "goals_ar": [
+    "ألقي كلمة ملهمة ببنية واضحة وخاتمة قوية",
+    "أستعمل الأدوات البلاغية دون مبالغة",
+    "أتحدث عن القيادة وصفاتها بأمثلة"
+  ],
+  "patterns": [
+    {
+      "id": "c1_2.u08.p1",
+      "name_ar": "الثلاثية والتوازي",
+      "formula": "We came to ..., we stayed to ..., and we will ... · not because ... but because ...",
+      "explanation_ar": "الجمل الثلاث المتوازية والمقابلة بين «ليس... بل» من أقوى أدوات الخطابة في الإنجليزية، لأنها سهلة التذكر.",
+      "examples": [
+        "We will rebuild our schools, our homes and our hope.",
+        "We do this not because it is easy, but because it is right.",
+        "Some see a ruin; we see a foundation."
+      ]
+    },
+    {
+      "id": "c1_2.u08.p2",
+      "name_ar": "السؤال البلاغي والمخاطبة المباشرة",
+      "formula": "What kind of ... do we want to leave? · Ask yourselves: ... · Let us ...",
+      "explanation_ar": "السؤال الذي لا ينتظر جواباً يشرك الجمهور، و Let us تجعل المتكلم واحداً منهم.",
+      "examples": [
+        "What kind of city do we want to leave our children?",
+        "Ask yourselves: if not us, then who?",
+        "Let us begin today."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1_2.u08.c01",
+      "text_en": "not because ..., but because ...",
+      "meaning_ar": "لا لأن ...، بل لأن ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u08/c01.opus",
+      "image": null,
+      "examples": [
+        "We stay not because we have to, but because we choose to."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c02",
+      "text_en": "Let us ...",
+      "meaning_ar": "فلنـ ...",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u08/c02.opus",
+      "image": null,
+      "examples": [
+        "Let us work together."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c03",
+      "text_en": "Ask yourselves: ...",
+      "meaning_ar": "اسألوا أنفسكم: ...",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u08/c03.opus",
+      "image": null,
+      "examples": [
+        "Ask yourselves: what will our children remember?"
+      ]
+    },
+    {
+      "id": "c1_2.u08.c04",
+      "text_en": "If not us, then who?",
+      "meaning_ar": "إن لم نكن نحن، فمن؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u08/c04.opus",
+      "image": null,
+      "examples": [
+        "If not us, then who? If not now, then when?"
+      ]
+    },
+    {
+      "id": "c1_2.u08.c05",
+      "text_en": "Make no mistake, ...",
+      "meaning_ar": "لا يخطئنّ أحد، ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u08/c05.opus",
+      "image": null,
+      "examples": [
+        "Make no mistake, this will be difficult."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c06",
+      "text_en": "Together, we can ...",
+      "meaning_ar": "معاً نستطيع ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u08/c06.opus",
+      "image": null,
+      "examples": [
+        "Together, we can rebuild this school."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c07",
+      "text_en": "to lead by example",
+      "meaning_ar": "يقود بالقدوة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u08/c07.opus",
+      "image": null,
+      "examples": [
+        "A good leader leads by example."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c08",
+      "text_en": "to rise to the challenge",
+      "meaning_ar": "يرتقي إلى مستوى التحدي",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u08/c08.opus",
+      "image": null,
+      "examples": [
+        "Our students rose to the challenge."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c09",
+      "text_en": "against all odds",
+      "meaning_ar": "رغم كل الظروف",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u08/c09.opus",
+      "image": null,
+      "examples": [
+        "Against all odds, the school reopened."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c10",
+      "text_en": "I am proud to stand here today.",
+      "meaning_ar": "أفخر بأن أقف هنا اليوم.",
+      "function": "greeting",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u08/c10.opus",
+      "image": null,
+      "examples": [
+        "Friends, I am proud to stand here today."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c11",
+      "text_en": "We owe it to ...",
+      "meaning_ar": "نحن مدينون لـ ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u08/c11.opus",
+      "image": null,
+      "examples": [
+        "We owe it to our children to try."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c12",
+      "text_en": "to inspire",
+      "meaning_ar": "يلهم",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u08/c12.opus",
+      "image": null,
+      "examples": [
+        "Her words inspired a whole generation."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c13",
+      "text_en": "a sense of purpose",
+      "meaning_ar": "إحساس بالهدف",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u08/c13.opus",
+      "image": null,
+      "examples": [
+        "The project gave young people a sense of purpose."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c14",
+      "text_en": "to listen more than you speak",
+      "meaning_ar": "يستمع أكثر مما يتكلم",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u08/c14.opus",
+      "image": null,
+      "examples": [
+        "The best leaders listen more than they speak."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c15",
+      "text_en": "to take responsibility for",
+      "meaning_ar": "يتحمّل المسؤولية عن",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u08/c15.opus",
+      "image": null,
+      "examples": [
+        "A leader takes responsibility for mistakes."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c16",
+      "text_en": "to empower others",
+      "meaning_ar": "يمكّن الآخرين",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u08/c16.opus",
+      "image": null,
+      "examples": [
+        "Good managers empower others to decide."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c17",
+      "text_en": "The road ahead is long.",
+      "meaning_ar": "الطريق أمامنا طويل.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u08/c17.opus",
+      "image": null,
+      "examples": [
+        "The road ahead is long, but we have started."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c18",
+      "text_en": "Let me leave you with one thought.",
+      "meaning_ar": "دعوني أترككم مع فكرة واحدة.",
+      "function": "closing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u08/c18.opus",
+      "image": null,
+      "examples": [
+        "Before I finish, let me leave you with one thought."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c19",
+      "text_en": "Thank you, and God bless.",
+      "meaning_ar": "شكراً لكم، وبارك الله فيكم.",
+      "function": "closing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u08/c19.opus",
+      "image": null,
+      "examples": [
+        "Thank you, and God bless."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c20",
+      "text_en": "to overdo it",
+      "meaning_ar": "يبالغ",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u08/c20.opus",
+      "image": null,
+      "examples": [
+        "Use rhetoric, but don't overdo it."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c21",
+      "text_en": "It sounded a bit over the top.",
+      "meaning_ar": "بدا مبالغاً فيه قليلاً.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u08/c21.opus",
+      "image": null,
+      "examples": [
+        "The ending sounded a bit over the top."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c22",
+      "text_en": "What made it so powerful?",
+      "meaning_ar": "ما الذي جعله مؤثراً هكذا؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u08/c22.opus",
+      "image": null,
+      "examples": [
+        "That speech was amazing. What made it so powerful?"
+      ]
+    },
+    {
+      "id": "c1_2.u08.c23",
+      "text_en": "Could you say that line again?",
+      "meaning_ar": "هل تعيد ذلك السطر؟",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u08/c23.opus",
+      "image": null,
+      "examples": [
+        "Wait, could you say that line again? I want to write it down."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c24",
+      "text_en": "Let me gather my thoughts.",
+      "meaning_ar": "دعني أرتّب أفكاري.",
+      "function": "time_gaining",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u08/c24.opus",
+      "image": null,
+      "examples": [
+        "A speech now? Let me gather my thoughts."
+      ]
+    },
+    {
+      "id": "c1_2.u08.c25",
+      "text_en": "to strike a chord with",
+      "meaning_ar": "يلامس وتراً لدى",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u08/c25.opus",
+      "image": null,
+      "examples": [
+        "Her story struck a chord with the audience."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "c1_2.u08.t1",
+      "title_ar": "كلمة افتتاح المدرسة",
+      "audio": "audio/c1_2/u08/t1.opus",
+      "durationSec": 135,
+      "transcript": "Head teacher: Friends, parents, and above all, students: I am proud to stand here today.\nHead teacher: A year ago, this building had no roof, no windows and no desks. Some people said we should wait. Wait for money, wait for peace, wait for someone else. Make no mistake: waiting would have been easier. But we chose to begin, not because it was easy, but because our children could not wait.\nHead teacher: Against all odds, you rose to the challenge. Fathers carried bricks. Mothers sewed curtains. Teachers taught in tents for six months without complaining. And you, students, came every morning, through the cold and the dust, with your books under your arms.\nHead teacher: Ask yourselves: what kind of future do we want to build? A future of waiting, or a future of learning? If not us, then who? If not now, then when?\nHead teacher: The road ahead is long. We still need books, computers and, yes, electricity. But today we have something more important: a sense of purpose.\nHead teacher: Let me leave you with one thought. A school is not walls. A school is people who refuse to give up. Let us keep refusing, together. Thank you.",
+      "targetChunkIds": [
+        "c1_2.u08.c01",
+        "c1_2.u08.c02",
+        "c1_2.u08.c03",
+        "c1_2.u08.c04",
+        "c1_2.u08.c05",
+        "c1_2.u08.c09",
+        "c1_2.u08.c10",
+        "c1_2.u08.c13",
+        "c1_2.u08.c17",
+        "c1_2.u08.c18"
+      ],
+      "questions": [
+        {
+          "q": "What was the condition of the school a year earlier?",
+          "options": [
+            "Full of students",
+            "No roof, windows or desks",
+            "Brand new"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why did they decide not to wait?",
+          "options": [
+            "Because money arrived",
+            "Because the children could not wait",
+            "Because peace came"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the head teacher's final message?",
+          "options": [
+            "Buildings matter most.",
+            "They should wait for more help.",
+            "A school is people who refuse to give up."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u08.t2",
+      "title_ar": "ما الذي يصنع القائد؟",
+      "audio": "audio/c1_2/u08/t2.opus",
+      "durationSec": 135,
+      "transcript": "Host: Karim, you've led teams in very difficult conditions. What makes a good leader?\nKarim: Let me gather my thoughts... I'd say three things. First, a good leader leads by example. If you ask people to work late, you stay too. Second, you listen more than you speak. People on the ground usually know the problem better than you do. And third, you take responsibility for mistakes, but you give the credit for success to the team.\nHost: That sounds simple.\nKarim: It's simple to say. It's hard to do, every day, when you're tired and scared.\nHost: And what about speeches? Do leaders need to inspire?\nKarim: Of course. People need a sense of purpose. But I've learned that words only inspire when they match actions. A beautiful speech from someone who doesn't keep promises sounds a bit over the top.\nHost: Is there a speech that struck a chord with you?\nKarim: Yes. A nurse in our hospital once said, 'We can't stop the war, but we can stop this patient from dying.' Eight words. Everyone went back to work.\nHost: What made it so powerful?\nKarim: She meant it, and she'd been working for thirty hours.",
+      "targetChunkIds": [
+        "c1_2.u08.c12",
+        "c1_2.u08.c13",
+        "c1_2.u08.c22",
+        "c1_2.u08.c24"
+      ],
+      "questions": [
+        {
+          "q": "What are Karim's three qualities of a good leader?",
+          "options": [
+            "Speak well, be strict, be rich",
+            "Lead by example, listen more, take responsibility",
+            "Be young, be loud, be fast"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When do inspiring words fail, according to Karim?",
+          "options": [
+            "When they are spoken by nurses",
+            "When they don't match the speaker's actions",
+            "When they are short"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why was the nurse's sentence so powerful?",
+          "options": [
+            "She was the hospital director.",
+            "She meant it and had been working for thirty hours.",
+            "It was very long and poetic."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u08.t3",
+      "title_ar": "خطاب: إلى خريجي الدفعة",
+      "audio": "audio/c1_2/u08/t3.opus",
+      "durationSec": 94,
+      "transcript": "Speaker: Graduates, families, teachers: I am proud to stand here today, and humbled to stand in front of you.\nSpeaker: You started university in one world, and you are finishing it in another. Some of you studied by candlelight. Some of you studied in tents. Some of you lost classmates, homes, and people you loved. And yet here you are. Make no mistake: what you have achieved is not ordinary. Against all odds, you rose to the challenge.\nSpeaker: People will tell you that this is not the time for dreams. They will say: wait for peace, wait for money, wait for a better moment. I understand them. But ask yourselves: when has any generation been given a perfect moment? The people who rebuilt cities did not wait for permission. They began, not because it was easy, but because it was necessary.\nSpeaker: You will be engineers who build, doctors who heal, teachers who open doors. But your degree is not only a qualification. It is a responsibility. We owe it to those who are not here today to use what we have learned for others.\nSpeaker: A word about leadership, because many of you will lead. Lead by example. Listen more than you speak. Take responsibility when things go wrong, and give the credit away when things go right. The best leaders are not the loudest people in the room; they are the people others trust when the lights go out.\nSpeaker: The road ahead is long, and I will not pretend otherwise. But let me leave you with one thought. You have already learned the hardest lesson of all: how to keep going. If not you, then who? If not now, then when?\nSpeaker: Congratulations, and thank you.",
+      "targetChunkIds": [
+        "c1_2.u08.c01",
+        "c1_2.u08.c03",
+        "c1_2.u08.c05",
+        "c1_2.u08.c09",
+        "c1_2.u08.c10",
+        "c1_2.u08.c11",
+        "c1_2.u08.c17",
+        "c1_2.u08.c18"
+      ],
+      "questions": [
+        {
+          "q": "What does the speaker say about the graduates' experience?",
+          "options": [
+            "They had an easy and ordinary time.",
+            "Most of them failed.",
+            "They studied in very hard conditions and still succeeded."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does the speaker describe a degree?",
+          "options": [
+            "As a guarantee of a job",
+            "As a responsibility, not just a qualification",
+            "As a ticket to leave"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is 'the hardest lesson' the graduates have learned?",
+          "options": [
+            "How to pass exams",
+            "How to keep going",
+            "How to give speeches"
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "candlelight",
+          "ar": "ضوء الشموع"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c1_2.u08.s1",
+      "persona": "An audience of parents and teachers at a school ceremony",
+      "setting_ar": "تلقي كلمة في مناسبة عامة.",
+      "learnerGoal_ar": "ألقِ كلمة قصيرة ملهمة ببداية قوية وثلاثية وسؤال بلاغي وخاتمة لا تُنسى، دون مبالغة.",
+      "targetChunkIds": [
+        "c1_2.u08.c10",
+        "c1_2.u08.c01",
+        "c1_2.u08.c02",
+        "c1_2.u08.c03",
+        "c1_2.u08.c04",
+        "c1_2.u08.c06",
+        "c1_2.u08.c09",
+        "c1_2.u08.c18"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "This goes some way to explaining why ...",
+          "meaning_ar": "هذا يفسّر جزئياً لماذا ..."
+        },
+        {
+          "text_en": "I'd take that with a grain of salt.",
+          "meaning_ar": "سآخذ ذلك بتحفّظ."
+        },
+        {
+          "text_en": "That's a sweeping generalisation.",
+          "meaning_ar": "هذا تعميم كاسح."
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u08.s2",
+      "persona": "Karim, a podcast host interviewing you about leadership",
+      "setting_ar": "مقابلة عن القيادة.",
+      "learnerGoal_ar": "تحدث عن صفات القائد الجيد بأمثلة من تجربتك، وعن العلاقة بين الكلام والفعل.",
+      "targetChunkIds": [
+        "c1_2.u08.c07",
+        "c1_2.u08.c14",
+        "c1_2.u08.c15",
+        "c1_2.u08.c16",
+        "c1_2.u08.c13",
+        "c1_2.u08.c11",
+        "c1_2.u08.c24"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "There is some evidence to suggest ...",
+          "meaning_ar": "هناك بعض الأدلة على ..."
+        },
+        {
+          "text_en": "Who's behind this?",
+          "meaning_ar": "من وراء هذا؟"
+        },
+        {
+          "text_en": "Who benefits most?",
+          "meaning_ar": "من المستفيد الأكبر؟"
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u08.s3",
+      "persona": "Huda, a friend who helps you rehearse a speech",
+      "setting_ar": "صديقتك تساعدك على التدرب على كلمة.",
+      "learnerGoal_ar": "ألقِ جزءاً من كلمتك، ثم ناقشا معاً ما كان مؤثراً وما بدا مبالغاً فيه، وعدّلاه.",
+      "targetChunkIds": [
+        "c1_2.u08.c21",
+        "c1_2.u08.c22",
+        "c1_2.u08.c23",
+        "c1_2.u08.c20",
+        "c1_2.u08.c25",
+        "c1_2.u08.c05",
+        "c1_2.u08.c08",
+        "c1_2.u08.c12",
+        "c1_2.u08.c17",
+        "c1_2.u08.c19"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "If I've followed you, ...",
+          "meaning_ar": "إن كنت تابعتك جيداً، ..."
+        },
+        {
+          "text_en": "To play devil's advocate, ...",
+          "meaning_ar": "لألعب دور المعارض، ..."
+        },
+        {
+          "text_en": "I'd want to see the original.",
+          "meaning_ar": "أودّ أن أرى الأصل."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1_2.u08.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u08.c01",
+            "c1_2.u08.c02",
+            "c1_2.u08.c03",
+            "c1_2.u08.c04",
+            "c1_2.u08.c05"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u08.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Who is the best leader you've known personally?",
+            "What did they do?",
+            "What made people follow them?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u08.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u08.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u08.c09",
+            "c1_2.u08.c10",
+            "c1_2.u08.c13",
+            "c1_2.u08.c17",
+            "c1_2.u08.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Can leadership be learned, or are people born leaders?",
+            "Give an example.",
+            "What would you need to learn?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u08.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u08.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u08.c12",
+            "c1_2.u08.c22",
+            "c1_2.u08.c24",
+            "c1_2.u08.c06",
+            "c1_2.u08.c07"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u08.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a speech or a sentence that inspired you.",
+            "What made it so powerful?",
+            "Did it change what you did?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u08.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u08.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u08.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u08.c08",
+            "c1_2.u08.c11",
+            "c1_2.u08.c14",
+            "c1_2.u08.c15",
+            "c1_2.u08.c16"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Give me a one-minute speech to encourage students before exams.",
+            "Use a rhetorical question.",
+            "End with one memorable thought."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u08.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Give a short inspiring speech to a group you care about (students, colleagues, neighbours), with a strong opening, a clear message and a memorable ending."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u08.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "When does inspiring language become over the top?",
+            "Give an example.",
+            "How do you avoid it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u08.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u08.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u08.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u08.c19",
+            "c1_2.u08.c20",
+            "c1_2.u08.c21",
+            "c1_2.u08.c23",
+            "c1_2.u08.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u08.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's the difference between a boss and a leader?",
+            "Which have you worked with?",
+            "Which are you?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "c1_2.u08.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "c1_2.u08.task",
+    "type": "final",
+    "prompt_ar": "اختارك أهل حيّك لتلقي كلمة في افتتاح مبادرة لإعادة تأهيل ملعب الأطفال بعد الدمار. في خمس دقائق: افتتح بقوة، واذكر ما تحقق رغم الظروف، وحمّل الحاضرين مسؤولية مشتركة بسؤال بلاغي وثلاثية، واعترف بصعوبة الطريق، واختم بفكرة واحدة لا تُنسى، دون مبالغة أو وعظ.",
+    "prompt_en": "Your neighbours have chosen you to speak at the launch of an initiative to restore the children's playground after the destruction. In five minutes, open strongly, mention what has been achieved against the odds, give the audience a shared responsibility using a rhetorical question and a tricolon, acknowledge how hard the road is, and close with one memorable thought, without exaggeration or preaching.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "c1_2.u08.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "كلام عام بلا بنية.",
+            "2": "كلمة ببنية بسيطة وأدوات بلاغية قليلة.",
+            "3": "كلمة منظمة بأدوات بلاغية مناسبة وخاتمة قوية.",
+            "4": "كلمة مؤثرة صادقة ببنية محكمة، وأدوات بلاغية موفّقة غير مبالغ فيها، وإيقاع يناسب الإلقاء، وخاتمة لا تُنسى."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "كلام متصل مع توقفات للبحث عن التعبير الدقيق.",
+            "2": "تدفق جيد مع بعض التكرار.",
+            "3": "تدفق طبيعي مع تنويع في التعابير.",
+            "4": "تدفق طبيعي بلا جهد ظاهر، ويختار التعبير المناسب للجمهور فوراً."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متفرقة في التراكيب المعقدة.",
+            "2": "دقة جيدة مع تعابير اصطلاحية في غير موضعها أحياناً.",
+            "3": "دقة عالية واستعمال صحيح للتعابير الاصطلاحية.",
+            "4": "دقة شبه كاملة، وتعابير اصطلاحية في موضعها، وأسلوب يناسب كل موقف."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "يفهم المصرّح به فقط.",
+            "2": "يلتقط بعض المعنى الضمني.",
+            "3": "يلتقط المعنى الضمني ويرد عليه بلباقة.",
+            "4": "يقرأ ما بين السطور بدقة ويوجّه الحوار بمرونة ويدير المشاعر والخلاف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "الخطابة الإنجليزية تحب الثلاثيات (our schools, our homes and our hope) والمقابلة (not because..., but because...) والأسئلة البلاغية. لكن الإسراف فيها يجعل الكلمة over the top، فالصدق والإيجاز أقوى من الزخرفة."
+}

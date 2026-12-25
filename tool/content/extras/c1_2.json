@@ -1,0 +1,125 @@
+{
+  "_doc": "C1.2: أسئلة عن المعنى الضمني والمقصد والاستنتاج.",
+  "units": {
+    "c1_2.u01": {
+      "note_ar": "في الثقافة العربية قد يكون الرفض صريحاً أو مغلّفاً بالمجاملة، وفي الإنجليزية البريطانية يكثر التهوين: interesting قد تعني «لا يعجبني»، و I'll bear it in mind قد تعني «لا». حين تشك، استوضح بلطف: Are you saying that...?",
+      "questions": {
+        "c1_2.u01.t1": [
+          {"q": "What did the director probably mean by 'I'll bear it in mind'?", "options": ["He's not going to do it.", "He'll start the club next week.", "He needs more time to read it."], "answer": 0},
+          {"q": "What clues showed the director wasn't interested?", "options": ["He asked no questions and looked at his watch.", "He shouted at Sami.", "He said no clearly."], "answer": 0},
+          {"q": "What does Nour advise Sami to do next time?", "options": ["Start with what the director cares about, like exam results.", "Give up the idea.", "Write a longer proposal."], "answer": 0}
+        ],
+        "c1_2.u01.t2": [
+          {"q": "What did Karim's comment really mean?", "options": ["It was a criticism of Mona for being late with her report.", "He was giving useful information.", "He was praising the team."], "answer": 0},
+          {"q": "Why does Rami warn Mona not to go in angry?", "options": ["Karim doesn't take criticism well.", "Karim is her manager.", "Karim is leaving the company."], "answer": 0},
+          {"q": "What strategy does Rami suggest?", "options": ["Start with a joke that uses Karim's irony, then talk seriously.", "Complain to the manager.", "Ignore him completely."], "answer": 0}
+        ]
+      }
+    },
+    "c1_2.u02": {
+      "note_ar": "الوسيط لا يحكم ولا ينصح، بل يعيد صياغة كلام كل طرف بلا انفعال (What I'm hearing is...) ثم يسأل عن المصلحة وراء الموقف (What matters most to you?). كلمة you're wrong تهدم الوساطة، و Let's separate the people from the problem تحميها.",
+      "questions": {
+        "c1_2.u02.t1": [
+          {"q": "What is the real interest behind Lina's position?", "options": ["Her mother needs oxygen at night.", "She wants to annoy Hassan.", "She runs a business."], "answer": 0},
+          {"q": "What changes Hassan's attitude?", "options": ["Learning about Lina's mother", "A threat from the mediator", "Money from Lina"], "answer": 0},
+          {"q": "What solution do they reach?", "options": ["Move the generator, with Hassan paying half the cable", "Turn the generator off at night", "Hassan moves house"], "answer": 0}
+        ],
+        "c1_2.u02.t2": [
+          {"q": "Why does the mediator say 'Let's park that for now'?", "options": ["To avoid getting stuck on accusations about the past", "Because the shop is closing", "Because Karim is lying"], "answer": 0},
+          {"q": "What does each partner really need?", "options": ["Karim needs money soon; Sami needs time.", "Both need a new partner.", "Both want to close the shop."], "answer": 0},
+          {"q": "What is the final agreement?", "options": ["Half now and the rest over eighteen months", "All the money now", "Sami sells his share to Karim"], "answer": 0}
+        ]
+      }
+    },
+    "c1_2.u03": {
+      "note_ar": "العربية تفرّق بين الفصحى والعامية، والإنجليزية تفرّق بين الرسمي والعادي بالمفردات والتراكيب: request بدل ask for، و We regret بدل Sorry. والأسلوب المهذب الحازم أقوى غالباً من الغاضب، لأنه يُقرأ ويُؤخذ بجدية.",
+      "questions": {
+        "c1_2.u03.t1": [
+          {"q": "Why does Omar think 'Dear parents, we regret to inform you' is wrong?", "options": ["It's too stiff for parents.", "It's too informal.", "It has a grammar mistake."], "answer": 0},
+          {"q": "What extra information does the parents' message include?", "options": ["Their money will be returned next week.", "The new trip date", "The bus company's name"], "answer": 0},
+          {"q": "Why is the students' message 'just right'?", "options": ["It suits a group chat of teenagers.", "It's very formal.", "It's the longest message."], "answer": 0}
+        ],
+        "c1_2.u03.t2": [
+          {"q": "Why does Sami suggest toning down the email?", "options": ["Angry emails usually get ignored.", "The company is his friend.", "Huda is wrong."], "answer": 0},
+          {"q": "What makes the formal version still firm?", "options": ["A clear deadline and a calm consequence", "Capital letters", "A threat to go to the newspapers"], "answer": 0},
+          {"q": "What is Sami's main message?", "options": ["Formal language can be very firm.", "Never complain by email.", "Always use informal language."], "answer": 0}
+        ]
+      }
+    },
+    "c1_2.u04": {
+      "note_ar": "حين نحكي التاريخ نشير إلى ما سيأتي من نقطة في الماضي: was to become (كان مقدّراً أن يصبح)، و would later. ونفرّق بين According to official records و Oral accounts suggest، فالأولى وثيقة والثانية رواية، ولكل منهما قيمته.",
+      "questions": {
+        "c1_2.u04.t1": [
+          {"q": "Why did the grandmother's father keep the key?", "options": ["He believed they would return within a week.", "He wanted to sell the house.", "He lost the house later."], "answer": 0},
+          {"q": "Why might oral accounts give a higher number than official records?", "options": ["Many families were never counted.", "People like to exaggerate.", "The records were lost."], "answer": 0},
+          {"q": "Why does the grandmother tell these stories?", "options": ["To keep the memory alive as witnesses disappear", "To win an argument", "For a history exam"], "answer": 0}
+        ],
+        "c1_2.u04.t2": [
+          {"q": "What made Gaza's port important in ancient times?", "options": ["It linked caravan routes from Arabia to Mediterranean trade.", "It built ships for Rome.", "It was a fishing harbour."], "answer": 0},
+          {"q": "Why does the lecturer doubt the official version?", "options": ["It was written by the empires, not by Gaza's people.", "It was written in Arabic.", "It's too recent."], "answer": 0},
+          {"q": "What caused the port to lose importance?", "options": ["New sea routes around Africa moved trade away.", "A great earthquake", "The Romans closed it."], "answer": 0}
+        ]
+      }
+    },
+    "c1_2.u05": {
+      "note_ar": "بدل because و so استعمل روابط أدق: stems from (ينبع من)، gives rise to (يؤدي إلى ظهور)، owing to (بسبب) قبل الاسم. واسأل دائماً عن الاستدامة: What happens when the funding runs out?",
+      "questions": {
+        "c1_2.u05.t1": [
+          {"q": "What was the 'vicious circle' in the village?", "options": ["No water, no farming, no income, no money for water", "Too much rain and floods", "Too many water trucks"], "answer": 0},
+          {"q": "Why will the project survive after funding ends?", "options": ["Local people own it, maintain it and pay small fees.", "The charity pays forever.", "The government took it over."], "answer": 0},
+          {"q": "Who benefited most, and how?", "options": ["Women, who gained time to farm and sell vegetables", "Truck drivers", "Engineers from the city"], "answer": 0}
+        ],
+        "c1_2.u05.t2": [
+          {"q": "How can free aid harm local people, according to Huda?", "options": ["Free flour can put local mills out of business.", "Aid is always too little.", "Aid arrives too late."], "answer": 0},
+          {"q": "Why does Karim say it 'cuts both ways'?", "options": ["In emergencies, aid prevents starvation.", "Aid is always bad.", "Aid only helps rich people."], "answer": 0},
+          {"q": "What does Karim mean by sustainable aid?", "options": ["Buying locally and paying local workers to rebuild", "Sending more free food", "Stopping all aid"], "answer": 0}
+        ]
+      }
+    },
+    "c1_2.u06": {
+      "note_ar": "لغة البحث العلمي متحفّظة: People tend to (يميلون إلى)، و are more likely to (أكثر احتمالاً)، و It would appear that. لا تقل «الدراسة أثبتت أن كل الناس...»، فالنتائج احتمالات تختلف حسب العيّنة والثقافة.",
+      "questions": {
+        "c1_2.u06.t1": [
+          {"q": "According to Dr Rana, what is procrastination mainly about?", "options": ["Emotion, not laziness", "Lack of intelligence", "Bad sleep"], "answer": 0},
+          {"q": "Why does breaking a task into tiny steps help?", "options": ["It reduces anxiety, so you're more likely to start.", "It makes the task shorter overall.", "It impresses the boss."], "answer": 0},
+          {"q": "Why are people who plan the night before more productive?", "options": ["In the morning the decision is already made.", "They sleep more.", "They work at night."], "answer": 0}
+        ],
+        "c1_2.u06.t2": [
+          {"q": "What happened when participants were with two actors who did nothing?", "options": ["Only one in ten reacted to the smoke.", "Everyone left immediately.", "They called the police."], "answer": 0},
+          {"q": "Why does the lecturer advise caution about the exact numbers?", "options": ["The original studies were done in one country.", "The experiment was fake.", "The sample was children."], "answer": 0},
+          {"q": "What is the lecturer's final advice?", "options": ["Act on your gut feeling even if nobody else does.", "Always follow the group.", "Never trust strangers."], "answer": 0}
+        ]
+      }
+    },
+    "c1_2.u07": {
+      "note_ar": "حين لا تتأكد من خبر، انقله دون أن تتبناه: is said to، reportedly، supposedly. وحلّل الخبر بثلاثة أسئلة: ما الكلمات المختارة؟ ما الذي أُغفل؟ من المستفيد؟ ولاحظ أن supposedly توحي بالشك أكثر من reportedly.",
+      "questions": {
+        "c1_2.u07.t1": [
+          {"q": "How do the two headlines differ?", "options": ["One frames the march as a demand for justice, the other as a problem.", "One is true and one is a lie.", "They describe different events."], "answer": 0},
+          {"q": "What does each article leave out?", "options": ["One omits the traffic; the other omits the workers' reasons.", "Both omit the date.", "Neither leaves anything out."], "answer": 0},
+          {"q": "What does the lecturer recommend?", "options": ["Read several sources and ask who benefits.", "Trust only one newspaper.", "Stop reading the news."], "answer": 0}
+        ],
+        "c1_2.u07.t2": [
+          {"q": "Why does Adam want to see the original video?", "options": ["Twelve seconds could take the mayor's words out of context.", "He likes the mayor.", "The video is in English."], "answer": 0},
+          {"q": "Why is the source of the video suspicious?", "options": ["It started on a page that has attacked the mayor for months.", "It came from the mayor's office.", "It was filmed abroad."], "answer": 0},
+          {"q": "What does Adam mean by not throwing the baby out with the bathwater?", "options": ["Some viral videos are true, so check rather than reject all.", "Never share any videos.", "Always believe family groups."], "answer": 0}
+        ]
+      }
+    },
+    "c1_2.u08": {
+      "note_ar": "الخطابة الإنجليزية تحب الثلاثيات (our schools, our homes and our hope) والمقابلة (not because..., but because...) والأسئلة البلاغية. لكن الإسراف فيها يجعل الكلمة over the top، فالصدق والإيجاز أقوى من الزخرفة.",
+      "questions": {
+        "c1_2.u08.t1": [
+          {"q": "What was the condition of the school a year earlier?", "options": ["No roof, windows or desks", "Brand new", "Full of students"], "answer": 0},
+          {"q": "Why did they decide not to wait?", "options": ["Because the children could not wait", "Because money arrived", "Because peace came"], "answer": 0},
+          {"q": "What is the head teacher's final message?", "options": ["A school is people who refuse to give up.", "Buildings matter most.", "They should wait for more help."], "answer": 0}
+        ],
+        "c1_2.u08.t2": [
+          {"q": "What are Karim's three qualities of a good leader?", "options": ["Lead by example, listen more, take responsibility", "Speak well, be strict, be rich", "Be young, be loud, be fast"], "answer": 0},
+          {"q": "When do inspiring words fail, according to Karim?", "options": ["When they don't match the speaker's actions", "When they are short", "When they are spoken by nurses"], "answer": 0},
+          {"q": "Why was the nurse's sentence so powerful?", "options": ["She meant it and had been working for thirty hours.", "It was very long and poetic.", "She was the hospital director."], "answer": 0}
+        ]
+      }
+    }
+  }
+}

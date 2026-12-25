@@ -22,7 +22,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-STAGES = ["pre_a1", "a1", "a2_1", "a2_2", "b1_1", "b1_2", "b2_1", "b2_2"]
+STAGES = ["pre_a1", "a1", "a2_1", "a2_2", "b1_1", "b1_2", "b2_1", "b2_2", "c1_1", "c1_2"]
 # عبارات تصلح في أي موضوع، فتُدوَّر بين الوحدات.
 GENERAL = {"asking", "reacting", "linking", "opinion", "closing", "repair", "time_gaining", "request", "advice", "greeting"}
 GRAMMAR_MIN = 4
@@ -64,7 +64,7 @@ def add_levels(u, glossary, chunk_levels):
 
 
 # سرعة الكلام الطبيعية التقريبية لكل مستوى (لمدة النص التقديرية فقط).
-WPM = {"pre_a1": 150, "a1": 160, "a2_1": 165, "a2_2": 168, "b1_1": 170, "b1_2": 172, "b2_1": 175, "b2_2": 178}
+WPM = {"pre_a1": 150, "a1": 160, "a2_1": 165, "a2_2": 168, "b1_1": 170, "b1_2": 172, "b2_1": 175, "b2_2": 178, "c1_1": 182, "c1_2": 185}
 
 
 def add_long_text(u, sid, long):

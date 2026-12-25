@@ -1,0 +1,964 @@
+{
+  "schemaVersion": 1,
+  "id": "c1_1.u04",
+  "stageId": "c1_1",
+  "order": 4,
+  "topic_ar": "فن السرد",
+  "goals_ar": [
+    "أحكي قصة ببناء مشوّق: تمهيد، ثم توتر، ثم ذروة، ثم خاتمة",
+    "أستعمل أزمنة الماضي المختلفة لترتيب الأحداث",
+    "أجعل القصة حيّة بالتفاصيل والإيقاع"
+  ],
+  "patterns": [
+    {
+      "id": "c1_1.u04.p1",
+      "name_ar": "أزمنة السرد",
+      "formula": "was doing (خلفية) · did (حدث) · had done (قبل ذلك) · had been doing (مدة قبل ذلك)",
+      "explanation_ar": "الماضي المستمر يرسم المشهد، والماضي البسيط يحرّك الأحداث، والماضي التام يعود بنا إلى ما قبلها.",
+      "examples": [
+        "It was raining and everyone was rushing home.",
+        "Suddenly, the lights went out.",
+        "I had been waiting for an hour when she finally called."
+      ]
+    },
+    {
+      "id": "c1_1.u04.p2",
+      "name_ar": "الإبطاء والتشويق",
+      "formula": "No sooner had ... than ...  ·  Little did I know that ...  ·  It wasn't until ... that ...",
+      "explanation_ar": "تراكيب تؤخر المعلومة أو تقلب ترتيب الجملة، فيبقى السامع منتظراً.",
+      "examples": [
+        "No sooner had I sat down than the phone rang.",
+        "Little did I know that this call would change my life.",
+        "It wasn't until the next morning that I understood."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1_1.u04.c01",
+      "text_en": "It all started when ...",
+      "meaning_ar": "بدأ كل شيء عندما ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u04/c01.opus",
+      "image": null,
+      "examples": [
+        "It all started when I missed the last bus."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c02",
+      "text_en": "Little did I know that ...",
+      "meaning_ar": "لم أكن أعلم أن ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u04/c02.opus",
+      "image": null,
+      "examples": [
+        "Little did I know that she was my new boss."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c03",
+      "text_en": "No sooner had ... than ...",
+      "meaning_ar": "ما إن ... حتى ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u04/c03.opus",
+      "image": null,
+      "examples": [
+        "No sooner had we left than it started to rain."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c04",
+      "text_en": "It wasn't until ... that ...",
+      "meaning_ar": "لم ... إلا عندما ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u04/c04.opus",
+      "image": null,
+      "examples": [
+        "It wasn't until I got home that I noticed my wallet was gone."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c05",
+      "text_en": "I had been ... for ...",
+      "meaning_ar": "كنت قد ... منذ ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u04/c05.opus",
+      "image": null,
+      "examples": [
+        "I had been driving for six hours."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c06",
+      "text_en": "Out of nowhere, ...",
+      "meaning_ar": "فجأة ومن العدم، ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u04/c06.opus",
+      "image": null,
+      "examples": [
+        "Out of nowhere, a dog ran into the road."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c07",
+      "text_en": "To cut a long story short, ...",
+      "meaning_ar": "باختصار، ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u04/c07.opus",
+      "image": null,
+      "examples": [
+        "To cut a long story short, we got married."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c08",
+      "text_en": "As luck would have it, ...",
+      "meaning_ar": "ولحسن الحظ، ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u04/c08.opus",
+      "image": null,
+      "examples": [
+        "As luck would have it, a taxi was passing."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c09",
+      "text_en": "You'll never guess what happened next.",
+      "meaning_ar": "لن تخمّن ما حدث بعد ذلك.",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u04/c09.opus",
+      "image": null,
+      "examples": [
+        "And then... you'll never guess what happened next."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c10",
+      "text_en": "I couldn't believe my eyes.",
+      "meaning_ar": "لم أصدّق عينيّ.",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u04/c10.opus",
+      "image": null,
+      "examples": [
+        "There he was, after ten years. I couldn't believe my eyes."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c11",
+      "text_en": "My heart sank.",
+      "meaning_ar": "انقبض قلبي.",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u04/c11.opus",
+      "image": null,
+      "examples": [
+        "When I saw the email, my heart sank."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c12",
+      "text_en": "in the nick of time",
+      "meaning_ar": "في اللحظة الأخيرة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u04/c12.opus",
+      "image": null,
+      "examples": [
+        "We reached the airport in the nick of time."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c13",
+      "text_en": "The moment I ..., I knew ...",
+      "meaning_ar": "ما إن ... حتى عرفت ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u04/c13.opus",
+      "image": null,
+      "examples": [
+        "The moment I saw his face, I knew something was wrong."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c14",
+      "text_en": "It turned out that ...",
+      "meaning_ar": "اتضح أن ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u04/c14.opus",
+      "image": null,
+      "examples": [
+        "It turned out that the shop was closed."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c15",
+      "text_en": "In hindsight, ...",
+      "meaning_ar": "عندما أنظر إلى الماضي، ...",
+      "function": "linking",
+      "cefr": "C2",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u04/c15.opus",
+      "image": null,
+      "examples": [
+        "In hindsight, it was the best day of my life."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c16",
+      "text_en": "Where was I?",
+      "meaning_ar": "أين كنت؟",
+      "function": "time_gaining",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u04/c16.opus",
+      "image": null,
+      "examples": [
+        "Sorry, where was I? Oh yes, the hospital."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c17",
+      "text_en": "Anyway, the point is ...",
+      "meaning_ar": "على أي حال، المقصد هو ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u04/c17.opus",
+      "image": null,
+      "examples": [
+        "Anyway, the point is that we were lucky."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c18",
+      "text_en": "to make a long story even longer",
+      "meaning_ar": "إن أطلتُ القصة أكثر",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u04/c18.opus",
+      "image": null,
+      "examples": [
+        "And, to make a long story even longer, the car broke down again."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c19",
+      "text_en": "What happened in the end?",
+      "meaning_ar": "ماذا حدث في النهاية؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u04/c19.opus",
+      "image": null,
+      "examples": [
+        "Wow. So what happened in the end?"
+      ]
+    },
+    {
+      "id": "c1_1.u04.c20",
+      "text_en": "No way!",
+      "meaning_ar": "مستحيل! / لا أصدّق!",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u04/c20.opus",
+      "image": null,
+      "examples": [
+        "He was your neighbour all along? No way!"
+      ]
+    },
+    {
+      "id": "c1_1.u04.c21",
+      "text_en": "You're kidding!",
+      "meaning_ar": "أنت تمزح!",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u04/c21.opus",
+      "image": null,
+      "examples": [
+        "You found the ring in the bread? You're kidding!"
+      ]
+    },
+    {
+      "id": "c1_1.u04.c22",
+      "text_en": "a heart-stopping moment",
+      "meaning_ar": "لحظة تحبس الأنفاس",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u04/c22.opus",
+      "image": null,
+      "examples": [
+        "When the plane shook, it was a heart-stopping moment."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c23",
+      "text_en": "I'll never forget the look on his face.",
+      "meaning_ar": "لن أنسى ملامح وجهه.",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u04/c23.opus",
+      "image": null,
+      "examples": [
+        "When he opened the box, I'll never forget the look on his face."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c24",
+      "text_en": "Let me set the scene.",
+      "meaning_ar": "دعني أرسم لك المشهد.",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u04/c24.opus",
+      "image": null,
+      "examples": [
+        "Let me set the scene: it was midnight and very cold."
+      ]
+    },
+    {
+      "id": "c1_1.u04.c25",
+      "text_en": "Hang on, go back a bit.",
+      "meaning_ar": "مهلاً، عُد قليلاً إلى الوراء.",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u04/c25.opus",
+      "image": null,
+      "examples": [
+        "Hang on, go back a bit. Who was in the car?"
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "c1_1.u04.t1",
+      "title_ar": "الحقيبة المنسية",
+      "audio": "audio/c1_1/u04/t1.opus",
+      "durationSec": 130,
+      "transcript": "Karim: Let me set the scene. It was a freezing night in December, and I was on my way home from work. I had been travelling for nearly ten hours, and all I wanted was my bed.\nHuda: And?\nKarim: No sooner had I got off the bus than I realised my bag was still on the seat. My heart sank. My laptop, my passport, everything.\nHuda: You're kidding!\nKarim: I ran after the bus, but it was gone. Out of nowhere, a young man on a motorbike stopped next to me and said, 'Get on!'\nHuda: No way!\nKarim: We chased that bus through half the city. As luck would have it, it stopped at a red light, and I jumped on in the nick of time.\nHuda: So what happened in the end?\nKarim: The bag was there, untouched. But here's the thing: it wasn't until I got home that I realised I'd never asked the young man's name. Little did I know that I'd meet him again.\nHuda: Where?\nKarim: You'll never guess what happened next. Two years later, he walked into my office. He was my new colleague.",
+      "targetChunkIds": [
+        "c1_1.u04.c02",
+        "c1_1.u04.c03",
+        "c1_1.u04.c04",
+        "c1_1.u04.c05",
+        "c1_1.u04.c06",
+        "c1_1.u04.c08",
+        "c1_1.u04.c09",
+        "c1_1.u04.c11",
+        "c1_1.u04.c12",
+        "c1_1.u04.c19",
+        "c1_1.u04.c20",
+        "c1_1.u04.c21",
+        "c1_1.u04.c24"
+      ],
+      "questions": [
+        {
+          "q": "What did Karim leave on the bus?",
+          "options": [
+            "His bag with his laptop and passport",
+            "His keys",
+            "His phone"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How did Karim catch the bus?",
+          "options": [
+            "He took a taxi.",
+            "A stranger on a motorbike chased it with him.",
+            "He called the driver."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the surprise at the end?",
+          "options": [
+            "The young man became his colleague two years later.",
+            "The bag was empty.",
+            "The young man was his cousin."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u04.t2",
+      "title_ar": "القصة التي غيّرت مهنتي",
+      "audio": "audio/c1_1/u04/t2.opus",
+      "durationSec": 125,
+      "transcript": "Rana: People always ask why I left banking to become a nurse. It all started when my father fell ill. I had been working at the bank for eight years, and I was good at my job.\nRana: The moment I walked into the hospital, I knew something had to change. The nurses were exhausted, but they were the only ones who explained anything to us. I'll never forget the look on my father's face when one of them sat with him at three in the morning.\nOmar: Hang on, go back a bit. Did you decide immediately?\nRana: Not at all. To cut a long story short, it took me another year, two exams and a lot of arguments with my family. It turned out that my mother had wanted to be a nurse herself, and she ended up supporting me more than anyone.\nOmar: Do you ever regret it?\nRana: Sometimes, at the end of a night shift! In hindsight, though, it was the best decision I've ever made. Anyway, the point is that sometimes the hardest moment shows you the right road.",
+      "targetChunkIds": [
+        "c1_1.u04.c01",
+        "c1_1.u04.c05",
+        "c1_1.u04.c07",
+        "c1_1.u04.c13",
+        "c1_1.u04.c14",
+        "c1_1.u04.c15",
+        "c1_1.u04.c17",
+        "c1_1.u04.c25"
+      ],
+      "questions": [
+        {
+          "q": "What made Rana want to change careers?",
+          "options": [
+            "Losing her bank job",
+            "Seeing how nurses cared for her father",
+            "Her mother's advice"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What surprised Rana about her mother?",
+          "options": [
+            "She was angry for years.",
+            "She worked at the hospital.",
+            "She had wanted to be a nurse herself."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the 'point' of Rana's story?",
+          "options": [
+            "Hospitals need more money.",
+            "The hardest moment can show you the right road.",
+            "Banking is a bad job."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u04.t3",
+      "title_ar": "حكاية: الشجرة التي لم يقطعوها",
+      "audio": "audio/c1_1/u04/t3.opus",
+      "durationSec": 99,
+      "transcript": "Grandfather: Let me set the scene. It was the autumn of 1967, and I was eleven years old. Our village had been arguing for weeks about the old olive tree in the square. Some said it was in the way of the new road. Others said it had been there since before the Ottomans.\nGrandfather: One morning, the men from the road company arrived with their machines. I had been sitting on the wall since sunrise, because I'd heard they were coming. No sooner had the first engine started than my grandmother walked out of her house, carrying a chair. She put it down under the tree, sat on it, and took out her knitting.\nGrandfather: Nobody said a word. The engineer, a young man from the city, walked over and asked her politely to move. She didn't even look up. \"My husband proposed to me under this tree,\" she said. \"My son took his first steps here. You'll have to move me with the tree.\"\nGrandfather: Little did we know that the engineer had grown up in a village just like ours. He stood there for a long time. Then he went back to his men, and they spread out the maps on the bonnet of a lorry. It wasn't until the afternoon that we understood what they were doing. They were redrawing the road.\nGrandfather: To cut a long story short, the road bends around the square to this day. Drivers complain about it, and tourists take photographs of it. My grandmother died twenty years later, and we buried her near the tree.\nGrandfather: In hindsight, I think she taught me the most important lesson of my life that morning: you don't always need to shout to be heard. Sometimes, you just need to refuse to move.",
+      "targetChunkIds": [
+        "c1_1.u04.c03",
+        "c1_1.u04.c04",
+        "c1_1.u04.c05",
+        "c1_1.u04.c07",
+        "c1_1.u04.c15",
+        "c1_1.u04.c24"
+      ],
+      "questions": [
+        {
+          "q": "Why did the road company come to the village?",
+          "options": [
+            "To build a school",
+            "To cut down the olive tree for a new road",
+            "To plant new trees"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What changed the engineer's mind?",
+          "options": [
+            "He had grown up in a similar village and understood her.",
+            "The villagers paid him.",
+            "The police stopped him."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What lesson did the grandfather learn?",
+          "options": [
+            "You don't always need to shout to be heard.",
+            "Engineers can't be trusted.",
+            "Roads should always be straight."
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "bonnet",
+          "ar": "غطاء محرّك السيارة"
+        },
+        {
+          "en": "redrawing",
+          "ar": "إعادة رسم"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c1_1.u04.s1",
+      "persona": "Huda, a friend at dinner who loves a good story",
+      "setting_ar": "صديقتك تطلب منك قصة غريبة حدثت لك.",
+      "learnerGoal_ar": "احكِ قصة حقيقية أو متخيّلة ببناء مشوّق: ارسم المشهد، وابنِ التوتر، وأخّر الذروة، واختم بمفاجأة أو عبرة.",
+      "targetChunkIds": [
+        "c1_1.u04.c01",
+        "c1_1.u04.c24",
+        "c1_1.u04.c05",
+        "c1_1.u04.c03",
+        "c1_1.u04.c06",
+        "c1_1.u04.c09",
+        "c1_1.u04.c14"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "On balance, ...",
+          "meaning_ar": "بعد الموازنة، ..."
+        },
+        {
+          "text_en": "Let's not lose sight of ...",
+          "meaning_ar": "لا ننسَ ..."
+        },
+        {
+          "text_en": "What stands out is ...",
+          "meaning_ar": "اللافت هو ..."
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u04.s2",
+      "persona": "Omar, an interviewer for a podcast about life changes",
+      "setting_ar": "مقابلة في بودكاست عن لحظة غيّرت حياتك.",
+      "learnerGoal_ar": "احكِ عن لحظة تحوّل في حياتك بأزمنة الماضي المختلفة، وأجب عن أسئلة المتابعة، واختم بما تعلمته.",
+      "targetChunkIds": [
+        "c1_1.u04.c13",
+        "c1_1.u04.c04",
+        "c1_1.u04.c15",
+        "c1_1.u04.c07",
+        "c1_1.u04.c17",
+        "c1_1.u04.c23",
+        "c1_1.u04.c12"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "This may well ...",
+          "meaning_ar": "قد ... فعلاً"
+        },
+        {
+          "text_en": "I take the point, but ...",
+          "meaning_ar": "أفهم الفكرة، لكن ..."
+        },
+        {
+          "text_en": "While it's true that ..., ...",
+          "meaning_ar": "صحيح أن ...، لكن ..."
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u04.s3",
+      "persona": "Rana, a listener who keeps interrupting with questions",
+      "setting_ar": "تحكي قصة لشخص يقاطعك بالأسئلة.",
+      "learnerGoal_ar": "تفاعل مع مقاطعاته، وعُد إلى قصتك بسلاسة، وحافظ على التشويق حتى النهاية.",
+      "targetChunkIds": [
+        "c1_1.u04.c16",
+        "c1_1.u04.c25",
+        "c1_1.u04.c19",
+        "c1_1.u04.c20",
+        "c1_1.u04.c21",
+        "c1_1.u04.c02",
+        "c1_1.u04.c11"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Let's agree to disagree.",
+          "meaning_ar": "لنتفق على أن نختلف."
+        },
+        {
+          "text_en": "That's a fair challenge.",
+          "meaning_ar": "هذا اعتراض وجيه."
+        },
+        {
+          "text_en": "I'm inclined to think that ...",
+          "meaning_ar": "أميل إلى الاعتقاد بأن ..."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1_1.u04.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_1.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u04.c02",
+            "c1_1.u04.c03",
+            "c1_1.u04.c04",
+            "c1_1.u04.c05",
+            "c1_1.u04.c06"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_1.u04.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about the most frightening moment of your life.",
+            "Set the scene first.",
+            "What did you learn from it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_1.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u04.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u04.c08",
+            "c1_1.u04.c09",
+            "c1_1.u04.c11",
+            "c1_1.u04.c12",
+            "c1_1.u04.c19"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a coincidence that surprised you.",
+            "When did you realise?",
+            "What happened in the end?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u04.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u04.c20",
+            "c1_1.u04.c21",
+            "c1_1.u04.c24",
+            "c1_1.u04.c01",
+            "c1_1.u04.c07"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_1.u04.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me a story your grandparents used to tell.",
+            "Why do you remember it?",
+            "What's the point of the story?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_1.u04.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u04.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u04.c13",
+            "c1_1.u04.c14",
+            "c1_1.u04.c15",
+            "c1_1.u04.c17",
+            "c1_1.u04.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a day when everything went wrong.",
+            "What had happened before?",
+            "How did it end?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u04.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Tell a story from your life that you often tell to friends, and make it as gripping as you can."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a decision that changed your life.",
+            "What were you doing at the time?",
+            "In hindsight, was it right?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u04.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u04.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u04.c10",
+            "c1_1.u04.c16",
+            "c1_1.u04.c18",
+            "c1_1.u04.c22",
+            "c1_1.u04.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me a funny story about a misunderstanding.",
+            "What did the other person think?",
+            "When did you both realise?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "c1_1.u04.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "c1_1.u04.task",
+    "type": "final",
+    "prompt_ar": "مسابقة «حكايات من غزة» تطلب قصة حقيقية قصيرة تُروى شفهياً في أربع دقائق عن موقف إنساني عشته أو شهدته. احكها ببناء واضح (مشهد، توتر، ذروة، خاتمة)، واستعمل أزمنة الماضي المختلفة وتراكيب التشويق، واختم بالعبرة دون أن تعظ.",
+    "prompt_en": "A storytelling competition, 'Stories from Gaza', asks for a short true story told aloud in four minutes about a human moment you lived through or witnessed. Tell it with a clear structure (scene, tension, climax, ending), use the different past tenses and suspense structures, and close with the lesson without preaching.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "c1_1.u04.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "سرد أحداث متتابعة بلا بناء.",
+            "2": "قصة ببداية ونهاية وتوتر ضعيف.",
+            "3": "قصة مبنية بأزمنة متنوعة وتشويق وخاتمة.",
+            "4": "قصة آسرة بإيقاع متقن وتفاصيل حية وتراكيب تشويق متنوعة وخاتمة مؤثرة دون وعظ."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "تردد واضح في الأفكار المجردة.",
+            "2": "كلام متصل مع بحث ظاهر عن الكلمات.",
+            "3": "كلام متدفق في معظمه مع إعادة صياغة سلسة.",
+            "4": "كلام طبيعي متدفق، يعيد الصياغة دون أن يشعر السامع، ويوظّف التوقف للتأثير."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متكررة في التراكيب المعقدة.",
+            "2": "التراكيب المعقدة صحيحة أحياناً.",
+            "3": "تحكّم جيد مع أخطاء نادرة في التحفّظ والتقديم والتأخير.",
+            "4": "دقة عالية في التراكيب والمفردات، والأخطاء نادرة ويصححها بنفسه."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "يجيب دون أن يبني على كلام غيره.",
+            "2": "يبني على كلام غيره بعبارات عامة.",
+            "3": "يدير الحوار ويلتقط المعنى الضمني ويرد عليه.",
+            "4": "يقود الحوار بمرونة: يلطّف ويضغط ويلخّص ويوجّه حسب الموقف والجمهور."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "في السرد الإنجليزي لكل زمن وظيفة: الماضي المستمر للخلفية (It was raining)، والبسيط للأحداث (the phone rang)، والتام لما سبقها (I had forgotten). وبعد No sooner و Little did يُقدَّم الفعل المساعد: No sooner had I sat down، لا No sooner I had sat down."
+}

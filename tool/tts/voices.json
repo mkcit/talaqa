@@ -38,7 +38,15 @@
     "Manager": "af_kore",
     "Mark": "am_puck",
     "Owner": "am_fenrir",
-    "Pharmacist": "am_michael"
+    "Pharmacist": "am_michael",
+    "Grandfather": "am_fenrir",
+    "Interviewer": "af_sarah",
+    "Grandmother": "af_sarah",
+    "Head teacher": "af_kore",
+    "Lecturer": "am_michael",
+    "Mediator": "af_bella",
+    "Speaker": "am_fenrir",
+    "Student": "am_puck"
   },
   "mp3Bitrate": "48k"
 }

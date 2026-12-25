@@ -55,6 +55,18 @@
       "slowWpm": 165,
       "pauseSameSec": 0.25,
       "pauseChangeSec": 0.45
+    },
+    "C1.1": {
+      "wpm": 190,
+      "slowWpm": 165,
+      "pauseSameSec": 0.25,
+      "pauseChangeSec": 0.45
+    },
+    "C1.2": {
+      "wpm": 190,
+      "slowWpm": 165,
+      "pauseSameSec": 0.25,
+      "pauseChangeSec": 0.45
     }
   }
 }

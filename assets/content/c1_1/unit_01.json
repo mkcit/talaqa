@@ -1,0 +1,978 @@
+{
+  "schemaVersion": 1,
+  "id": "c1_1.u01",
+  "stageId": "c1_1",
+  "order": 1,
+  "topic_ar": "الحجة المتوازنة",
+  "goals_ar": [
+    "أعترف بالرأي المقابل ثم أرجّح موقفي",
+    "أعبّر عن درجات اليقين بالتحفّظ",
+    "أنتقل بسلاسة بين الحجج"
+  ],
+  "patterns": [
+    {
+      "id": "c1_1.u01.p1",
+      "name_ar": "الاعتراف ثم الترجيح",
+      "formula": "Admittedly, ... However, ...  ·  While it's true that ..., ...  ·  Be that as it may, ...",
+      "explanation_ar": "الحجة المقنعة في الإنجليزية تبدأ بالاعتراف بما في الرأي المقابل من حق، ثم تنتقل إلى موقفك. هذا يجعلك أكثر مصداقية لا أضعف.",
+      "examples": [
+        "Admittedly, the plan is expensive. However, doing nothing would cost far more.",
+        "While it's true that some students cheat, banning phones won't stop it.",
+        "Be that as it may, we still need a decision by Friday."
+      ]
+    },
+    {
+      "id": "c1_1.u01.p2",
+      "name_ar": "التحفّظ ودرجات اليقين",
+      "formula": "It would seem that ...  ·  There is a strong case for ...  ·  This may well ...",
+      "explanation_ar": "نستعمل هذه العبارات حين لا نملك يقيناً كاملاً، فنبدو دقيقين لا مترددين.",
+      "examples": [
+        "It would seem that the new policy is working.",
+        "There is a strong case for reducing class sizes.",
+        "This may well be the best option we have."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1_1.u01.c01",
+      "text_en": "Admittedly, ...",
+      "meaning_ar": "لا بد من الاعتراف بأن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c01.opus",
+      "image": null,
+      "examples": [
+        "Admittedly, the costs are high."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c02",
+      "text_en": "While it's true that ..., ...",
+      "meaning_ar": "صحيح أن ...، لكن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c02.opus",
+      "image": null,
+      "examples": [
+        "While it's true that it's risky, the benefits are clear."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c03",
+      "text_en": "Be that as it may, ...",
+      "meaning_ar": "ومع ذلك كله، ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u01/c03.opus",
+      "image": null,
+      "examples": [
+        "Be that as it may, we can't ignore the deadline."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c04",
+      "text_en": "It would seem that ...",
+      "meaning_ar": "يبدو أن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c04.opus",
+      "image": null,
+      "examples": [
+        "It would seem that most people agree."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c05",
+      "text_en": "There is a strong case for ...",
+      "meaning_ar": "هناك ما يبرر بقوة ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c05.opus",
+      "image": null,
+      "examples": [
+        "There is a strong case for working from home."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c06",
+      "text_en": "This may well ...",
+      "meaning_ar": "قد ... فعلاً",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c06.opus",
+      "image": null,
+      "examples": [
+        "This may well change everything."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c07",
+      "text_en": "On closer inspection, ...",
+      "meaning_ar": "عند التدقيق، ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u01/c07.opus",
+      "image": null,
+      "examples": [
+        "On closer inspection, the numbers don't add up."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c08",
+      "text_en": "That's not to say that ...",
+      "meaning_ar": "لا يعني ذلك أن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c08.opus",
+      "image": null,
+      "examples": [
+        "That's not to say that the idea is bad."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c09",
+      "text_en": "The crux of the matter is ...",
+      "meaning_ar": "جوهر المسألة هو ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u01/c09.opus",
+      "image": null,
+      "examples": [
+        "The crux of the matter is trust."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c10",
+      "text_en": "It all boils down to ...",
+      "meaning_ar": "الأمر كله يرجع إلى ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c10.opus",
+      "image": null,
+      "examples": [
+        "It all boils down to money."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c11",
+      "text_en": "I'm inclined to think that ...",
+      "meaning_ar": "أميل إلى الاعتقاد بأن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c11.opus",
+      "image": null,
+      "examples": [
+        "I'm inclined to think that he's right."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c12",
+      "text_en": "by and large",
+      "meaning_ar": "على العموم",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c12.opus",
+      "image": null,
+      "examples": [
+        "By and large, the project was a success."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c13",
+      "text_en": "to a certain extent",
+      "meaning_ar": "إلى حدّ ما",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u01/c13.opus",
+      "image": null,
+      "examples": [
+        "I agree with you to a certain extent."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c14",
+      "text_en": "a double-edged sword",
+      "meaning_ar": "سلاح ذو حدّين",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u01/c14.opus",
+      "image": null,
+      "examples": [
+        "Social media is a double-edged sword."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c15",
+      "text_en": "Granted, ...",
+      "meaning_ar": "مسلّم به أن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u01/c15.opus",
+      "image": null,
+      "examples": [
+        "Granted, it won't be easy."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c16",
+      "text_en": "Even so, ...",
+      "meaning_ar": "ومع ذلك، ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u01/c16.opus",
+      "image": null,
+      "examples": [
+        "It's expensive. Even so, it's worth it."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c17",
+      "text_en": "What it comes down to is ...",
+      "meaning_ar": "ما يرجع إليه الأمر هو ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u01/c17.opus",
+      "image": null,
+      "examples": [
+        "What it comes down to is political will."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c18",
+      "text_en": "I take the point, but ...",
+      "meaning_ar": "أفهم الفكرة، لكن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c18.opus",
+      "image": null,
+      "examples": [
+        "I take the point, but the data says otherwise."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c19",
+      "text_en": "That's a fair challenge.",
+      "meaning_ar": "هذا اعتراض وجيه.",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c19.opus",
+      "image": null,
+      "examples": [
+        "You're asking where the money comes from? That's a fair challenge."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c20",
+      "text_en": "Let me put it another way.",
+      "meaning_ar": "دعني أقولها بطريقة أخرى.",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u01/c20.opus",
+      "image": null,
+      "examples": [
+        "That sounded too strong. Let me put it another way."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c21",
+      "text_en": "If I could just finish my point, ...",
+      "meaning_ar": "لو سمحت لي أن أكمل فكرتي، ...",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c21.opus",
+      "image": null,
+      "examples": [
+        "If I could just finish my point, I think you'll agree."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c22",
+      "text_en": "On balance, ...",
+      "meaning_ar": "بعد الموازنة، ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u01/c22.opus",
+      "image": null,
+      "examples": [
+        "On balance, I'd support the proposal."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c23",
+      "text_en": "weigh up the evidence",
+      "meaning_ar": "يوازن بين الأدلة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c23.opus",
+      "image": null,
+      "examples": [
+        "We need to weigh up the evidence first."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c24",
+      "text_en": "the other side of the coin",
+      "meaning_ar": "الوجه الآخر للمسألة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c24.opus",
+      "image": null,
+      "examples": [
+        "The other side of the coin is that prices will rise."
+      ]
+    },
+    {
+      "id": "c1_1.u01.c25",
+      "text_en": "How shall I put this?",
+      "meaning_ar": "كيف أعبّر عن ذلك؟",
+      "function": "time_gaining",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u01/c25.opus",
+      "image": null,
+      "examples": [
+        "How shall I put this? The plan is... ambitious."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "c1_1.u01.t1",
+      "title_ar": "هل نمنع الهواتف في المدارس؟",
+      "audio": "audio/c1_1/u01/t1.opus",
+      "durationSec": 120,
+      "transcript": "Host: Tonight's question: should schools ban mobile phones completely? Rana, you're in favour.\nRana: I am. Admittedly, phones can be useful in class, for research or for language apps. However, the evidence is fairly clear. It would seem that students who leave their phones in a locker concentrate better and talk to each other more. There is a strong case for a full ban during the school day.\nHost: Adam, you disagree.\nAdam: To a certain extent. While it's true that phones are distracting, banning them treats the symptom, not the cause. That's not to say that schools should do nothing. But the crux of the matter is teaching students to manage their attention, a skill they'll need for life.\nRana: I take the point, but children aren't adults. Even so, I accept that a ban alone isn't enough.\nAdam: Granted, self-control takes time to learn. Be that as it may, if we never let them practise, they'll never learn it.\nHost: So what it comes down to is whether school protects children or prepares them.\nRana: On balance, I'd say protection comes first, at least until fourteen.",
+      "targetChunkIds": [
+        "c1_1.u01.c01",
+        "c1_1.u01.c02",
+        "c1_1.u01.c03",
+        "c1_1.u01.c04",
+        "c1_1.u01.c05",
+        "c1_1.u01.c08",
+        "c1_1.u01.c09",
+        "c1_1.u01.c13",
+        "c1_1.u01.c15",
+        "c1_1.u01.c16",
+        "c1_1.u01.c17",
+        "c1_1.u01.c18",
+        "c1_1.u01.c22"
+      ],
+      "questions": [
+        {
+          "q": "What does Rana admit about phones?",
+          "options": [
+            "They don't distract students.",
+            "A ban will solve everything.",
+            "They can be useful for research and language apps."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is Adam's main objection to a ban?",
+          "options": [
+            "It's too expensive.",
+            "It treats the symptom, not the cause.",
+            "Parents won't accept it."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does the host summarise the disagreement?",
+          "options": [
+            "Teachers versus parents",
+            "Protecting children versus preparing them",
+            "Cost versus quality"
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "locker",
+          "ar": "خزانة صغيرة بقفل"
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u01.t2",
+      "title_ar": "مشروع الطاقة الشمسية في البلدية",
+      "audio": "audio/c1_1/u01/t2.opus",
+      "durationSec": 125,
+      "transcript": "Karim: Thanks for coming, everyone. The council has to decide on the solar project by Friday, so let's weigh up the evidence.\nHuda: By and large, the figures are encouraging. On closer inspection, though, the savings only appear after seven years.\nKarim: That's a fair challenge. How shall I put this? Seven years is long for a council that changes every four.\nHuda: Exactly. The other side of the coin is that electricity prices may well double in that time, so waiting is also a risk.\nSami: I'm inclined to think that we should start small. If I could just finish my point, a pilot on three schools would show whether the savings are real.\nKarim: Let me put it another way: are we buying panels or buying certainty?\nSami: Both, to a certain extent. It all boils down to how much risk the council is willing to take.\nHuda: Solar is a double-edged sword: high costs now, freedom later. On balance, I'd support Sami's pilot.\nKarim: Then let's take the pilot to the vote on Friday.",
+      "targetChunkIds": [
+        "c1_1.u01.c07",
+        "c1_1.u01.c10",
+        "c1_1.u01.c11",
+        "c1_1.u01.c12",
+        "c1_1.u01.c13",
+        "c1_1.u01.c14",
+        "c1_1.u01.c19",
+        "c1_1.u01.c20",
+        "c1_1.u01.c21",
+        "c1_1.u01.c22",
+        "c1_1.u01.c23",
+        "c1_1.u01.c24",
+        "c1_1.u01.c25"
+      ],
+      "questions": [
+        {
+          "q": "What is Huda's concern about the savings?",
+          "options": [
+            "They only appear after seven years.",
+            "They aren't real.",
+            "They are too small."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does Karim worry about seven years?",
+          "options": [
+            "Prices will fall.",
+            "The council changes every four years.",
+            "The panels break after seven years."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What do they finally decide to propose?",
+          "options": [
+            "Waiting another year",
+            "Solar panels everywhere",
+            "A pilot project on three schools"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u01.t3",
+      "title_ar": "محاضرة: لماذا تفشل أغلب الحجج؟",
+      "audio": "audio/c1_1/u01/t3.opus",
+      "durationSec": 93,
+      "transcript": "Teacher: Most arguments fail not because they're wrong, but because they're one-sided. When we only present the evidence that supports us, our listeners start doing something dangerous: they begin arguing with us in their heads. And while they're busy building counter-arguments, they've stopped listening.\nTeacher: So what's the alternative? Paradoxically, the most persuasive move is often to concede. Admittedly, it feels risky. If I say, \"My opponent has a point,\" haven't I weakened my own position? On closer inspection, the opposite is true. The moment you acknowledge the strongest objection, your listener relaxes. You've shown that you've thought about it, and that you're being fair. Now they're ready to hear why, on balance, you still reach a different conclusion.\nTeacher: That's not to say that you should concede everything. The skill lies in choosing what to concede. Concede the facts that are true but less important. Then move the discussion to what really matters. For example: \"Granted, the new road will destroy part of the park. Be that as it may, it will cut the journey to the hospital by twenty minutes, and for an ambulance, twenty minutes is the difference between life and death.\"\nTeacher: The second tool is hedging. Phrases like \"It would seem that\" or \"This may well\" don't make you sound uncertain; they make you sound precise. Overconfident speakers lose credibility the first time they're proved wrong. Careful speakers rarely are.\nTeacher: What it comes down to is this: persuasion isn't about winning a fight. It's about making it easy for the other person to change their mind without losing face. Give them a fair summary of their own view, and they'll be far more willing to consider yours.",
+      "targetChunkIds": [
+        "c1_1.u01.c01",
+        "c1_1.u01.c03",
+        "c1_1.u01.c04",
+        "c1_1.u01.c06",
+        "c1_1.u01.c07",
+        "c1_1.u01.c08",
+        "c1_1.u01.c15",
+        "c1_1.u01.c17",
+        "c1_1.u01.c22"
+      ],
+      "questions": [
+        {
+          "q": "Why do one-sided arguments fail, according to the teacher?",
+          "options": [
+            "They are always factually wrong.",
+            "Listeners start building counter-arguments in their heads and stop listening.",
+            "They contain too many facts."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What should you concede, according to the lecture?",
+          "options": [
+            "Everything the opponent says",
+            "Nothing at all",
+            "Facts that are true but less important"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the final aim of persuasion, in the teacher's view?",
+          "options": [
+            "Winning the debate clearly",
+            "Letting the other person change their mind without losing face",
+            "Proving the opponent is foolish"
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "paradoxically",
+          "ar": "على نحو مفارِق"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c1_1.u01.s1",
+      "persona": "Adam, a TV debate host who pushes you to be clear",
+      "setting_ar": "تشارك في نقاش تلفزيوني عن منع الهواتف في المدارس.",
+      "learnerGoal_ar": "اعرض موقفك بحجة متوازنة: اعترف بالرأي المقابل، ثم رجّح موقفك بالدليل، ورد على اعتراض المذيع دون أن تفقد هدوءك.",
+      "targetChunkIds": [
+        "c1_1.u01.c01",
+        "c1_1.u01.c02",
+        "c1_1.u01.c04",
+        "c1_1.u01.c05",
+        "c1_1.u01.c08",
+        "c1_1.u01.c15",
+        "c1_1.u01.c19"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "How do you plan to ...?",
+          "meaning_ar": "كيف تخططون لـ ...؟"
+        },
+        {
+          "text_en": "There's no right answer.",
+          "meaning_ar": "لا توجد إجابة صحيحة."
+        },
+        {
+          "text_en": "I'd have done the same.",
+          "meaning_ar": "كنت سأفعل الشيء نفسه."
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u01.s2",
+      "persona": "Huda, a council member who is very cautious about costs",
+      "setting_ar": "اجتماع بلدية حول مشروع مكلف.",
+      "learnerGoal_ar": "وازن بين الأدلة، واستعمل التحفّظ في التوقعات، واقترح حلاً وسطاً، وخذ دورك في الكلام بلباقة.",
+      "targetChunkIds": [
+        "c1_1.u01.c07",
+        "c1_1.u01.c09",
+        "c1_1.u01.c10",
+        "c1_1.u01.c11",
+        "c1_1.u01.c23",
+        "c1_1.u01.c24",
+        "c1_1.u01.c21"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'm glad you asked that.",
+          "meaning_ar": "يسرني أنك سألت."
+        },
+        {
+          "text_en": "It's no use crying over spilt milk.",
+          "meaning_ar": "لا فائدة من البكاء على اللبن المسكوب."
+        },
+        {
+          "text_en": "I think there's been a misunderstanding.",
+          "meaning_ar": "أظن أن هناك سوء فهم."
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u01.s3",
+      "persona": "Sami, a friend who sees everything in black and white",
+      "setting_ar": "صديقك يرى كل قضية إمّا صواباً تاماً أو خطأً تاماً.",
+      "learnerGoal_ar": "أقنعه بأن القضية ليست بهذه البساطة، وأعد صياغة فكرتك حين لا يفهمها، واختم برأي مرجّح.",
+      "targetChunkIds": [
+        "c1_1.u01.c03",
+        "c1_1.u01.c06",
+        "c1_1.u01.c12",
+        "c1_1.u01.c13",
+        "c1_1.u01.c14",
+        "c1_1.u01.c16",
+        "c1_1.u01.c17",
+        "c1_1.u01.c18",
+        "c1_1.u01.c20",
+        "c1_1.u01.c22",
+        "c1_1.u01.c25"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I have no regrets.",
+          "meaning_ar": "لست نادماً على شيء."
+        },
+        {
+          "text_en": "It goes against my principles.",
+          "meaning_ar": "يتعارض مع مبادئي."
+        },
+        {
+          "text_en": "Don't be so hard on yourself.",
+          "meaning_ar": "لا تقسُ على نفسك."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1_1.u01.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_1.u01.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u01.c01",
+            "c1_1.u01.c02",
+            "c1_1.u01.c03",
+            "c1_1.u01.c04",
+            "c1_1.u01.c05"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_1.u01.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Should university education be free? Give a balanced answer.",
+            "What's the strongest argument against your view?",
+            "On balance, where do you stand?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_1.u01.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u01.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u01.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u01.c08",
+            "c1_1.u01.c09",
+            "c1_1.u01.c13",
+            "c1_1.u01.c15",
+            "c1_1.u01.c16"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is technology making us more or less intelligent?",
+            "To what extent do you agree with the opposite view?",
+            "What does it all boil down to?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u01.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u01.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_1.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u01.c17",
+            "c1_1.u01.c18",
+            "c1_1.u01.c22",
+            "c1_1.u01.c07",
+            "c1_1.u01.c10"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_1.u01.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Should cities ban cars from their centres?",
+            "Admittedly, what problems would it cause?",
+            "Even so, would you support it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_1.u01.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u01.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u01.c11",
+            "c1_1.u01.c12",
+            "c1_1.u01.c14",
+            "c1_1.u01.c19",
+            "c1_1.u01.c20"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is it better to specialise early or to keep options open?",
+            "What's the other side of the coin?",
+            "What would you advise a 16-year-old?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u01.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u01.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Choose a controversial issue in your society and present a balanced argument: the strongest case for each side, then your own position and why."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Should famous people be role models?",
+            "That's not to say what?",
+            "What's the crux of the matter?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u01.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u01.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u01.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u01.c21",
+            "c1_1.u01.c23",
+            "c1_1.u01.c24",
+            "c1_1.u01.c25",
+            "c1_1.u01.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Pick a decision your community is debating. Present both sides.",
+            "Which evidence matters most?",
+            "What's your recommendation?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "c1_1.u01.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "c1_1.u01.task",
+    "type": "final",
+    "prompt_ar": "طُلب منك أن تفتتح نقاشاً عاماً في مدرستك أو عملك حول قضية خلافية (منع الهواتف، العمل من البيت، الامتحانات النهائية...). في أربع دقائق: اعرض الرأيين بإنصاف، واعترف بنقاط القوة في الرأي الذي لا تتبناه، ثم رجّح موقفك بالدليل، ورد على اعتراض واحد يطرحه أحد الحاضرين.",
+    "prompt_en": "You've been asked to open a public debate at your school or workplace on a controversial issue (a phone ban, working from home, final exams...). In four minutes, present both views fairly, acknowledge the strengths of the view you don't hold, then argue for your position with evidence and respond to one objection from the audience.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "c1_1.u01.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "رأي واحد دون اعتراف بالمقابل.",
+            "2": "عرض الرأيين دون ترجيح واضح.",
+            "3": "حجة متوازنة بترجيح مدعوم ورد على الاعتراض.",
+            "4": "حجة محكمة باعتراف وترجيح وتحفّظ دقيق، ورد مقنع على الاعتراض، ولغة مرنة ومتنوعة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "تردد واضح في الأفكار المجردة.",
+            "2": "كلام متصل مع بحث ظاهر عن الكلمات.",
+            "3": "كلام متدفق في معظمه مع إعادة صياغة سلسة.",
+            "4": "كلام طبيعي متدفق، يعيد الصياغة دون أن يشعر السامع، ويوظّف التوقف للتأثير."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متكررة في التراكيب المعقدة.",
+            "2": "التراكيب المعقدة صحيحة أحياناً.",
+            "3": "تحكّم جيد مع أخطاء نادرة في التحفّظ والتقديم والتأخير.",
+            "4": "دقة عالية في التراكيب والمفردات، والأخطاء نادرة ويصححها بنفسه."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "يجيب دون أن يبني على كلام غيره.",
+            "2": "يبني على كلام غيره بعبارات عامة.",
+            "3": "يدير الحوار ويلتقط المعنى الضمني ويرد عليه.",
+            "4": "يقود الحوار بمرونة: يلطّف ويضغط ويلخّص ويوجّه حسب الموقف والجمهور."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "في العربية نبدأ الحجة غالباً بالرأي مباشرة. في الإنجليزية المقنعة نعترف أولاً بما في الرأي المقابل من حق (Admittedly / While it's true that)، ثم ننتقل بـ However. والتحفّظ (It would seem / may well) لا يعني ضعف الموقف، بل دقته."
+}

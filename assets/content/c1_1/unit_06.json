@@ -1,0 +1,972 @@
+{
+  "schemaVersion": 1,
+  "id": "c1_1.u06",
+  "stageId": "c1_1",
+  "order": 6,
+  "topic_ar": "السياسات العامة",
+  "goals_ar": [
+    "أشرح سياسة عامة وأهدافها وآثارها بلغة موضوعية",
+    "أستعمل الأسماء المشتقة لأبدو دقيقاً ورسمياً",
+    "أنقل مواقف الأطراف المختلفة بحياد"
+  ],
+  "patterns": [
+    {
+      "id": "c1_1.u06.p1",
+      "name_ar": "التعبير بالاسم بدل الفعل",
+      "formula": "the introduction of ... · a reduction in ... · the failure to ...",
+      "explanation_ar": "في اللغة الرسمية نحوّل الأفعال إلى أسماء فنضغط الفكرة: «أدخلوا الضريبة فارتفعت الأسعار» تصبح «أدى إدخال الضريبة إلى ارتفاع الأسعار».",
+      "examples": [
+        "The introduction of the new tax led to higher prices.",
+        "We've seen a reduction in waiting times.",
+        "The failure to consult teachers caused the problem."
+      ]
+    },
+    {
+      "id": "c1_1.u06.p2",
+      "name_ar": "النقل المحايد للمواقف",
+      "formula": "Supporters argue that ... · Critics maintain that ... · It has been claimed that ...",
+      "explanation_ar": "أفعال النقل تتيح عرض الآراء دون أن تتبناها، وهو أساس الحياد في النقاش العام.",
+      "examples": [
+        "Supporters argue that the policy protects jobs.",
+        "Critics maintain that it hurts small businesses.",
+        "It has been claimed that the scheme saves money."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1_1.u06.c01",
+      "text_en": "Supporters argue that ...",
+      "meaning_ar": "يرى المؤيدون أن ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u06/c01.opus",
+      "image": null,
+      "examples": [
+        "Supporters argue that the law will save lives."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c02",
+      "text_en": "Critics maintain that ...",
+      "meaning_ar": "يصرّ المنتقدون على أن ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u06/c02.opus",
+      "image": null,
+      "examples": [
+        "Critics maintain that it's too expensive."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c03",
+      "text_en": "It has been claimed that ...",
+      "meaning_ar": "زُعم أن ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u06/c03.opus",
+      "image": null,
+      "examples": [
+        "It has been claimed that the scheme reduced crime."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c04",
+      "text_en": "the introduction of ...",
+      "meaning_ar": "إدخال / تطبيق ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u06/c04.opus",
+      "image": null,
+      "examples": [
+        "The introduction of free school meals was popular."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c05",
+      "text_en": "a reduction in ...",
+      "meaning_ar": "انخفاض في ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u06/c05.opus",
+      "image": null,
+      "examples": [
+        "There was a reduction in road accidents."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c06",
+      "text_en": "the implementation of ...",
+      "meaning_ar": "تنفيذ ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u06/c06.opus",
+      "image": null,
+      "examples": [
+        "The implementation of the plan was slow."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c07",
+      "text_en": "to have a knock-on effect on ...",
+      "meaning_ar": "يكون له أثر متسلسل على ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u06/c07.opus",
+      "image": null,
+      "examples": [
+        "Higher fuel prices have a knock-on effect on food."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c08",
+      "text_en": "in the short run ... in the long run",
+      "meaning_ar": "على المدى القصير ... على المدى البعيد",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u06/c08.opus",
+      "image": null,
+      "examples": [
+        "In the short run it's costly; in the long run it pays."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c09",
+      "text_en": "the most vulnerable",
+      "meaning_ar": "الفئات الأكثر هشاشة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u06/c09.opus",
+      "image": null,
+      "examples": [
+        "The policy should protect the most vulnerable."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c10",
+      "text_en": "public opinion is divided",
+      "meaning_ar": "الرأي العام منقسم",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u06/c10.opus",
+      "image": null,
+      "examples": [
+        "Public opinion is divided on the new rule."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c11",
+      "text_en": "a one-size-fits-all approach",
+      "meaning_ar": "حلّ واحد للجميع",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u06/c11.opus",
+      "image": null,
+      "examples": [
+        "A one-size-fits-all approach won't work for every village."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c12",
+      "text_en": "to pilot a scheme",
+      "meaning_ar": "يجرّب مشروعاً تجريبياً",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u06/c12.opus",
+      "image": null,
+      "examples": [
+        "They piloted the scheme in two towns first."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c13",
+      "text_en": "unintended side effects",
+      "meaning_ar": "آثار جانبية غير مقصودة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u06/c13.opus",
+      "image": null,
+      "examples": [
+        "The law had some unintended side effects."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c14",
+      "text_en": "from a policy point of view",
+      "meaning_ar": "من منظور السياسات",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u06/c14.opus",
+      "image": null,
+      "examples": [
+        "From a policy point of view, it's a smart move."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c15",
+      "text_en": "It's hard to say for certain.",
+      "meaning_ar": "من الصعب الجزم.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u06/c15.opus",
+      "image": null,
+      "examples": [
+        "Did it work? It's hard to say for certain."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c16",
+      "text_en": "There's broad agreement that ...",
+      "meaning_ar": "هناك اتفاق واسع على أن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u06/c16.opus",
+      "image": null,
+      "examples": [
+        "There's broad agreement that schools need more funding."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c17",
+      "text_en": "the burden falls on ...",
+      "meaning_ar": "يقع العبء على ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u06/c17.opus",
+      "image": null,
+      "examples": [
+        "Once again, the burden falls on poor families."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c18",
+      "text_en": "to be means-tested",
+      "meaning_ar": "يُمنح بحسب الدخل",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u06/c18.opus",
+      "image": null,
+      "examples": [
+        "Should the support be means-tested?"
+      ]
+    },
+    {
+      "id": "c1_1.u06.c19",
+      "text_en": "What's the evidence for that?",
+      "meaning_ar": "ما الدليل على ذلك؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u06/c19.opus",
+      "image": null,
+      "examples": [
+        "You say it failed. What's the evidence for that?"
+      ]
+    },
+    {
+      "id": "c1_1.u06.c20",
+      "text_en": "To be fair to the government, ...",
+      "meaning_ar": "إنصافاً للحكومة، ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u06/c20.opus",
+      "image": null,
+      "examples": [
+        "To be fair to the government, the money was limited."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c21",
+      "text_en": "That depends on how it's implemented.",
+      "meaning_ar": "يعتمد ذلك على طريقة التنفيذ.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u06/c21.opus",
+      "image": null,
+      "examples": [
+        "Will it work? That depends on how it's implemented."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c22",
+      "text_en": "Let me rephrase the question.",
+      "meaning_ar": "دعني أعيد صياغة السؤال.",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u06/c22.opus",
+      "image": null,
+      "examples": [
+        "Let me rephrase the question: who pays?"
+      ]
+    },
+    {
+      "id": "c1_1.u06.c23",
+      "text_en": "by the same token",
+      "meaning_ar": "وبالمنطق نفسه",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u06/c23.opus",
+      "image": null,
+      "examples": [
+        "Rich families pay more tax; by the same token, they use more services."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c24",
+      "text_en": "the elephant in the room",
+      "meaning_ar": "المشكلة الواضحة التي يتجاهلها الجميع",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u06/c24.opus",
+      "image": null,
+      "examples": [
+        "The elephant in the room is corruption."
+      ]
+    },
+    {
+      "id": "c1_1.u06.c25",
+      "text_en": "If I may add something, ...",
+      "meaning_ar": "إن سمحتم أن أضيف شيئاً، ...",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u06/c25.opus",
+      "image": null,
+      "examples": [
+        "If I may add something, teachers weren't consulted."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "c1_1.u06.t1",
+      "title_ar": "دعم الخبز",
+      "audio": "audio/c1_1/u06/t1.opus",
+      "durationSec": 125,
+      "transcript": "Reporter: The government has announced the introduction of a new bread subsidy from next month. Public opinion is divided. Supporters argue that it will protect the most vulnerable families at a time of high prices. Critics maintain that a one-size-fits-all approach wastes money on families who don't need it, and they want the subsidy to be means-tested.\nReporter: Dr Sami, from a policy point of view, is this a good idea?\nSami: In the short run, it will certainly help. There's broad agreement that hunger is the most urgent problem. In the long run, though, it depends on how it's implemented. Subsidies can have a knock-on effect on bakeries, who may reduce quality to keep costs down.\nReporter: It has been claimed that similar schemes failed in the past.\nSami: To be fair to the government, those schemes were badly designed. This one is being piloted in two cities first, which is sensible. But the elephant in the room is distribution: if the bread doesn't reach the camps, the policy has failed, whatever the numbers say.",
+      "targetChunkIds": [
+        "c1_1.u06.c01",
+        "c1_1.u06.c02",
+        "c1_1.u06.c03",
+        "c1_1.u06.c04",
+        "c1_1.u06.c08",
+        "c1_1.u06.c09",
+        "c1_1.u06.c10",
+        "c1_1.u06.c11",
+        "c1_1.u06.c14",
+        "c1_1.u06.c16",
+        "c1_1.u06.c18",
+        "c1_1.u06.c20",
+        "c1_1.u06.c24"
+      ],
+      "questions": [
+        {
+          "q": "What do critics want instead?",
+          "options": [
+            "Higher bread prices",
+            "No support at all",
+            "Support that is means-tested"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What knock-on effect worries Dr Sami?",
+          "options": [
+            "Farmers will stop growing wheat.",
+            "People will eat less bread.",
+            "Bakeries may reduce quality to cut costs."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is 'the elephant in the room'?",
+          "options": [
+            "The cost of the pilot",
+            "Whether the bread actually reaches the camps",
+            "The bakers' salaries"
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "subsidy",
+          "ar": "دعم حكومي للأسعار"
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u06.t2",
+      "title_ar": "المدرسة الصيفية الإلزامية",
+      "audio": "audio/c1_1/u06/t2.opus",
+      "durationSec": 125,
+      "transcript": "Huda: The ministry's plan is clear: compulsory summer school for every child who failed maths. The aim is a reduction in the gap that opened during the war.\nKarim: If I may add something, the aim is excellent. What's the evidence for summer school working, though?\nHuda: The pilot last year showed a 15% improvement. It's hard to say for certain whether that will repeat on a larger scale.\nKarim: And what about the unintended side effects? Children who failed are often the ones working to help their families in summer. The burden falls on the poorest homes.\nHuda: That's a fair point. By the same token, those are the children who need the extra lessons most.\nKarim: Let me rephrase the question: is the problem the children, or the implementation of the normal school year?\nHuda: Both, probably. Large classes, no electricity, no books. Summer school won't fix that.\nKarim: So it's a bandage, not a cure.\nHuda: A bandage is better than nothing. But you're right that we need a bigger plan.",
+      "targetChunkIds": [
+        "c1_1.u06.c05",
+        "c1_1.u06.c06",
+        "c1_1.u06.c13",
+        "c1_1.u06.c15",
+        "c1_1.u06.c17",
+        "c1_1.u06.c22",
+        "c1_1.u06.c23",
+        "c1_1.u06.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why might the poorest homes suffer from summer school?",
+          "options": [
+            "They can't pay the fees.",
+            "Their children often work in summer to help the family.",
+            "The schools are far away."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Karim's rephrased question suggest?",
+          "options": [
+            "Teachers are lazy.",
+            "Children don't want to learn.",
+            "The real problem may be the normal school year."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does 'a bandage, not a cure' mean here?",
+          "options": [
+            "It helps for now but doesn't fix the cause.",
+            "It's a medical programme.",
+            "It will fail completely."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u06.t3",
+      "title_ar": "تقرير: تجربة الدخل الأساسي في قرية",
+      "audio": "audio/c1_1/u06/t3.opus",
+      "durationSec": 95,
+      "transcript": "Reporter: For the past two years, every adult in a small village in the south has received a fixed monthly payment of 300 shekels, with no conditions attached. The scheme, funded by an international charity, was piloted to test an idea that has divided economists for decades: what happens when people are simply given money?\nReporter: Supporters argue that unconditional payments respect people's dignity and let families decide what they need most. Critics maintain that free money discourages work and that targeted, means-tested help would reach the most vulnerable more efficiently.\nReporter: So what does the evidence show? The final report, published this week, is cautious but positive. There has been a reduction in child hunger of almost a third, and school attendance has risen. Contrary to what many expected, the number of people working did not fall. In fact, it rose slightly, because some families used the money to start small businesses, such as bakeries, sewing workshops and chicken farms.\nReporter: There were unintended side effects too. Rents in the village went up, as relatives moved in from nearby towns. And the scheme had a knock-on effect on local shops, which raised some prices.\nReporter: To be fair to the critics, a single village is a very small sample, and the results may not apply to a city of half a million people. It's hard to say for certain whether the scheme would work on a national scale, or how it could be paid for.\nReporter: Nevertheless, there's broad agreement among the researchers on one point: the implementation of any future scheme should be gradual, and it must be designed with the communities themselves, not for them. A one-size-fits-all approach, they warn, is the surest way to fail.",
+      "targetChunkIds": [
+        "c1_1.u06.c01",
+        "c1_1.u06.c02",
+        "c1_1.u06.c05",
+        "c1_1.u06.c06",
+        "c1_1.u06.c09",
+        "c1_1.u06.c11",
+        "c1_1.u06.c13",
+        "c1_1.u06.c15"
+      ],
+      "questions": [
+        {
+          "q": "What surprised many people about the results?",
+          "options": [
+            "Child hunger increased.",
+            "Employment did not fall; it rose slightly.",
+            "Nobody used the money."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was one unintended side effect?",
+          "options": [
+            "Farmers stopped working.",
+            "Schools closed.",
+            "Rents went up as relatives moved in."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why are the researchers cautious about a national scheme?",
+          "options": [
+            "The scheme failed completely.",
+            "One village is a small sample and funding is unclear.",
+            "The charity stopped paying."
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "unconditional",
+          "ar": "غير مشروط"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c1_1.u06.s1",
+      "persona": "Sami, a radio presenter asking you to explain a new policy",
+      "setting_ar": "برنامج إذاعي عن سياسة حكومية جديدة.",
+      "learnerGoal_ar": "اشرح السياسة وأهدافها، وانقل آراء المؤيدين والمنتقدين بحياد، ثم قيّم آثارها على المدى القصير والبعيد.",
+      "targetChunkIds": [
+        "c1_1.u06.c01",
+        "c1_1.u06.c02",
+        "c1_1.u06.c04",
+        "c1_1.u06.c08",
+        "c1_1.u06.c10",
+        "c1_1.u06.c14",
+        "c1_1.u06.c16"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Out of nowhere, ...",
+          "meaning_ar": "فجأة ومن العدم، ..."
+        },
+        {
+          "text_en": "To cut a long story short, ...",
+          "meaning_ar": "باختصار، ..."
+        },
+        {
+          "text_en": "It all started when ...",
+          "meaning_ar": "بدأ كل شيء عندما ..."
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u06.s2",
+      "persona": "Huda, a ministry official defending a plan",
+      "setting_ar": "مسؤولة تدافع عن خطة تعليمية.",
+      "learnerGoal_ar": "اطلب الدليل، وأثر الآثار الجانبية والفئات الأكثر تأثراً، واقترح تعديلاً عملياً على التنفيذ.",
+      "targetChunkIds": [
+        "c1_1.u06.c19",
+        "c1_1.u06.c13",
+        "c1_1.u06.c09",
+        "c1_1.u06.c17",
+        "c1_1.u06.c18",
+        "c1_1.u06.c21",
+        "c1_1.u06.c25"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Just because we can doesn't mean we should.",
+          "meaning_ar": "ليس كل ما نستطيعه ينبغي أن نفعله."
+        },
+        {
+          "text_en": "to make a long story even longer",
+          "meaning_ar": "إن أطلتُ القصة أكثر"
+        },
+        {
+          "text_en": "You'll never guess what happened next.",
+          "meaning_ar": "لن تخمّن ما حدث بعد ذلك."
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u06.s3",
+      "persona": "Rami, a neighbour who believes every rumour about the government",
+      "setting_ar": "جارك يكرر إشاعات عن قرار حكومي.",
+      "learnerGoal_ar": "فرّق بين ما زُعم وما ثبت، وكن منصفاً، وأشر إلى المشكلة الحقيقية التي يتجاهلها الجميع.",
+      "targetChunkIds": [
+        "c1_1.u06.c03",
+        "c1_1.u06.c15",
+        "c1_1.u06.c20",
+        "c1_1.u06.c24",
+        "c1_1.u06.c22",
+        "c1_1.u06.c23",
+        "c1_1.u06.c11",
+        "c1_1.u06.c12",
+        "c1_1.u06.c05",
+        "c1_1.u06.c06",
+        "c1_1.u06.c07"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "You'll never guess what happened next.",
+          "meaning_ar": "لن تخمّن ما حدث بعد ذلك."
+        },
+        {
+          "text_en": "What stands out is ...",
+          "meaning_ar": "اللافت هو ..."
+        },
+        {
+          "text_en": "As luck would have it, ...",
+          "meaning_ar": "ولحسن الحظ، ..."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1_1.u06.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_1.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u06.c01",
+            "c1_1.u06.c02",
+            "c1_1.u06.c03",
+            "c1_1.u06.c04",
+            "c1_1.u06.c08"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_1.u06.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a public policy that affects your family.",
+            "What do supporters argue?",
+            "What do critics maintain?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_1.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u06.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u06.c09",
+            "c1_1.u06.c10",
+            "c1_1.u06.c11",
+            "c1_1.u06.c14",
+            "c1_1.u06.c16"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Should education be free at every level?",
+            "Who would the burden fall on?",
+            "In the long run, what would happen?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u06.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_1.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u06.c18",
+            "c1_1.u06.c20",
+            "c1_1.u06.c24",
+            "c1_1.u06.c05",
+            "c1_1.u06.c06"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_1.u06.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Should help for families be means-tested?",
+            "What are the risks of a one-size-fits-all approach?",
+            "How would you implement it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_1.u06.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u06.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u06.c13",
+            "c1_1.u06.c15",
+            "c1_1.u06.c17",
+            "c1_1.u06.c22",
+            "c1_1.u06.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a law that had unintended side effects.",
+            "What was the evidence?",
+            "How could it have been designed better?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u06.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Explain a public decision that affects your community: what it is, why it was made, who benefits, who pays, and what you think should change."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "If you were a minister for one day, what would you change first?",
+            "How would you pilot it?",
+            "What's the elephant in the room?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u06.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u06.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u06.c25",
+            "c1_1.u06.c07",
+            "c1_1.u06.c12",
+            "c1_1.u06.c19",
+            "c1_1.u06.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is it possible to be completely neutral when discussing politics?",
+            "How do you try?",
+            "What makes it hard?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "c1_1.u06.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "c1_1.u06.task",
+    "type": "final",
+    "prompt_ar": "مؤسسة دولية تسألك في مقابلة مسجّلة عن أثر سياسة توزيع المساعدات في منطقتك. اشرح السياسة بلغة رسمية موضوعية، وانقل آراء الأطراف بحياد، وتحدث عن آثارها المقصودة وغير المقصودة على المدى القصير والبعيد، ثم قدّم توصيتين قابلتين للتنفيذ.",
+    "prompt_en": "In a recorded interview, an international organisation asks you about the effects of the aid distribution policy in your area. Explain the policy in formal, objective language, report the different parties' views neutrally, discuss its intended and unintended effects in the short and long run, then give two practical recommendations.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "c1_1.u06.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "رأي شخصي عاطفي دون شرح.",
+            "2": "شرح بسيط مع رأي واحد.",
+            "3": "شرح موضوعي ونقل محايد وتقييم للآثار وتوصيات.",
+            "4": "شرح رسمي دقيق بالأسماء المشتقة، ونقل محايد متوازن، وتحليل للآثار المتسلسلة، وتوصيات محددة وواقعية."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "تردد واضح في الأفكار المجردة.",
+            "2": "كلام متصل مع بحث ظاهر عن الكلمات.",
+            "3": "كلام متدفق في معظمه مع إعادة صياغة سلسة.",
+            "4": "كلام طبيعي متدفق، يعيد الصياغة دون أن يشعر السامع، ويوظّف التوقف للتأثير."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متكررة في التراكيب المعقدة.",
+            "2": "التراكيب المعقدة صحيحة أحياناً.",
+            "3": "تحكّم جيد مع أخطاء نادرة في التحفّظ والتقديم والتأخير.",
+            "4": "دقة عالية في التراكيب والمفردات، والأخطاء نادرة ويصححها بنفسه."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "يجيب دون أن يبني على كلام غيره.",
+            "2": "يبني على كلام غيره بعبارات عامة.",
+            "3": "يدير الحوار ويلتقط المعنى الضمني ويرد عليه.",
+            "4": "يقود الحوار بمرونة: يلطّف ويضغط ويلخّص ويوجّه حسب الموقف والجمهور."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "اللغة الرسمية تفضّل الأسماء على الأفعال: The introduction of the tax led to... بدل They introduced the tax and.... وأفعال النقل (argue, maintain, claim) تحفظ حيادك، لاحظ أن claim توحي بالشك في الادعاء."
+}

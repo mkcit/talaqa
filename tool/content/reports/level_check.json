@@ -3000,7 +3000,7 @@
     },
     {
      "id": "b1_2.u03.t2",
-     "tokens": 153,
+     "tokens": 152,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -3148,7 +3148,7 @@
     },
     {
      "id": "b1_2.u07.t1",
-     "tokens": 119,
+     "tokens": 118,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -4391,6 +4391,1155 @@
     ],
     [
      "intercultural",
+     1
+    ]
+   ]
+  },
+  "c1_1": {
+   "texts": [
+    {
+     "id": "c1_1.u01.t1",
+     "tokens": 188,
+     "coverage": 0.984,
+     "coverage_taught": 0.989,
+     "untaught": [
+      "apps",
+      "locker"
+     ],
+     "above": [],
+     "unknown": [
+      "apps",
+      "crux",
+      "locker"
+     ]
+    },
+    {
+     "id": "c1_1.u01.t2",
+     "tokens": 171,
+     "coverage": 0.994,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "inclined"
+     ]
+    },
+    {
+     "id": "c1_1.u01.t3",
+     "tokens": 292,
+     "coverage": 0.993,
+     "coverage_taught": 0.993,
+     "untaught": [
+      "overconfident",
+      "paradoxically"
+     ],
+     "above": [
+      "paradoxically"
+     ],
+     "unknown": [
+      "overconfident"
+     ]
+    },
+    {
+     "id": "c1_1.u02.t1",
+     "tokens": 168,
+     "coverage": 0.982,
+     "coverage_taught": 0.982,
+     "untaught": [
+      "app",
+      "fifteenth"
+     ],
+     "above": [],
+     "unknown": [
+      "app",
+      "fifteenth"
+     ]
+    },
+    {
+     "id": "c1_1.u02.t2",
+     "tokens": 182,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "c1_1.u02.t3",
+     "tokens": 266,
+     "coverage": 1.0,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": []
+    },
+    {
+     "id": "c1_1.u03.t1",
+     "tokens": 170,
+     "coverage": 0.982,
+     "coverage_taught": 0.982,
+     "untaught": [
+      "healthily",
+      "wholemeal"
+     ],
+     "above": [],
+     "unknown": [
+      "healthily",
+      "wholemeal"
+     ]
+    },
+    {
+     "id": "c1_1.u03.t2",
+     "tokens": 170,
+     "coverage": 0.982,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "correlation",
+      "skewed"
+     ],
+     "unknown": [
+      "causation"
+     ]
+    },
+    {
+     "id": "c1_1.u03.t3",
+     "tokens": 263,
+     "coverage": 0.977,
+     "coverage_taught": 0.985,
+     "untaught": [
+      "cannot",
+      "freelance",
+      "ministry",
+      "unpaid"
+     ],
+     "above": [
+      "fluctuated",
+      "skewed"
+     ],
+     "unknown": [
+      "cannot",
+      "freelance",
+      "ministry",
+      "unpaid"
+     ]
+    },
+    {
+     "id": "c1_1.u04.t1",
+     "tokens": 183,
+     "coverage": 0.989,
+     "coverage_taught": 0.995,
+     "untaught": [
+      "untouched"
+     ],
+     "above": [],
+     "unknown": [
+      "nick",
+      "untouched"
+     ]
+    },
+    {
+     "id": "c1_1.u04.t2",
+     "tokens": 180,
+     "coverage": 0.994,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "hindsight"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "c1_1.u04.t3",
+     "tokens": 293,
+     "coverage": 0.99,
+     "coverage_taught": 0.993,
+     "untaught": [
+      "bonnet",
+      "redrawing"
+     ],
+     "above": [
+      "hindsight"
+     ],
+     "unknown": [
+      "bonnet",
+      "redrawing"
+     ]
+    },
+    {
+     "id": "c1_1.u05.t1",
+     "tokens": 183,
+     "coverage": 0.978,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "accountable",
+      "advocate",
+      "err",
+      "slippery"
+     ]
+    },
+    {
+     "id": "c1_1.u05.t2",
+     "tokens": 185,
+     "coverage": 0.984,
+     "coverage_taught": 0.995,
+     "untaught": [
+      "fairness"
+     ],
+     "above": [],
+     "unknown": [
+      "accountable",
+      "fairness",
+      "unintended"
+     ]
+    },
+    {
+     "id": "c1_1.u05.t3",
+     "tokens": 297,
+     "coverage": 0.99,
+     "coverage_taught": 0.997,
+     "untaught": [
+      "billboard"
+     ],
+     "above": [],
+     "unknown": [
+      "advocate",
+      "billboard",
+      "err"
+     ]
+    },
+    {
+     "id": "c1_1.u06.t1",
+     "tokens": 178,
+     "coverage": 0.978,
+     "coverage_taught": 0.983,
+     "untaught": [
+      "subsidies",
+      "subsidy"
+     ],
+     "above": [
+      "subsidies",
+      "subsidy"
+     ],
+     "unknown": [
+      "vulnerable"
+     ]
+    },
+    {
+     "id": "c1_1.u06.t2",
+     "tokens": 171,
+     "coverage": 0.971,
+     "coverage_taught": 0.994,
+     "untaught": [
+      "ministry"
+     ],
+     "above": [],
+     "unknown": [
+      "implementation",
+      "ministry",
+      "rephrase",
+      "token",
+      "unintended"
+     ]
+    },
+    {
+     "id": "c1_1.u06.t3",
+     "tokens": 289,
+     "coverage": 0.983,
+     "coverage_taught": 0.993,
+     "untaught": [
+      "efficiently",
+      "unconditional"
+     ],
+     "above": [],
+     "unknown": [
+      "efficiently",
+      "implementation",
+      "unconditional",
+      "unintended",
+      "vulnerable"
+     ]
+    },
+    {
+     "id": "c1_1.u07.t1",
+     "tokens": 174,
+     "coverage": 0.994,
+     "coverage_taught": 0.994,
+     "untaught": [
+      "overlong"
+     ],
+     "above": [],
+     "unknown": [
+      "overlong"
+     ]
+    },
+    {
+     "id": "c1_1.u07.t2",
+     "tokens": 176,
+     "coverage": 0.994,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "overrated"
+     ]
+    },
+    {
+     "id": "c1_1.u07.t3",
+     "tokens": 290,
+     "coverage": 0.979,
+     "coverage_taught": 0.979,
+     "untaught": [
+      "layout",
+      "overcrowded",
+      "restraint",
+      "standout",
+      "windowsill"
+     ],
+     "above": [],
+     "unknown": [
+      "layout",
+      "overcrowded",
+      "restraint",
+      "standout",
+      "windowsill"
+     ]
+    },
+    {
+     "id": "c1_1.u08.t1",
+     "tokens": 179,
+     "coverage": 0.994,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "thrive"
+     ]
+    },
+    {
+     "id": "c1_1.u08.t2",
+     "tokens": 191,
+     "coverage": 0.995,
+     "coverage_taught": 0.995,
+     "untaught": [
+      "prioritise"
+     ],
+     "above": [],
+     "unknown": [
+      "prioritise"
+     ]
+    },
+    {
+     "id": "c1_1.u08.t3",
+     "tokens": 296,
+     "coverage": 0.99,
+     "coverage_taught": 0.99,
+     "untaught": [
+      "displacement",
+      "fourth",
+      "maturity"
+     ],
+     "above": [],
+     "unknown": [
+      "displacement",
+      "fourth",
+      "maturity"
+     ]
+    }
+   ],
+   "chunks_above": [
+    {
+     "id": "c1_1.u03.c05",
+     "text": "fluctuated between ... and ...",
+     "level": "C2",
+     "words": [
+      "fluctuated"
+     ]
+    },
+    {
+     "id": "c1_1.u03.c11",
+     "text": "correlation, not causation",
+     "level": "C2",
+     "words": [
+      "correlation"
+     ]
+    },
+    {
+     "id": "c1_1.u03.c18",
+     "text": "The data is skewed by ...",
+     "level": "C2",
+     "words": [
+      "skewed"
+     ]
+    },
+    {
+     "id": "c1_1.u04.c15",
+     "text": "In hindsight, ...",
+     "level": "C2",
+     "words": [
+      "hindsight"
+     ]
+    }
+   ],
+   "words_above": [
+    [
+     "skewed",
+     2
+    ],
+    [
+     "hindsight",
+     2
+    ],
+    [
+     "subsidy",
+     2
+    ],
+    [
+     "paradoxically",
+     1
+    ],
+    [
+     "correlation",
+     1
+    ],
+    [
+     "fluctuated",
+     1
+    ],
+    [
+     "subsidies",
+     1
+    ]
+   ],
+   "unknown": [
+    [
+     "unintended",
+     3
+    ],
+    [
+     "app",
+     2
+    ],
+    [
+     "wholemeal",
+     2
+    ],
+    [
+     "ministry",
+     2
+    ],
+    [
+     "advocate",
+     2
+    ],
+    [
+     "accountable",
+     2
+    ],
+    [
+     "err",
+     2
+    ],
+    [
+     "vulnerable",
+     2
+    ],
+    [
+     "implementation",
+     2
+    ],
+    [
+     "overcrowded",
+     2
+    ],
+    [
+     "apps",
+     1
+    ],
+    [
+     "locker",
+     1
+    ],
+    [
+     "crux",
+     1
+    ],
+    [
+     "inclined",
+     1
+    ],
+    [
+     "overconfident",
+     1
+    ],
+    [
+     "fifteenth",
+     1
+    ],
+    [
+     "healthily",
+     1
+    ],
+    [
+     "causation",
+     1
+    ],
+    [
+     "unpaid",
+     1
+    ],
+    [
+     "cannot",
+     1
+    ],
+    [
+     "freelance",
+     1
+    ],
+    [
+     "nick",
+     1
+    ],
+    [
+     "untouched",
+     1
+    ],
+    [
+     "bonnet",
+     1
+    ],
+    [
+     "redrawing",
+     1
+    ],
+    [
+     "slippery",
+     1
+    ],
+    [
+     "fairness",
+     1
+    ],
+    [
+     "billboard",
+     1
+    ],
+    [
+     "token",
+     1
+    ],
+    [
+     "rephrase",
+     1
+    ],
+    [
+     "unconditional",
+     1
+    ],
+    [
+     "efficiently",
+     1
+    ],
+    [
+     "overlong",
+     1
+    ],
+    [
+     "overrated",
+     1
+    ],
+    [
+     "windowsill",
+     1
+    ],
+    [
+     "restraint",
+     1
+    ],
+    [
+     "standout",
+     1
+    ],
+    [
+     "layout",
+     1
+    ],
+    [
+     "thrive",
+     1
+    ],
+    [
+     "prioritise",
+     1
+    ],
+    [
+     "maturity",
+     1
+    ],
+    [
+     "fourth",
+     1
+    ],
+    [
+     "displacement",
+     1
+    ]
+   ]
+  },
+  "c1_2": {
+   "texts": [
+    {
+     "id": "c1_2.u01.t1",
+     "tokens": 174,
+     "coverage": 0.994,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "mildly"
+     ]
+    },
+    {
+     "id": "c1_2.u01.t2",
+     "tokens": 185,
+     "coverage": 0.989,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "pinch",
+      "understatement"
+     ]
+    },
+    {
+     "id": "c1_2.u01.t3",
+     "tokens": 285,
+     "coverage": 0.986,
+     "coverage_taught": 0.996,
+     "untaught": [
+      "clarity"
+     ],
+     "above": [],
+     "unknown": [
+      "clarity",
+      "mildly",
+      "understatement"
+     ]
+    },
+    {
+     "id": "c1_2.u02.t1",
+     "tokens": 180,
+     "coverage": 0.978,
+     "coverage_taught": 0.983,
+     "untaught": [
+      "generator"
+     ],
+     "above": [],
+     "unknown": [
+      "frustrating",
+      "generator"
+     ]
+    },
+    {
+     "id": "c1_2.u02.t2",
+     "tokens": 187,
+     "coverage": 0.989,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "halfway",
+      "hatchet"
+     ]
+    },
+    {
+     "id": "c1_2.u02.t3",
+     "tokens": 284,
+     "coverage": 0.996,
+     "coverage_taught": 0.996,
+     "untaught": [
+      "mediating"
+     ],
+     "above": [
+      "mediating"
+     ],
+     "unknown": []
+    },
+    {
+     "id": "c1_2.u03.t1",
+     "tokens": 179,
+     "coverage": 0.983,
+     "coverage_taught": 0.989,
+     "untaught": [
+      "ministry"
+     ],
+     "above": [],
+     "unknown": [
+      "chatty",
+      "ministry"
+     ]
+    },
+    {
+     "id": "c1_2.u03.t2",
+     "tokens": 172,
+     "coverage": 0.988,
+     "coverage_taught": 0.994,
+     "untaught": [
+      "regulatory"
+     ],
+     "above": [
+      "regulatory"
+     ],
+     "unknown": [
+      "rephrase"
+     ]
+    },
+    {
+     "id": "c1_2.u03.t3",
+     "tokens": 276,
+     "coverage": 0.986,
+     "coverage_taught": 0.986,
+     "untaught": [
+      "esteemed",
+      "humbly",
+      "ministry",
+      "tenth"
+     ],
+     "above": [],
+     "unknown": [
+      "esteemed",
+      "humbly",
+      "ministry",
+      "tenth"
+     ]
+    },
+    {
+     "id": "c1_2.u04.t1",
+     "tokens": 179,
+     "coverage": 0.994,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "according"
+     ]
+    },
+    {
+     "id": "c1_2.u04.t2",
+     "tokens": 178,
+     "coverage": 0.983,
+     "coverage_taught": 0.983,
+     "untaught": [
+      "archaeology",
+      "empires"
+     ],
+     "above": [],
+     "unknown": [
+      "archaeology",
+      "empires"
+     ]
+    },
+    {
+     "id": "c1_2.u04.t3",
+     "tokens": 292,
+     "coverage": 0.983,
+     "coverage_taught": 0.983,
+     "untaught": [
+      "archive",
+      "donors",
+      "founder"
+     ],
+     "above": [],
+     "unknown": [
+      "archive",
+      "donors",
+      "founder"
+     ]
+    },
+    {
+     "id": "c1_2.u05.t1",
+     "tokens": 185,
+     "coverage": 0.984,
+     "coverage_taught": 0.995,
+     "untaught": [
+      "technicians"
+     ],
+     "above": [],
+     "unknown": [
+      "ownership",
+      "ripple",
+      "technicians"
+     ]
+    },
+    {
+     "id": "c1_2.u05.t2",
+     "tokens": 169,
+     "coverage": 0.994,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "empower"
+     ]
+    },
+    {
+     "id": "c1_2.u05.t3",
+     "tokens": 282,
+     "coverage": 0.972,
+     "coverage_taught": 0.979,
+     "untaught": [
+      "dependence",
+      "dependency",
+      "donor",
+      "donors",
+      "technicians"
+     ],
+     "above": [],
+     "unknown": [
+      "dependence",
+      "dependency",
+      "donor",
+      "donors",
+      "ownership",
+      "technicians"
+     ]
+    },
+    {
+     "id": "c1_2.u06.t1",
+     "tokens": 192,
+     "coverage": 0.99,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "autopilot"
+     ],
+     "unknown": [
+      "gratification"
+     ]
+    },
+    {
+     "id": "c1_2.u06.t2",
+     "tokens": 185,
+     "coverage": 0.984,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "counterintuitive",
+      "gut"
+     ]
+    },
+    {
+     "id": "c1_2.u06.t3",
+     "tokens": 305,
+     "coverage": 0.987,
+     "coverage_taught": 0.993,
+     "untaught": [
+      "willpower"
+     ],
+     "above": [
+      "autopilot"
+     ],
+     "unknown": [
+      "gratification",
+      "willpower"
+     ]
+    },
+    {
+     "id": "c1_2.u07.t1",
+     "tokens": 182,
+     "coverage": 0.995,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "advocate"
+     ]
+    },
+    {
+     "id": "c1_2.u07.t2",
+     "tokens": 190,
+     "coverage": 0.968,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [
+      "echo"
+     ],
+     "unknown": [
+      "bathwater",
+      "chamber",
+      "reportedly",
+      "viral"
+     ]
+    },
+    {
+     "id": "c1_2.u07.t3",
+     "tokens": 294,
+     "coverage": 0.98,
+     "coverage_taught": 0.997,
+     "untaught": [
+      "algorithms"
+     ],
+     "above": [
+      "echo"
+     ],
+     "unknown": [
+      "algorithms",
+      "chamber",
+      "sensationalise",
+      "viral"
+     ]
+    },
+    {
+     "id": "c1_2.u08.t1",
+     "tokens": 190,
+     "coverage": 0.989,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "odds",
+      "yourselves"
+     ]
+    },
+    {
+     "id": "c1_2.u08.t2",
+     "tokens": 194,
+     "coverage": 0.995,
+     "coverage_taught": 1.0,
+     "untaught": [],
+     "above": [],
+     "unknown": [
+      "chord"
+     ]
+    },
+    {
+     "id": "c1_2.u08.t3",
+     "tokens": 283,
+     "coverage": 0.986,
+     "coverage_taught": 0.993,
+     "untaught": [
+      "candlelight",
+      "congratulations"
+     ],
+     "above": [],
+     "unknown": [
+      "candlelight",
+      "congratulations",
+      "odds",
+      "yourselves"
+     ]
+    }
+   ],
+   "chunks_above": [
+    {
+     "id": "c1_2.u06.c10",
+     "text": "on autopilot",
+     "level": "C2",
+     "words": [
+      "autopilot"
+     ]
+    },
+    {
+     "id": "c1_2.u07.c11",
+     "text": "an echo chamber",
+     "level": "C2",
+     "words": [
+      "echo"
+     ]
+    }
+   ],
+   "words_above": [
+    [
+     "autopilot",
+     2
+    ],
+    [
+     "echo",
+     2
+    ],
+    [
+     "mediating",
+     1
+    ],
+    [
+     "regulatory",
+     1
+    ]
+   ],
+   "unknown": [
+    [
+     "viral",
+     4
+    ],
+    [
+     "understatement",
+     3
+    ],
+    [
+     "generator",
+     3
+    ],
+    [
+     "ministry",
+     3
+    ],
+    [
+     "archive",
+     3
+    ],
+    [
+     "ownership",
+     3
+    ],
+    [
+     "mildly",
+     2
+    ],
+    [
+     "empires",
+     2
+    ],
+    [
+     "donors",
+     2
+    ],
+    [
+     "technicians",
+     2
+    ],
+    [
+     "dependence",
+     2
+    ],
+    [
+     "gratification",
+     2
+    ],
+    [
+     "gut",
+     2
+    ],
+    [
+     "willpower",
+     2
+    ],
+    [
+     "chamber",
+     2
+    ],
+    [
+     "odds",
+     2
+    ],
+    [
+     "yourselves",
+     2
+    ],
+    [
+     "pinch",
+     1
+    ],
+    [
+     "clarity",
+     1
+    ],
+    [
+     "frustrating",
+     1
+    ],
+    [
+     "halfway",
+     1
+    ],
+    [
+     "hatchet",
+     1
+    ],
+    [
+     "chatty",
+     1
+    ],
+    [
+     "rephrase",
+     1
+    ],
+    [
+     "humbly",
+     1
+    ],
+    [
+     "esteemed",
+     1
+    ],
+    [
+     "tenth",
+     1
+    ],
+    [
+     "according",
+     1
+    ],
+    [
+     "archaeology",
+     1
+    ],
+    [
+     "founder",
+     1
+    ],
+    [
+     "ripple",
+     1
+    ],
+    [
+     "empower",
+     1
+    ],
+    [
+     "dependency",
+     1
+    ],
+    [
+     "donor",
+     1
+    ],
+    [
+     "counterintuitive",
+     1
+    ],
+    [
+     "advocate",
+     1
+    ],
+    [
+     "reportedly",
+     1
+    ],
+    [
+     "bathwater",
+     1
+    ],
+    [
+     "algorithms",
+     1
+    ],
+    [
+     "sensationalise",
+     1
+    ],
+    [
+     "chord",
+     1
+    ],
+    [
+     "candlelight",
+     1
+    ],
+    [
+     "congratulations",
      1
     ]
    ]

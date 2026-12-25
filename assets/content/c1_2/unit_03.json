@@ -1,0 +1,963 @@
+{
+  "schemaVersion": 1,
+  "id": "c1_2.u03",
+  "stageId": "c1_2",
+  "order": 3,
+  "topic_ar": "تكييف الأسلوب",
+  "goals_ar": [
+    "أنتقل بين الأسلوب الرسمي وغير الرسمي حسب الموقف",
+    "أختار المفردات المناسبة لكل جمهور",
+    "أعيد صياغة الرسالة نفسها لثلاثة جماهير مختلفة"
+  ],
+  "patterns": [
+    {
+      "id": "c1_2.u03.p1",
+      "name_ar": "الرسمي مقابل العادي",
+      "formula": "get → obtain · ask for → request · find out → ascertain · sorry → we regret",
+      "explanation_ar": "الأسلوب الرسمي يفضّل الكلمة اللاتينية الأصل والمبني للمجهول، والعادي يفضّل الأفعال المركّبة والضمائر المباشرة.",
+      "examples": [
+        "We regret to inform you that the event has been postponed.",
+        "Sorry, guys, the party's off.",
+        "Further details will be provided in due course."
+      ]
+    },
+    {
+      "id": "c1_2.u03.p2",
+      "name_ar": "تليين الرسمي وتقريب البعيد",
+      "formula": "I was wondering whether ... · Would it be possible to ...? · Just a quick note to say ...",
+      "explanation_ar": "بين الجاف جداً والعامي جداً منطقة وسطى مهذبة وودودة، وهي الأنسب لأغلب الرسائل المهنية.",
+      "examples": [
+        "I was wondering whether you might have time to meet.",
+        "Would it be possible to send the file by Monday?",
+        "Just a quick note to say thank you."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1_2.u03.c01",
+      "text_en": "We regret to inform you that ...",
+      "meaning_ar": "يؤسفنا إبلاغكم أن ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u03/c01.opus",
+      "image": null,
+      "examples": [
+        "We regret to inform you that the course has been cancelled."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c02",
+      "text_en": "I was wondering whether ...",
+      "meaning_ar": "كنت أتساءل إن كان ...",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u03/c02.opus",
+      "image": null,
+      "examples": [
+        "I was wondering whether you could help me."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c03",
+      "text_en": "Would it be possible to ...?",
+      "meaning_ar": "هل من الممكن أن ...؟",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u03/c03.opus",
+      "image": null,
+      "examples": [
+        "Would it be possible to change the date?"
+      ]
+    },
+    {
+      "id": "c1_2.u03.c04",
+      "text_en": "Just a quick note to say ...",
+      "meaning_ar": "مجرد ملاحظة سريعة لأقول ...",
+      "function": "greeting",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u03/c04.opus",
+      "image": null,
+      "examples": [
+        "Just a quick note to say I've arrived safely."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c05",
+      "text_en": "in due course",
+      "meaning_ar": "في الوقت المناسب",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u03/c05.opus",
+      "image": null,
+      "examples": [
+        "You will be contacted in due course."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c06",
+      "text_en": "Please do not hesitate to contact us.",
+      "meaning_ar": "لا تتردد في التواصل معنا.",
+      "function": "closing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u03/c06.opus",
+      "image": null,
+      "examples": [
+        "If you have any questions, please do not hesitate to contact us."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c07",
+      "text_en": "Further to our conversation, ...",
+      "meaning_ar": "إلحاقاً بحديثنا، ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u03/c07.opus",
+      "image": null,
+      "examples": [
+        "Further to our conversation, I attach the report."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c08",
+      "text_en": "to obtain",
+      "meaning_ar": "يحصل على (رسمي)",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u03/c08.opus",
+      "image": null,
+      "examples": [
+        "Visitors must obtain a permit."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c09",
+      "text_en": "to request",
+      "meaning_ar": "يطلب (رسمي)",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u03/c09.opus",
+      "image": null,
+      "examples": [
+        "I am writing to request a meeting."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c10",
+      "text_en": "Ladies and gentlemen, ...",
+      "meaning_ar": "سيداتي سادتي، ...",
+      "function": "greeting",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u03/c10.opus",
+      "image": null,
+      "examples": [
+        "Ladies and gentlemen, welcome."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c11",
+      "text_en": "Hey, guess what?",
+      "meaning_ar": "هيه، خمّن ماذا؟",
+      "function": "greeting",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u03/c11.opus",
+      "image": null,
+      "examples": [
+        "Hey, guess what? I got the job!"
+      ]
+    },
+    {
+      "id": "c1_2.u03.c12",
+      "text_en": "No worries.",
+      "meaning_ar": "لا مشكلة.",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u03/c12.opus",
+      "image": null,
+      "examples": [
+        "You're late? No worries."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c13",
+      "text_en": "It's no big deal.",
+      "meaning_ar": "ليس أمراً مهماً.",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u03/c13.opus",
+      "image": null,
+      "examples": [
+        "You forgot? It's no big deal."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c14",
+      "text_en": "I'd be grateful if you could ...",
+      "meaning_ar": "سأكون ممتناً لو ...",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u03/c14.opus",
+      "image": null,
+      "examples": [
+        "I'd be grateful if you could reply by Friday."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c15",
+      "text_en": "Thanks a million!",
+      "meaning_ar": "ألف شكر!",
+      "function": "closing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u03/c15.opus",
+      "image": null,
+      "examples": [
+        "You fixed it? Thanks a million!"
+      ]
+    },
+    {
+      "id": "c1_2.u03.c16",
+      "text_en": "We apologise for any inconvenience.",
+      "meaning_ar": "نعتذر عن أي إزعاج.",
+      "function": "closing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u03/c16.opus",
+      "image": null,
+      "examples": [
+        "The road will be closed. We apologise for any inconvenience."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c17",
+      "text_en": "Catch you later.",
+      "meaning_ar": "أراك لاحقاً.",
+      "function": "closing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u03/c17.opus",
+      "image": null,
+      "examples": [
+        "OK, I've got to go. Catch you later."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c18",
+      "text_en": "to tone it down",
+      "meaning_ar": "يخفّف اللهجة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u03/c18.opus",
+      "image": null,
+      "examples": [
+        "Your email sounds angry. Tone it down a bit."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c19",
+      "text_en": "too stiff",
+      "meaning_ar": "جاف ومتكلّف",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u03/c19.opus",
+      "image": null,
+      "examples": [
+        "'Dear Sir' to your cousin? That's too stiff."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c20",
+      "text_en": "too chatty",
+      "meaning_ar": "مسترسل وغير رسمي أكثر من اللازم",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u03/c20.opus",
+      "image": null,
+      "examples": [
+        "For a job application, that's too chatty."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c21",
+      "text_en": "Who's the audience?",
+      "meaning_ar": "من الجمهور؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u03/c21.opus",
+      "image": null,
+      "examples": [
+        "Before you write anything, ask: who's the audience?"
+      ]
+    },
+    {
+      "id": "c1_2.u03.c22",
+      "text_en": "to strike the right tone",
+      "meaning_ar": "يصيب النبرة المناسبة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u03/c22.opus",
+      "image": null,
+      "examples": [
+        "It's hard to strike the right tone in a condolence message."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c23",
+      "text_en": "Let me rephrase that more formally.",
+      "meaning_ar": "دعني أعيد صياغة ذلك بأسلوب أرسم.",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u03/c23.opus",
+      "image": null,
+      "examples": [
+        "'Fix it now' — let me rephrase that more formally."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c24",
+      "text_en": "On behalf of ..., ...",
+      "meaning_ar": "نيابة عن ...، ...",
+      "function": "greeting",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u03/c24.opus",
+      "image": null,
+      "examples": [
+        "On behalf of the school, I'd like to thank you."
+      ]
+    },
+    {
+      "id": "c1_2.u03.c25",
+      "text_en": "I'll get back to you as soon as I can.",
+      "meaning_ar": "سأردّ عليك في أقرب وقت.",
+      "function": "closing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u03/c25.opus",
+      "image": null,
+      "examples": [
+        "I'm in a meeting. I'll get back to you as soon as I can."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "c1_2.u03.t1",
+      "title_ar": "ثلاث رسائل لخبر واحد",
+      "audio": "audio/c1_2/u03/t1.opus",
+      "durationSec": 125,
+      "transcript": "Lina: The trip to Jericho is cancelled because of the road closure, and I have to tell three different groups. Can you help me strike the right tone?\nOmar: Sure. Who's the audience?\nLina: First, the ministry. Then the parents. Then the students' group chat.\nOmar: For the ministry, keep it formal: We regret to inform you that the school trip planned for 12 March has been cancelled due to the closure of the main road. A new date will be proposed in due course.\nLina: That's perfect. For the parents, I wrote, Dear parents, we regret to inform you...\nOmar: That's a bit too stiff for parents. Try: Dear parents, I'm sorry to let you know that Thursday's trip can't go ahead because the road is closed. Your money will be returned next week. Please do not hesitate to contact me with any questions.\nLina: Much better. And the students?\nOmar: Hey everyone! Bad news, the Jericho trip is off because of the road. Don't worry, we'll go another time!\nLina: Ha! Isn't that too chatty?\nOmar: For a group chat of fourteen-year-olds? It's just right.",
+      "targetChunkIds": [
+        "c1_2.u03.c01",
+        "c1_2.u03.c05",
+        "c1_2.u03.c19",
+        "c1_2.u03.c20",
+        "c1_2.u03.c21"
+      ],
+      "questions": [
+        {
+          "q": "Why does Omar think 'Dear parents, we regret to inform you' is wrong?",
+          "options": [
+            "It has a grammar mistake.",
+            "It's too stiff for parents.",
+            "It's too informal."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What extra information does the parents' message include?",
+          "options": [
+            "Their money will be returned next week.",
+            "The bus company's name",
+            "The new trip date"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why is the students' message 'just right'?",
+          "options": [
+            "It's the longest message.",
+            "It's very formal.",
+            "It suits a group chat of teenagers."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u03.t2",
+      "title_ar": "بريد غاضب",
+      "audio": "audio/c1_2/u03/t2.opus",
+      "durationSec": 120,
+      "transcript": "Huda: Can you read this email before I send it? It's to the electricity company.\nSami: I've been waiting for three weeks. Fix my meter now or I'll go to the newspapers. Hmm. You might want to tone it down a bit.\nHuda: But I'm furious!\nSami: I know, and you have every right to be. But angry emails usually go to the bottom of the pile. Let me rephrase that more formally: Further to my call on 3 May, I am writing to request urgent repair of my electricity meter. I would be grateful if you could confirm a date for the visit by Friday.\nHuda: It sounds so polite. Won't they ignore it?\nSami: Polite isn't weak. Add a clear consequence, but calmly: If I do not receive a reply by then, I will have no choice but to contact the regulatory authority.\nHuda: That's stronger than the newspapers, actually.\nSami: Exactly. Formal language can be very firm.\nHuda: Thanks a million. I'll send it now.\nSami: No worries. And send me a quick note when they reply.",
+      "targetChunkIds": [
+        "c1_2.u03.c09",
+        "c1_2.u03.c12",
+        "c1_2.u03.c15",
+        "c1_2.u03.c18",
+        "c1_2.u03.c23"
+      ],
+      "questions": [
+        {
+          "q": "Why does Sami suggest toning down the email?",
+          "options": [
+            "Huda is wrong.",
+            "Angry emails usually get ignored.",
+            "The company is his friend."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What makes the formal version still firm?",
+          "options": [
+            "A clear deadline and a calm consequence",
+            "Capital letters",
+            "A threat to go to the newspapers"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Sami's main message?",
+          "options": [
+            "Formal language can be very firm.",
+            "Never complain by email.",
+            "Always use informal language."
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "regulatory authority",
+          "ar": "الجهة الرقابية"
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u03.t3",
+      "title_ar": "بودكاست: لماذا يبدو بريدك الإلكتروني وقحاً؟",
+      "audio": "audio/c1_2/u03/t3.opus",
+      "durationSec": 94,
+      "transcript": "Host: Welcome back to \"Better English at Work\". Today: why your emails might sound rude, even when you're being perfectly polite in your own language.\nHost: Many learners translate directly. In Arabic, a request like \"Send me the report\" is completely normal between colleagues. In English, especially in British workplaces, it can sound like an order. A native speaker would probably write, \"Would it be possible to send me the report by Thursday?\" or \"I was wondering whether you could send me the report.\" It's longer, but it's not weaker. It simply strikes the right tone.\nHost: The opposite mistake is just as common: being far too stiff. I once received an email from a student that began, \"Respected Sir, I humbly request your esteemed attention.\" It was about borrowing a book. That's like wearing a suit to the beach.\nHost: So how do you find the middle? Ask yourself three questions. Who's the audience? A ministry, a manager, a colleague or a friend? What's the relationship? First email or tenth? And what's at stake? A complaint, a thank-you, or a request for money?\nHost: For most work emails, aim for friendly but professional. Start with \"Hi\" or \"Dear\" plus a first name, get to the point quickly, use \"could\" and \"would\" for requests, and finish with something like \"Thanks in advance\" or \"I'll get back to you as soon as I can.\"\nHost: And save the formal phrases, like \"We regret to inform you\" or \"Further to our conversation\", for official letters, complaints and documents that might be read by people you've never met.\nHost: One last tip: read your email aloud before you send it. If it sounds like something you'd never say to that person's face, rewrite it.",
+      "targetChunkIds": [
+        "c1_2.u03.c02",
+        "c1_2.u03.c03",
+        "c1_2.u03.c07",
+        "c1_2.u03.c19",
+        "c1_2.u03.c21",
+        "c1_2.u03.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why can direct translation from Arabic sound rude in English?",
+          "options": [
+            "Arabic is always more formal.",
+            "English has no polite words.",
+            "A normal request can sound like an order in English."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does the 'suit to the beach' comparison mean?",
+          "options": [
+            "Being far too formal for a simple situation",
+            "Being too casual at work",
+            "Writing emails on holiday"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the host's final tip?",
+          "options": [
+            "Never write emails.",
+            "Read your email aloud before sending it.",
+            "Always use formal phrases."
+          ],
+          "answer": 1
+        }
+      ],
+      "glossary": [
+        {
+          "en": "humbly",
+          "ar": "بتواضع"
+        },
+        {
+          "en": "esteemed",
+          "ar": "المحترم الموقّر"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c1_2.u03.s1",
+      "persona": "Lina, a teacher who needs to announce bad news to three audiences",
+      "setting_ar": "معلمة تريد إعلان خبر سيئ لثلاثة جماهير.",
+      "learnerGoal_ar": "ساعدها على صياغة الخبر لكل جمهور بأسلوب مناسب، ونبّهها إلى الجاف والمسترسل.",
+      "targetChunkIds": [
+        "c1_2.u03.c21",
+        "c1_2.u03.c01",
+        "c1_2.u03.c05",
+        "c1_2.u03.c06",
+        "c1_2.u03.c11",
+        "c1_2.u03.c19",
+        "c1_2.u03.c20",
+        "c1_2.u03.c22"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Is there any flexibility on ...?",
+          "meaning_ar": "هل هناك مرونة في ...؟"
+        },
+        {
+          "text_en": "Bear with me a moment.",
+          "meaning_ar": "تحمّلني لحظة."
+        },
+        {
+          "text_en": "Where do you see yourself in five years?",
+          "meaning_ar": "أين ترى نفسك بعد خمس سنوات؟"
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u03.s2",
+      "persona": "Sami, an official on the phone from a company that ignored you",
+      "setting_ar": "تتصل بمسؤول شركة تجاهلت طلبك.",
+      "learnerGoal_ar": "تكلّم بأسلوب رسمي حازم ومهذب: ذكّره بما سبق، واطلب حلاً بموعد، ووضّح العاقبة بهدوء.",
+      "targetChunkIds": [
+        "c1_2.u03.c07",
+        "c1_2.u03.c09",
+        "c1_2.u03.c14",
+        "c1_2.u03.c03",
+        "c1_2.u03.c08",
+        "c1_2.u03.c16",
+        "c1_2.u03.c25"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'd like to hear from ... first.",
+          "meaning_ar": "أودّ أن أسمع من ... أولاً."
+        },
+        {
+          "text_en": "What would a typical day look like?",
+          "meaning_ar": "كيف سيكون يوم عمل عادي؟"
+        },
+        {
+          "text_en": "I'm only joking.",
+          "meaning_ar": "أنا أمزح فقط."
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u03.s3",
+      "persona": "Rami, a close friend, and then his manager",
+      "setting_ar": "تتحدث مع صديقك ثم مع مديره في الموضوع نفسه.",
+      "learnerGoal_ar": "انقل الرسالة نفسها مرتين بأسلوبين مختلفين، وبيّن قدرتك على التنقل بين العادي والرسمي.",
+      "targetChunkIds": [
+        "c1_2.u03.c12",
+        "c1_2.u03.c13",
+        "c1_2.u03.c15",
+        "c1_2.u03.c17",
+        "c1_2.u03.c02",
+        "c1_2.u03.c04",
+        "c1_2.u03.c10",
+        "c1_2.u03.c23",
+        "c1_2.u03.c24",
+        "c1_2.u03.c18"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Could you elaborate on that?",
+          "meaning_ar": "هل توضّح ذلك أكثر؟"
+        },
+        {
+          "text_en": "I didn't catch the irony.",
+          "meaning_ar": "لم ألتقط السخرية."
+        },
+        {
+          "text_en": "Thank you for your time.",
+          "meaning_ar": "شكراً لوقتكم."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1_2.u03.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u03.c01",
+            "c1_2.u03.c05",
+            "c1_2.u03.c19",
+            "c1_2.u03.c20",
+            "c1_2.u03.c21"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u03.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do you speak differently to your boss, your friends and your children?",
+            "Give examples.",
+            "Which is hardest?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u03.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u03.c09",
+            "c1_2.u03.c12",
+            "c1_2.u03.c15",
+            "c1_2.u03.c18",
+            "c1_2.u03.c23"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Rewrite this for a formal email: 'Can you send me the stuff soon?'",
+            "Now make it friendly but polite.",
+            "What changed?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u03.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u03.c02",
+            "c1_2.u03.c03",
+            "c1_2.u03.c04",
+            "c1_2.u03.c06",
+            "c1_2.u03.c07"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u03.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Have you ever used the wrong tone? What happened?",
+            "How did people react?",
+            "How did you fix it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u03.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u03.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u03.c08",
+            "c1_2.u03.c10",
+            "c1_2.u03.c11",
+            "c1_2.u03.c13",
+            "c1_2.u03.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is formal English harder than informal English for you?",
+            "Why?",
+            "Which do you need more?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u03.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Explain how you adapt the way you speak and write for different people in your life, with examples, and talk about a time you got the tone wrong."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me the same piece of news as you'd tell your mother and then your manager.",
+            "What changed?",
+            "Why?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u03.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u03.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u03.c16",
+            "c1_2.u03.c17",
+            "c1_2.u03.c22",
+            "c1_2.u03.c24",
+            "c1_2.u03.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Can polite language be firm? Give an example.",
+            "When is it better to be blunt?",
+            "What would you say?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "c1_2.u03.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "c1_2.u03.task",
+    "type": "final",
+    "prompt_ar": "أُلغي حفل تخرّج المدرسة بسبب ظرف طارئ. أنت المسؤول عن الإعلان. قدّم ثلاث رسائل شفهية للخبر نفسه: كلمة رسمية للضيوف الرسميين، ورسالة صوتية ودودة ومهذبة لأولياء الأمور، ورسالة غير رسمية مشجّعة للطلاب. اشرح بعدها باختصار لماذا اخترت كل أسلوب.",
+    "prompt_en": "The school graduation ceremony has been cancelled because of an emergency. You're in charge of the announcement. Give three spoken versions of the same news: a formal statement for official guests, a friendly but polite voice message for parents, and an informal, encouraging message for the students. Then briefly explain why you chose each style.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "c1_2.u03.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "رسالة واحدة بأسلوب واحد.",
+            "2": "ثلاث رسائل بفروق ضعيفة.",
+            "3": "ثلاث رسائل بأساليب واضحة ومناسبة وتفسير.",
+            "4": "ثلاث رسائل متقنة بفروق دقيقة في المفردات والتراكيب والنبرة، وتفسير واعٍ للاختيارات."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "كلام متصل مع توقفات للبحث عن التعبير الدقيق.",
+            "2": "تدفق جيد مع بعض التكرار.",
+            "3": "تدفق طبيعي مع تنويع في التعابير.",
+            "4": "تدفق طبيعي بلا جهد ظاهر، ويختار التعبير المناسب للجمهور فوراً."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متفرقة في التراكيب المعقدة.",
+            "2": "دقة جيدة مع تعابير اصطلاحية في غير موضعها أحياناً.",
+            "3": "دقة عالية واستعمال صحيح للتعابير الاصطلاحية.",
+            "4": "دقة شبه كاملة، وتعابير اصطلاحية في موضعها، وأسلوب يناسب كل موقف."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "يفهم المصرّح به فقط.",
+            "2": "يلتقط بعض المعنى الضمني.",
+            "3": "يلتقط المعنى الضمني ويرد عليه بلباقة.",
+            "4": "يقرأ ما بين السطور بدقة ويوجّه الحوار بمرونة ويدير المشاعر والخلاف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "العربية تفرّق بين الفصحى والعامية، والإنجليزية تفرّق بين الرسمي والعادي بالمفردات والتراكيب: request بدل ask for، و We regret بدل Sorry. والأسلوب المهذب الحازم أقوى غالباً من الغاضب، لأنه يُقرأ ويُؤخذ بجدية."
+}

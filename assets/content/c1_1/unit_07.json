@@ -1,0 +1,975 @@
+{
+  "schemaVersion": 1,
+  "id": "c1_1.u07",
+  "stageId": "c1_1",
+  "order": 7,
+  "topic_ar": "النقد والتقييم",
+  "goals_ar": [
+    "أقيّم عملاً فنياً أو فكرياً بصفات دقيقة لا عامة",
+    "أوازن بين المدح والنقد في جملة واحدة",
+    "أدافع عن ذوقي وأحترم ذوق غيري"
+  ],
+  "patterns": [
+    {
+      "id": "c1_1.u07.p1",
+      "name_ar": "الصفة الدقيقة بدل العامة",
+      "formula": "not 'good' → gripping, thought-provoking, beautifully shot · not 'bad' → predictable, overlong, clumsy",
+      "explanation_ar": "الناقد الجيد يتجنب good و bad و nice، ويختار صفة تخبر السامع بالسبب.",
+      "examples": [
+        "The ending was predictable.",
+        "It's a thought-provoking book.",
+        "The film is beautifully shot but overlong."
+      ]
+    },
+    {
+      "id": "c1_1.u07.p2",
+      "name_ar": "المدح والنقد معاً",
+      "formula": "Although ..., ... · ..., if a little ... · What lets it down is ...",
+      "explanation_ar": "نجمع الإيجابي والسلبي في جملة واحدة فنبدو منصفين: a moving, if a little slow, story.",
+      "examples": [
+        "Although the acting is superb, the plot is weak.",
+        "It's a moving, if a little slow, film.",
+        "What lets it down is the dialogue."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1_1.u07.c01",
+      "text_en": "thought-provoking",
+      "meaning_ar": "يدفع إلى التفكير",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u07/c01.opus",
+      "image": null,
+      "examples": [
+        "It's a short but thought-provoking documentary."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c02",
+      "text_en": "gripping",
+      "meaning_ar": "مشوّق لا يُترك",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u07/c02.opus",
+      "image": null,
+      "examples": [
+        "The first half is absolutely gripping."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c03",
+      "text_en": "predictable",
+      "meaning_ar": "متوقَّع",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u07/c03.opus",
+      "image": null,
+      "examples": [
+        "I guessed the ending. It was too predictable."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c04",
+      "text_en": "overrated",
+      "meaning_ar": "مبالغ في تقديره",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u07/c04.opus",
+      "image": null,
+      "examples": [
+        "Honestly, I think the book is overrated."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c05",
+      "text_en": "beautifully shot",
+      "meaning_ar": "مصوّر بجمال",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u07/c05.opus",
+      "image": null,
+      "examples": [
+        "The film is beautifully shot in the old city."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c06",
+      "text_en": "What lets it down is ...",
+      "meaning_ar": "ما يُضعفه هو ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u07/c06.opus",
+      "image": null,
+      "examples": [
+        "What lets it down is the weak ending."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c07",
+      "text_en": ", if a little ...",
+      "meaning_ar": "، وإن كان ... قليلاً",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u07/c07.opus",
+      "image": null,
+      "examples": [
+        "It's a clever, if a little long, play."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c08",
+      "text_en": "It didn't live up to my expectations.",
+      "meaning_ar": "لم يكن على قدر توقعاتي.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u07/c08.opus",
+      "image": null,
+      "examples": [
+        "After all the reviews, it didn't live up to my expectations."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c09",
+      "text_en": "It really resonated with me.",
+      "meaning_ar": "لامس شيئاً في داخلي.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u07/c09.opus",
+      "image": null,
+      "examples": [
+        "The story of the refugee mother really resonated with me."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c10",
+      "text_en": "It's not my cup of tea.",
+      "meaning_ar": "ليس من ذوقي.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u07/c10.opus",
+      "image": null,
+      "examples": [
+        "Poetry isn't really my cup of tea."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c11",
+      "text_en": "a masterpiece",
+      "meaning_ar": "تحفة فنية",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u07/c11.opus",
+      "image": null,
+      "examples": [
+        "Some call it a masterpiece."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c12",
+      "text_en": "the pacing",
+      "meaning_ar": "إيقاع العمل",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u07/c12.opus",
+      "image": null,
+      "examples": [
+        "The pacing is too slow in the middle."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c13",
+      "text_en": "the characters are well drawn",
+      "meaning_ar": "الشخصيات مرسومة بإتقان",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u07/c13.opus",
+      "image": null,
+      "examples": [
+        "The plot is simple, but the characters are well drawn."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c14",
+      "text_en": "It stays with you.",
+      "meaning_ar": "يبقى معك طويلاً.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u07/c14.opus",
+      "image": null,
+      "examples": [
+        "It's a sad film, but it stays with you."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c15",
+      "text_en": "It's worth seeing for ... alone.",
+      "meaning_ar": "يستحق المشاهدة من أجل ... وحده.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u07/c15.opus",
+      "image": null,
+      "examples": [
+        "It's worth seeing for the music alone."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c16",
+      "text_en": "to fall flat",
+      "meaning_ar": "يفشل في إحداث الأثر",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u07/c16.opus",
+      "image": null,
+      "examples": [
+        "Most of the jokes fall flat."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c17",
+      "text_en": "I'd give it ... out of ten.",
+      "meaning_ar": "أعطيه ... من عشرة.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u07/c17.opus",
+      "image": null,
+      "examples": [
+        "I'd give it seven out of ten."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c18",
+      "text_en": "Each to their own.",
+      "meaning_ar": "لكلٍّ ذوقه.",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u07/c18.opus",
+      "image": null,
+      "examples": [
+        "You loved it? Each to their own."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c19",
+      "text_en": "What did you make of ...?",
+      "meaning_ar": "ما رأيك في ...؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u07/c19.opus",
+      "image": null,
+      "examples": [
+        "What did you make of the ending?"
+      ]
+    },
+    {
+      "id": "c1_1.u07.c20",
+      "text_en": "I can see why people like it, but ...",
+      "meaning_ar": "أفهم لماذا يحبه الناس، لكن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u07/c20.opus",
+      "image": null,
+      "examples": [
+        "I can see why people like it, but it's not for me."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c21",
+      "text_en": "It's hard to put my finger on it.",
+      "meaning_ar": "يصعب أن أحدد السبب بالضبط.",
+      "function": "time_gaining",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u07/c21.opus",
+      "image": null,
+      "examples": [
+        "Something was missing. It's hard to put my finger on it."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c22",
+      "text_en": "Without giving too much away, ...",
+      "meaning_ar": "دون أن أكشف الكثير، ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u07/c22.opus",
+      "image": null,
+      "examples": [
+        "Without giving too much away, the ending surprised me."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c23",
+      "text_en": "in a nutshell",
+      "meaning_ar": "باختصار",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u07/c23.opus",
+      "image": null,
+      "examples": [
+        "In a nutshell: great idea, poor execution."
+      ]
+    },
+    {
+      "id": "c1_1.u07.c24",
+      "text_en": "What exactly didn't work for you?",
+      "meaning_ar": "ما الذي لم يعجبك بالضبط؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u07/c24.opus",
+      "image": null,
+      "examples": [
+        "You were bored? What exactly didn't work for you?"
+      ]
+    },
+    {
+      "id": "c1_1.u07.c25",
+      "text_en": "It grew on me.",
+      "meaning_ar": "صار يعجبني مع الوقت.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u07/c25.opus",
+      "image": null,
+      "examples": [
+        "I didn't like the album at first, but it grew on me."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "c1_1.u07.t1",
+      "title_ar": "بعد الفيلم",
+      "audio": "audio/c1_1/u07/t1.opus",
+      "durationSec": 120,
+      "transcript": "Nour: So, what did you make of it?\nAdam: Honestly? It didn't live up to my expectations. Everyone said it was a masterpiece.\nNour: Really? I thought it was gripping from the first scene. And it's beautifully shot.\nAdam: I'll give you that. The camera work is stunning. What lets it down is the pacing. The middle hour is overlong, and nothing happens.\nNour: I can see why some people find it slow, but for me that's where the characters are well drawn. You get to know the family.\nAdam: Maybe. But the ending was predictable. Without giving too much away, I guessed it in the first twenty minutes.\nNour: Each to their own! The ending really resonated with me. The grandmother's last words stayed with me all the way home.\nAdam: I'll admit it's a moving, if a little slow, film. It's worth seeing for the music alone.\nNour: So, out of ten?\nAdam: Six. Maybe seven. It might grow on me.\nNour: Nine, for me. In a nutshell: a sad film that stays with you.",
+      "targetChunkIds": [
+        "c1_1.u07.c02",
+        "c1_1.u07.c03",
+        "c1_1.u07.c05",
+        "c1_1.u07.c06",
+        "c1_1.u07.c07",
+        "c1_1.u07.c08",
+        "c1_1.u07.c11",
+        "c1_1.u07.c12",
+        "c1_1.u07.c13",
+        "c1_1.u07.c15",
+        "c1_1.u07.c18",
+        "c1_1.u07.c19",
+        "c1_1.u07.c22",
+        "c1_1.u07.c23"
+      ],
+      "questions": [
+        {
+          "q": "What does Adam praise about the film?",
+          "options": [
+            "The ending",
+            "The camera work and the music",
+            "The pacing"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What lets the film down, for Adam?",
+          "options": [
+            "The slow middle hour and the predictable ending",
+            "The music",
+            "The acting"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does 'It might grow on me' suggest?",
+          "options": [
+            "He hated it.",
+            "He may like it more later.",
+            "He wants to see it again tonight."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u07.t2",
+      "title_ar": "ندوة الكتاب",
+      "audio": "audio/c1_1/u07/t2.opus",
+      "durationSec": 125,
+      "transcript": "Host: This month's book has divided our reading club. Lina, you loved it.\nLina: I did. It's a thought-provoking novel about memory and exile. The characters are well drawn, especially the father, and the language is simple but powerful.\nHost: Omar, you're less convinced.\nOmar: I can see why people like it, but I think it's overrated. It's hard to put my finger on it... The idea is brilliant, but many of the scenes fall flat. The writer tells us how to feel instead of showing us.\nLina: What exactly didn't work for you?\nOmar: The dialogue, mainly. Nobody talks like that. And the humour felt forced.\nLina: That's fair. The humour isn't really my cup of tea either. But the last chapter is a masterpiece.\nOmar: Although the last chapter is strong, it comes too late. I nearly stopped reading at page one hundred.\nHost: So, in a nutshell?\nOmar: A brilliant idea, if a little clumsy in the execution. I'd give it six out of ten.\nLina: And I'd give it nine. Each to their own.",
+      "targetChunkIds": [
+        "c1_1.u07.c01",
+        "c1_1.u07.c04",
+        "c1_1.u07.c07",
+        "c1_1.u07.c11",
+        "c1_1.u07.c13",
+        "c1_1.u07.c17",
+        "c1_1.u07.c18",
+        "c1_1.u07.c20",
+        "c1_1.u07.c21",
+        "c1_1.u07.c23",
+        "c1_1.u07.c24"
+      ],
+      "questions": [
+        {
+          "q": "What is Omar's main criticism of the book?",
+          "options": [
+            "It's too short.",
+            "It tells readers how to feel instead of showing them.",
+            "The idea is weak."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "On what point do Lina and Omar agree?",
+          "options": [
+            "The book deserves nine out of ten.",
+            "The last chapter is weak.",
+            "The humour doesn't work well."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does the discussion end?",
+          "options": [
+            "Omar changes his mind.",
+            "Lina changes her mind.",
+            "They respectfully keep different opinions."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u07.t3",
+      "title_ar": "مراجعة إذاعية: معرض «ما تبقّى»",
+      "audio": "audio/c1_1/u07/t3.opus",
+      "durationSec": 95,
+      "transcript": "Host: This week I visited \"What Remains\", the exhibition by young photographers from Gaza that has just opened at the cultural centre. I went in with high expectations, and, I'm happy to say, it largely lived up to them.\nHost: The concept is simple but thought-provoking. Each photographer was asked to choose one object that survived the destruction of their home, and to photograph it in a new place. So we see a grandmother's coffee pot on a tent floor, a child's football boot on a hospital windowsill, a wedding album resting on a pile of bricks.\nHost: What makes the exhibition so powerful is its restraint. There are no dramatic images of explosions or crowds. Instead, the photographs are quiet, beautifully lit and carefully framed. They don't tell you how to feel, and that's precisely why they stay with you.\nHost: The standout piece, for me, is a photograph of a single key on a white cloth. Without giving too much away, the caption beside it is just four words long, and I won't forget it in a hurry.\nHost: That said, the exhibition isn't without its weaknesses. What lets it down is the layout. The rooms are overcrowded, with too many pictures on each wall, and some of the strongest images are hung so high that you can barely see them. The written texts, too, are uneven: some are moving, while others fall flat because they explain what the picture has already said.\nHost: In a nutshell, this is a moving, if slightly overcrowded, exhibition that deserves a wide audience. I'd give it eight out of ten. It's worth visiting for the key alone. It's open until the end of the month, and entry is free.",
+      "targetChunkIds": [
+        "c1_1.u07.c01",
+        "c1_1.u07.c06",
+        "c1_1.u07.c17",
+        "c1_1.u07.c22",
+        "c1_1.u07.c23"
+      ],
+      "questions": [
+        {
+          "q": "What is the concept of the exhibition?",
+          "options": [
+            "Portraits of famous people",
+            "Photos of explosions and crowds",
+            "Photographing one surviving object from each destroyed home in a new place"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does the host find the photos powerful?",
+          "options": [
+            "They are very large.",
+            "They are quiet and restrained and don't tell you how to feel.",
+            "They are all in colour."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What are the exhibition's weaknesses?",
+          "options": [
+            "Crowded layout, high hanging and uneven texts",
+            "Bad lighting and poor photos",
+            "High entry fees"
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "restraint",
+          "ar": "ضبط النفس / الاعتدال"
+        },
+        {
+          "en": "windowsill",
+          "ar": "حافة النافذة"
+        },
+        {
+          "en": "overcrowded",
+          "ar": "مكتظ"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c1_1.u07.s1",
+      "persona": "Nour, a friend who loved a film you found disappointing",
+      "setting_ar": "صديقتك تحب فيلماً لم يعجبك.",
+      "learnerGoal_ar": "قيّم الفيلم بصفات دقيقة، واجمع المدح والنقد، واسألها عن رأيها بدقة، واحترم اختلاف الذوق.",
+      "targetChunkIds": [
+        "c1_1.u07.c03",
+        "c1_1.u07.c06",
+        "c1_1.u07.c07",
+        "c1_1.u07.c08",
+        "c1_1.u07.c19",
+        "c1_1.u07.c24",
+        "c1_1.u07.c18"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "There's broad agreement that ...",
+          "meaning_ar": "هناك اتفاق واسع على أن ..."
+        },
+        {
+          "text_en": "That's a big if.",
+          "meaning_ar": "هذا «لو» كبيرة."
+        },
+        {
+          "text_en": "by the same token",
+          "meaning_ar": "وبالمنطق نفسه"
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u07.s2",
+      "persona": "Omar, a host of a reading club",
+      "setting_ar": "ندوة كتاب تتحدث فيها عن عمل قرأته.",
+      "learnerGoal_ar": "قدّم تقييماً متوازناً لكتاب أو عمل فني تعرفه: موضوعه، ونقاط قوته، وما أضعفه، وحكمك النهائي.",
+      "targetChunkIds": [
+        "c1_1.u07.c01",
+        "c1_1.u07.c13",
+        "c1_1.u07.c12",
+        "c1_1.u07.c22",
+        "c1_1.u07.c23",
+        "c1_1.u07.c17",
+        "c1_1.u07.c11"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "It all started when ...",
+          "meaning_ar": "بدأ كل شيء عندما ..."
+        },
+        {
+          "text_en": "from a policy point of view",
+          "meaning_ar": "من منظور السياسات"
+        },
+        {
+          "text_en": "In hindsight, ...",
+          "meaning_ar": "عندما أنظر إلى الماضي، ..."
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u07.s3",
+      "persona": "Hassan, a relative who thinks all modern art is nonsense",
+      "setting_ar": "قريبك يرى الفن الحديث بلا قيمة.",
+      "learnerGoal_ar": "دافع عن عمل تحبه دون أن تستخفّ برأيه، واشرح لماذا لامسك، واعترف بما قد يكون محقاً فيه.",
+      "targetChunkIds": [
+        "c1_1.u07.c09",
+        "c1_1.u07.c14",
+        "c1_1.u07.c20",
+        "c1_1.u07.c25",
+        "c1_1.u07.c10",
+        "c1_1.u07.c21",
+        "c1_1.u07.c15",
+        "c1_1.u07.c02",
+        "c1_1.u07.c04",
+        "c1_1.u07.c05",
+        "c1_1.u07.c16"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Out of nowhere, ...",
+          "meaning_ar": "فجأة ومن العدم، ..."
+        },
+        {
+          "text_en": "in principle",
+          "meaning_ar": "من حيث المبدأ"
+        },
+        {
+          "text_en": "It wasn't until ... that ...",
+          "meaning_ar": "لم ... إلا عندما ..."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1_1.u07.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_1.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u07.c02",
+            "c1_1.u07.c03",
+            "c1_1.u07.c05",
+            "c1_1.u07.c06",
+            "c1_1.u07.c07"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_1.u07.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a book, film or series you loved.",
+            "What exactly made it good?",
+            "Was there anything that let it down?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_1.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u07.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u07.c08",
+            "c1_1.u07.c11",
+            "c1_1.u07.c12",
+            "c1_1.u07.c13",
+            "c1_1.u07.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about something everyone loves that you think is overrated.",
+            "Why?",
+            "Can you see why people like it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u07.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_1.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u07.c18",
+            "c1_1.u07.c19",
+            "c1_1.u07.c22",
+            "c1_1.u07.c23",
+            "c1_1.u07.c01"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_1.u07.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a song or poem that really resonated with you.",
+            "Why does it stay with you?",
+            "Did it grow on you or was it love at first sight?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_1.u07.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u07.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u07.c04",
+            "c1_1.u07.c17",
+            "c1_1.u07.c20",
+            "c1_1.u07.c21",
+            "c1_1.u07.c24"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What makes a good teacher, in your opinion?",
+            "Describe one precisely, without 'good' or 'nice'.",
+            "What lets some teachers down?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u07.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Review a book, film, series or piece of music in detail: what it's about (without spoilers), what works, what doesn't, and who you'd recommend it to."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Review a restaurant, café or shop you know.",
+            "In a nutshell?",
+            "Out of ten?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u07.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u07.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u07.c09",
+            "c1_1.u07.c10",
+            "c1_1.u07.c14",
+            "c1_1.u07.c16",
+            "c1_1.u07.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is art important in difficult times?",
+            "Give an example.",
+            "What would you say to someone who disagrees?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "c1_1.u07.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "c1_1.u07.task",
+    "type": "final",
+    "prompt_ar": "إذاعة محلية تطلب منك مراجعة شفهية لعمل ثقافي (كتاب أو فيلم أو مسلسل أو ألبوم أو معرض) في أربع دقائق. قدّمه دون كشف أحداثه المهمة، وقيّمه بصفات دقيقة، واجمع المدح والنقد، واذكر من تنصح به ومن لا، ثم أجب عن مستمع يخالفك الرأي.",
+    "prompt_en": "A local radio station asks you for a four-minute spoken review of a cultural work (a book, film, series, album or exhibition). Introduce it without spoilers, evaluate it with precise adjectives, combine praise and criticism, say who you would and wouldn't recommend it to, then respond to a listener who disagrees.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "c1_1.u07.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "رأي عام بصفات مثل جيد وسيئ.",
+            "2": "تقييم بصفات محدودة دون موازنة.",
+            "3": "مراجعة منظمة بصفات دقيقة وموازنة وتوصية.",
+            "4": "مراجعة حيّة دقيقة بصفات متنوعة، وموازنة ماهرة في الجملة الواحدة، وتوصية محددة، ورد لبق على المخالف."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "تردد واضح في الأفكار المجردة.",
+            "2": "كلام متصل مع بحث ظاهر عن الكلمات.",
+            "3": "كلام متدفق في معظمه مع إعادة صياغة سلسة.",
+            "4": "كلام طبيعي متدفق، يعيد الصياغة دون أن يشعر السامع، ويوظّف التوقف للتأثير."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متكررة في التراكيب المعقدة.",
+            "2": "التراكيب المعقدة صحيحة أحياناً.",
+            "3": "تحكّم جيد مع أخطاء نادرة في التحفّظ والتقديم والتأخير.",
+            "4": "دقة عالية في التراكيب والمفردات، والأخطاء نادرة ويصححها بنفسه."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "يجيب دون أن يبني على كلام غيره.",
+            "2": "يبني على كلام غيره بعبارات عامة.",
+            "3": "يدير الحوار ويلتقط المعنى الضمني ويرد عليه.",
+            "4": "يقود الحوار بمرونة: يلطّف ويضغط ويلخّص ويوجّه حسب الموقف والجمهور."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "الناقد الإنجليزي يتجنب good و bad و nice لأنها لا تقول شيئاً، ويختار صفة تحمل السبب: gripping, predictable, overlong. وتركيب «صفة، if a little + صفة» طريقة أنيقة لجمع المدح والنقد في جملة: a moving, if a little slow, film."
+}

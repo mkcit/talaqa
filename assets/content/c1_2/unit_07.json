@@ -1,0 +1,952 @@
+{
+  "schemaVersion": 1,
+  "id": "c1_2.u07",
+  "stageId": "c1_2",
+  "order": 7,
+  "topic_ar": "الإعلام وصناعة الرأي",
+  "goals_ar": [
+    "أحلّل كيف يؤطّر الخبر ليصنع رأياً",
+    "أنأى بنفسي عن ادعاء غير مؤكد بلغة النقل",
+    "أناقش مسؤولية الإعلام والجمهور"
+  ],
+  "patterns": [
+    {
+      "id": "c1_2.u07.p1",
+      "name_ar": "النأي عن الادعاء",
+      "formula": "is said to · is alleged to · reportedly · supposedly · It remains unclear whether ...",
+      "explanation_ar": "حين لا نتأكد من خبر ننقله دون أن نتبناه، فنحمي مصداقيتنا.",
+      "examples": [
+        "The minister is said to be considering resigning.",
+        "The company reportedly lost millions.",
+        "It remains unclear whether the video is genuine."
+      ]
+    },
+    {
+      "id": "c1_2.u07.p2",
+      "name_ar": "تحليل التأطير",
+      "formula": "The headline frames it as ... · What's left out is ... · The choice of words suggests ...",
+      "explanation_ar": "الخبر نفسه قد يُروى بطرق مختلفة. ننظر إلى الكلمات المختارة وما حُذف وما قُدّم أولاً.",
+      "examples": [
+        "The headline frames it as a riot, not a protest.",
+        "What's left out is the reason for the strike.",
+        "The choice of words suggests the reporter took sides."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1_2.u07.c01",
+      "text_en": "is said to",
+      "meaning_ar": "يُقال إنه",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u07/c01.opus",
+      "image": null,
+      "examples": [
+        "The director is said to be furious."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c02",
+      "text_en": "is alleged to have",
+      "meaning_ar": "يُزعم أنه",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u07/c02.opus",
+      "image": null,
+      "examples": [
+        "He is alleged to have taken the money."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c03",
+      "text_en": "reportedly",
+      "meaning_ar": "حسب التقارير",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u07/c03.opus",
+      "image": null,
+      "examples": [
+        "The talks reportedly broke down last night."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c04",
+      "text_en": "supposedly",
+      "meaning_ar": "يُفترض / كما يُزعم",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u07/c04.opus",
+      "image": null,
+      "examples": [
+        "The product supposedly cures headaches."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c05",
+      "text_en": "It remains unclear whether ...",
+      "meaning_ar": "لا يزال غير واضح ما إذا ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u07/c05.opus",
+      "image": null,
+      "examples": [
+        "It remains unclear whether anyone was injured."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c06",
+      "text_en": "The headline frames it as ...",
+      "meaning_ar": "العنوان يصوّره على أنه ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u07/c06.opus",
+      "image": null,
+      "examples": [
+        "The headline frames it as a victory."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c07",
+      "text_en": "What's left out is ...",
+      "meaning_ar": "ما أُغفل هو ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u07/c07.opus",
+      "image": null,
+      "examples": [
+        "What's left out is the other side's view."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c08",
+      "text_en": "The choice of words suggests ...",
+      "meaning_ar": "اختيار الكلمات يوحي بأن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u07/c08.opus",
+      "image": null,
+      "examples": [
+        "The choice of words suggests a bias."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c09",
+      "text_en": "loaded language",
+      "meaning_ar": "لغة مشحونة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u07/c09.opus",
+      "image": null,
+      "examples": [
+        "'Invasion' or 'arrival'? That's loaded language."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c10",
+      "text_en": "to go viral",
+      "meaning_ar": "ينتشر بسرعة كبيرة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u07/c10.opus",
+      "image": null,
+      "examples": [
+        "The video went viral overnight."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c11",
+      "text_en": "an echo chamber",
+      "meaning_ar": "غرفة صدى (لا تسمع إلا ما يشبهك)",
+      "function": "describing",
+      "cefr": "C2",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u07/c11.opus",
+      "image": null,
+      "examples": [
+        "Social media can become an echo chamber."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c12",
+      "text_en": "clickbait",
+      "meaning_ar": "عنوان طُعم لجذب النقرات",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u07/c12.opus",
+      "image": null,
+      "examples": [
+        "That headline is pure clickbait."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c13",
+      "text_en": "to take something out of context",
+      "meaning_ar": "يقتطع الكلام من سياقه",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u07/c13.opus",
+      "image": null,
+      "examples": [
+        "His words were taken out of context."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c14",
+      "text_en": "a reliable source",
+      "meaning_ar": "مصدر موثوق",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u07/c14.opus",
+      "image": null,
+      "examples": [
+        "Is this from a reliable source?"
+      ]
+    },
+    {
+      "id": "c1_2.u07.c15",
+      "text_en": "to fact-check",
+      "meaning_ar": "يتحقق من الحقائق",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u07/c15.opus",
+      "image": null,
+      "examples": [
+        "Always fact-check before you share."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c16",
+      "text_en": "to sensationalise",
+      "meaning_ar": "يضخّم الخبر لإثارة الجمهور",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u07/c16.opus",
+      "image": null,
+      "examples": [
+        "Some newspapers sensationalise every crime."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c17",
+      "text_en": "public opinion",
+      "meaning_ar": "الرأي العام",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u07/c17.opus",
+      "image": null,
+      "examples": [
+        "The media shapes public opinion."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c18",
+      "text_en": "to set the agenda",
+      "meaning_ar": "يحدّد أولويات النقاش العام",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u07/c18.opus",
+      "image": null,
+      "examples": [
+        "The media sets the agenda for politicians."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c19",
+      "text_en": "Who's behind this?",
+      "meaning_ar": "من وراء هذا؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u07/c19.opus",
+      "image": null,
+      "examples": [
+        "This website looks official. Who's behind this?"
+      ]
+    },
+    {
+      "id": "c1_2.u07.c20",
+      "text_en": "Who benefits from this story?",
+      "meaning_ar": "من المستفيد من هذه القصة؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u07/c20.opus",
+      "image": null,
+      "examples": [
+        "Before you believe it, ask: who benefits from this story?"
+      ]
+    },
+    {
+      "id": "c1_2.u07.c21",
+      "text_en": "I'd want to see the original.",
+      "meaning_ar": "أودّ أن أرى الأصل.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u07/c21.opus",
+      "image": null,
+      "examples": [
+        "A screenshot? I'd want to see the original."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c22",
+      "text_en": "That's a sweeping generalisation.",
+      "meaning_ar": "هذا تعميم كاسح.",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u07/c22.opus",
+      "image": null,
+      "examples": [
+        "'All journalists lie'? That's a sweeping generalisation."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c23",
+      "text_en": "Let's not throw the baby out with the bathwater.",
+      "meaning_ar": "لا نرمِ الجيد مع الرديء.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u07/c23.opus",
+      "image": null,
+      "examples": [
+        "Some news is fake, but let's not throw the baby out with the bathwater."
+      ]
+    },
+    {
+      "id": "c1_2.u07.c24",
+      "text_en": "To play devil's advocate, ...",
+      "meaning_ar": "لألعب دور المعارض، ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u07/c24.opus",
+      "image": null,
+      "examples": [
+        "To play devil's advocate, isn't all news biased?"
+      ]
+    },
+    {
+      "id": "c1_2.u07.c25",
+      "text_en": "Where did you see that?",
+      "meaning_ar": "أين رأيت ذلك؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u07/c25.opus",
+      "image": null,
+      "examples": [
+        "Prices will double? Where did you see that?"
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "c1_2.u07.t1",
+      "title_ar": "عنوانان لحدث واحد",
+      "audio": "audio/c1_2/u07/t1.opus",
+      "durationSec": 125,
+      "transcript": "Lecturer: Look at these two headlines about the same event. The first says: Thousands march for fair wages. The second: Protesters bring city to a standstill.\nStudent: They're describing the same march?\nLecturer: The same march, the same day. The first headline frames it as a peaceful demand for justice. The second frames it as a problem for ordinary people. Neither is a lie, but the choice of words suggests very different opinions.\nStudent: So which one is true?\nLecturer: Both, in a way. That's why we need to ask what's left out. The first article doesn't mention the traffic. The second doesn't mention why the workers were marching. Each one sets the agenda for its readers.\nStudent: Isn't that a bit cynical? To play devil's advocate, journalists have only a few words for a headline.\nLecturer: That's fair. Space is limited. But loaded language isn't accidental. 'March' and 'standstill' are deliberate choices.\nStudent: Then how do we know what really happened?\nLecturer: Read more than one source, look for the facts both sides agree on, and always ask: who benefits from this story?",
+      "targetChunkIds": [
+        "c1_2.u07.c08",
+        "c1_2.u07.c09",
+        "c1_2.u07.c20",
+        "c1_2.u07.c24"
+      ],
+      "questions": [
+        {
+          "q": "How do the two headlines differ?",
+          "options": [
+            "One is true and one is a lie.",
+            "One frames the march as a demand for justice, the other as a problem.",
+            "They describe different events."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does each article leave out?",
+          "options": [
+            "One omits the traffic; the other omits the workers' reasons.",
+            "Both omit the date.",
+            "Neither leaves anything out."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does the lecturer recommend?",
+          "options": [
+            "Trust only one newspaper.",
+            "Stop reading the news.",
+            "Read several sources and ask who benefits."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u07.t2",
+      "title_ar": "الفيديو المنتشر",
+      "audio": "audio/c1_2/u07/t2.opus",
+      "durationSec": 130,
+      "transcript": "Nour: Have you seen this video? It's gone viral. The mayor is said to have insulted the teachers.\nAdam: Where did you see that?\nNour: Someone shared it in the family group. Supposedly, it was filmed yesterday.\nAdam: I'd want to see the original. It's only twelve seconds long. His words could easily have been taken out of context.\nNour: But he clearly says 'they're lazy'.\nAdam: Maybe he does. Or maybe he says, 'People think they're lazy, but...' We can't hear the rest. It remains unclear whether this is even from yesterday.\nNour: You think it's fake?\nAdam: I don't know. That's the point. Who's behind the account that posted it? It reportedly started on a page that's been attacking the mayor for months.\nNour: So we're in an echo chamber.\nAdam: A bit. Everyone in that group already dislikes him. Let's fact-check before we share. A reliable source will have the full speech.\nNour: You're right. I'll find the full speech.\nAdam: And if he really said it, then share it. Let's not throw the baby out with the bathwater: some viral videos are true.",
+      "targetChunkIds": [
+        "c1_2.u07.c01",
+        "c1_2.u07.c03",
+        "c1_2.u07.c04",
+        "c1_2.u07.c05",
+        "c1_2.u07.c11",
+        "c1_2.u07.c14",
+        "c1_2.u07.c21",
+        "c1_2.u07.c23",
+        "c1_2.u07.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why does Adam want to see the original video?",
+          "options": [
+            "The video is in English.",
+            "He likes the mayor.",
+            "Twelve seconds could take the mayor's words out of context."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why is the source of the video suspicious?",
+          "options": [
+            "It started on a page that has attacked the mayor for months.",
+            "It was filmed abroad.",
+            "It came from the mayor's office."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Adam mean by not throwing the baby out with the bathwater?",
+          "options": [
+            "Some viral videos are true, so check rather than reject all.",
+            "Never share any videos.",
+            "Always believe family groups."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u07.t3",
+      "title_ar": "مقال رأي مسموع: لماذا نصدّق ما نريد تصديقه؟",
+      "audio": "audio/c1_2/u07/t3.opus",
+      "durationSec": 95,
+      "transcript": "Karim: Last week, a story went viral in my city. A well-known businessman was alleged to have hidden food supplies while families went hungry. Within hours, thousands of people had shared it, many adding angry comments. By the next morning, it turned out that the photo was three years old and had been taken in another country.\nKarim: What interests me isn't the fake photo. Fake photos have always existed. What interests me is why so many intelligent people shared it without checking.\nKarim: The uncomfortable answer is that we don't usually share news because it's true. We share it because it confirms what we already believe. If you already dislike that businessman, the story feels right, and feeling right is very convincing. Social media makes this worse, because its algorithms show us more of what we already agree with. Little by little, we end up in an echo chamber, where every voice sounds like our own.\nKarim: The media plays its part too. Headlines that sensationalise get more clicks, and clicks pay the bills. A careful headline like \"Claims about businessman remain unclear\" will never go viral. \"Businessman starves families\" will.\nKarim: But I don't think the answer is to stop trusting all media. That's a sweeping generalisation, and it plays into the hands of those who benefit from confusion. Serious journalists still fact-check, correct their mistakes and name their sources.\nKarim: The responsibility, in the end, is shared. Before you press \"share\", ask yourself three things. Where does this come from? What's left out? And would I check it more carefully if it said the opposite of what I believe? If the honest answer to the last question is yes, then wait. The truth can wait five minutes. Your reputation might not.",
+      "targetChunkIds": [
+        "c1_2.u07.c11",
+        "c1_2.u07.c22"
+      ],
+      "questions": [
+        {
+          "q": "What turned out to be wrong about the viral story?",
+          "options": [
+            "The businessman confessed.",
+            "The story was published by a newspaper.",
+            "The photo was old and from another country."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why do people share false stories, according to Karim?",
+          "options": [
+            "They are paid to share them.",
+            "People are stupid.",
+            "They confirm what people already believe."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is Karim's third question before sharing?",
+          "options": [
+            "Would I check it more carefully if it said the opposite of what I believe?",
+            "How many likes will it get?",
+            "Is the photo beautiful?"
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "algorithms",
+          "ar": "الخوارزميات"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c1_2.u07.s1",
+      "persona": "Nour, a relative who shares every viral video",
+      "setting_ar": "قريبتك تشارك مقطعاً مثيراً في مجموعة العائلة.",
+      "learnerGoal_ar": "اسألها عن المصدر والسياق، وانقل الخبر دون تبنّيه، واقترح طريقة للتحقق قبل النشر.",
+      "targetChunkIds": [
+        "c1_2.u07.c25",
+        "c1_2.u07.c21",
+        "c1_2.u07.c13",
+        "c1_2.u07.c15",
+        "c1_2.u07.c19",
+        "c1_2.u07.c01",
+        "c1_2.u07.c04",
+        "c1_2.u07.c05"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Hang on, which year was that?",
+          "meaning_ar": "مهلاً، أي عام كان ذلك؟"
+        },
+        {
+          "text_en": "owing to",
+          "meaning_ar": "بسبب"
+        },
+        {
+          "text_en": "How reliable is that source?",
+          "meaning_ar": "ما مدى موثوقية هذا المصدر؟"
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u07.s2",
+      "persona": "A journalism student asking for your analysis",
+      "setting_ar": "طالب صحافة يعرض عليك عنوانين لحدث واحد.",
+      "learnerGoal_ar": "حلّل تأطير كل عنوان واختيار كلماته وما أُغفل، وناقش هل التحيّز مقصود.",
+      "targetChunkIds": [
+        "c1_2.u07.c06",
+        "c1_2.u07.c07",
+        "c1_2.u07.c08",
+        "c1_2.u07.c09",
+        "c1_2.u07.c16",
+        "c1_2.u07.c18",
+        "c1_2.u07.c24"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Does that hold true across cultures?",
+          "meaning_ar": "هل يصحّ ذلك في كل الثقافات؟"
+        },
+        {
+          "text_en": "It's a drop in the ocean.",
+          "meaning_ar": "إنها قطرة في بحر."
+        },
+        {
+          "text_en": "There is some evidence to suggest ...",
+          "meaning_ar": "هناك بعض الأدلة على ..."
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u07.s3",
+      "persona": "Hassan, a neighbour who says all media is lying",
+      "setting_ar": "جارك يرى الإعلام كله كاذباً.",
+      "learnerGoal_ar": "اعترض على تعميمه بلباقة، وفرّق بين المصادر، ودافع عن قيمة الصحافة الجادة.",
+      "targetChunkIds": [
+        "c1_2.u07.c22",
+        "c1_2.u07.c23",
+        "c1_2.u07.c14",
+        "c1_2.u07.c17",
+        "c1_2.u07.c20",
+        "c1_2.u07.c11",
+        "c1_2.u07.c12",
+        "c1_2.u07.c10",
+        "c1_2.u07.c02",
+        "c1_2.u07.c03"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'd take that with a grain of salt.",
+          "meaning_ar": "سآخذ ذلك بتحفّظ."
+        },
+        {
+          "text_en": "If I've followed you, ...",
+          "meaning_ar": "إن كنت تابعتك جيداً، ..."
+        },
+        {
+          "text_en": "Who benefits most?",
+          "meaning_ar": "من المستفيد الأكبر؟"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1_2.u07.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u07.c08",
+            "c1_2.u07.c09",
+            "c1_2.u07.c20",
+            "c1_2.u07.c24",
+            "c1_2.u07.c01"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u07.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Where do you get your news?",
+            "How do you know it's reliable?",
+            "Have you ever been fooled?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u07.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u07.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u07.c03",
+            "c1_2.u07.c04",
+            "c1_2.u07.c05",
+            "c1_2.u07.c11",
+            "c1_2.u07.c14"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a story that went viral in your community.",
+            "Was it true?",
+            "What was left out?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u07.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u07.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u07.c21",
+            "c1_2.u07.c23",
+            "c1_2.u07.c25",
+            "c1_2.u07.c02",
+            "c1_2.u07.c06"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u07.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Are you in an echo chamber online?",
+            "How would you know?",
+            "What could you do about it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u07.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u07.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u07.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u07.c07",
+            "c1_2.u07.c10",
+            "c1_2.u07.c12",
+            "c1_2.u07.c13",
+            "c1_2.u07.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Compare how two sources reported the same event.",
+            "What words did each choose?",
+            "Who benefited from each version?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u07.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Explain how news can shape public opinion without telling lies, using a real or invented example, and say what ordinary people can do about it."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u07.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Should social media companies remove false information?",
+            "Who decides what's false?",
+            "To play devil's advocate, what's the risk?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u07.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u07.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u07.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u07.c16",
+            "c1_2.u07.c17",
+            "c1_2.u07.c18",
+            "c1_2.u07.c19",
+            "c1_2.u07.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u07.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What responsibility does the audience have?",
+            "What should you do before sharing?",
+            "Give an example."
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "c1_2.u07.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "c1_2.u07.task",
+    "type": "final",
+    "prompt_ar": "انتشر في مدينتك مقطع قصير يُتهم فيه طبيب معروف بإهمال مريض، والناس منقسمون. في حوار إذاعي مدته خمس دقائق: انقل ما يُقال دون أن تتبناه، وحلّل كيف أُطّر الخبر وما أُغفل منه، واقترح خطوات للتحقق، وأجب عن مستمع غاضب يقول إن «الإعلام كله متواطئ».",
+    "prompt_en": "A short video is spreading in your city in which a well-known doctor is accused of neglecting a patient, and people are divided. In a five-minute radio discussion, report what's being said without endorsing it, analyse how the story has been framed and what's been left out, suggest steps to verify it, and answer an angry listener who says 'the whole media is in on it.'",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "c1_2.u07.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "يتبنّى الخبر أو يرفضه دون تحليل.",
+            "2": "ينقل بتحفّظ دون تحليل للتأطير.",
+            "3": "نقل متحفّظ وتحليل للتأطير وخطوات تحقق ورد على المستمع.",
+            "4": "نقل دقيق بلغة النأي، وتحليل نافذ للتأطير والإغفال، وخطوات عملية للتحقق، ورد متوازن يرفض التعميم دون استخفاف بالغضب."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "كلام متصل مع توقفات للبحث عن التعبير الدقيق.",
+            "2": "تدفق جيد مع بعض التكرار.",
+            "3": "تدفق طبيعي مع تنويع في التعابير.",
+            "4": "تدفق طبيعي بلا جهد ظاهر، ويختار التعبير المناسب للجمهور فوراً."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متفرقة في التراكيب المعقدة.",
+            "2": "دقة جيدة مع تعابير اصطلاحية في غير موضعها أحياناً.",
+            "3": "دقة عالية واستعمال صحيح للتعابير الاصطلاحية.",
+            "4": "دقة شبه كاملة، وتعابير اصطلاحية في موضعها، وأسلوب يناسب كل موقف."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "يفهم المصرّح به فقط.",
+            "2": "يلتقط بعض المعنى الضمني.",
+            "3": "يلتقط المعنى الضمني ويرد عليه بلباقة.",
+            "4": "يقرأ ما بين السطور بدقة ويوجّه الحوار بمرونة ويدير المشاعر والخلاف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "حين لا تتأكد من خبر، انقله دون أن تتبناه: is said to، reportedly، supposedly. وحلّل الخبر بثلاثة أسئلة: ما الكلمات المختارة؟ ما الذي أُغفل؟ من المستفيد؟ ولاحظ أن supposedly توحي بالشك أكثر من reportedly."
+}

@@ -1,0 +1,978 @@
+{
+  "schemaVersion": 1,
+  "id": "c1_1.u03",
+  "stageId": "c1_1",
+  "order": 3,
+  "topic_ar": "قراءة الأرقام والبيانات",
+  "goals_ar": [
+    "أصف اتجاهات الأرقام بدقة وتنوع",
+    "أفسّر البيانات بحذر وأفرّق بين الارتباط والسبب",
+    "أعرض نتيجة رقمية لجمهور غير متخصص"
+  ],
+  "patterns": [
+    {
+      "id": "c1_1.u03.p1",
+      "name_ar": "وصف التغيّر بالفعل والظرف",
+      "formula": "rose sharply · fell slightly · levelled off · peaked at · fluctuated between",
+      "explanation_ar": "الفعل يصف الحركة والظرف يصف سرعتها أو حجمها، وحروف الجر تحدد الرقم: rose by 10% (مقدار التغيّر)، rose to 40% (القيمة النهائية).",
+      "examples": [
+        "Unemployment rose sharply in 2024.",
+        "Prices fell slightly, by about 2%.",
+        "The number of users peaked at two million in March."
+      ]
+    },
+    {
+      "id": "c1_1.u03.p2",
+      "name_ar": "التقريب والحذر في التفسير",
+      "formula": "roughly · just under · well over · This suggests that ... · This doesn't necessarily mean ...",
+      "explanation_ar": "نقرّب الأرقام ليفهمها الجمهور، ونفصل بين ما تقوله البيانات وما نستنتجه نحن منها.",
+      "examples": [
+        "Just under half of the families own a car.",
+        "This suggests that the campaign worked.",
+        "This doesn't necessarily mean that one caused the other."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1_1.u03.c01",
+      "text_en": "rose sharply",
+      "meaning_ar": "ارتفع بحدّة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u03/c01.opus",
+      "image": null,
+      "examples": [
+        "The price of flour rose sharply last month."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c02",
+      "text_en": "fell slightly",
+      "meaning_ar": "انخفض قليلاً",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u03/c02.opus",
+      "image": null,
+      "examples": [
+        "Sales fell slightly in the summer."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c03",
+      "text_en": "levelled off",
+      "meaning_ar": "استقرّ بعد تغيّر",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u03/c03.opus",
+      "image": null,
+      "examples": [
+        "After two years of growth, the numbers levelled off."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c04",
+      "text_en": "peaked at",
+      "meaning_ar": "بلغ ذروته عند",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u03/c04.opus",
+      "image": null,
+      "examples": [
+        "Visitors peaked at 5,000 a day in August."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c05",
+      "text_en": "fluctuated between ... and ...",
+      "meaning_ar": "تذبذب بين ... و ...",
+      "function": "describing",
+      "cefr": "C2",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u03/c05.opus",
+      "image": null,
+      "examples": [
+        "Temperatures fluctuated between 10 and 25 degrees."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c06",
+      "text_en": "roughly",
+      "meaning_ar": "تقريباً",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u03/c06.opus",
+      "image": null,
+      "examples": [
+        "Roughly a third of students walk to school."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c07",
+      "text_en": "just under",
+      "meaning_ar": "أقل بقليل من",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u03/c07.opus",
+      "image": null,
+      "examples": [
+        "Just under half of the people agreed."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c08",
+      "text_en": "well over",
+      "meaning_ar": "أكثر بكثير من",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u03/c08.opus",
+      "image": null,
+      "examples": [
+        "Well over a thousand people came."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c09",
+      "text_en": "This suggests that ...",
+      "meaning_ar": "هذا يشير إلى أن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u03/c09.opus",
+      "image": null,
+      "examples": [
+        "This suggests that the new rule is working."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c10",
+      "text_en": "This doesn't necessarily mean ...",
+      "meaning_ar": "هذا لا يعني بالضرورة ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u03/c10.opus",
+      "image": null,
+      "examples": [
+        "This doesn't necessarily mean that people are happier."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c11",
+      "text_en": "correlation, not causation",
+      "meaning_ar": "ارتباط لا سببية",
+      "function": "describing",
+      "cefr": "C2",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u03/c11.opus",
+      "image": null,
+      "examples": [
+        "Be careful: it's correlation, not causation."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c12",
+      "text_en": "The figures speak for themselves.",
+      "meaning_ar": "الأرقام تتحدث عن نفسها.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u03/c12.opus",
+      "image": null,
+      "examples": [
+        "We doubled our sales. The figures speak for themselves."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c13",
+      "text_en": "a sample of ...",
+      "meaning_ar": "عيّنة من ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u03/c13.opus",
+      "image": null,
+      "examples": [
+        "The survey used a sample of 200 families."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c14",
+      "text_en": "on average",
+      "meaning_ar": "في المتوسط",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u03/c14.opus",
+      "image": null,
+      "examples": [
+        "On average, children sleep eight hours."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c15",
+      "text_en": "compared with the same period last year",
+      "meaning_ar": "مقارنة بالفترة نفسها من العام الماضي",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u03/c15.opus",
+      "image": null,
+      "examples": [
+        "Sales were up 10% compared with the same period last year."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c16",
+      "text_en": "a steady increase",
+      "meaning_ar": "زيادة ثابتة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u03/c16.opus",
+      "image": null,
+      "examples": [
+        "There has been a steady increase in online orders."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c17",
+      "text_en": "a dramatic drop",
+      "meaning_ar": "هبوط حادّ",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u03/c17.opus",
+      "image": null,
+      "examples": [
+        "We saw a dramatic drop in visitors during the war."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c18",
+      "text_en": "The data is skewed by ...",
+      "meaning_ar": "البيانات منحرفة بسبب ...",
+      "function": "opinion",
+      "cefr": "C2",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u03/c18.opus",
+      "image": null,
+      "examples": [
+        "The data is skewed by one very rich family."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c19",
+      "text_en": "To put that into perspective, ...",
+      "meaning_ar": "لنضع ذلك في سياقه، ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u03/c19.opus",
+      "image": null,
+      "examples": [
+        "To put that into perspective, that's one in every five people."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c20",
+      "text_en": "What stands out is ...",
+      "meaning_ar": "اللافت هو ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u03/c20.opus",
+      "image": null,
+      "examples": [
+        "What stands out is the difference between boys and girls."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c21",
+      "text_en": "Bear in mind that ...",
+      "meaning_ar": "ضع في اعتبارك أن ...",
+      "function": "advice",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u03/c21.opus",
+      "image": null,
+      "examples": [
+        "Bear in mind that the survey was online only."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c22",
+      "text_en": "Where do these figures come from?",
+      "meaning_ar": "من أين جاءت هذه الأرقام؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u03/c22.opus",
+      "image": null,
+      "examples": [
+        "Interesting. Where do these figures come from?"
+      ]
+    },
+    {
+      "id": "c1_1.u03.c23",
+      "text_en": "Could you break that down for us?",
+      "meaning_ar": "هل تفصّل ذلك لنا؟",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u03/c23.opus",
+      "image": null,
+      "examples": [
+        "Thirty per cent? Could you break that down for us?"
+      ]
+    },
+    {
+      "id": "c1_1.u03.c24",
+      "text_en": "Let me just double-check that.",
+      "meaning_ar": "دعني أتحقق من ذلك مرة أخرى.",
+      "function": "time_gaining",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u03/c24.opus",
+      "image": null,
+      "examples": [
+        "Was it 2023? Let me just double-check that."
+      ]
+    },
+    {
+      "id": "c1_1.u03.c25",
+      "text_en": "in absolute terms",
+      "meaning_ar": "بالأرقام المطلقة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u03/c25.opus",
+      "image": null,
+      "examples": [
+        "The rise is small in percentage, but huge in absolute terms."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "c1_1.u03.t1",
+      "title_ar": "تقرير مبيعات المخبز",
+      "audio": "audio/c1_1/u03/t1.opus",
+      "durationSec": 120,
+      "transcript": "Sara: Let me walk you through last year's figures. Overall, sales rose sharply in the first half of the year, by roughly 40%, compared with the same period last year.\nOmar: That's impressive. What happened after June?\nSara: Sales levelled off over the summer and then fell slightly in the autumn. They peaked at just under 3,000 loaves a day during Ramadan.\nOmar: Could you break that down for us? Which products grew most?\nSara: What stands out is the wholemeal bread. It was 5% of sales two years ago; now it's well over 15%. There has been a steady increase every single month.\nOmar: So people are eating more healthily?\nSara: This suggests that tastes are changing, but it doesn't necessarily mean that people are healthier. Bear in mind that we also cut the price of wholemeal bread in March.\nOmar: Good point. So the price could explain it.\nSara: Exactly. To put that into perspective, when we raised the price again for two weeks, sales dropped by a quarter.\nOmar: Then price matters more than health. The figures speak for themselves.",
+      "targetChunkIds": [
+        "c1_1.u03.c01",
+        "c1_1.u03.c02",
+        "c1_1.u03.c03",
+        "c1_1.u03.c04",
+        "c1_1.u03.c06",
+        "c1_1.u03.c07",
+        "c1_1.u03.c08",
+        "c1_1.u03.c09",
+        "c1_1.u03.c12",
+        "c1_1.u03.c15",
+        "c1_1.u03.c16",
+        "c1_1.u03.c19",
+        "c1_1.u03.c20",
+        "c1_1.u03.c21",
+        "c1_1.u03.c23"
+      ],
+      "questions": [
+        {
+          "q": "When did sales peak?",
+          "options": [
+            "During Ramadan",
+            "In the summer",
+            "In the autumn"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why is Sara careful about saying people eat more healthily?",
+          "options": [
+            "Only children bought it.",
+            "The price of wholemeal bread was also cut.",
+            "The figures are wrong."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What proves that price matters?",
+          "options": [
+            "Customers said so in a survey.",
+            "Other bakeries closed.",
+            "Sales dropped by a quarter when the price went up again."
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "wholemeal",
+          "ar": "خبز القمح الكامل"
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u03.t2",
+      "title_ar": "دراسة عن النوم والدرجات",
+      "audio": "audio/c1_1/u03/t2.opus",
+      "durationSec": 125,
+      "transcript": "Reporter: A new study claims that students who sleep more get better grades. Dr Huda, is that true?\nHuda: The study is interesting, but we should read it carefully. It used a sample of 500 students. On average, those who slept eight hours or more scored 12% higher than those who slept under six.\nReporter: So sleep makes you smarter.\nHuda: Not so fast. This is correlation, not causation. Students who sleep well may also have quieter homes, fewer jobs after school or more support from their parents.\nReporter: Where do these figures come from?\nHuda: From an online survey. Bear in mind that students reported their own sleep, and people are not very accurate about that. Also, the data is skewed by a small group of students who slept only three or four hours.\nReporter: Let me just double-check that: so the effect could be smaller?\nHuda: It could be. In absolute terms, the difference was about one grade, from B to A minus. That's real, but it's not a miracle. My advice? Sleep more anyway. It won't hurt.",
+      "targetChunkIds": [
+        "c1_1.u03.c11",
+        "c1_1.u03.c13",
+        "c1_1.u03.c14",
+        "c1_1.u03.c18",
+        "c1_1.u03.c21",
+        "c1_1.u03.c22",
+        "c1_1.u03.c24",
+        "c1_1.u03.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why does Dr Huda say 'Not so fast'?",
+          "options": [
+            "The study is fake.",
+            "She disagrees with sleeping more.",
+            "The study shows correlation, not causation."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What weakens the data?",
+          "options": [
+            "Students reported their own sleep, and a small group skewed it.",
+            "The sample was ten students.",
+            "Only teachers were asked."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is her final advice?",
+          "options": [
+            "Sleep more anyway; it won't hurt.",
+            "Study at night.",
+            "Ignore the study completely."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u03.t3",
+      "title_ar": "تقرير: ما الذي تخبرنا به أرقام البطالة؟",
+      "audio": "audio/c1_1/u03/t3.opus",
+      "durationSec": 91,
+      "transcript": "Reporter: New figures released this week show that unemployment among young graduates rose sharply last year, reaching just under 60%. The figure has fluctuated between 45 and 55% for most of the last decade, so the jump is significant.\nReporter: However, economists warn against reading too much into a single number. Dr Karim Saleh points out that the survey method changed in March. \"Compared with the same period last year, the questions were different,\" he explains. \"Some people who used to be counted as working, such as those doing a few hours of unpaid family work, are now counted as unemployed. That doesn't necessarily mean fewer people are working; it may simply mean we're measuring more honestly.\"\nReporter: What stands out, he says, is the gap between men and women. Among female graduates, unemployment is well over 70%, while among men it's roughly 45%. To put that into perspective, out of every ten young women with a degree, seven cannot find paid work.\nReporter: Others point to a different trend. Online freelance work, in translation, design and programming, has seen a steady increase, with around 8,000 young people now earning from international clients. In absolute terms, that's small, but it has doubled in two years.\nReporter: Bear in mind, Dr Saleh adds, that averages can hide a great deal. The data is skewed by the cities, where most surveys are carried out. \"In the camps, the real situation is almost certainly worse.\"\nReporter: The ministry says it will publish a full breakdown next month. Until then, the figures speak for themselves on one point at least: a degree alone is no longer enough to guarantee a job.",
+      "targetChunkIds": [
+        "c1_1.u03.c01",
+        "c1_1.u03.c05",
+        "c1_1.u03.c06",
+        "c1_1.u03.c07",
+        "c1_1.u03.c08",
+        "c1_1.u03.c12",
+        "c1_1.u03.c15",
+        "c1_1.u03.c16",
+        "c1_1.u03.c18",
+        "c1_1.u03.c19",
+        "c1_1.u03.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why does Dr Saleh warn against reading too much into the jump?",
+          "options": [
+            "Unemployment actually fell.",
+            "The survey method changed in March.",
+            "The figures were invented."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does 'seven out of ten' refer to?",
+          "options": [
+            "Men who work online",
+            "Students who leave university",
+            "Young female graduates who can't find paid work"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why might the real situation in the camps be worse?",
+          "options": [
+            "Most surveys are carried out in cities, skewing the data.",
+            "Freelance work isn't allowed there.",
+            "Camps have more graduates."
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "freelance",
+          "ar": "عمل حرّ"
+        },
+        {
+          "en": "unpaid",
+          "ar": "بلا أجر"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c1_1.u03.s1",
+      "persona": "Omar, a business partner who wants the headline result only",
+      "setting_ar": "تعرض أرقام مشروع صغير على شريكك.",
+      "learnerGoal_ar": "صف اتجاهات الأرقام بدقة وتنوع، ووضّح أهم ما فيها، ونبّه إلى ما لا تثبته البيانات.",
+      "targetChunkIds": [
+        "c1_1.u03.c01",
+        "c1_1.u03.c02",
+        "c1_1.u03.c03",
+        "c1_1.u03.c04",
+        "c1_1.u03.c06",
+        "c1_1.u03.c07",
+        "c1_1.u03.c20",
+        "c1_1.u03.c12"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "What it comes down to is ...",
+          "meaning_ar": "ما يرجع إليه الأمر هو ..."
+        },
+        {
+          "text_en": "How shall I put this?",
+          "meaning_ar": "كيف أعبّر عن ذلك؟"
+        },
+        {
+          "text_en": "to a certain extent",
+          "meaning_ar": "إلى حدّ ما"
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u03.s2",
+      "persona": "Sami, a journalist who wants a dramatic headline",
+      "setting_ar": "صحفي يريد عنواناً مثيراً من دراسة.",
+      "learnerGoal_ar": "اشرح ما تقوله الدراسة فعلاً، وفرّق بين الارتباط والسبب، وضع الأرقام في سياقها.",
+      "targetChunkIds": [
+        "c1_1.u03.c09",
+        "c1_1.u03.c10",
+        "c1_1.u03.c11",
+        "c1_1.u03.c13",
+        "c1_1.u03.c18",
+        "c1_1.u03.c19",
+        "c1_1.u03.c21"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "What concerns me is ...",
+          "meaning_ar": "ما يقلقني هو ..."
+        },
+        {
+          "text_en": "Can we take a step back?",
+          "meaning_ar": "هل نتراجع خطوة لنرى الصورة كاملة؟"
+        },
+        {
+          "text_en": "Granted, ...",
+          "meaning_ar": "مسلّم به أن ..."
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u03.s3",
+      "persona": "Rana, a colleague presenting figures you doubt",
+      "setting_ar": "زميلتك تعرض أرقاماً تشك فيها.",
+      "learnerGoal_ar": "اسألها عن المصدر والعيّنة، واطلب التفصيل، وصِغ شكّك بلباقة واقترح تفسيراً آخر.",
+      "targetChunkIds": [
+        "c1_1.u03.c22",
+        "c1_1.u03.c23",
+        "c1_1.u03.c24",
+        "c1_1.u03.c14",
+        "c1_1.u03.c15",
+        "c1_1.u03.c25",
+        "c1_1.u03.c05"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I take the point, but ...",
+          "meaning_ar": "أفهم الفكرة، لكن ..."
+        },
+        {
+          "text_en": "I wonder if we might ...",
+          "meaning_ar": "أتساءل إن كان بإمكاننا أن ..."
+        },
+        {
+          "text_en": "That's a valid point, and yet ...",
+          "meaning_ar": "هذه نقطة وجيهة، ومع ذلك ..."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1_1.u03.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_1.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u03.c01",
+            "c1_1.u03.c02",
+            "c1_1.u03.c03",
+            "c1_1.u03.c04",
+            "c1_1.u03.c06"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_1.u03.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How have prices changed in your city over the last two years?",
+            "Which items rose sharply?",
+            "Did anything fall?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_1.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u03.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u03.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u03.c07",
+            "c1_1.u03.c08",
+            "c1_1.u03.c09",
+            "c1_1.u03.c12",
+            "c1_1.u03.c15"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a trend you've noticed in your community.",
+            "What does it suggest?",
+            "What doesn't it necessarily mean?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u03.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u03.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u03.c16",
+            "c1_1.u03.c19",
+            "c1_1.u03.c20",
+            "c1_1.u03.c21",
+            "c1_1.u03.c23"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_1.u03.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "A headline says 'Coffee makes you live longer'. What questions would you ask?",
+            "Where might the data be skewed?",
+            "Correlation or causation?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_1.u03.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u03.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u03.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u03.c11",
+            "c1_1.u03.c13",
+            "c1_1.u03.c14",
+            "c1_1.u03.c18",
+            "c1_1.u03.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Explain a number from your work to someone who doesn't know the field.",
+            "How would you put it into perspective?",
+            "What stands out?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u03.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe a set of figures you know well (prices, school results, sales or population), explain the main trends and say carefully what they do and don't show."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u03.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Have you ever been misled by statistics?",
+            "What happened?",
+            "What did you learn?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u03.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u03.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u03.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u03.c24",
+            "c1_1.u03.c25",
+            "c1_1.u03.c05",
+            "c1_1.u03.c10",
+            "c1_1.u03.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u03.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe how the number of students in your school or the size of your family has changed over time.",
+            "Use at least four different verbs of change.",
+            "What explains the trend?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "c1_1.u03.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "c1_1.u03.task",
+    "type": "final",
+    "prompt_ar": "مؤسسة خيرية تطلب منك عرض نتائج استبيان عن تعليم الأطفال في حيّك أمام المتبرعين. صف ثلاثة اتجاهات رئيسية بدقة، وضع رقماً واحداً في سياقه، ونبّه إلى حدود البيانات، ثم أجب عن سؤال متبرع يحاول أن يستنتج سبباً لا تثبته الأرقام.",
+    "prompt_en": "A charity asks you to present the results of a survey about children's education in your neighbourhood to donors. Describe three main trends precisely, put one figure into perspective, point out the limits of the data, then answer a donor who tries to draw a cause the figures don't prove.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "c1_1.u03.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكر أرقاماً دون وصف اتجاه.",
+            "2": "وصف الاتجاهات بلغة محدودة.",
+            "3": "وصف دقيق متنوع مع سياق وتنبيه للحدود.",
+            "4": "وصف دقيق ومتنوع، وسياق موفّق، وتمييز واضح بين ما تثبته البيانات وما لا تثبته، ورد لبق ومقنع على المتبرع."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "تردد واضح في الأفكار المجردة.",
+            "2": "كلام متصل مع بحث ظاهر عن الكلمات.",
+            "3": "كلام متدفق في معظمه مع إعادة صياغة سلسة.",
+            "4": "كلام طبيعي متدفق، يعيد الصياغة دون أن يشعر السامع، ويوظّف التوقف للتأثير."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متكررة في التراكيب المعقدة.",
+            "2": "التراكيب المعقدة صحيحة أحياناً.",
+            "3": "تحكّم جيد مع أخطاء نادرة في التحفّظ والتقديم والتأخير.",
+            "4": "دقة عالية في التراكيب والمفردات، والأخطاء نادرة ويصححها بنفسه."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "يجيب دون أن يبني على كلام غيره.",
+            "2": "يبني على كلام غيره بعبارات عامة.",
+            "3": "يدير الحوار ويلتقط المعنى الضمني ويرد عليه.",
+            "4": "يقود الحوار بمرونة: يلطّف ويضغط ويلخّص ويوجّه حسب الموقف والجمهور."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "انتبه لحرف الجر مع الأرقام: rose by 10% (مقدار الزيادة) و rose to 40% (القيمة الجديدة). ولا تخلط بين الارتباط والسبب: ارتفاع شيئين معاً لا يعني أن أحدهما سبب الآخر، وعبارة This suggests أدق من This proves."
+}

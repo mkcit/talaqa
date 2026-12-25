@@ -1,0 +1,958 @@
+{
+  "schemaVersion": 1,
+  "id": "c1_2.u02",
+  "stageId": "c1_2",
+  "order": 2,
+  "topic_ar": "الوساطة بين طرفين",
+  "goals_ar": [
+    "أنقل موقف كل طرف بإنصاف وبكلمات محايدة",
+    "أفصل بين المواقف المعلنة والمصالح الحقيقية",
+    "أقود الطرفين إلى حل يحفظ ماء الوجه"
+  ],
+  "patterns": [
+    {
+      "id": "c1_2.u02.p1",
+      "name_ar": "إعادة الصياغة المحايدة",
+      "formula": "So, from your point of view, ... · What I'm hearing is that ... · If I can summarise your position, ...",
+      "explanation_ar": "الوسيط يعيد كلام كل طرف بلا انفعال وبلا حكم، فيشعر صاحبه بأنه فُهم، ويسمعه الطرف الآخر بهدوء.",
+      "examples": [
+        "So, from your point of view, the noise is the main problem.",
+        "What I'm hearing is that you feel ignored.",
+        "If I can summarise your position, you want a written agreement."
+      ]
+    },
+    {
+      "id": "c1_2.u02.p2",
+      "name_ar": "من الموقف إلى المصلحة",
+      "formula": "What matters most to you here? · What would need to happen for you to ...? · Is there any flexibility on ...?",
+      "explanation_ar": "الموقف هو ما يطلبه الطرف، والمصلحة هي لماذا يطلبه. الحلول تولد من المصالح.",
+      "examples": [
+        "What matters most to you here: the money or the apology?",
+        "What would need to happen for you to accept the delay?",
+        "Is there any flexibility on the date?"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1_2.u02.c01",
+      "text_en": "So, from your point of view, ...",
+      "meaning_ar": "إذن، من وجهة نظرك، ...",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u02/c01.opus",
+      "image": null,
+      "examples": [
+        "So, from your point of view, the price is too high."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c02",
+      "text_en": "What I'm hearing is that ...",
+      "meaning_ar": "ما أفهمه منك هو أن ...",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u02/c02.opus",
+      "image": null,
+      "examples": [
+        "What I'm hearing is that trust has been broken."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c03",
+      "text_en": "If I can summarise your position, ...",
+      "meaning_ar": "إن سمحت لي بتلخيص موقفك، ...",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u02/c03.opus",
+      "image": null,
+      "examples": [
+        "If I can summarise your position, you need the shop open by June."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c04",
+      "text_en": "What matters most to you here?",
+      "meaning_ar": "ما الأهم بالنسبة إليك هنا؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u02/c04.opus",
+      "image": null,
+      "examples": [
+        "Let's be clear. What matters most to you here?"
+      ]
+    },
+    {
+      "id": "c1_2.u02.c05",
+      "text_en": "What would need to happen for you to ...?",
+      "meaning_ar": "ما الذي يجب أن يحدث كي ...؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u02/c05.opus",
+      "image": null,
+      "examples": [
+        "What would need to happen for you to sign?"
+      ]
+    },
+    {
+      "id": "c1_2.u02.c06",
+      "text_en": "Is there any flexibility on ...?",
+      "meaning_ar": "هل هناك مرونة في ...؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u02/c06.opus",
+      "image": null,
+      "examples": [
+        "Is there any flexibility on the rent?"
+      ]
+    },
+    {
+      "id": "c1_2.u02.c07",
+      "text_en": "Let's separate the people from the problem.",
+      "meaning_ar": "لنفصل الأشخاص عن المشكلة.",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u02/c07.opus",
+      "image": null,
+      "examples": [
+        "This is getting personal. Let's separate the people from the problem."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c08",
+      "text_en": "Both of you seem to agree that ...",
+      "meaning_ar": "يبدو أنكما تتفقان على أن ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u02/c08.opus",
+      "image": null,
+      "examples": [
+        "Both of you seem to agree that the children come first."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c09",
+      "text_en": "I'd like to hear from ... first.",
+      "meaning_ar": "أودّ أن أسمع من ... أولاً.",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u02/c09.opus",
+      "image": null,
+      "examples": [
+        "I'd like to hear from Mrs Huda first."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c10",
+      "text_en": "Please let him finish.",
+      "meaning_ar": "دعه يكمل من فضلك.",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u02/c10.opus",
+      "image": null,
+      "examples": [
+        "You'll have your turn. Please let him finish."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c11",
+      "text_en": "to save face",
+      "meaning_ar": "يحفظ ماء الوجه",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u02/c11.opus",
+      "image": null,
+      "examples": [
+        "We need a solution that lets both sides save face."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c12",
+      "text_en": "a win-win solution",
+      "meaning_ar": "حلّ يربح فيه الجميع",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u02/c12.opus",
+      "image": null,
+      "examples": [
+        "Is there a win-win solution here?"
+      ]
+    },
+    {
+      "id": "c1_2.u02.c13",
+      "text_en": "to meet halfway",
+      "meaning_ar": "يلتقي في منتصف الطريق",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u02/c13.opus",
+      "image": null,
+      "examples": [
+        "Could you meet halfway on the price?"
+      ]
+    },
+    {
+      "id": "c1_2.u02.c14",
+      "text_en": "Where's the common ground?",
+      "meaning_ar": "أين الأرضية المشتركة؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u02/c14.opus",
+      "image": null,
+      "examples": [
+        "You both want peace and quiet. Where's the common ground?"
+      ]
+    },
+    {
+      "id": "c1_2.u02.c15",
+      "text_en": "I understand this is frustrating.",
+      "meaning_ar": "أفهم أن هذا محبط.",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u02/c15.opus",
+      "image": null,
+      "examples": [
+        "I understand this is frustrating for you."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c16",
+      "text_en": "Let's park that for now.",
+      "meaning_ar": "لنؤجّل ذلك الآن.",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u02/c16.opus",
+      "image": null,
+      "examples": [
+        "The history is important, but let's park that for now."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c17",
+      "text_en": "What would a fair outcome look like?",
+      "meaning_ar": "كيف يبدو الحل العادل في نظرك؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u02/c17.opus",
+      "image": null,
+      "examples": [
+        "In your own words, what would a fair outcome look like?"
+      ]
+    },
+    {
+      "id": "c1_2.u02.c18",
+      "text_en": "to bury the hatchet",
+      "meaning_ar": "يدفن الخلاف ويتصالح",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u02/c18.opus",
+      "image": null,
+      "examples": [
+        "After ten years, the brothers finally buried the hatchet."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c19",
+      "text_en": "Without assigning blame, ...",
+      "meaning_ar": "دون أن نلقي اللوم على أحد، ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u02/c19.opus",
+      "image": null,
+      "examples": [
+        "Without assigning blame, let's look at what went wrong."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c20",
+      "text_en": "Can I check I've understood?",
+      "meaning_ar": "هل أتأكد أنني فهمت؟",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u02/c20.opus",
+      "image": null,
+      "examples": [
+        "Can I check I've understood? You'd accept half now?"
+      ]
+    },
+    {
+      "id": "c1_2.u02.c21",
+      "text_en": "That's a significant step.",
+      "meaning_ar": "هذه خطوة مهمة.",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u02/c21.opus",
+      "image": null,
+      "examples": [
+        "You're willing to apologise? That's a significant step."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c22",
+      "text_en": "to put it in writing",
+      "meaning_ar": "يوثّقه كتابة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u02/c22.opus",
+      "image": null,
+      "examples": [
+        "Let's put it in writing so nobody forgets."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c23",
+      "text_en": "in good faith",
+      "meaning_ar": "بنيّة حسنة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u02/c23.opus",
+      "image": null,
+      "examples": [
+        "Both sides came here in good faith."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c24",
+      "text_en": "Let's take a short break.",
+      "meaning_ar": "لنأخذ استراحة قصيرة.",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u02/c24.opus",
+      "image": null,
+      "examples": [
+        "Things are tense. Let's take a short break."
+      ]
+    },
+    {
+      "id": "c1_2.u02.c25",
+      "text_en": "Bear with me a moment.",
+      "meaning_ar": "تحمّلني لحظة.",
+      "function": "time_gaining",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u02/c25.opus",
+      "image": null,
+      "examples": [
+        "Bear with me a moment while I write that down."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "c1_2.u02.t1",
+      "title_ar": "خلاف الجارين",
+      "audio": "audio/c1_2/u02/t1.opus",
+      "durationSec": 125,
+      "transcript": "Mediator: Thank you both for coming in good faith. I'd like to hear from Mr Hassan first, and then Mrs Lina. Please let each other finish.\nHassan: Her generator runs all night, right under my bedroom window. I haven't slept properly for a month.\nMediator: So, from your point of view, the noise at night is the main problem. Mrs Lina?\nLina: My mother is on oxygen. Without the generator, she could die. Does he want that?\nMediator: I understand this is frustrating for both of you. Let's separate the people from the problem. What I'm hearing is that Mr Hassan needs sleep, and Mrs Lina needs electricity for her mother at night. Can I check I've understood?\nHassan: Yes. I didn't know about her mother.\nMediator: Both of you seem to agree that health comes first: his sleep, her mother's oxygen. Where's the common ground? Is there any flexibility on where the generator stands?\nLina: It could go on the other side of the house, but the cable would cost money.\nHassan: I could pay half of the cable.\nMediator: That's a significant step. Shall we put it in writing?",
+      "targetChunkIds": [
+        "c1_2.u02.c01",
+        "c1_2.u02.c02",
+        "c1_2.u02.c06",
+        "c1_2.u02.c07",
+        "c1_2.u02.c08",
+        "c1_2.u02.c09",
+        "c1_2.u02.c14",
+        "c1_2.u02.c15",
+        "c1_2.u02.c20",
+        "c1_2.u02.c21",
+        "c1_2.u02.c23"
+      ],
+      "questions": [
+        {
+          "q": "What is the real interest behind Lina's position?",
+          "options": [
+            "She wants to annoy Hassan.",
+            "Her mother needs oxygen at night.",
+            "She runs a business."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What changes Hassan's attitude?",
+          "options": [
+            "Learning about Lina's mother",
+            "A threat from the mediator",
+            "Money from Lina"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What solution do they reach?",
+          "options": [
+            "Move the generator, with Hassan paying half the cable",
+            "Turn the generator off at night",
+            "Hassan moves house"
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "generator",
+          "ar": "مولّد كهرباء"
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u02.t2",
+      "title_ar": "الشريكان في المتجر",
+      "audio": "audio/c1_2/u02/t2.opus",
+      "durationSec": 125,
+      "transcript": "Mediator: Let me start by summarising. Karim and Sami opened the shop together three years ago. Now Karim wants to sell his share, and Sami says he can't afford to buy it. Is that fair?\nKarim: More or less. But he's been taking more money out than me for a year!\nSami: That's not true, and you know it!\nMediator: Let's park that for now. Without assigning blame, we'll check the accounts later. Karim, what matters most to you here?\nKarim: Honestly? I need cash. My son is getting married.\nMediator: And Sami, what would need to happen for you to buy his share?\nSami: Time. If I could pay over two years, I could do it.\nMediator: If I can summarise your positions: Karim needs money soon, and Sami needs time. Is there a win-win solution? What would a fair outcome look like, Karim?\nKarim: Half now, for the wedding, and the rest over a year.\nSami: Over eighteen months, and we have a deal.\nMediator: So you're willing to meet halfway. That lets both of you save face. Shall we take a short break and then write it down?\nKarim: Fine. Maybe it's time to bury the hatchet.",
+      "targetChunkIds": [
+        "c1_2.u02.c04",
+        "c1_2.u02.c05",
+        "c1_2.u02.c12",
+        "c1_2.u02.c13",
+        "c1_2.u02.c16",
+        "c1_2.u02.c17",
+        "c1_2.u02.c18",
+        "c1_2.u02.c19"
+      ],
+      "questions": [
+        {
+          "q": "Why does the mediator say 'Let's park that for now'?",
+          "options": [
+            "To avoid getting stuck on accusations about the past",
+            "Because the shop is closing",
+            "Because Karim is lying"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does each partner really need?",
+          "options": [
+            "Karim needs money soon; Sami needs time.",
+            "Both want to close the shop.",
+            "Both need a new partner."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the final agreement?",
+          "options": [
+            "Half now and the rest over eighteen months",
+            "Sami sells his share to Karim",
+            "All the money now"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u02.t3",
+      "title_ar": "حديث فردي: ما تعلّمته من عشرين عاماً من الوساطة",
+      "audio": "audio/c1_2/u02/t3.opus",
+      "durationSec": 94,
+      "transcript": "Mediator: In twenty years of mediating, between neighbours, business partners and sometimes whole villages, I've learned that people almost never fight about what they say they're fighting about.\nMediator: Two brothers once came to me about a wall. One wanted it two metres high; the other wanted it removed completely. For an hour, we talked about metres and bricks and costs. Then I asked the younger brother, \"What matters most to you here?\" He was silent for a long time. Then he said, \"When our father died, my brother never asked my opinion about anything.\" The wall was never about the wall.\nMediator: That's the first lesson: positions are what people demand; interests are why they demand it. You can't solve a conflict at the level of positions, because positions are opposites. But interests often overlap. Both brothers wanted respect, and both wanted to protect their children's inheritance.\nMediator: The second lesson is to separate the people from the problem. When someone says, \"He's a liar,\" I don't argue. I say, \"So, from your point of view, trust has been broken.\" I take the poison out of the words and give the other person something they can respond to without defending their honour.\nMediator: Third, let everyone save face. Nobody signs an agreement that makes them look weak in front of their family. A good solution lets both sides go home and say, \"I got what mattered.\"\nMediator: And finally, put it in writing. Memories are generous to their owners. Six months later, everybody remembers the agreement slightly differently, and always in their own favour.\nMediator: The brothers, by the way, built the wall at one and a half metres, and planted a lemon tree in the middle of it. Together.",
+      "targetChunkIds": [
+        "c1_2.u02.c01",
+        "c1_2.u02.c04"
+      ],
+      "questions": [
+        {
+          "q": "What was the brothers' dispute really about?",
+          "options": [
+            "Respect after their father's death",
+            "The cost of bricks",
+            "Who owned the land"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why do mediators focus on interests rather than positions?",
+          "options": [
+            "Positions are always lies.",
+            "Interests are easier to measure.",
+            "Positions are opposites, but interests often overlap."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why should agreements be put in writing?",
+          "options": [
+            "People remember agreements differently, in their own favour.",
+            "It looks more professional.",
+            "It's required by law."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c1_2.u02.s1",
+      "persona": "Hassan and Lina, two angry neighbours",
+      "setting_ar": "تتوسّط بين جارين متخاصمين.",
+      "learnerGoal_ar": "اسمع الطرفين، وأعد صياغة موقف كل منهما بحياد، وابحث عن المصلحة وراء الموقف، وقدهما إلى اتفاق مكتوب.",
+      "targetChunkIds": [
+        "c1_2.u02.c09",
+        "c1_2.u02.c10",
+        "c1_2.u02.c01",
+        "c1_2.u02.c02",
+        "c1_2.u02.c07",
+        "c1_2.u02.c08",
+        "c1_2.u02.c14",
+        "c1_2.u02.c22"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "between you and me",
+          "meaning_ar": "بيني وبينك"
+        },
+        {
+          "text_en": "It didn't live up to my expectations.",
+          "meaning_ar": "لم يكن على قدر توقعاتي."
+        },
+        {
+          "text_en": "If I understand the question correctly, ...",
+          "meaning_ar": "إن فهمت السؤال جيداً، ..."
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u02.s2",
+      "persona": "Karim and Sami, two business partners in a dispute",
+      "setting_ar": "شريكان في متجر يختلفان على المال.",
+      "learnerGoal_ar": "أجّل الاتهامات، واسأل كل طرف عما يهمه فعلاً، واقترح حلاً يحفظ ماء وجه الجميع.",
+      "targetChunkIds": [
+        "c1_2.u02.c16",
+        "c1_2.u02.c19",
+        "c1_2.u02.c04",
+        "c1_2.u02.c05",
+        "c1_2.u02.c06",
+        "c1_2.u02.c17",
+        "c1_2.u02.c11"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Could you elaborate on that?",
+          "meaning_ar": "هل توضّح ذلك أكثر؟"
+        },
+        {
+          "text_en": "I'd give it ... out of ten.",
+          "meaning_ar": "أعطيه ... من عشرة."
+        },
+        {
+          "text_en": "Each to their own.",
+          "meaning_ar": "لكلٍّ ذوقه."
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u02.s3",
+      "persona": "Rana, a teacher, and Omar, a father who feels his son was treated unfairly",
+      "setting_ar": "خلاف بين معلمة وولي أمر.",
+      "learnerGoal_ar": "هدّئ المشاعر، وتأكد من فهمك، ولخّص المواقف، واعرض حلاً يربح فيه الطرفان.",
+      "targetChunkIds": [
+        "c1_2.u02.c15",
+        "c1_2.u02.c20",
+        "c1_2.u02.c03",
+        "c1_2.u02.c12",
+        "c1_2.u02.c13",
+        "c1_2.u02.c21",
+        "c1_2.u02.c23",
+        "c1_2.u02.c24",
+        "c1_2.u02.c25",
+        "c1_2.u02.c18"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "It's not what she said, it's how she said it.",
+          "meaning_ar": "ليس ما قالته، بل طريقة قولها."
+        },
+        {
+          "text_en": "What lets it down is ...",
+          "meaning_ar": "ما يُضعفه هو ..."
+        },
+        {
+          "text_en": "What did you make of ...?",
+          "meaning_ar": "ما رأيك في ...؟"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1_2.u02.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u02.c01",
+            "c1_2.u02.c02",
+            "c1_2.u02.c06",
+            "c1_2.u02.c07",
+            "c1_2.u02.c08"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u02.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Have you ever helped two people resolve an argument?",
+            "What did each side want?",
+            "How did it end?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u02.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u02.c09",
+            "c1_2.u02.c14",
+            "c1_2.u02.c15",
+            "c1_2.u02.c20",
+            "c1_2.u02.c21"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What's the difference between what people ask for and what they really need?",
+            "Give an example from your family or work.",
+            "How do you find out?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u02.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u02.c23",
+            "c1_2.u02.c04",
+            "c1_2.u02.c05",
+            "c1_2.u02.c12",
+            "c1_2.u02.c13"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u02.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Two of your children are fighting over one laptop. Mediate.",
+            "What matters most to each?",
+            "What's the win-win solution?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u02.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u02.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u02.c16",
+            "c1_2.u02.c17",
+            "c1_2.u02.c18",
+            "c1_2.u02.c19",
+            "c1_2.u02.c03"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Why is it important for both sides to save face?",
+            "What happens if one side 'loses'?",
+            "Give an example."
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u02.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe a conflict you have witnessed between two people or groups, explain each side's real interests, and propose a fair solution."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is it easier to mediate between strangers or between family members?",
+            "Why?",
+            "What makes a good mediator?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u02.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u02.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u02.c10",
+            "c1_2.u02.c11",
+            "c1_2.u02.c22",
+            "c1_2.u02.c24",
+            "c1_2.u02.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a dispute in your community that was solved well, or badly.",
+            "What was done?",
+            "What would you have done differently?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "c1_2.u02.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "c1_2.u02.task",
+    "type": "final",
+    "prompt_ar": "أختان ورثتا بيتاً صغيراً: الأولى تريد بيعه لتسدّد ديونها، والثانية تريد السكن فيه مع أطفالها. طلبتا منك أن تتوسّط. اسمع كلاً منهما، وأعد صياغة موقفها بحياد، واكشف المصلحة وراء كل موقف، وأجّل الاتهامات القديمة، ثم قدهما إلى حل مكتوب يحفظ ماء وجه الاثنتين.",
+    "prompt_en": "Two sisters have inherited a small house: one wants to sell it to pay off her debts, the other wants to live in it with her children. They've asked you to mediate. Hear each one, restate her position neutrally, uncover the interest behind each position, put old accusations aside, then lead them to a written solution that lets both save face.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "c1_2.u02.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ينحاز إلى إحداهما.",
+            "2": "يسمع الطرفين ويقترح حلاً عاماً.",
+            "3": "يعيد الصياغة بحياد ويكشف المصالح ويقترح حلاً محدداً.",
+            "4": "وساطة بارعة: صياغة محايدة دقيقة، وتحويل المواقف إلى مصالح، وإدارة للمشاعر، وحل خلّاق مكتوب يحفظ ماء الوجه."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "كلام متصل مع توقفات للبحث عن التعبير الدقيق.",
+            "2": "تدفق جيد مع بعض التكرار.",
+            "3": "تدفق طبيعي مع تنويع في التعابير.",
+            "4": "تدفق طبيعي بلا جهد ظاهر، ويختار التعبير المناسب للجمهور فوراً."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متفرقة في التراكيب المعقدة.",
+            "2": "دقة جيدة مع تعابير اصطلاحية في غير موضعها أحياناً.",
+            "3": "دقة عالية واستعمال صحيح للتعابير الاصطلاحية.",
+            "4": "دقة شبه كاملة، وتعابير اصطلاحية في موضعها، وأسلوب يناسب كل موقف."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "يفهم المصرّح به فقط.",
+            "2": "يلتقط بعض المعنى الضمني.",
+            "3": "يلتقط المعنى الضمني ويرد عليه بلباقة.",
+            "4": "يقرأ ما بين السطور بدقة ويوجّه الحوار بمرونة ويدير المشاعر والخلاف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "الوسيط لا يحكم ولا ينصح، بل يعيد صياغة كلام كل طرف بلا انفعال (What I'm hearing is...) ثم يسأل عن المصلحة وراء الموقف (What matters most to you?). كلمة you're wrong تهدم الوساطة، و Let's separate the people from the problem تحميها."
+}

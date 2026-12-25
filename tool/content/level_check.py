@@ -24,7 +24,7 @@ from lemminflect import getAllLemmas
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 RANK = {"A1": 1, "A2": 2, "B1": 3, "B2": 4, "C1": 5, "C2": 6}
-STAGE_CAP = {"pre_a1": 1, "a1": 1, "a2_1": 2, "a2_2": 2, "b1_1": 3, "b1_2": 3, "b2_1": 4, "b2_2": 4}
+STAGE_CAP = {"pre_a1": 1, "a1": 1, "a2_1": 2, "a2_2": 2, "b1_1": 3, "b1_2": 3, "b2_1": 4, "b2_2": 4, "c1_1": 5, "c1_2": 5}
 TARGET = 0.95
 # اختصارات الإنجليزية: كلها من A1.
 CONTRACTIONS = {"m": "am", "re": "are", "s": "is", "ve": "have", "ll": "will", "d": "would", "t": "not"}

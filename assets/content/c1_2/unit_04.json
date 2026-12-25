@@ -1,0 +1,973 @@
+{
+  "schemaVersion": 1,
+  "id": "c1_2.u04",
+  "stageId": "c1_2",
+  "order": 4,
+  "topic_ar": "التاريخ والذاكرة",
+  "goals_ar": [
+    "أحكي حدثاً تاريخياً بتسلسل وسياق",
+    "أفرّق بين الحقيقة والرواية والذاكرة الشخصية",
+    "أتحدث عن أثر الماضي في الحاضر"
+  ],
+  "patterns": [
+    {
+      "id": "c1_2.u04.p1",
+      "name_ar": "المستقبل في الماضي",
+      "formula": "was to (كان مقدّراً أن) · would later · was about to",
+      "explanation_ar": "حين نحكي التاريخ نشير أحياناً إلى ما سيحدث لاحقاً من نقطة في الماضي.",
+      "examples": [
+        "Nobody knew that the small village was to become a city.",
+        "The young teacher would later become a famous writer.",
+        "They were about to leave when the news arrived."
+      ]
+    },
+    {
+      "id": "c1_2.u04.p2",
+      "name_ar": "التمييز بين المصادر",
+      "formula": "According to official records, ... · Oral accounts suggest ... · Historians disagree on ...",
+      "explanation_ar": "المؤرخ الجيد يسمّي مصدره ويبيّن درجة الثقة فيه، ولا يخلط الذاكرة بالوثيقة.",
+      "examples": [
+        "According to official records, 300 families lived there.",
+        "Oral accounts suggest the number was much higher.",
+        "Historians disagree on the exact date."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1_2.u04.c01",
+      "text_en": "At the time, ...",
+      "meaning_ar": "في ذلك الوقت، ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u04/c01.opus",
+      "image": null,
+      "examples": [
+        "At the time, nobody understood how important it was."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c02",
+      "text_en": "Little by little, ...",
+      "meaning_ar": "شيئاً فشيئاً، ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u04/c02.opus",
+      "image": null,
+      "examples": [
+        "Little by little, the town grew."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c03",
+      "text_en": "was to become",
+      "meaning_ar": "كان مقدّراً أن يصبح",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u04/c03.opus",
+      "image": null,
+      "examples": [
+        "The small market was to become the centre of the city."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c04",
+      "text_en": "would later",
+      "meaning_ar": "سـ ... لاحقاً",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c04.opus",
+      "image": null,
+      "examples": [
+        "The boy would later become a doctor."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c05",
+      "text_en": "According to official records, ...",
+      "meaning_ar": "وفق السجلات الرسمية، ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c05.opus",
+      "image": null,
+      "examples": [
+        "According to official records, the school opened in 1952."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c06",
+      "text_en": "Oral accounts suggest ...",
+      "meaning_ar": "تشير الروايات الشفهية إلى ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u04/c06.opus",
+      "image": null,
+      "examples": [
+        "Oral accounts suggest that the well was much older."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c07",
+      "text_en": "Historians disagree on ...",
+      "meaning_ar": "يختلف المؤرخون حول ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c07.opus",
+      "image": null,
+      "examples": [
+        "Historians disagree on why the city declined."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c08",
+      "text_en": "a turning point",
+      "meaning_ar": "نقطة تحوّل",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u04/c08.opus",
+      "image": null,
+      "examples": [
+        "The arrival of the railway was a turning point."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c09",
+      "text_en": "in living memory",
+      "meaning_ar": "في ذاكرة الأحياء",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u04/c09.opus",
+      "image": null,
+      "examples": [
+        "It was the worst winter in living memory."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c10",
+      "text_en": "passed down from generation to generation",
+      "meaning_ar": "انتقل من جيل إلى جيل",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c10.opus",
+      "image": null,
+      "examples": [
+        "The story was passed down from generation to generation."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c11",
+      "text_en": "to rewrite history",
+      "meaning_ar": "يعيد كتابة التاريخ",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c11.opus",
+      "image": null,
+      "examples": [
+        "Every government tries to rewrite history a little."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c12",
+      "text_en": "History is written by the winners.",
+      "meaning_ar": "التاريخ يكتبه المنتصرون.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c12.opus",
+      "image": null,
+      "examples": [
+        "They say history is written by the winners."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c13",
+      "text_en": "to keep the memory alive",
+      "meaning_ar": "يحافظ على الذاكرة حيّة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c13.opus",
+      "image": null,
+      "examples": [
+        "We tell these stories to keep the memory alive."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c14",
+      "text_en": "It's hard to separate fact from legend.",
+      "meaning_ar": "يصعب فصل الحقيقة عن الأسطورة.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c14.opus",
+      "image": null,
+      "examples": [
+        "With stories this old, it's hard to separate fact from legend."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c15",
+      "text_en": "If memory serves, ...",
+      "meaning_ar": "إن لم تخنّي الذاكرة، ...",
+      "function": "time_gaining",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c15.opus",
+      "image": null,
+      "examples": [
+        "If memory serves, it was in the spring."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c16",
+      "text_en": "to shed light on ...",
+      "meaning_ar": "يلقي الضوء على ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c16.opus",
+      "image": null,
+      "examples": [
+        "New letters shed light on his early life."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c17",
+      "text_en": "in retrospect",
+      "meaning_ar": "بأثر رجعي / عند النظر إلى الوراء",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c17.opus",
+      "image": null,
+      "examples": [
+        "In retrospect, it was a mistake."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c18",
+      "text_en": "a sense of loss",
+      "meaning_ar": "إحساس بالفقد",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c18.opus",
+      "image": null,
+      "examples": [
+        "The old photos give me a sense of loss."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c19",
+      "text_en": "to come to terms with",
+      "meaning_ar": "يتصالح مع / يتقبّل",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u04/c19.opus",
+      "image": null,
+      "examples": [
+        "It took years to come to terms with what happened."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c20",
+      "text_en": "those who forget the past",
+      "meaning_ar": "من ينسون الماضي",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c20.opus",
+      "image": null,
+      "examples": [
+        "Those who forget the past are condemned to repeat it."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c21",
+      "text_en": "How reliable is that source?",
+      "meaning_ar": "ما مدى موثوقية هذا المصدر؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c21.opus",
+      "image": null,
+      "examples": [
+        "Interesting. How reliable is that source?"
+      ]
+    },
+    {
+      "id": "c1_2.u04.c22",
+      "text_en": "What was life like back then?",
+      "meaning_ar": "كيف كانت الحياة آنذاك؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u04/c22.opus",
+      "image": null,
+      "examples": [
+        "Grandma, what was life like back then?"
+      ]
+    },
+    {
+      "id": "c1_2.u04.c23",
+      "text_en": "Hang on, which year was that?",
+      "meaning_ar": "مهلاً، أي عام كان ذلك؟",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u04/c23.opus",
+      "image": null,
+      "examples": [
+        "Hang on, which year was that? Before or after the war?"
+      ]
+    },
+    {
+      "id": "c1_2.u04.c24",
+      "text_en": "the official version",
+      "meaning_ar": "الرواية الرسمية",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u04/c24.opus",
+      "image": null,
+      "examples": [
+        "That's the official version, at least."
+      ]
+    },
+    {
+      "id": "c1_2.u04.c25",
+      "text_en": "to bear witness",
+      "meaning_ar": "يشهد / يحمل الشهادة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u04/c25.opus",
+      "image": null,
+      "examples": [
+        "Our grandparents bore witness to those years."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "c1_2.u04.t1",
+      "title_ar": "مفتاح جدتي",
+      "audio": "audio/c1_2/u04/t1.opus",
+      "durationSec": 130,
+      "transcript": "Nour: Grandma, what was life like back then, in your village?\nGrandmother: Simple and hard. We had no electricity, but everyone knew everyone. At the time, we never imagined we would leave.\nNour: When did you leave?\nGrandmother: If memory serves, it was the spring of 1948. I was nine. My father locked the door and put the key in his pocket. He said we'd be back in a week.\nNour: And he kept the key?\nGrandmother: He kept it until he died, and then my mother kept it, and now it's in that box. It was passed down from generation to generation, like the stories.\nNour: My history teacher says historians disagree on how many villages were emptied.\nGrandmother: Maybe they do. According to official records, our village had 400 people. Oral accounts suggest more, because many families were never counted. It's hard to separate fact from legend after so many years. But I bore witness to what I saw.\nNour: Why do you tell me all this?\nGrandmother: To keep the memory alive. Little by little, the people who remember are disappearing. Somebody has to carry it.",
+      "targetChunkIds": [
+        "c1_2.u04.c01",
+        "c1_2.u04.c02",
+        "c1_2.u04.c05",
+        "c1_2.u04.c06",
+        "c1_2.u04.c07",
+        "c1_2.u04.c10",
+        "c1_2.u04.c13",
+        "c1_2.u04.c14",
+        "c1_2.u04.c15",
+        "c1_2.u04.c22"
+      ],
+      "questions": [
+        {
+          "q": "Why did the grandmother's father keep the key?",
+          "options": [
+            "He believed they would return within a week.",
+            "He wanted to sell the house.",
+            "He lost the house later."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why might oral accounts give a higher number than official records?",
+          "options": [
+            "Many families were never counted.",
+            "People like to exaggerate.",
+            "The records were lost."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does the grandmother tell these stories?",
+          "options": [
+            "For a history exam",
+            "To keep the memory alive as witnesses disappear",
+            "To win an argument"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u04.t2",
+      "title_ar": "محاضرة عن ميناء غزة",
+      "audio": "audio/c1_2/u04/t2.opus",
+      "durationSec": 130,
+      "transcript": "Lecturer: Today, Gaza's port is a small fishing harbour. But for most of its history, it was one of the most important trading points on the eastern Mediterranean.\nLecturer: Ancient records shed light on its role. Caravans brought spices and incense from southern Arabia, and ships carried them on to Greece and Rome. The town was to become a meeting point of empires, and it would later be fought over by Egyptians, Persians, Greeks and Romans.\nLecturer: Historians disagree on many details, of course. How large was the port? How many ships used it each year? The official version, written by the empires themselves, is not always reliable. History is written by the winners, and the people of Gaza rarely wrote their own.\nStudent: Hang on, which period are you talking about now?\nLecturer: Good question. I'm talking about roughly 500 BC to AD 600. In retrospect, the arrival of new sea routes around Africa, much later, was a turning point. Trade moved away, and the port slowly lost its importance.\nStudent: How reliable are the ancient sources?\nLecturer: Not very, on their own. That's why archaeology matters: what's under the ground often tells a different story.",
+      "targetChunkIds": [
+        "c1_2.u04.c03",
+        "c1_2.u04.c04",
+        "c1_2.u04.c07",
+        "c1_2.u04.c08",
+        "c1_2.u04.c12",
+        "c1_2.u04.c17",
+        "c1_2.u04.c24"
+      ],
+      "questions": [
+        {
+          "q": "What made Gaza's port important in ancient times?",
+          "options": [
+            "It built ships for Rome.",
+            "It linked caravan routes from Arabia to Mediterranean trade.",
+            "It was a fishing harbour."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does the lecturer doubt the official version?",
+          "options": [
+            "It was written in Arabic.",
+            "It was written by the empires, not by Gaza's people.",
+            "It's too recent."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What caused the port to lose importance?",
+          "options": [
+            "New sea routes around Africa moved trade away.",
+            "The Romans closed it.",
+            "A great earthquake"
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "archaeology",
+          "ar": "علم الآثار"
+        },
+        {
+          "en": "empires",
+          "ar": "إمبراطوريات"
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u04.t3",
+      "title_ar": "تقرير: أرشيف الصور القديمة",
+      "audio": "audio/c1_2/u04/t3.opus",
+      "durationSec": 98,
+      "transcript": "Reporter: In a small room at the cultural centre, a group of volunteers is racing against time. Their task: to collect, scan and record thousands of old family photographs before they're lost forever.\nReporter: The project began almost by accident. Its founder, Huda Saleh, was helping her grandmother move house when she found a box of photographs from the 1950s: weddings, harvests, a school trip to the sea. \"Little did I know,\" she says, \"that this box was to become the start of an archive of more than twenty thousand images.\"\nReporter: Each photograph comes with a recorded interview. Volunteers ask the owners who is in the picture, where it was taken, and what life was like back then. \"Official records tell us how many schools existed,\" Huda explains. \"Oral accounts tell us what it felt like to walk to them.\"\nReporter: Not everything can be trusted, of course. Memories fade, and families sometimes disagree. In one case, three relatives gave three different dates for the same wedding. \"It's hard to separate fact from legend,\" admits one volunteer. \"So we record all the versions, and we say clearly which ones are confirmed.\"\nReporter: Historians have already used the archive to shed light on daily life in periods that official documents barely mention: what people ate, how they dressed, which songs they sang at weddings.\nReporter: For many of the elderly donors, however, the project means something more personal. In living memory, many families have lost their homes more than once, and with them, their photographs. \"When my house was destroyed,\" one man in his eighties told us, \"I thought my mother's face was gone forever. Then I found her here.\"\nReporter: The volunteers hope to put the whole archive online next year, to keep the memory alive for the generations to come.",
+      "targetChunkIds": [
+        "c1_2.u04.c03",
+        "c1_2.u04.c09",
+        "c1_2.u04.c13",
+        "c1_2.u04.c14",
+        "c1_2.u04.c16"
+      ],
+      "questions": [
+        {
+          "q": "How did the archive begin?",
+          "options": [
+            "Huda found a box of old photos while helping her grandmother move.",
+            "The ministry ordered it.",
+            "A museum donated its collection."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How do the volunteers deal with conflicting memories?",
+          "options": [
+            "They ignore uncertain photos.",
+            "They record all versions and say which are confirmed.",
+            "They choose the oldest person's version."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is the archive especially meaningful to elderly donors?",
+          "options": [
+            "Many lost their own photos when homes were destroyed.",
+            "They are paid for each photo.",
+            "They want to be famous."
+          ],
+          "answer": 0
+        }
+      ],
+      "glossary": [
+        {
+          "en": "archive",
+          "ar": "أرشيف"
+        },
+        {
+          "en": "donors",
+          "ar": "المتبرعون"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c1_2.u04.s1",
+      "persona": "Nour, a granddaughter interviewing her grandmother for a school project",
+      "setting_ar": "تجري مقابلة مع شخص كبير عن ذاكرته.",
+      "learnerGoal_ar": "اطرح أسئلة عن الحياة قديماً، واطلب التواريخ والتفاصيل، وتفاعل مع المشاعر باحترام.",
+      "targetChunkIds": [
+        "c1_2.u04.c22",
+        "c1_2.u04.c23",
+        "c1_2.u04.c01",
+        "c1_2.u04.c02",
+        "c1_2.u04.c15",
+        "c1_2.u04.c18",
+        "c1_2.u04.c13"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "No worries.",
+          "meaning_ar": "لا مشكلة."
+        },
+        {
+          "text_en": "What would a fair outcome look like?",
+          "meaning_ar": "كيف يبدو الحل العادل في نظرك؟"
+        },
+        {
+          "text_en": "I'll get back to you as soon as I can.",
+          "meaning_ar": "سأردّ عليك في أقرب وقت."
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u04.s2",
+      "persona": "A lecturer at a history club",
+      "setting_ar": "تقدّم في نادٍ ثقافي عرضاً قصيراً عن تاريخ مكان تعرفه.",
+      "learnerGoal_ar": "احكِ تاريخ المكان بتسلسل وسياق، واستعمل «المستقبل في الماضي»، وميّز مصادرك ودرجة الثقة فيها.",
+      "targetChunkIds": [
+        "c1_2.u04.c03",
+        "c1_2.u04.c04",
+        "c1_2.u04.c05",
+        "c1_2.u04.c06",
+        "c1_2.u04.c07",
+        "c1_2.u04.c08",
+        "c1_2.u04.c16",
+        "c1_2.u04.c17"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I hear what you're saying, but ...",
+          "meaning_ar": "أسمع ما تقوله، لكن ..."
+        },
+        {
+          "text_en": "I didn't catch the irony.",
+          "meaning_ar": "لم ألتقط السخرية."
+        },
+        {
+          "text_en": "Bear with me a moment.",
+          "meaning_ar": "تحمّلني لحظة."
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u04.s3",
+      "persona": "Rami, a friend who believes every legend about the past",
+      "setting_ar": "صديقك يصدّق كل الحكايات القديمة.",
+      "learnerGoal_ar": "ناقشه في الفرق بين الحقيقة والأسطورة والرواية الرسمية، دون أن تستخف بقيمة الذاكرة الشعبية.",
+      "targetChunkIds": [
+        "c1_2.u04.c21",
+        "c1_2.u04.c14",
+        "c1_2.u04.c24",
+        "c1_2.u04.c11",
+        "c1_2.u04.c12",
+        "c1_2.u04.c10",
+        "c1_2.u04.c09",
+        "c1_2.u04.c19",
+        "c1_2.u04.c20",
+        "c1_2.u04.c25"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I'd like to hear from ... first.",
+          "meaning_ar": "أودّ أن أسمع من ... أولاً."
+        },
+        {
+          "text_en": "It's not what she said, it's how she said it.",
+          "meaning_ar": "ليس ما قالته، بل طريقة قولها."
+        },
+        {
+          "text_en": "Both of you seem to agree that ...",
+          "meaning_ar": "يبدو أنكما تتفقان على أن ..."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1_2.u04.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u04.c01",
+            "c1_2.u04.c02",
+            "c1_2.u04.c05",
+            "c1_2.u04.c06",
+            "c1_2.u04.c07"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u04.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about the history of your town or village.",
+            "How did it change?",
+            "What was a turning point?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u04.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u04.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u04.c10",
+            "c1_2.u04.c13",
+            "c1_2.u04.c14",
+            "c1_2.u04.c15",
+            "c1_2.u04.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What story from the past was passed down in your family?",
+            "How much of it is fact and how much is legend?",
+            "Why does your family keep telling it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u04.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u04.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u04.c03",
+            "c1_2.u04.c04",
+            "c1_2.u04.c08",
+            "c1_2.u04.c12",
+            "c1_2.u04.c17"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u04.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is history written by the winners?",
+            "Give an example.",
+            "How can we find other voices?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u04.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u04.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u04.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u04.c24",
+            "c1_2.u04.c09",
+            "c1_2.u04.c11",
+            "c1_2.u04.c16",
+            "c1_2.u04.c18"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Why is it important to keep memories alive?",
+            "Who is responsible for it?",
+            "How do you do it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u04.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Tell the history of a place that matters to you: how it began, how it changed over time, and what it means to people today."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u04.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe an object in your home that has a story.",
+            "Who owned it before?",
+            "What does it mean to you?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u04.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u04.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u04.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u04.c19",
+            "c1_2.u04.c20",
+            "c1_2.u04.c21",
+            "c1_2.u04.c23",
+            "c1_2.u04.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u04.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "If you could interview one person from history, who would it be?",
+            "What would you ask?",
+            "Why?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "c1_2.u04.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "c1_2.u04.task",
+    "type": "final",
+    "prompt_ar": "مشروع توثيق الذاكرة في مدرسة أبنائك يطلب منك تسجيل شهادة لمدة أربع دقائق عن مكان أو حدث من ماضي أسرتك أو مدينتك. احكه بتسلسل وسياق، وميّز بين ما تعرفه بيقين وما وصلك رواية، واستعمل أدوات «المستقبل في الماضي»، واختم بأثر هذا الماضي في حاضرك.",
+    "prompt_en": "A memory project at your children's school asks you to record a four-minute testimony about a place or event from your family's or your city's past. Tell it in order and with context, distinguish what you know for certain from what reached you as stories, use 'future in the past' structures, and finish with how this past shapes your present.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "c1_2.u04.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "ذكريات متفرقة دون تسلسل.",
+            "2": "تسلسل واضح دون تمييز المصادر.",
+            "3": "حكاية مرتبة بسياق وتمييز للمصادر وربط بالحاضر.",
+            "4": "شهادة مؤثرة مرتبة بدقة، وتمييز واعٍ بين اليقين والرواية، وتراكيب متقدمة، وخاتمة تربط الماضي بالحاضر ببلاغة."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "كلام متصل مع توقفات للبحث عن التعبير الدقيق.",
+            "2": "تدفق جيد مع بعض التكرار.",
+            "3": "تدفق طبيعي مع تنويع في التعابير.",
+            "4": "تدفق طبيعي بلا جهد ظاهر، ويختار التعبير المناسب للجمهور فوراً."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متفرقة في التراكيب المعقدة.",
+            "2": "دقة جيدة مع تعابير اصطلاحية في غير موضعها أحياناً.",
+            "3": "دقة عالية واستعمال صحيح للتعابير الاصطلاحية.",
+            "4": "دقة شبه كاملة، وتعابير اصطلاحية في موضعها، وأسلوب يناسب كل موقف."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "يفهم المصرّح به فقط.",
+            "2": "يلتقط بعض المعنى الضمني.",
+            "3": "يلتقط المعنى الضمني ويرد عليه بلباقة.",
+            "4": "يقرأ ما بين السطور بدقة ويوجّه الحوار بمرونة ويدير المشاعر والخلاف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "حين نحكي التاريخ نشير إلى ما سيأتي من نقطة في الماضي: was to become (كان مقدّراً أن يصبح)، و would later. ونفرّق بين According to official records و Oral accounts suggest، فالأولى وثيقة والثانية رواية، ولكل منهما قيمته."
+}

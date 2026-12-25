@@ -1,0 +1,958 @@
+{
+  "schemaVersion": 1,
+  "id": "c1_2.u06",
+  "stageId": "c1_2",
+  "order": 6,
+  "topic_ar": "علم النفس والسلوك",
+  "goals_ar": [
+    "أنقل نتائج دراسة نفسية بحذر ودقة",
+    "أربط البحث العلمي بمواقف الحياة اليومية",
+    "أتحدث عن العادات والقرارات وأسبابها الخفية"
+  ],
+  "patterns": [
+    {
+      "id": "c1_2.u06.p1",
+      "name_ar": "التحفّظ العلمي",
+      "formula": "It would appear that ... · There is some evidence to suggest ... · tend to · are more likely to",
+      "explanation_ar": "الباحث لا يقول «الناس يفعلون»، بل «يميلون إلى» و«أكثر احتمالاً أن»، لأن النتائج احتمالات لا قوانين.",
+      "examples": [
+        "It would appear that people decide faster when they're hungry.",
+        "There is some evidence to suggest that habits take two months to form.",
+        "People are more likely to help when others are watching."
+      ]
+    },
+    {
+      "id": "c1_2.u06.p2",
+      "name_ar": "الربط بالحياة اليومية",
+      "formula": "This goes some way to explaining why ... · Which is why ... · In everyday terms, ...",
+      "explanation_ar": "نحوّل النتيجة المجردة إلى موقف يعرفه السامع، فتصبح مفهومة ومقنعة.",
+      "examples": [
+        "This goes some way to explaining why we buy more when we're tired.",
+        "Which is why supermarkets put sweets near the till.",
+        "In everyday terms, we copy the people around us."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1_2.u06.c01",
+      "text_en": "It would appear that ...",
+      "meaning_ar": "يبدو أن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u06/c01.opus",
+      "image": null,
+      "examples": [
+        "It would appear that sleep affects mood more than diet."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c02",
+      "text_en": "There is some evidence to suggest ...",
+      "meaning_ar": "هناك بعض الأدلة على ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u06/c02.opus",
+      "image": null,
+      "examples": [
+        "There is some evidence to suggest that music helps memory."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c03",
+      "text_en": "People tend to ...",
+      "meaning_ar": "يميل الناس إلى ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u06/c03.opus",
+      "image": null,
+      "examples": [
+        "People tend to trust those who look like them."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c04",
+      "text_en": "are more likely to",
+      "meaning_ar": "أكثر احتمالاً أن",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u06/c04.opus",
+      "image": null,
+      "examples": [
+        "Tired drivers are more likely to make mistakes."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c05",
+      "text_en": "This goes some way to explaining why ...",
+      "meaning_ar": "هذا يفسّر جزئياً لماذا ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u06/c05.opus",
+      "image": null,
+      "examples": [
+        "This goes some way to explaining why diets fail."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c06",
+      "text_en": "In everyday terms, ...",
+      "meaning_ar": "بلغة الحياة اليومية، ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u06/c06.opus",
+      "image": null,
+      "examples": [
+        "In everyday terms, we copy our friends."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c07",
+      "text_en": "a self-fulfilling prophecy",
+      "meaning_ar": "نبوءة تحقق ذاتها",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u06/c07.opus",
+      "image": null,
+      "examples": [
+        "If you expect to fail, it can become a self-fulfilling prophecy."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c08",
+      "text_en": "peer pressure",
+      "meaning_ar": "ضغط الأقران",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u06/c08.opus",
+      "image": null,
+      "examples": [
+        "Teenagers are very sensitive to peer pressure."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c09",
+      "text_en": "to form a habit",
+      "meaning_ar": "يكوّن عادة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u06/c09.opus",
+      "image": null,
+      "examples": [
+        "It takes time to form a new habit."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c10",
+      "text_en": "on autopilot",
+      "meaning_ar": "بشكل آلي دون تفكير",
+      "function": "describing",
+      "cefr": "C2",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u06/c10.opus",
+      "image": null,
+      "examples": [
+        "Most of the day, we're on autopilot."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c11",
+      "text_en": "instant gratification",
+      "meaning_ar": "الإشباع الفوري",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u06/c11.opus",
+      "image": null,
+      "examples": [
+        "Phones are designed for instant gratification."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c12",
+      "text_en": "to put things off",
+      "meaning_ar": "يؤجّل الأمور",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u06/c12.opus",
+      "image": null,
+      "examples": [
+        "I always put things off until the last minute."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c13",
+      "text_en": "the bigger picture",
+      "meaning_ar": "الصورة الأكبر",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u06/c13.opus",
+      "image": null,
+      "examples": [
+        "Don't forget the bigger picture."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c14",
+      "text_en": "a gut feeling",
+      "meaning_ar": "إحساس داخلي",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u06/c14.opus",
+      "image": null,
+      "examples": [
+        "I had a gut feeling that something was wrong."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c15",
+      "text_en": "to be wired to",
+      "meaning_ar": "مبرمَج فطرياً على",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u06/c15.opus",
+      "image": null,
+      "examples": [
+        "We're wired to notice danger."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c16",
+      "text_en": "The study found that ...",
+      "meaning_ar": "وجدت الدراسة أن ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u06/c16.opus",
+      "image": null,
+      "examples": [
+        "The study found that kindness is contagious."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c17",
+      "text_en": "The participants were asked to ...",
+      "meaning_ar": "طُلب من المشاركين أن ...",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u06/c17.opus",
+      "image": null,
+      "examples": [
+        "The participants were asked to wait alone in a room."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c18",
+      "text_en": "That rings true.",
+      "meaning_ar": "هذا يبدو صحيحاً من تجربتي.",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u06/c18.opus",
+      "image": null,
+      "examples": [
+        "We remember bad news more? That rings true."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c19",
+      "text_en": "That's counterintuitive.",
+      "meaning_ar": "هذا عكس ما نتوقعه.",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u06/c19.opus",
+      "image": null,
+      "examples": [
+        "More choice makes people less happy? That's counterintuitive."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c20",
+      "text_en": "I'd take that with a grain of salt.",
+      "meaning_ar": "سآخذ ذلك بتحفّظ.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u06/c20.opus",
+      "image": null,
+      "examples": [
+        "One study of 30 students? I'd take that with a grain of salt."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c21",
+      "text_en": "Does that hold true across cultures?",
+      "meaning_ar": "هل يصحّ ذلك في كل الثقافات؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u06/c21.opus",
+      "image": null,
+      "examples": [
+        "Interesting, but does that hold true across cultures?"
+      ]
+    },
+    {
+      "id": "c1_2.u06.c22",
+      "text_en": "What does that mean in practice?",
+      "meaning_ar": "ماذا يعني ذلك عملياً؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u06/c22.opus",
+      "image": null,
+      "examples": [
+        "OK, but what does that mean in practice?"
+      ]
+    },
+    {
+      "id": "c1_2.u06.c23",
+      "text_en": "Let me think of an example.",
+      "meaning_ar": "دعني أفكّر في مثال.",
+      "function": "time_gaining",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u06/c23.opus",
+      "image": null,
+      "examples": [
+        "Let me think of an example... yes, queues."
+      ]
+    },
+    {
+      "id": "c1_2.u06.c24",
+      "text_en": "Are you suggesting that ...?",
+      "meaning_ar": "هل تقترح أن ...؟",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u06/c24.opus",
+      "image": null,
+      "examples": [
+        "Are you suggesting that we're not free?"
+      ]
+    },
+    {
+      "id": "c1_2.u06.c25",
+      "text_en": "to break a bad habit",
+      "meaning_ar": "يتخلّص من عادة سيئة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u06/c25.opus",
+      "image": null,
+      "examples": [
+        "It's hard to break a bad habit."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "c1_2.u06.t1",
+      "title_ar": "لماذا نؤجّل؟",
+      "audio": "audio/c1_2/u06/t1.opus",
+      "durationSec": 125,
+      "transcript": "Host: Why do we put things off, even when we know it's bad for us? Dr Rana, what does the research say?\nRana: It would appear that procrastination is less about laziness and more about emotion. People tend to delay tasks that make them feel anxious or bored. In one study, the participants were asked to choose between starting a difficult task and watching a short video. Most chose the video, even when they knew the deadline was close.\nHost: That rings true. I do it every day.\nRana: We all do. We're wired to prefer instant gratification. The reward of the video is now; the reward of the task is in the future.\nHost: What does that mean in practice?\nRana: There is some evidence to suggest that breaking a task into tiny steps helps. If the first step takes two minutes, the anxiety is smaller, and you're more likely to start. Once you start, you usually continue.\nHost: So the hardest part is the beginning.\nRana: Exactly. And this goes some way to explaining why people who plan the night before are more productive. In the morning, they're on autopilot: the decision has already been made.",
+      "targetChunkIds": [
+        "c1_2.u06.c01",
+        "c1_2.u06.c02",
+        "c1_2.u06.c03",
+        "c1_2.u06.c05",
+        "c1_2.u06.c10",
+        "c1_2.u06.c11",
+        "c1_2.u06.c17",
+        "c1_2.u06.c18",
+        "c1_2.u06.c22"
+      ],
+      "questions": [
+        {
+          "q": "According to Dr Rana, what is procrastination mainly about?",
+          "options": [
+            "Bad sleep",
+            "Lack of intelligence",
+            "Emotion, not laziness"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does breaking a task into tiny steps help?",
+          "options": [
+            "It reduces anxiety, so you're more likely to start.",
+            "It impresses the boss.",
+            "It makes the task shorter overall."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why are people who plan the night before more productive?",
+          "options": [
+            "They work at night.",
+            "In the morning the decision is already made.",
+            "They sleep more."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u06.t2",
+      "title_ar": "أثر الآخرين",
+      "audio": "audio/c1_2/u06/t2.opus",
+      "durationSec": 125,
+      "transcript": "Lecturer: In a famous experiment, participants were asked to fill in a questionnaire in a room. Slowly, smoke started coming in under the door. When people were alone, most of them left the room or raised the alarm within two minutes.\nStudent: That makes sense.\nLecturer: But when they were with two strangers who, secretly, were actors instructed to do nothing, only one in ten reacted. The others kept writing, while the room filled with smoke.\nStudent: That's counterintuitive. You'd think more people means more safety.\nLecturer: In everyday terms, we look at others to decide what's normal. If nobody else panics, we assume there's no danger. Peer pressure isn't only for teenagers.\nStudent: Does that hold true across cultures?\nLecturer: Good question. The original studies were done in America, so I'd take the exact numbers with a grain of salt. But similar results have been found in many countries.\nStudent: Are you suggesting that we shouldn't trust our gut feeling?\nLecturer: Quite the opposite. If you have a gut feeling that something's wrong, act on it, even if nobody else does. Someone has to be first.",
+      "targetChunkIds": [
+        "c1_2.u06.c06",
+        "c1_2.u06.c08",
+        "c1_2.u06.c14",
+        "c1_2.u06.c19",
+        "c1_2.u06.c21",
+        "c1_2.u06.c24"
+      ],
+      "questions": [
+        {
+          "q": "What happened when participants were with two actors who did nothing?",
+          "options": [
+            "They called the police.",
+            "Everyone left immediately.",
+            "Only one in ten reacted to the smoke."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does the lecturer advise caution about the exact numbers?",
+          "options": [
+            "The experiment was fake.",
+            "The original studies were done in one country.",
+            "The sample was children."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the lecturer's final advice?",
+          "options": [
+            "Act on your gut feeling even if nobody else does.",
+            "Always follow the group.",
+            "Never trust strangers."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u06.t3",
+      "title_ar": "بودكاست: قوة العادات الصغيرة",
+      "audio": "audio/c1_2/u06/t3.opus",
+      "durationSec": 98,
+      "transcript": "Host: Why is it so hard to break a bad habit, and so easy to form one? This week, we look at what psychologists have learned about the habits that shape our days.\nHost: First, a surprising figure. Researchers who asked people to record their behaviour every hour found that roughly 40% of what we do each day isn't really a decision. It's habit. We're on autopilot: the same route to work, the same seat, the same first look at the phone.\nHost: That's not necessarily bad. We're wired to save energy. If you had to think about every movement while driving or making tea, you'd be exhausted by nine in the morning. Habits free the brain for more important things.\nHost: The problem is that the same system works for bad habits too. Each habit, researchers say, has three parts: a trigger, a routine and a reward. You feel bored, that's the trigger; you open social media, that's the routine; and you get a small burst of instant gratification, that's the reward. Repeat it a few hundred times, and it becomes automatic.\nHost: So how do you change it? It would appear that fighting the habit directly rarely works. Willpower is limited, especially when we're tired or stressed. A more effective strategy is to keep the trigger and the reward, but change the routine. Bored? Instead of the phone, take a two-minute walk, or call a friend.\nHost: There is also some evidence to suggest that small changes in the environment make a big difference. People who keep fruit on the table are more likely to eat it. People who charge their phone outside the bedroom tend to sleep better.\nHost: In everyday terms: don't rely on willpower. Design your surroundings so that the good choice is the easy one.",
+      "targetChunkIds": [
+        "c1_2.u06.c01",
+        "c1_2.u06.c04",
+        "c1_2.u06.c06",
+        "c1_2.u06.c10",
+        "c1_2.u06.c11",
+        "c1_2.u06.c25"
+      ],
+      "questions": [
+        {
+          "q": "What share of daily behaviour is habit, according to the research?",
+          "options": [
+            "About 5%",
+            "Almost 100%",
+            "Roughly 40%"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What are the three parts of a habit?",
+          "options": [
+            "Trigger, routine and reward",
+            "Thought, feeling and action",
+            "Morning, afternoon and evening"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the host's main practical advice?",
+          "options": [
+            "Use more willpower.",
+            "Stop all habits at once.",
+            "Design your surroundings so the good choice is easy."
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "willpower",
+          "ar": "قوة الإرادة"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c1_2.u06.s1",
+      "persona": "Rana, a psychologist on a radio phone-in",
+      "setting_ar": "برنامج إذاعي عن العادات والتأجيل.",
+      "learnerGoal_ar": "اسألها عن سلوك يزعجك في نفسك، واطلب ترجمة البحث إلى نصيحة عملية، وتفاعل بأمثلة من حياتك.",
+      "targetChunkIds": [
+        "c1_2.u06.c12",
+        "c1_2.u06.c22",
+        "c1_2.u06.c23",
+        "c1_2.u06.c18",
+        "c1_2.u06.c09",
+        "c1_2.u06.c25",
+        "c1_2.u06.c10"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "I was wondering whether ...",
+          "meaning_ar": "كنت أتساءل إن كان ..."
+        },
+        {
+          "text_en": "It's no big deal.",
+          "meaning_ar": "ليس أمراً مهماً."
+        },
+        {
+          "text_en": "It's hard to separate fact from legend.",
+          "meaning_ar": "يصعب فصل الحقيقة عن الأسطورة."
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u06.s2",
+      "persona": "A student group asking you to present a study",
+      "setting_ar": "تعرض على زملائك نتيجة دراسة نفسية قرأت عنها.",
+      "learnerGoal_ar": "اشرح الدراسة وطريقتها ونتيجتها بتحفّظ علمي، ثم اربطها بالحياة اليومية.",
+      "targetChunkIds": [
+        "c1_2.u06.c16",
+        "c1_2.u06.c17",
+        "c1_2.u06.c01",
+        "c1_2.u06.c02",
+        "c1_2.u06.c03",
+        "c1_2.u06.c04",
+        "c1_2.u06.c05",
+        "c1_2.u06.c06"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "in the long term",
+          "meaning_ar": "على المدى البعيد"
+        },
+        {
+          "text_en": "It's no big deal.",
+          "meaning_ar": "ليس أمراً مهماً."
+        },
+        {
+          "text_en": "At the time, ...",
+          "meaning_ar": "في ذلك الوقت، ..."
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u06.s3",
+      "persona": "Omar, a sceptical friend who says psychology is just common sense",
+      "setting_ar": "صديقك يرى علم النفس مجرد بديهيات.",
+      "learnerGoal_ar": "أعطه أمثلة لنتائج مخالفة للتوقع، وناقش حدود الدراسات، وتعامل مع شكّه باحترام.",
+      "targetChunkIds": [
+        "c1_2.u06.c19",
+        "c1_2.u06.c20",
+        "c1_2.u06.c21",
+        "c1_2.u06.c24",
+        "c1_2.u06.c07",
+        "c1_2.u06.c08",
+        "c1_2.u06.c11",
+        "c1_2.u06.c13",
+        "c1_2.u06.c14",
+        "c1_2.u06.c15"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "in retrospect",
+          "meaning_ar": "بأثر رجعي / عند النظر إلى الوراء"
+        },
+        {
+          "text_en": "Give a man a fish ...",
+          "meaning_ar": "علّمه الصيد ولا تعطه سمكة ..."
+        },
+        {
+          "text_en": "Little by little, ...",
+          "meaning_ar": "شيئاً فشيئاً، ..."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1_2.u06.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u06.c01",
+            "c1_2.u06.c02",
+            "c1_2.u06.c03",
+            "c1_2.u06.c05",
+            "c1_2.u06.c10"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u06.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What habit would you most like to break?",
+            "Why is it so hard?",
+            "What could help, in practice?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u06.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u06.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u06.c11",
+            "c1_2.u06.c17",
+            "c1_2.u06.c18",
+            "c1_2.u06.c22",
+            "c1_2.u06.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Why do you think people put things off?",
+            "Does that ring true for you?",
+            "What works for you?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u06.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u06.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u06.c08",
+            "c1_2.u06.c14",
+            "c1_2.u06.c19",
+            "c1_2.u06.c21",
+            "c1_2.u06.c24"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u06.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a time when you followed the crowd.",
+            "Why did you do it?",
+            "Would you do it again?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u06.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u06.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u06.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u06.c04",
+            "c1_2.u06.c07",
+            "c1_2.u06.c09",
+            "c1_2.u06.c12",
+            "c1_2.u06.c13"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Do you trust your gut feelings?",
+            "Give an example when it was right or wrong.",
+            "Are we wired to trust them?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u06.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Choose a common human behaviour (procrastination, following the crowd, overspending) and explain what might cause it and what people can do about it."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u06.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about something people do that seems irrational.",
+            "What might explain it?",
+            "Does it hold true across cultures?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u06.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u06.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u06.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u06.c15",
+            "c1_2.u06.c16",
+            "c1_2.u06.c20",
+            "c1_2.u06.c23",
+            "c1_2.u06.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u06.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do phones affect our behaviour?",
+            "Is instant gratification a problem?",
+            "What does that mean for children?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "c1_2.u06.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "c1_2.u06.task",
+    "type": "final",
+    "prompt_ar": "تقدّم ورشة قصيرة لأولياء الأمور بعنوان «لماذا يؤجّل أبناؤنا الواجبات؟». في خمس دقائق: اعرض ما تقوله الأبحاث بتحفّظ علمي، واشرح دراسة واحدة، واربطها بمواقف يعرفها الآباء، وقدّم ثلاث نصائح عملية، ثم أجب عن أب يقول: «هذا كله كلام نظري».",
+    "prompt_en": "You're running a short workshop for parents called 'Why do our children put off homework?'. In five minutes, present what the research says with scientific caution, explain one study, connect it to situations parents know, give three practical tips, then respond to a father who says, 'This is all just theory.'",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "c1_2.u06.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "نصائح عامة دون بحث.",
+            "2": "ذكر بحث دون تحفّظ أو ربط.",
+            "3": "عرض متحفّظ لدراسة وربط بالحياة ونصائح عملية.",
+            "4": "عرض علمي متحفّظ ودقيق، وشرح واضح لدراسة، وربط حيّ بالحياة، ونصائح عملية، ورد مقنع ولبق على المشكك."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "كلام متصل مع توقفات للبحث عن التعبير الدقيق.",
+            "2": "تدفق جيد مع بعض التكرار.",
+            "3": "تدفق طبيعي مع تنويع في التعابير.",
+            "4": "تدفق طبيعي بلا جهد ظاهر، ويختار التعبير المناسب للجمهور فوراً."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متفرقة في التراكيب المعقدة.",
+            "2": "دقة جيدة مع تعابير اصطلاحية في غير موضعها أحياناً.",
+            "3": "دقة عالية واستعمال صحيح للتعابير الاصطلاحية.",
+            "4": "دقة شبه كاملة، وتعابير اصطلاحية في موضعها، وأسلوب يناسب كل موقف."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "يفهم المصرّح به فقط.",
+            "2": "يلتقط بعض المعنى الضمني.",
+            "3": "يلتقط المعنى الضمني ويرد عليه بلباقة.",
+            "4": "يقرأ ما بين السطور بدقة ويوجّه الحوار بمرونة ويدير المشاعر والخلاف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "لغة البحث العلمي متحفّظة: People tend to (يميلون إلى)، و are more likely to (أكثر احتمالاً)، و It would appear that. لا تقل «الدراسة أثبتت أن كل الناس...»، فالنتائج احتمالات تختلف حسب العيّنة والثقافة."
+}

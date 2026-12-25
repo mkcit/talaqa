@@ -1,0 +1,125 @@
+{
+  "_doc": "C1.1: أسئلة عن المقصد والموقف والاستنتاج الضمني.",
+  "units": {
+    "c1_1.u01": {
+      "note_ar": "في العربية نبدأ الحجة غالباً بالرأي مباشرة. في الإنجليزية المقنعة نعترف أولاً بما في الرأي المقابل من حق (Admittedly / While it's true that)، ثم ننتقل بـ However. والتحفّظ (It would seem / may well) لا يعني ضعف الموقف، بل دقته.",
+      "questions": {
+        "c1_1.u01.t1": [
+          {"q": "What does Rana admit about phones?", "options": ["They can be useful for research and language apps.", "They don't distract students.", "A ban will solve everything."], "answer": 0},
+          {"q": "What is Adam's main objection to a ban?", "options": ["It treats the symptom, not the cause.", "It's too expensive.", "Parents won't accept it."], "answer": 0},
+          {"q": "How does the host summarise the disagreement?", "options": ["Protecting children versus preparing them", "Cost versus quality", "Teachers versus parents"], "answer": 0}
+        ],
+        "c1_1.u01.t2": [
+          {"q": "What is Huda's concern about the savings?", "options": ["They only appear after seven years.", "They are too small.", "They aren't real."], "answer": 0},
+          {"q": "Why does Karim worry about seven years?", "options": ["The council changes every four years.", "The panels break after seven years.", "Prices will fall."], "answer": 0},
+          {"q": "What do they finally decide to propose?", "options": ["A pilot project on three schools", "Solar panels everywhere", "Waiting another year"], "answer": 0}
+        ]
+      }
+    },
+    "c1_1.u02": {
+      "note_ar": "الاعتراض المباشر («أنت مخطئ») يُعدّ في الإنجليزية المهنية هجوماً. نلطّفه بالسؤال والنفي: Wouldn't it be better...? I'm not sure I'd agree. وعبارة With all due respect تسبق عادة اعتراضاً قوياً، فلا تستعملها للمجاملة.",
+      "questions": {
+        "c1_1.u02.t1": [
+          {"q": "What exactly worries Omar?", "options": ["The payment system failed two tests.", "Marketing isn't ready.", "The client cancelled."], "answer": 0},
+          {"q": "How does Omar keep the manager's promise to the client?", "options": ["Launch on time with payments switched off at first", "Delay everything by a month", "Hire a new team"], "answer": 0},
+          {"q": "What does the manager's 'Fair enough' show?", "options": ["She accepts Omar's compromise.", "She is angry with Omar.", "She wants to cancel the project."], "answer": 0}
+        ],
+        "c1_1.u02.t2": [
+          {"q": "Why does Huda say they are 'at cross purposes'?", "options": ["Lina means this year's cash; Rami means the next five years.", "They're talking about different companies.", "They don't speak the same language."], "answer": 0},
+          {"q": "What compromise does Huda suggest?", "options": ["Cut external courses but keep internal training", "Cut all training", "Raise the training budget"], "answer": 0},
+          {"q": "What do they finally agree?", "options": ["Internal training for six months, reviewed in June", "Nothing; they'll meet again", "Lina will decide alone"], "answer": 0}
+        ]
+      }
+    },
+    "c1_1.u03": {
+      "note_ar": "انتبه لحرف الجر مع الأرقام: rose by 10% (مقدار الزيادة) و rose to 40% (القيمة الجديدة). ولا تخلط بين الارتباط والسبب: ارتفاع شيئين معاً لا يعني أن أحدهما سبب الآخر، وعبارة This suggests أدق من This proves.",
+      "questions": {
+        "c1_1.u03.t1": [
+          {"q": "When did sales peak?", "options": ["During Ramadan", "In the summer", "In the autumn"], "answer": 0},
+          {"q": "Why is Sara careful about saying people eat more healthily?", "options": ["The price of wholemeal bread was also cut.", "The figures are wrong.", "Only children bought it."], "answer": 0},
+          {"q": "What proves that price matters?", "options": ["Sales dropped by a quarter when the price went up again.", "Customers said so in a survey.", "Other bakeries closed."], "answer": 0}
+        ],
+        "c1_1.u03.t2": [
+          {"q": "Why does Dr Huda say 'Not so fast'?", "options": ["The study shows correlation, not causation.", "The study is fake.", "She disagrees with sleeping more."], "answer": 0},
+          {"q": "What weakens the data?", "options": ["Students reported their own sleep, and a small group skewed it.", "Only teachers were asked.", "The sample was ten students."], "answer": 0},
+          {"q": "What is her final advice?", "options": ["Sleep more anyway; it won't hurt.", "Ignore the study completely.", "Study at night."], "answer": 0}
+        ]
+      }
+    },
+    "c1_1.u04": {
+      "note_ar": "في السرد الإنجليزي لكل زمن وظيفة: الماضي المستمر للخلفية (It was raining)، والبسيط للأحداث (the phone rang)، والتام لما سبقها (I had forgotten). وبعد No sooner و Little did يُقدَّم الفعل المساعد: No sooner had I sat down، لا No sooner I had sat down.",
+      "questions": {
+        "c1_1.u04.t1": [
+          {"q": "What did Karim leave on the bus?", "options": ["His bag with his laptop and passport", "His phone", "His keys"], "answer": 0},
+          {"q": "How did Karim catch the bus?", "options": ["A stranger on a motorbike chased it with him.", "He called the driver.", "He took a taxi."], "answer": 0},
+          {"q": "What is the surprise at the end?", "options": ["The young man became his colleague two years later.", "The bag was empty.", "The young man was his cousin."], "answer": 0}
+        ],
+        "c1_1.u04.t2": [
+          {"q": "What made Rana want to change careers?", "options": ["Seeing how nurses cared for her father", "Losing her bank job", "Her mother's advice"], "answer": 0},
+          {"q": "What surprised Rana about her mother?", "options": ["She had wanted to be a nurse herself.", "She was angry for years.", "She worked at the hospital."], "answer": 0},
+          {"q": "What is the 'point' of Rana's story?", "options": ["The hardest moment can show you the right road.", "Banking is a bad job.", "Hospitals need more money."], "answer": 0}
+        ]
+      }
+    },
+    "c1_1.u05": {
+      "note_ar": "الشرط المقلوب رسمي: Were we to = If we were to، و Should it fail = If it fails، و Had they known = If they had known. لا تستعمله في الكلام العادي اليومي، بل في النقاش الجاد. وعبارة At what cost? سؤال قوي في الإنجليزية لا يحتاج شرحاً.",
+      "questions": {
+        "c1_1.u05.t1": [
+          {"q": "What is Lina's main fear about the cameras?", "options": ["Children's face data could end up in the wrong hands.", "The cameras are too expensive.", "Teachers will lose their jobs."], "answer": 0},
+          {"q": "What does Lina mean by 'a slippery slope'?", "options": ["Today attendance, tomorrow more invasive uses", "The school floor is dangerous", "The plan will fail quickly"], "answer": 0},
+          {"q": "What do they decide?", "options": ["Say no and ask for an alternative", "Agree if the price is low", "Wait for other parents"], "answer": 0}
+        ],
+        "c1_1.u05.t2": [
+          {"q": "Why might the AI system be unfair?", "options": ["It learned from old records that weren't fair.", "It was badly programmed by doctors.", "It's too slow."], "answer": 0},
+          {"q": "What balance does Dr Omar suggest?", "options": ["Doctors check every decision and someone is accountable.", "Stop using AI completely.", "Let the machine decide alone."], "answer": 0},
+          {"q": "Why does he say 'That's a big if'?", "options": ["Busy doctors may not really check the decisions.", "The law is very clear.", "The system never makes mistakes."], "answer": 0}
+        ]
+      }
+    },
+    "c1_1.u06": {
+      "note_ar": "اللغة الرسمية تفضّل الأسماء على الأفعال: The introduction of the tax led to... بدل They introduced the tax and.... وأفعال النقل (argue, maintain, claim) تحفظ حيادك، لاحظ أن claim توحي بالشك في الادعاء.",
+      "questions": {
+        "c1_1.u06.t1": [
+          {"q": "What do critics want instead?", "options": ["Support that is means-tested", "No support at all", "Higher bread prices"], "answer": 0},
+          {"q": "What knock-on effect worries Dr Sami?", "options": ["Bakeries may reduce quality to cut costs.", "Farmers will stop growing wheat.", "People will eat less bread."], "answer": 0},
+          {"q": "What is 'the elephant in the room'?", "options": ["Whether the bread actually reaches the camps", "The cost of the pilot", "The bakers' salaries"], "answer": 0}
+        ],
+        "c1_1.u06.t2": [
+          {"q": "Why might the poorest homes suffer from summer school?", "options": ["Their children often work in summer to help the family.", "They can't pay the fees.", "The schools are far away."], "answer": 0},
+          {"q": "What does Karim's rephrased question suggest?", "options": ["The real problem may be the normal school year.", "Children don't want to learn.", "Teachers are lazy."], "answer": 0},
+          {"q": "What does 'a bandage, not a cure' mean here?", "options": ["It helps for now but doesn't fix the cause.", "It's a medical programme.", "It will fail completely."], "answer": 0}
+        ]
+      }
+    },
+    "c1_1.u07": {
+      "note_ar": "الناقد الإنجليزي يتجنب good و bad و nice لأنها لا تقول شيئاً، ويختار صفة تحمل السبب: gripping, predictable, overlong. وتركيب «صفة، if a little + صفة» طريقة أنيقة لجمع المدح والنقد في جملة: a moving, if a little slow, film.",
+      "questions": {
+        "c1_1.u07.t1": [
+          {"q": "What does Adam praise about the film?", "options": ["The camera work and the music", "The ending", "The pacing"], "answer": 0},
+          {"q": "What lets the film down, for Adam?", "options": ["The slow middle hour and the predictable ending", "The acting", "The music"], "answer": 0},
+          {"q": "What does 'It might grow on me' suggest?", "options": ["He may like it more later.", "He wants to see it again tonight.", "He hated it."], "answer": 0}
+        ],
+        "c1_1.u07.t2": [
+          {"q": "What is Omar's main criticism of the book?", "options": ["It tells readers how to feel instead of showing them.", "It's too short.", "The idea is weak."], "answer": 0},
+          {"q": "On what point do Lina and Omar agree?", "options": ["The humour doesn't work well.", "The last chapter is weak.", "The book deserves nine out of ten."], "answer": 0},
+          {"q": "How does the discussion end?", "options": ["They respectfully keep different opinions.", "Lina changes her mind.", "Omar changes his mind."], "answer": 0}
+        ]
+      }
+    },
+    "c1_1.u08": {
+      "note_ar": "في المقابلة الإنجليزية لا يكفي أن تقول «أنا مجتهد»، بل احكِ موقفاً بأربعة أجزاء: الموقف، والمهمة، وما فعلته أنت (I لا we)، والنتيجة بالأرقام. وفي سؤال الضعف لا تقل «أنا مثالي أكثر من اللازم»، بل اذكر ضعفاً حقيقياً وما تفعله لعلاجه.",
+      "questions": {
+        "c1_1.u08.t1": [
+          {"q": "What problem did Mona face?", "options": ["Half of Grade 7 was reading two years below level.", "Her department had no teachers.", "Parents wanted a new curriculum."], "answer": 0},
+          {"q": "What was Mona's solution?", "options": ["Training older students as reading partners", "Buying new books", "Hiring private tutors"], "answer": 0},
+          {"q": "How did she measure progress?", "options": ["The same reading test three times, shared with parents", "Asking the students", "Counting library books"], "answer": 0}
+        ],
+        "c1_1.u08.t2": [
+          {"q": "How does Ahmad deal with the gap in his CV?", "options": ["He explains it honestly and shows what he learned.", "He refuses to answer.", "He says he was studying abroad."], "answer": 0},
+          {"q": "What weakness does Ahmad mention?", "options": ["He used to find it hard to say no.", "He's always late.", "He doesn't like teamwork."], "answer": 0},
+          {"q": "Why are Ahmad's final questions effective?", "options": ["They show he's thinking about success in the actual role.", "They ask about salary and holidays.", "They are very short."], "answer": 0}
+        ]
+      }
+    }
+  }
+}

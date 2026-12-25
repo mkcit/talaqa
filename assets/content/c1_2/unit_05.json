@@ -1,0 +1,969 @@
+{
+  "schemaVersion": 1,
+  "id": "c1_2.u05",
+  "stageId": "c1_2",
+  "order": 5,
+  "topic_ar": "التنمية والاستدامة",
+  "goals_ar": [
+    "أشرح سلاسل الأسباب والنتائج في قضايا التنمية",
+    "أقيّم مشروعاً تنموياً من حيث الاستدامة",
+    "أقترح حلولاً واقعية بلغة إقناعية"
+  ],
+  "patterns": [
+    {
+      "id": "c1_2.u05.p1",
+      "name_ar": "روابط السبب والنتيجة المتقدمة",
+      "formula": "stem from · give rise to · lead to · as a consequence · owing to",
+      "explanation_ar": "بدل because و so نستعمل أفعالاً وأسماء تجعل العلاقة دقيقة ورسمية: المشكلة stems from السبب، والسبب gives rise to النتيجة.",
+      "examples": [
+        "Many health problems stem from dirty water.",
+        "The closure gave rise to a black market.",
+        "Owing to the shortage, prices tripled."
+      ]
+    },
+    {
+      "id": "c1_2.u05.p2",
+      "name_ar": "الاستدامة: الآن وغداً",
+      "formula": "in the long term · at the expense of · self-sufficient · to be dependent on",
+      "explanation_ar": "نقيّم الحل بسؤال: هل يستمر حين يتوقف التمويل؟ وعلى حساب من؟",
+      "examples": [
+        "The project helps now, but at the expense of the soil.",
+        "Villages became self-sufficient in vegetables.",
+        "We don't want to be dependent on imports forever."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1_2.u05.c01",
+      "text_en": "stems from",
+      "meaning_ar": "ينبع من",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c01.opus",
+      "image": null,
+      "examples": [
+        "The problem stems from poor planning."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c02",
+      "text_en": "gave rise to",
+      "meaning_ar": "أدّى إلى ظهور",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u05/c02.opus",
+      "image": null,
+      "examples": [
+        "The crisis gave rise to new ideas."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c03",
+      "text_en": "owing to",
+      "meaning_ar": "بسبب",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c03.opus",
+      "image": null,
+      "examples": [
+        "Owing to the war, the school closed."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c04",
+      "text_en": "as a consequence",
+      "meaning_ar": "نتيجة لذلك",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c04.opus",
+      "image": null,
+      "examples": [
+        "Fewer people farmed; as a consequence, food became expensive."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c05",
+      "text_en": "a vicious circle",
+      "meaning_ar": "حلقة مفرغة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c05.opus",
+      "image": null,
+      "examples": [
+        "Poverty and poor health create a vicious circle."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c06",
+      "text_en": "at the expense of",
+      "meaning_ar": "على حساب",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c06.opus",
+      "image": null,
+      "examples": [
+        "Growth came at the expense of the environment."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c07",
+      "text_en": "self-sufficient",
+      "meaning_ar": "مكتفٍ ذاتياً",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c07.opus",
+      "image": null,
+      "examples": [
+        "The village is now self-sufficient in water."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c08",
+      "text_en": "dependent on aid",
+      "meaning_ar": "معتمد على المساعدات",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c08.opus",
+      "image": null,
+      "examples": [
+        "We don't want to stay dependent on aid."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c09",
+      "text_en": "in the long term",
+      "meaning_ar": "على المدى البعيد",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u05/c09.opus",
+      "image": null,
+      "examples": [
+        "In the long term, education matters most."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c10",
+      "text_en": "a sustainable solution",
+      "meaning_ar": "حل مستدام",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u05/c10.opus",
+      "image": null,
+      "examples": [
+        "We need a sustainable solution, not a quick fix."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c11",
+      "text_en": "a quick fix",
+      "meaning_ar": "حل سريع مؤقت",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c11.opus",
+      "image": null,
+      "examples": [
+        "Trucks of water are a quick fix."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c12",
+      "text_en": "to tackle the root causes",
+      "meaning_ar": "يعالج الأسباب الجذرية",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u05/c12.opus",
+      "image": null,
+      "examples": [
+        "Charity helps, but we must tackle the root causes."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c13",
+      "text_en": "local ownership",
+      "meaning_ar": "ملكية المجتمع المحلي للمشروع",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u05/c13.opus",
+      "image": null,
+      "examples": [
+        "Projects succeed when there is local ownership."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c14",
+      "text_en": "to scale up",
+      "meaning_ar": "يوسّع النطاق",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c14.opus",
+      "image": null,
+      "examples": [
+        "If it works, we can scale it up."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c15",
+      "text_en": "the ripple effect",
+      "meaning_ar": "الأثر المتموّج",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u05/c15.opus",
+      "image": null,
+      "examples": [
+        "One well had a ripple effect on the whole area."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c16",
+      "text_en": "Give a man a fish ...",
+      "meaning_ar": "علّمه الصيد ولا تعطه سمكة ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c16.opus",
+      "image": null,
+      "examples": [
+        "Give a man a fish and you feed him for a day."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c17",
+      "text_en": "It's a drop in the ocean.",
+      "meaning_ar": "إنها قطرة في بحر.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c17.opus",
+      "image": null,
+      "examples": [
+        "One hundred jobs? It's a drop in the ocean."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c18",
+      "text_en": "on the ground",
+      "meaning_ar": "على أرض الواقع",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c18.opus",
+      "image": null,
+      "examples": [
+        "What's the situation on the ground?"
+      ]
+    },
+    {
+      "id": "c1_2.u05.c19",
+      "text_en": "What happens when the funding runs out?",
+      "meaning_ar": "ماذا يحدث حين ينفد التمويل؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c19.opus",
+      "image": null,
+      "examples": [
+        "It's a great project, but what happens when the funding runs out?"
+      ]
+    },
+    {
+      "id": "c1_2.u05.c20",
+      "text_en": "Who benefits most?",
+      "meaning_ar": "من المستفيد الأكبر؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u05/c20.opus",
+      "image": null,
+      "examples": [
+        "Who benefits most from this project?"
+      ]
+    },
+    {
+      "id": "c1_2.u05.c21",
+      "text_en": "That's easier said than done.",
+      "meaning_ar": "القول أسهل من الفعل.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u05/c21.opus",
+      "image": null,
+      "examples": [
+        "Grow your own food? That's easier said than done."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c22",
+      "text_en": "Let me unpack that.",
+      "meaning_ar": "دعني أفصّل ذلك.",
+      "function": "time_gaining",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u05/c22.opus",
+      "image": null,
+      "examples": [
+        "'Sustainable' is a big word. Let me unpack that."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c23",
+      "text_en": "to cut both ways",
+      "meaning_ar": "له وجهان / يؤثّر في الاتجاهين",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u05/c23.opus",
+      "image": null,
+      "examples": [
+        "Cheap imports cut both ways."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c24",
+      "text_en": "If I've followed you, ...",
+      "meaning_ar": "إن كنت تابعتك جيداً، ...",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c24.opus",
+      "image": null,
+      "examples": [
+        "If I've followed you, the water came first and the jobs came later."
+      ]
+    },
+    {
+      "id": "c1_2.u05.c25",
+      "text_en": "to empower",
+      "meaning_ar": "يمكّن",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u05/c25.opus",
+      "image": null,
+      "examples": [
+        "The project empowers women to start businesses."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "c1_2.u05.t1",
+      "title_ar": "مشروع البئر الشمسي",
+      "audio": "audio/c1_2/u05/t1.opus",
+      "durationSec": 130,
+      "transcript": "Reporter: Five years ago, the village of Al-Mawasi depended on water trucks. Today it is almost self-sufficient. Engineer Sami, what changed?\nSami: The problem stemmed from two things: no electricity and a broken well. The trucks were a quick fix, but they were expensive, and as a consequence, families spent a third of their income on water. It was a vicious circle: no water, no farming, no income, no money for water.\nReporter: And the solution?\nSami: A solar pump on the old well. It sounds simple, but the key was local ownership. The villagers chose the site, they trained three young technicians, and every family pays a small fee for repairs. So what happens when the funding runs out? Nothing. They can run it themselves.\nReporter: Who benefits most?\nSami: Women, mainly. They used to spend hours collecting water. Now they have time to farm and sell vegetables. One well had a ripple effect on the whole village.\nReporter: Can it be scaled up?\nSami: That's easier said than done. Every village is different. But in the long term, this is the only sustainable solution: tackle the root causes, not just the symptoms.",
+      "targetChunkIds": [
+        "c1_2.u05.c04",
+        "c1_2.u05.c05",
+        "c1_2.u05.c07",
+        "c1_2.u05.c09",
+        "c1_2.u05.c11",
+        "c1_2.u05.c13",
+        "c1_2.u05.c19",
+        "c1_2.u05.c20",
+        "c1_2.u05.c21"
+      ],
+      "questions": [
+        {
+          "q": "What was the 'vicious circle' in the village?",
+          "options": [
+            "Too many water trucks",
+            "Too much rain and floods",
+            "No water, no farming, no income, no money for water"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why will the project survive after funding ends?",
+          "options": [
+            "Local people own it, maintain it and pay small fees.",
+            "The charity pays forever.",
+            "The government took it over."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who benefited most, and how?",
+          "options": [
+            "Women, who gained time to farm and sell vegetables",
+            "Truck drivers",
+            "Engineers from the city"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u05.t2",
+      "title_ar": "المساعدات: نعمة أم فخ؟",
+      "audio": "audio/c1_2/u05/t2.opus",
+      "durationSec": 125,
+      "transcript": "Huda: I sometimes wonder whether aid helps us or traps us.\nKarim: Let me unpack that. What do you mean by 'traps'?\nHuda: When food arrives for free, local farmers can't sell their products. Owing to the free flour, my uncle's mill closed. So aid can come at the expense of local jobs.\nKarim: If I've followed you, the help today destroys the ability to help ourselves tomorrow.\nHuda: Exactly. We become dependent on aid. Give a man a fish, and so on.\nKarim: I see your point, but it cuts both ways. During the war, without that flour, people would have starved. On the ground, there was no alternative.\nHuda: True. In an emergency, you need fish. But afterwards?\nKarim: Afterwards, aid should empower people: buy the flour from local mills, pay local workers to rebuild. That's what sustainable means.\nHuda: Some organisations do that. But compared with the need, it's a drop in the ocean.\nKarim: Then we push for more of it. Change gave rise to new ideas before; it can again.",
+      "targetChunkIds": [
+        "c1_2.u05.c02",
+        "c1_2.u05.c03",
+        "c1_2.u05.c06",
+        "c1_2.u05.c08",
+        "c1_2.u05.c16",
+        "c1_2.u05.c17",
+        "c1_2.u05.c18",
+        "c1_2.u05.c22",
+        "c1_2.u05.c24"
+      ],
+      "questions": [
+        {
+          "q": "How can free aid harm local people, according to Huda?",
+          "options": [
+            "Aid arrives too late.",
+            "Free flour can put local mills out of business.",
+            "Aid is always too little."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Karim say it 'cuts both ways'?",
+          "options": [
+            "Aid only helps rich people.",
+            "Aid is always bad.",
+            "In emergencies, aid prevents starvation."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Karim mean by sustainable aid?",
+          "options": [
+            "Sending more free food",
+            "Stopping all aid",
+            "Buying locally and paying local workers to rebuild"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u05.t3",
+      "title_ar": "محاضرة: لماذا تفشل المشاريع الجيدة؟",
+      "audio": "audio/c1_2/u05/t3.opus",
+      "durationSec": 91,
+      "transcript": "Lecturer: Every year, millions of dollars are spent on development projects that look excellent on paper and disappear within three years of the funding ending. Why?\nLecturer: In my experience, the problem rarely stems from a lack of money or technology. It stems from a lack of local ownership. Let me unpack that.\nLecturer: Imagine an organisation that installs twenty water pumps in twenty villages. The pumps are modern, the engineers are skilled, and the opening ceremony is beautiful. Two years later, half of the pumps are broken. Nobody in the villages was trained to repair them, nobody knows where to buy spare parts, and nobody feels the pumps belong to them. As a consequence, a project designed to end dependence has simply created a new kind of dependence.\nLecturer: Now compare that with a project where the villagers choose the location, contribute part of the cost, train their own technicians and set up a small repair fund. It's slower and more complicated. But owing to that sense of ownership, the pumps keep working long after the donors have gone.\nLecturer: There's a second trap: solving one problem at the expense of another. Free food can feed a city in an emergency, but if it continues for years, it can destroy local farming and give rise to a vicious circle of dependency. Good intentions cut both ways.\nLecturer: So before you support any project, ask three questions. Who benefits most, and who might lose? What happens when the funding runs out? And whose project is it, really: the donor's or the community's?\nLecturer: Sustainable development isn't a quick fix. It's slow, local and often invisible. But it's the only kind that lasts.",
+      "targetChunkIds": [
+        "c1_2.u05.c01",
+        "c1_2.u05.c03",
+        "c1_2.u05.c04",
+        "c1_2.u05.c05",
+        "c1_2.u05.c06",
+        "c1_2.u05.c11",
+        "c1_2.u05.c13",
+        "c1_2.u05.c19",
+        "c1_2.u05.c20",
+        "c1_2.u05.c22"
+      ],
+      "questions": [
+        {
+          "q": "According to the lecturer, what is the main reason good projects fail?",
+          "options": [
+            "Bad technology",
+            "A lack of local ownership",
+            "A lack of money"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What happened to the pumps in the first example?",
+          "options": [
+            "They were stolen.",
+            "Half broke because nobody local could repair them.",
+            "They worked perfectly."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which question does the lecturer suggest asking?",
+          "options": [
+            "How beautiful is the opening ceremony?",
+            "How famous is the donor?",
+            "What happens when the funding runs out?"
+          ],
+          "answer": 2
+        }
+      ],
+      "glossary": [
+        {
+          "en": "dependency",
+          "ar": "الاعتماد على الغير"
+        },
+        {
+          "en": "technicians",
+          "ar": "فنيّون"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c1_2.u05.s1",
+      "persona": "Sami, an engineer presenting a development project",
+      "setting_ar": "مهندس يعرض مشروعاً تنموياً على أهل الحي.",
+      "learnerGoal_ar": "اسأله عن الأسباب الجذرية للمشكلة، وعن الاستدامة بعد التمويل، ومن المستفيد، وهل يمكن توسيعه.",
+      "targetChunkIds": [
+        "c1_2.u05.c19",
+        "c1_2.u05.c20",
+        "c1_2.u05.c12",
+        "c1_2.u05.c13",
+        "c1_2.u05.c10",
+        "c1_2.u05.c14",
+        "c1_2.u05.c18"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Let me rephrase that more formally.",
+          "meaning_ar": "دعني أعيد صياغة ذلك بأسلوب أرسم."
+        },
+        {
+          "text_en": "Further to our conversation, ...",
+          "meaning_ar": "إلحاقاً بحديثنا، ..."
+        },
+        {
+          "text_en": "Little by little, ...",
+          "meaning_ar": "شيئاً فشيئاً، ..."
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u05.s2",
+      "persona": "Huda, a friend who thinks all aid is harmful",
+      "setting_ar": "صديقتك ترى المساعدات فخاً.",
+      "learnerGoal_ar": "ناقشها بتوازن: اعترف بما في رأيها من حق، واشرح متى تكون المساعدة ضرورية، واقترح شكلاً مستداماً لها.",
+      "targetChunkIds": [
+        "c1_2.u05.c22",
+        "c1_2.u05.c24",
+        "c1_2.u05.c23",
+        "c1_2.u05.c08",
+        "c1_2.u05.c06",
+        "c1_2.u05.c16",
+        "c1_2.u05.c17",
+        "c1_2.u05.c21",
+        "c1_2.u05.c25"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "On behalf of ..., ...",
+          "meaning_ar": "نيابة عن ...، ..."
+        },
+        {
+          "text_en": "Would it be possible to ...?",
+          "meaning_ar": "هل من الممكن أن ...؟"
+        },
+        {
+          "text_en": "Please do not hesitate to contact us.",
+          "meaning_ar": "لا تتردد في التواصل معنا."
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u05.s3",
+      "persona": "A donor visiting your community",
+      "setting_ar": "ممول أجنبي يزور منطقتك ويسأل عن الأولويات.",
+      "learnerGoal_ar": "اشرح له سلسلة الأسباب والنتائج لمشكلة محلية، واقترح مشروعاً مستداماً بأثر متموّج.",
+      "targetChunkIds": [
+        "c1_2.u05.c01",
+        "c1_2.u05.c02",
+        "c1_2.u05.c03",
+        "c1_2.u05.c04",
+        "c1_2.u05.c05",
+        "c1_2.u05.c07",
+        "c1_2.u05.c09",
+        "c1_2.u05.c11",
+        "c1_2.u05.c15"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Ladies and gentlemen, ...",
+          "meaning_ar": "سيداتي سادتي، ..."
+        },
+        {
+          "text_en": "At the time, ...",
+          "meaning_ar": "في ذلك الوقت، ..."
+        },
+        {
+          "text_en": "We apologise for any inconvenience.",
+          "meaning_ar": "نعتذر عن أي إزعاج."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1_2.u05.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u05.c04",
+            "c1_2.u05.c05",
+            "c1_2.u05.c07",
+            "c1_2.u05.c09",
+            "c1_2.u05.c11"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u05.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What is the biggest problem in your community?",
+            "What does it stem from?",
+            "What would a sustainable solution look like?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u05.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u05.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u05.c13",
+            "c1_2.u05.c19",
+            "c1_2.u05.c20",
+            "c1_2.u05.c21",
+            "c1_2.u05.c02"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe a project that really helped people where you live.",
+            "Who benefited most?",
+            "Is it still running?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u05.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u05.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u05.c03",
+            "c1_2.u05.c06",
+            "c1_2.u05.c08",
+            "c1_2.u05.c16",
+            "c1_2.u05.c17"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u05.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Can aid ever do harm?",
+            "Give an example.",
+            "How can it be done better?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u05.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u05.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u05.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u05.c18",
+            "c1_2.u05.c22",
+            "c1_2.u05.c24",
+            "c1_2.u05.c01",
+            "c1_2.u05.c10"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "What happens when a project's funding runs out?",
+            "How can a project be designed for that?",
+            "Why is local ownership important?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u05.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Explain a development problem in your area: its root causes, its consequences, and a sustainable solution that local people could own."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u05.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Explain a vicious circle you've seen in real life.",
+            "How could it be broken?",
+            "Who would need to act?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u05.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u05.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u05.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u05.c12",
+            "c1_2.u05.c14",
+            "c1_2.u05.c15",
+            "c1_2.u05.c23",
+            "c1_2.u05.c25"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u05.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "If you had $10,000 to help your neighbourhood, what would you do?",
+            "Why that?",
+            "What would the ripple effect be?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "c1_2.u05.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "c1_2.u05.task",
+    "type": "final",
+    "prompt_ar": "منظمة دولية تطلب منك تقديم فكرة مشروع تنموي لحيّك في خمس دقائق. اشرح المشكلة وسلسلة أسبابها ونتائجها، ثم مشروعك وكيف يعالج الأسباب الجذرية، ومن يستفيد، وكيف يستمر بعد انتهاء التمويل، وأجب عن سؤال الممول: «أليس هذا قطرة في بحر؟».",
+    "prompt_en": "An international organisation asks you to present an idea for a development project in your neighbourhood in five minutes. Explain the problem and its chain of causes and consequences, then your project and how it tackles the root causes, who benefits and how it continues after the funding ends, and answer the donor's question: 'Isn't this a drop in the ocean?'",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "c1_2.u05.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "وصف المشكلة فقط.",
+            "2": "مشكلة ومشروع دون تحليل للأسباب.",
+            "3": "تحليل للأسباب ومشروع مستدام ورد على السؤال.",
+            "4": "تحليل دقيق لسلسلة الأسباب والنتائج، ومشروع مقنع بملكية محلية وأثر متموّج، واستدامة واضحة، ورد بارع على الممول."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "كلام متصل مع توقفات للبحث عن التعبير الدقيق.",
+            "2": "تدفق جيد مع بعض التكرار.",
+            "3": "تدفق طبيعي مع تنويع في التعابير.",
+            "4": "تدفق طبيعي بلا جهد ظاهر، ويختار التعبير المناسب للجمهور فوراً."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متفرقة في التراكيب المعقدة.",
+            "2": "دقة جيدة مع تعابير اصطلاحية في غير موضعها أحياناً.",
+            "3": "دقة عالية واستعمال صحيح للتعابير الاصطلاحية.",
+            "4": "دقة شبه كاملة، وتعابير اصطلاحية في موضعها، وأسلوب يناسب كل موقف."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "يفهم المصرّح به فقط.",
+            "2": "يلتقط بعض المعنى الضمني.",
+            "3": "يلتقط المعنى الضمني ويرد عليه بلباقة.",
+            "4": "يقرأ ما بين السطور بدقة ويوجّه الحوار بمرونة ويدير المشاعر والخلاف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "بدل because و so استعمل روابط أدق: stems from (ينبع من)، gives rise to (يؤدي إلى ظهور)، owing to (بسبب) قبل الاسم. واسأل دائماً عن الاستدامة: What happens when the funding runs out?"
+}

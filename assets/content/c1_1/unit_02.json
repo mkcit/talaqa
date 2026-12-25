@@ -1,0 +1,956 @@
+{
+  "schemaVersion": 1,
+  "id": "c1_1.u02",
+  "stageId": "c1_1",
+  "order": 2,
+  "topic_ar": "إدارة الخلاف بلباقة",
+  "goals_ar": [
+    "أخالف شخصاً ذا سلطة دون أن أجرحه أو أتراجع",
+    "ألطّف النقد وأحافظ على وضوحه",
+    "أهدّئ نقاشاً متوتراً وأعيده إلى المسار"
+  ],
+  "patterns": [
+    {
+      "id": "c1_1.u02.p1",
+      "name_ar": "التلطيف بالأفعال المساعدة والنفي",
+      "formula": "I'm not sure I'd agree ...  ·  Wouldn't it be better to ...?  ·  I wonder if we might ...",
+      "explanation_ar": "الإنجليزية المهنية تخفف الاعتراض بالسؤال والنفي و might و would، فيبقى المعنى واضحاً والعلاقة سليمة.",
+      "examples": [
+        "I'm not sure I'd agree with that figure.",
+        "Wouldn't it be better to wait for the report?",
+        "I wonder if we might look at another option."
+      ]
+    },
+    {
+      "id": "c1_1.u02.p2",
+      "name_ar": "التقديم للتوكيد",
+      "formula": "What concerns me is ...  ·  The thing that worries me is ...  ·  It's the timing that ...",
+      "explanation_ar": "نقدّم ما يقلقنا في أول الجملة فنحدّد موضع الخلاف بدقة دون مهاجمة الشخص.",
+      "examples": [
+        "What concerns me is the deadline, not the idea.",
+        "The thing that worries me is the cost.",
+        "It's the timing that I'm unsure about."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1_1.u02.c01",
+      "text_en": "I'm not sure I'd agree with ...",
+      "meaning_ar": "لست متأكداً أنني أوافق على ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u02/c01.opus",
+      "image": null,
+      "examples": [
+        "I'm not sure I'd agree with that conclusion."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c02",
+      "text_en": "Wouldn't it be better to ...?",
+      "meaning_ar": "ألن يكون من الأفضل أن ...؟",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u02/c02.opus",
+      "image": null,
+      "examples": [
+        "Wouldn't it be better to ask the team first?"
+      ]
+    },
+    {
+      "id": "c1_1.u02.c03",
+      "text_en": "I wonder if we might ...",
+      "meaning_ar": "أتساءل إن كان بإمكاننا أن ...",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u02/c03.opus",
+      "image": null,
+      "examples": [
+        "I wonder if we might postpone the launch."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c04",
+      "text_en": "What concerns me is ...",
+      "meaning_ar": "ما يقلقني هو ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u02/c04.opus",
+      "image": null,
+      "examples": [
+        "What concerns me is the lack of data."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c05",
+      "text_en": "With all due respect, ...",
+      "meaning_ar": "مع كامل الاحترام، ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u02/c05.opus",
+      "image": null,
+      "examples": [
+        "With all due respect, that's not what the report says."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c06",
+      "text_en": "I see where you're coming from, but ...",
+      "meaning_ar": "أفهم من أين تنطلق، لكن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u02/c06.opus",
+      "image": null,
+      "examples": [
+        "I see where you're coming from, but the risk is too high."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c07",
+      "text_en": "Let's not lose sight of ...",
+      "meaning_ar": "لا ننسَ ...",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u02/c07.opus",
+      "image": null,
+      "examples": [
+        "Let's not lose sight of the customer."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c08",
+      "text_en": "Can we take a step back?",
+      "meaning_ar": "هل نتراجع خطوة لنرى الصورة كاملة؟",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u02/c08.opus",
+      "image": null,
+      "examples": [
+        "We're going in circles. Can we take a step back?"
+      ]
+    },
+    {
+      "id": "c1_1.u02.c09",
+      "text_en": "I'd like to push back on that.",
+      "meaning_ar": "أودّ أن أعترض على ذلك.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u02/c09.opus",
+      "image": null,
+      "examples": [
+        "I'd like to push back on that, if I may."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c10",
+      "text_en": "Point taken.",
+      "meaning_ar": "فهمت قصدك.",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u02/c10.opus",
+      "image": null,
+      "examples": [
+        "You want more evidence? Point taken."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c11",
+      "text_en": "We seem to be at cross purposes.",
+      "meaning_ar": "يبدو أننا نتحدث عن أمرين مختلفين.",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u02/c11.opus",
+      "image": null,
+      "examples": [
+        "I think we seem to be at cross purposes here."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c12",
+      "text_en": "Let's agree to disagree.",
+      "meaning_ar": "لنتفق على أن نختلف.",
+      "function": "closing",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u02/c12.opus",
+      "image": null,
+      "examples": [
+        "We won't solve this today. Let's agree to disagree."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c13",
+      "text_en": "to find common ground",
+      "meaning_ar": "يجد أرضية مشتركة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u02/c13.opus",
+      "image": null,
+      "examples": [
+        "We need to find common ground before Friday."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c14",
+      "text_en": "Things are getting a bit heated.",
+      "meaning_ar": "النقاش بدأ يحتدّ.",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u02/c14.opus",
+      "image": null,
+      "examples": [
+        "Things are getting a bit heated. Shall we take five minutes?"
+      ]
+    },
+    {
+      "id": "c1_1.u02.c15",
+      "text_en": "I didn't mean it that way.",
+      "meaning_ar": "لم أقصد ذلك بهذا المعنى.",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u02/c15.opus",
+      "image": null,
+      "examples": [
+        "Sorry, I didn't mean it that way."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c16",
+      "text_en": "For what it's worth, ...",
+      "meaning_ar": "إن كان لرأيي قيمة، ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u02/c16.opus",
+      "image": null,
+      "examples": [
+        "For what it's worth, I think you're right."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c17",
+      "text_en": "That's a valid point, and yet ...",
+      "meaning_ar": "هذه نقطة وجيهة، ومع ذلك ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u02/c17.opus",
+      "image": null,
+      "examples": [
+        "That's a valid point, and yet the numbers are clear."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c18",
+      "text_en": "If I've understood you correctly, ...",
+      "meaning_ar": "إن فهمتك جيداً، ...",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u02/c18.opus",
+      "image": null,
+      "examples": [
+        "If I've understood you correctly, you want to cut the budget."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c19",
+      "text_en": "I'd rather we didn't ...",
+      "meaning_ar": "أفضّل ألا ...",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u02/c19.opus",
+      "image": null,
+      "examples": [
+        "I'd rather we didn't make promises we can't keep."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c20",
+      "text_en": "to sit on the fence",
+      "meaning_ar": "يقف على الحياد ولا يحسم",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u02/c20.opus",
+      "image": null,
+      "examples": [
+        "You can't sit on the fence forever."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c21",
+      "text_en": "Where does that leave us?",
+      "meaning_ar": "إلى أين يوصلنا ذلك؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u02/c21.opus",
+      "image": null,
+      "examples": [
+        "So nobody agrees. Where does that leave us?"
+      ]
+    },
+    {
+      "id": "c1_1.u02.c22",
+      "text_en": "Could I come in here?",
+      "meaning_ar": "هل يمكنني التدخل هنا؟",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u02/c22.opus",
+      "image": null,
+      "examples": [
+        "Sorry, could I come in here?"
+      ]
+    },
+    {
+      "id": "c1_1.u02.c23",
+      "text_en": "Hear me out.",
+      "meaning_ar": "اسمعني حتى النهاية.",
+      "function": "request",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_1/u02/c23.opus",
+      "image": null,
+      "examples": [
+        "I know it sounds strange, but hear me out."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c24",
+      "text_en": "Fair enough.",
+      "meaning_ar": "معك حق.",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_1/u02/c24.opus",
+      "image": null,
+      "examples": [
+        "You need more time? Fair enough."
+      ]
+    },
+    {
+      "id": "c1_1.u02.c25",
+      "text_en": "Let me think aloud for a second.",
+      "meaning_ar": "دعني أفكّر بصوت عالٍ لحظة.",
+      "function": "time_gaining",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_1/u02/c25.opus",
+      "image": null,
+      "examples": [
+        "Let me think aloud for a second. If we delay..."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "c1_1.u02.t1",
+      "title_ar": "خلاف مع المديرة",
+      "audio": "audio/c1_1/u02/t1.opus",
+      "durationSec": 115,
+      "transcript": "Manager: So we're agreed: we launch the app on the first of March.\nOmar: Could I come in here? I'm not sure I'd agree with that date.\nManager: Why not? Marketing is ready.\nOmar: With all due respect, marketing isn't the problem. What concerns me is the payment system. It failed two tests last week.\nManager: I see where you're coming from, but we've promised the client.\nOmar: Point taken. And yet, if the payments fail on day one, we lose the client anyway. Wouldn't it be better to launch two weeks later with a working system?\nManager: Two weeks is a long time in this market.\nOmar: Hear me out. I wonder if we might launch on the first with payments switched off, and add them on the fifteenth. That way we keep our promise.\nManager: Hmm. If I've understood you correctly, the client gets the app on time but pays later.\nOmar: Exactly.\nManager: Fair enough. Let's not lose sight of the client, though. Prepare a short note explaining it.",
+      "targetChunkIds": [
+        "c1_1.u02.c01",
+        "c1_1.u02.c02",
+        "c1_1.u02.c03",
+        "c1_1.u02.c04",
+        "c1_1.u02.c05",
+        "c1_1.u02.c06",
+        "c1_1.u02.c07",
+        "c1_1.u02.c10",
+        "c1_1.u02.c18",
+        "c1_1.u02.c22",
+        "c1_1.u02.c23",
+        "c1_1.u02.c24"
+      ],
+      "questions": [
+        {
+          "q": "What exactly worries Omar?",
+          "options": [
+            "The client cancelled.",
+            "The payment system failed two tests.",
+            "Marketing isn't ready."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Omar keep the manager's promise to the client?",
+          "options": [
+            "Delay everything by a month",
+            "Launch on time with payments switched off at first",
+            "Hire a new team"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does the manager's 'Fair enough' show?",
+          "options": [
+            "She wants to cancel the project.",
+            "She accepts Omar's compromise.",
+            "She is angry with Omar."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u02.t2",
+      "title_ar": "اجتماع يحتدّ",
+      "audio": "audio/c1_1/u02/t2.opus",
+      "durationSec": 125,
+      "transcript": "Lina: The budget for training has to be cut. There's no other way.\nRami: I'd like to push back on that. Training is the only reason our staff stay with us.\nLina: Training is a luxury we can't afford this year!\nHuda: Things are getting a bit heated. Can we take a step back? We seem to be at cross purposes. Lina is talking about this year's cash, and Rami is talking about the next five years.\nRami: That's true. I didn't mean it that way, Lina. I know the numbers are bad.\nLina: For what it's worth, I don't want to cut it either.\nHuda: Then let's try to find common ground. Let me think aloud for a second... What if we cut external courses but keep internal training by senior staff?\nRami: That's a valid point, and yet senior staff have no free time.\nLina: I'd rather we didn't decide everything today. Where does that leave us?\nHuda: We can't sit on the fence forever. Let's agree on internal training for six months and review it in June.\nRami: Fair enough.",
+      "targetChunkIds": [
+        "c1_1.u02.c08",
+        "c1_1.u02.c09",
+        "c1_1.u02.c11",
+        "c1_1.u02.c13",
+        "c1_1.u02.c14",
+        "c1_1.u02.c15",
+        "c1_1.u02.c16",
+        "c1_1.u02.c17",
+        "c1_1.u02.c19",
+        "c1_1.u02.c21",
+        "c1_1.u02.c24",
+        "c1_1.u02.c25"
+      ],
+      "questions": [
+        {
+          "q": "Why does Huda say they are 'at cross purposes'?",
+          "options": [
+            "They're talking about different companies.",
+            "They don't speak the same language.",
+            "Lina means this year's cash; Rami means the next five years."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What compromise does Huda suggest?",
+          "options": [
+            "Raise the training budget",
+            "Cut all training",
+            "Cut external courses but keep internal training"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do they finally agree?",
+          "options": [
+            "Nothing; they'll meet again",
+            "Internal training for six months, reviewed in June",
+            "Lina will decide alone"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u02.t3",
+      "title_ar": "بودكاست: كيف تقول «لا» لمديرك؟",
+      "audio": "audio/c1_1/u02/t3.opus",
+      "durationSec": 92,
+      "transcript": "Host: Welcome back to \"Work Talk\". Today's question comes from Nour, a project manager. She writes: \"My director keeps adding tasks to my team, and I don't know how to push back without sounding difficult.\" Nour, you're not alone.\nHost: The first thing to understand is that disagreeing with someone senior is not a battle of opinions; it's a negotiation about priorities. So don't start with \"No.\" Start with what you both want. Something like: \"I see where you're coming from. We both want this client to be happy.\"\nHost: Then be specific about the problem. Vague complaints sound like resistance. Precise ones sound like professionalism. Compare \"We're too busy\" with \"What concerns me is that if we take this on, the March report will be two weeks late.\" The second one gives your director a real decision to make.\nHost: Third, offer options rather than a refusal. \"Wouldn't it be better to move the report to April?\" or \"I wonder if we might hand the design part to another team.\" Questions like these leave the final word with your director, which is what senior people usually need.\nHost: And what if things get heated? Take a step back, literally if necessary. \"Can we take a step back? I think we're at cross purposes.\" Very often, a disagreement is really a misunderstanding about what the other person is worried about.\nHost: Finally, accept that sometimes you'll lose. If, after a fair discussion, the decision goes against you, say so clearly: \"For what it's worth, I still have concerns, but I'll make it work.\" That's not weakness. It builds the trust that will help you win the next argument.",
+      "targetChunkIds": [
+        "c1_1.u02.c02",
+        "c1_1.u02.c03",
+        "c1_1.u02.c04",
+        "c1_1.u02.c08",
+        "c1_1.u02.c16"
+      ],
+      "questions": [
+        {
+          "q": "How should you begin disagreeing with a senior person?",
+          "options": [
+            "By complaining about your workload",
+            "By saying no firmly",
+            "By stating what you both want"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why are precise concerns better than vague ones?",
+          "options": [
+            "They sound more emotional.",
+            "They give the director a real decision to make.",
+            "They are shorter."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What should you do if the decision goes against you?",
+          "options": [
+            "Complain to other colleagues",
+            "State your concern but commit to making it work",
+            "Refuse to do the work"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c1_1.u02.s1",
+      "persona": "Mona, a senior manager who has already made up her mind",
+      "setting_ar": "مديرتك قررت موعداً تراه خطيراً.",
+      "learnerGoal_ar": "خالفها بلباقة: حدّد موضع قلقك بدقة، واقترح بديلاً يحفظ هدفها، ولا تتراجع عن جوهر اعتراضك.",
+      "targetChunkIds": [
+        "c1_1.u02.c01",
+        "c1_1.u02.c02",
+        "c1_1.u02.c03",
+        "c1_1.u02.c04",
+        "c1_1.u02.c05",
+        "c1_1.u02.c06",
+        "c1_1.u02.c23"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "What if it doesn't work?",
+          "meaning_ar": "ماذا لو لم ينجح؟"
+        },
+        {
+          "text_en": "On closer inspection, ...",
+          "meaning_ar": "عند التدقيق، ..."
+        },
+        {
+          "text_en": "Granted, ...",
+          "meaning_ar": "مسلّم به أن ..."
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u02.s2",
+      "persona": "Rami and Lina, two colleagues in a heated argument",
+      "setting_ar": "اجتماع يحتدّ بين زميلين.",
+      "learnerGoal_ar": "هدّئ النقاش، ووضّح سوء الفهم بينهما، وابحث عن أرضية مشتركة، ولخّص ما اتفقتم عليه.",
+      "targetChunkIds": [
+        "c1_1.u02.c14",
+        "c1_1.u02.c08",
+        "c1_1.u02.c11",
+        "c1_1.u02.c13",
+        "c1_1.u02.c21",
+        "c1_1.u02.c25",
+        "c1_1.u02.c12"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "by and large",
+          "meaning_ar": "على العموم"
+        },
+        {
+          "text_en": "Don't take it personally.",
+          "meaning_ar": "لا تأخذه على محمل شخصي."
+        },
+        {
+          "text_en": "How shall I put this?",
+          "meaning_ar": "كيف أعبّر عن ذلك؟"
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u02.s3",
+      "persona": "Hassan, a client who is unhappy with your proposal",
+      "setting_ar": "عميل غير راضٍ عن مقترحك ويهاجمه.",
+      "learnerGoal_ar": "استمع، واعترف بما في نقده من حق، وصحّح ما فهمه خطأ، ثم دافع عن مقترحك بهدوء.",
+      "targetChunkIds": [
+        "c1_1.u02.c10",
+        "c1_1.u02.c15",
+        "c1_1.u02.c17",
+        "c1_1.u02.c18",
+        "c1_1.u02.c16",
+        "c1_1.u02.c09",
+        "c1_1.u02.c19"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "How do you plan to ...?",
+          "meaning_ar": "كيف تخططون لـ ...؟"
+        },
+        {
+          "text_en": "Granted, ...",
+          "meaning_ar": "مسلّم به أن ..."
+        },
+        {
+          "text_en": "I take the point, but ...",
+          "meaning_ar": "أفهم الفكرة، لكن ..."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1_1.u02.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_1.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u02.c01",
+            "c1_1.u02.c02",
+            "c1_1.u02.c03",
+            "c1_1.u02.c04",
+            "c1_1.u02.c05"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_1.u02.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a time you disagreed with someone senior.",
+            "How did you say it?",
+            "Looking back, would you say it differently?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_1.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u02.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u02.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u02.c06",
+            "c1_1.u02.c07",
+            "c1_1.u02.c10",
+            "c1_1.u02.c18",
+            "c1_1.u02.c22"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do you disagree politely in your culture?",
+            "Is it different in English?",
+            "What happens if you're too direct?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u02.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u02.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u02.c23",
+            "c1_1.u02.c24",
+            "c1_1.u02.c08",
+            "c1_1.u02.c09",
+            "c1_1.u02.c11"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_1.u02.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Your manager wants everyone to work on Fridays. Respond.",
+            "What concerns you most?",
+            "What would you suggest instead?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_1.u02.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u02.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u02.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u02.c13",
+            "c1_1.u02.c14",
+            "c1_1.u02.c15",
+            "c1_1.u02.c16",
+            "c1_1.u02.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Two friends are arguing about politics at dinner. What do you say?",
+            "How do you calm things down?",
+            "Can you agree to disagree?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u02.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Describe a real disagreement you were part of at work, at school or in your family, and explain how it was resolved or how it could have been handled better."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u02.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is it ever right to sit on the fence?",
+            "Give an example.",
+            "Where does that leave the decision?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_1.u02.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_1.u02.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_1.u02.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_1.u02.c19",
+            "c1_1.u02.c21",
+            "c1_1.u02.c25",
+            "c1_1.u02.c12",
+            "c1_1.u02.c20"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_1.u02.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Someone misunderstood your email and is angry. Fix it.",
+            "What did you actually mean?",
+            "How do you prevent it next time?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "c1_1.u02.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "c1_1.u02.task",
+    "type": "final",
+    "prompt_ar": "رئيس مجلس الآباء في مدرسة أبنائك يقترح رفع الرسوم لشراء أجهزة لوحية لكل طالب، وأنت ترى الفكرة غير مناسبة الآن. في اجتماع المجلس: اعترض بلباقة، وحدّد مصدر قلقك بدقة، واقترح بديلاً، وتعامل مع ولي أمر آخر يقاطعك بانفعال، واختم بما يمكن الاتفاق عليه.",
+    "prompt_en": "The head of the parents' council at your children's school proposes raising fees to buy a tablet for every student, and you think it's the wrong idea right now. In the council meeting, object tactfully, pinpoint your concern, suggest an alternative, deal with another parent who interrupts you angrily, and close with what can be agreed.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "c1_1.u02.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "اعتراض مباشر حاد أو تراجع سريع.",
+            "2": "اعتراض مهذب دون بديل.",
+            "3": "اعتراض لبق ببديل وتعامل هادئ مع المقاطعة.",
+            "4": "اعتراض لبق محدد، وبديل مقنع، وتهدئة ماهرة للمقاطعة، وتلخيص لما يمكن الاتفاق عليه."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "تردد واضح في الأفكار المجردة.",
+            "2": "كلام متصل مع بحث ظاهر عن الكلمات.",
+            "3": "كلام متدفق في معظمه مع إعادة صياغة سلسة.",
+            "4": "كلام طبيعي متدفق، يعيد الصياغة دون أن يشعر السامع، ويوظّف التوقف للتأثير."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متكررة في التراكيب المعقدة.",
+            "2": "التراكيب المعقدة صحيحة أحياناً.",
+            "3": "تحكّم جيد مع أخطاء نادرة في التحفّظ والتقديم والتأخير.",
+            "4": "دقة عالية في التراكيب والمفردات، والأخطاء نادرة ويصححها بنفسه."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "يجيب دون أن يبني على كلام غيره.",
+            "2": "يبني على كلام غيره بعبارات عامة.",
+            "3": "يدير الحوار ويلتقط المعنى الضمني ويرد عليه.",
+            "4": "يقود الحوار بمرونة: يلطّف ويضغط ويلخّص ويوجّه حسب الموقف والجمهور."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "الاعتراض المباشر («أنت مخطئ») يُعدّ في الإنجليزية المهنية هجوماً. نلطّفه بالسؤال والنفي: Wouldn't it be better...? I'm not sure I'd agree. وعبارة With all due respect تسبق عادة اعتراضاً قوياً، فلا تستعملها للمجاملة."
+}

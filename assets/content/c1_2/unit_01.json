@@ -1,0 +1,957 @@
+{
+  "schemaVersion": 1,
+  "id": "c1_2.u01",
+  "stageId": "c1_2",
+  "order": 1,
+  "topic_ar": "المعنى الضمني والسخرية",
+  "goals_ar": [
+    "ألتقط المعنى غير المصرّح به في كلام الآخرين",
+    "أفهم السخرية والتلميح وأرد عليهما بما يناسب",
+    "أستعمل التلطيف البريطاني وأفهمه"
+  ],
+  "patterns": [
+    {
+      "id": "c1_2.u01.p1",
+      "name_ar": "القول وما يُقصد به",
+      "formula": "'That's an interesting idea.' (= I don't like it) · 'I'll bear it in mind.' (= probably not) · 'Not bad at all.' (= very good)",
+      "explanation_ar": "في الإنجليزية، خاصة البريطانية، كثيراً ما يكون المعنى أخفّ أو أقوى أو عكس الكلمات. القرينة في النبرة والسياق.",
+      "examples": [
+        "'With respect...' often means 'I think you're wrong.'",
+        "'Quite good' can mean 'not very good' in Britain.",
+        "'I hear what you're saying' may mean 'but I won't change my mind'."
+      ]
+    },
+    {
+      "id": "c1_2.u01.p2",
+      "name_ar": "الاستيضاح دون إحراج",
+      "formula": "Are you saying that ...? · Reading between the lines, ... · Correct me if I'm wrong, but ...",
+      "explanation_ar": "حين نشك في المعنى الضمني نسمّيه بلطف ونترك للمتكلم أن يؤكده أو ينفيه.",
+      "examples": [
+        "Are you saying that the project might be cancelled?",
+        "Reading between the lines, they're not happy.",
+        "Correct me if I'm wrong, but that sounded like a no."
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1_2.u01.c01",
+      "text_en": "Reading between the lines, ...",
+      "meaning_ar": "بقراءة ما بين السطور، ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u01/c01.opus",
+      "image": null,
+      "examples": [
+        "Reading between the lines, he wants to leave."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c02",
+      "text_en": "Are you saying that ...?",
+      "meaning_ar": "هل تقصد أن ...؟",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u01/c02.opus",
+      "image": null,
+      "examples": [
+        "Are you saying that we've failed?"
+      ]
+    },
+    {
+      "id": "c1_2.u01.c03",
+      "text_en": "Correct me if I'm wrong, but ...",
+      "meaning_ar": "صحّحني إن كنت مخطئاً، لكن ...",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u01/c03.opus",
+      "image": null,
+      "examples": [
+        "Correct me if I'm wrong, but that sounded like a no."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c04",
+      "text_en": "I'll bear it in mind.",
+      "meaning_ar": "سأضعه في اعتباري.",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u01/c04.opus",
+      "image": null,
+      "examples": [
+        "Thanks for the suggestion. I'll bear it in mind."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c05",
+      "text_en": "That's an interesting idea.",
+      "meaning_ar": "هذه فكرة مثيرة للاهتمام.",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u01/c05.opus",
+      "image": null,
+      "examples": [
+        "Painting the office purple? That's an interesting idea."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c06",
+      "text_en": "I hear what you're saying, but ...",
+      "meaning_ar": "أسمع ما تقوله، لكن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u01/c06.opus",
+      "image": null,
+      "examples": [
+        "I hear what you're saying, but my answer is still no."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c07",
+      "text_en": "tongue in cheek",
+      "meaning_ar": "على سبيل المزاح الساخر",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u01/c07.opus",
+      "image": null,
+      "examples": [
+        "Don't worry, his comment was tongue in cheek."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c08",
+      "text_en": "Was that a dig at me?",
+      "meaning_ar": "هل كانت تلك غمزة موجّهة لي؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u01/c08.opus",
+      "image": null,
+      "examples": [
+        "'Some of us arrive on time.' Was that a dig at me?"
+      ]
+    },
+    {
+      "id": "c1_2.u01.c09",
+      "text_en": "No offence, but ...",
+      "meaning_ar": "دون أن تنزعج، لكن ...",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u01/c09.opus",
+      "image": null,
+      "examples": [
+        "No offence, but your plan won't work."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c10",
+      "text_en": "to take something with a pinch of salt",
+      "meaning_ar": "يأخذ الكلام بتحفّظ",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u01/c10.opus",
+      "image": null,
+      "examples": [
+        "Take what he says with a pinch of salt."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c11",
+      "text_en": "to drop a hint",
+      "meaning_ar": "يلمّح",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u01/c11.opus",
+      "image": null,
+      "examples": [
+        "She dropped a hint that she wanted a raise."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c12",
+      "text_en": "to beat about the bush",
+      "meaning_ar": "يلفّ ويدور",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u01/c12.opus",
+      "image": null,
+      "examples": [
+        "Stop beating about the bush. What happened?"
+      ]
+    },
+    {
+      "id": "c1_2.u01.c13",
+      "text_en": "I'm only joking.",
+      "meaning_ar": "أنا أمزح فقط.",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u01/c13.opus",
+      "image": null,
+      "examples": [
+        "Relax, I'm only joking."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c14",
+      "text_en": "Oh, brilliant.",
+      "meaning_ar": "رائع (بسخرية).",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u01/c14.opus",
+      "image": null,
+      "examples": [
+        "The bus is cancelled? Oh, brilliant."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c15",
+      "text_en": "That's one way of putting it.",
+      "meaning_ar": "هذه طريقة لوصف الأمر (لكن ليست دقيقة).",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u01/c15.opus",
+      "image": null,
+      "examples": [
+        "'A small delay'? That's one way of putting it."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c16",
+      "text_en": "to read the room",
+      "meaning_ar": "يقرأ الأجواء ومشاعر الحاضرين",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u01/c16.opus",
+      "image": null,
+      "examples": [
+        "He told a joke at the funeral. He can't read the room."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c17",
+      "text_en": "It's not what she said, it's how she said it.",
+      "meaning_ar": "ليس ما قالته، بل طريقة قولها.",
+      "function": "opinion",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u01/c17.opus",
+      "image": null,
+      "examples": [
+        "I'm upset. It's not what she said, it's how she said it."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c18",
+      "text_en": "to put it mildly",
+      "meaning_ar": "إن تحدّثنا بلطف",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u01/c18.opus",
+      "image": null,
+      "examples": [
+        "He was, to put it mildly, not pleased."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c19",
+      "text_en": "I didn't catch the irony.",
+      "meaning_ar": "لم ألتقط السخرية.",
+      "function": "repair",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u01/c19.opus",
+      "image": null,
+      "examples": [
+        "Sorry, I didn't catch the irony. Were you serious?"
+      ]
+    },
+    {
+      "id": "c1_2.u01.c20",
+      "text_en": "You can say that again!",
+      "meaning_ar": "صدقت تماماً!",
+      "function": "reacting",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u01/c20.opus",
+      "image": null,
+      "examples": [
+        "It's hot today. You can say that again!"
+      ]
+    },
+    {
+      "id": "c1_2.u01.c21",
+      "text_en": "between you and me",
+      "meaning_ar": "بيني وبينك",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u01/c21.opus",
+      "image": null,
+      "examples": [
+        "Between you and me, I don't trust him."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c22",
+      "text_en": "If you know what I mean.",
+      "meaning_ar": "إن كنت تفهم قصدي.",
+      "function": "linking",
+      "cefr": "C1",
+      "freqBand": 1,
+      "audio": "audio/c1_2/u01/c22.opus",
+      "image": null,
+      "examples": [
+        "He's a bit... careful with money, if you know what I mean."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c23",
+      "text_en": "What are you getting at?",
+      "meaning_ar": "إلى ماذا ترمي؟",
+      "function": "asking",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u01/c23.opus",
+      "image": null,
+      "examples": [
+        "You keep mentioning the budget. What are you getting at?"
+      ]
+    },
+    {
+      "id": "c1_2.u01.c24",
+      "text_en": "an understatement",
+      "meaning_ar": "تهوين / قول أقل من الحقيقة",
+      "function": "describing",
+      "cefr": "C1",
+      "freqBand": 2,
+      "audio": "audio/c1_2/u01/c24.opus",
+      "image": null,
+      "examples": [
+        "'A bit tired' is an understatement. I'm exhausted."
+      ]
+    },
+    {
+      "id": "c1_2.u01.c25",
+      "text_en": "How can I put this delicately?",
+      "meaning_ar": "كيف أقول هذا بلطف؟",
+      "function": "time_gaining",
+      "cefr": "C1",
+      "freqBand": 3,
+      "audio": "audio/c1_2/u01/c25.opus",
+      "image": null,
+      "examples": [
+        "How can I put this delicately? Your speech was long."
+      ]
+    }
+  ],
+  "inputTexts": [
+    {
+      "id": "c1_2.u01.t1",
+      "title_ar": "رد المدير على المقترح",
+      "audio": "audio/c1_2/u01/t1.opus",
+      "durationSec": 120,
+      "transcript": "Sami: So, I showed the director my proposal for the new reading club.\nNour: And?\nSami: He said, That's an interesting idea. I'll bear it in mind.\nNour: Oh dear.\nSami: What? He said it was interesting!\nNour: Correct me if I'm wrong, but in my experience, I'll bear it in mind' usually means I'm not going to do it'. Reading between the lines, he wasn't convinced.\nSami: Are you saying that he rejected it?\nNour: Not exactly. But he didn't ask a single question, did he? If he were really interested, he'd have asked about the cost or the timetable.\nSami: Now that you mention it, he looked at his watch twice.\nNour: Well, there you go. To put it mildly, he wasn't excited.\nSami: Oh, brilliant. Three weeks of work.\nNour: Don't give up. It's not what you proposed, it's how you proposed it. Next time, start with what he cares about: exam results. Drop a hint that the club could improve them.\nSami: So I need to read the room better.\nNour: You can say that again!",
+      "targetChunkIds": [
+        "c1_2.u01.c01",
+        "c1_2.u01.c02",
+        "c1_2.u01.c03",
+        "c1_2.u01.c04",
+        "c1_2.u01.c05",
+        "c1_2.u01.c14",
+        "c1_2.u01.c16",
+        "c1_2.u01.c18",
+        "c1_2.u01.c20"
+      ],
+      "questions": [
+        {
+          "q": "What did the director probably mean by 'I'll bear it in mind'?",
+          "options": [
+            "He's not going to do it.",
+            "He needs more time to read it.",
+            "He'll start the club next week."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What clues showed the director wasn't interested?",
+          "options": [
+            "He shouted at Sami.",
+            "He asked no questions and looked at his watch.",
+            "He said no clearly."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Nour advise Sami to do next time?",
+          "options": [
+            "Give up the idea.",
+            "Write a longer proposal.",
+            "Start with what the director cares about, like exam results."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u01.t2",
+      "title_ar": "السخرية في الاجتماع",
+      "audio": "audio/c1_2/u01/t2.opus",
+      "durationSec": 125,
+      "transcript": "Mona: Can I ask you something, between you and me? In the meeting, when Karim said, Some of us managed to finish our reports on time, was that a dig at me?\nRami: Honestly? Yes, I think it was. But I wouldn't take it too seriously.\nMona: I didn't catch the irony at first. I thought he was just giving information.\nRami: With Karim, you have to take everything with a pinch of salt. Half of what he says is tongue in cheek.\nMona: Well, I'm not going to beat about the bush. I'll talk to him.\nRami: How can I put this delicately? Karim doesn't take criticism well, if you know what I mean.\nMona: What are you getting at?\nRami: Just that if you go in angry, it'll get worse. Start with a joke. Something like, I hear some of us finish our reports on time. Could you teach me your secret?\nMona: Ha! That's one way of putting it. So I use his irony against him.\nRami: Exactly. And then you can talk seriously. Calling his comment 'unhelpful' would be an understatement, but you'll get further with a smile.",
+      "targetChunkIds": [
+        "c1_2.u01.c07",
+        "c1_2.u01.c08",
+        "c1_2.u01.c12",
+        "c1_2.u01.c15",
+        "c1_2.u01.c19",
+        "c1_2.u01.c21",
+        "c1_2.u01.c22",
+        "c1_2.u01.c23",
+        "c1_2.u01.c24",
+        "c1_2.u01.c25"
+      ],
+      "questions": [
+        {
+          "q": "What did Karim's comment really mean?",
+          "options": [
+            "He was giving useful information.",
+            "He was praising the team.",
+            "It was a criticism of Mona for being late with her report."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does Rami warn Mona not to go in angry?",
+          "options": [
+            "Karim doesn't take criticism well.",
+            "Karim is her manager.",
+            "Karim is leaving the company."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What strategy does Rami suggest?",
+          "options": [
+            "Ignore him completely.",
+            "Start with a joke that uses Karim's irony, then talk seriously.",
+            "Complain to the manager."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u01.t3",
+      "title_ar": "محاضرة: دليل المتعلم إلى التهوين البريطاني",
+      "audio": "audio/c1_2/u01/t3.opus",
+      "durationSec": 90,
+      "transcript": "Lecturer: One of the hardest things for learners of English isn't grammar or vocabulary. It's understanding what British people actually mean. Let me give you a few examples, because, to put it mildly, they can be confusing.\nLecturer: If a British colleague says your idea is \"interesting\", don't celebrate too quickly. Depending on the tone, it may well mean \"I think it's strange\" or even \"I don't like it at all.\" If they say \"I'll bear it in mind\", reading between the lines, they probably won't. And \"With the greatest respect\" usually comes just before someone tells you, very politely, that you're completely wrong.\nLecturer: The opposite happens too. \"Not bad\" can be high praise. \"Quite good\" may mean \"rather disappointing\". And if someone describes a terrible storm as \"a bit of a breeze\", that's an understatement, and it's meant to be funny.\nLecturer: Why do people speak like this? Partly, it's about avoiding conflict. Saying things indirectly lets both people save face. Partly, it's humour: irony and understatement are a kind of shared game. If you catch the irony, you're part of the group.\nLecturer: So what should you do if you're not sure? First, read the room. Look at faces, listen to the tone, notice what's not being said. If nobody asks questions after your presentation, that tells you something. Second, don't be afraid to check, gently. \"Correct me if I'm wrong, but are you saying that we should change the plan?\" Most people will appreciate the clarity.\nLecturer: And finally, don't take it personally if you miss the joke. Native speakers miss each other's irony all the time. Between you and me, so do I.",
+      "targetChunkIds": [
+        "c1_2.u01.c01",
+        "c1_2.u01.c02",
+        "c1_2.u01.c03",
+        "c1_2.u01.c04",
+        "c1_2.u01.c18",
+        "c1_2.u01.c21",
+        "c1_2.u01.c24"
+      ],
+      "questions": [
+        {
+          "q": "What might 'With the greatest respect' signal?",
+          "options": [
+            "Deep admiration",
+            "A polite way of saying you're completely wrong",
+            "The end of the meeting"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "According to the lecturer, why do British people speak indirectly?",
+          "options": [
+            "Because they are shy",
+            "To avoid conflict and as a shared form of humour",
+            "Because English grammar requires it"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does the lecturer admit at the end?",
+          "options": [
+            "He never understands British people.",
+            "He is British.",
+            "He also misses people's irony sometimes."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c1_2.u01.s1",
+      "persona": "Nour, a colleague who explains office politics",
+      "setting_ar": "تحكي لزميلتك عن رد غامض من مديرك.",
+      "learnerGoal_ar": "اسألها عن المعنى الضمني، واستوضح دون إحراج، وخطّطا معاً لخطوتك التالية.",
+      "targetChunkIds": [
+        "c1_2.u01.c01",
+        "c1_2.u01.c02",
+        "c1_2.u01.c03",
+        "c1_2.u01.c04",
+        "c1_2.u01.c05",
+        "c1_2.u01.c06",
+        "c1_2.u01.c16"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "Where do you see yourself in five years?",
+          "meaning_ar": "أين ترى نفسك بعد خمس سنوات؟"
+        },
+        {
+          "text_en": "Each to their own.",
+          "meaning_ar": "لكلٍّ ذوقه."
+        },
+        {
+          "text_en": "What would a typical day look like?",
+          "meaning_ar": "كيف سيكون يوم عمل عادي؟"
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u01.s2",
+      "persona": "Karim, a colleague who makes sarcastic remarks",
+      "setting_ar": "زميل يلقي تعليقات ساخرة عليك.",
+      "learnerGoal_ar": "التقط السخرية، واستوضح قصده بهدوء، ورد عليه بلباقة أو بمزاح دون أن تصعّد.",
+      "targetChunkIds": [
+        "c1_2.u01.c08",
+        "c1_2.u01.c07",
+        "c1_2.u01.c13",
+        "c1_2.u01.c15",
+        "c1_2.u01.c23",
+        "c1_2.u01.c14",
+        "c1_2.u01.c19"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "in a nutshell",
+          "meaning_ar": "باختصار"
+        },
+        {
+          "text_en": "What would a typical day look like?",
+          "meaning_ar": "كيف سيكون يوم عمل عادي؟"
+        },
+        {
+          "text_en": "What did you make of ...?",
+          "meaning_ar": "ما رأيك في ...؟"
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u01.s3",
+      "persona": "Rami, a British friend who often understates things",
+      "setting_ar": "صديق بريطاني يهوّن من الأمور كثيراً.",
+      "learnerGoal_ar": "تحدّث معه وافهم تهوينه وتلميحاته، واستعمل بعض التعابير الاصطلاحية في ردودك.",
+      "targetChunkIds": [
+        "c1_2.u01.c24",
+        "c1_2.u01.c18",
+        "c1_2.u01.c21",
+        "c1_2.u01.c22",
+        "c1_2.u01.c20",
+        "c1_2.u01.c25",
+        "c1_2.u01.c09",
+        "c1_2.u01.c10",
+        "c1_2.u01.c11",
+        "c1_2.u01.c12",
+        "c1_2.u01.c17"
+      ],
+      "maxTurns": 12,
+      "recycled": [
+        {
+          "text_en": "What did you make of ...?",
+          "meaning_ar": "ما رأيك في ...؟"
+        },
+        {
+          "text_en": "overrated",
+          "meaning_ar": "مبالغ في تقديره"
+        },
+        {
+          "text_en": "Each to their own.",
+          "meaning_ar": "لكلٍّ ذوقه."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1_2.u01.l1",
+      "order": 1,
+      "bloomLevel": 1,
+      "title_ar": "تعرّف على العبارات",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u01.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u01.c01",
+            "c1_2.u01.c02",
+            "c1_2.u01.c03",
+            "c1_2.u01.c04",
+            "c1_2.u01.c05"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u01.p1"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Tell me about a time you misunderstood what someone really meant.",
+            "What did they say?",
+            "What did they actually mean?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u01.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u01.l2",
+      "order": 2,
+      "bloomLevel": 2,
+      "title_ar": "ثبّت ما تعلّمته",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u01.t1"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u01.c14",
+            "c1_2.u01.c16",
+            "c1_2.u01.c18",
+            "c1_2.u01.c20",
+            "c1_2.u01.c07"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Is sarcasm common in your culture? Give an example.",
+            "How do you know when someone is being sarcastic?",
+            "Do you like it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u01.s1"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u01.l3",
+      "order": 3,
+      "bloomLevel": 3,
+      "title_ar": "تدرّب في موقف",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 5
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 7,
+          "ref": "c1_2.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u01.c08",
+            "c1_2.u01.c12",
+            "c1_2.u01.c15",
+            "c1_2.u01.c19",
+            "c1_2.u01.c21"
+          ]
+        },
+        {
+          "type": "grammar",
+          "minutes": 4,
+          "ref": "c1_2.u01.p2"
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Your friend says your new haircut is 'interesting'. What does that mean?",
+            "How would you respond?",
+            "Are you saying they hate it?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 7,
+          "ref": "c1_2.u01.s2"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u01.l4",
+      "order": 4,
+      "bloomLevel": 4,
+      "title_ar": "تحدّث بحرية",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u01.t2"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u01.c22",
+            "c1_2.u01.c23",
+            "c1_2.u01.c24",
+            "c1_2.u01.c25",
+            "c1_2.u01.c06"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "How do people in your culture say no without saying no?",
+            "Give examples.",
+            "Is it the same in English?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u01.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u01.l5",
+      "order": 5,
+      "bloomLevel": 5,
+      "title_ar": "طلاقة أسرع",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "fluency_432",
+          "minutes": 13,
+          "prompt": "Talk about the difference between what people say and what they mean in your culture and in English, with examples from your own experience."
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u01.t1"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "Describe someone who can't read the room.",
+            "What happened?",
+            "How did others react?"
+          ]
+        },
+        {
+          "type": "free_conversation",
+          "minutes": 8,
+          "ref": "c1_2.u01.s3"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "c1_2.u01.l6",
+      "order": 6,
+      "bloomLevel": 6,
+      "title_ar": "مهمة الوحدة",
+      "steps": [
+        {
+          "type": "srs_warmup",
+          "minutes": 7
+        },
+        {
+          "type": "comprehensible_input",
+          "minutes": 8,
+          "ref": "c1_2.u01.t3"
+        },
+        {
+          "type": "noticing",
+          "minutes": 5,
+          "refs": [
+            "c1_2.u01.c09",
+            "c1_2.u01.c10",
+            "c1_2.u01.c11",
+            "c1_2.u01.c13",
+            "c1_2.u01.c17"
+          ]
+        },
+        {
+          "type": "shadowing",
+          "minutes": 5,
+          "ref": "c1_2.u01.t2"
+        },
+        {
+          "type": "guided_production",
+          "minutes": 5,
+          "prompts": [
+            "When is it better to be direct, and when is it better to drop a hint?",
+            "Give an example of each.",
+            "Which do you prefer?"
+          ]
+        },
+        {
+          "type": "final_task",
+          "minutes": 8,
+          "ref": "c1_2.u01.task"
+        },
+        {
+          "type": "reflection",
+          "minutes": 2
+        }
+      ]
+    }
+  ],
+  "finalTask": {
+    "id": "c1_2.u01.task",
+    "type": "final",
+    "prompt_ar": "زميل أجنبي جديد في عملك لا يفهم التلميحات، وقد أحرج نفسه مرتين في الاجتماعات. اجلس معه واشرح له بلطف ثلاثة أمثلة من كلام زملائكما تعني غير ظاهرها، وكيف يقرأ الأجواء، وكيف يستوضح دون أن يُحرج أحداً، ثم أجب عن أسئلته.",
+    "prompt_en": "A new foreign colleague at work doesn't pick up hints and has embarrassed himself twice in meetings. Sit down with him and gently explain three examples of things colleagues say that mean something other than their words, how to read the room, and how to ask for clarification without embarrassing anyone, then answer his questions.",
+    "timeLimitSec": 300,
+    "rubric": {
+      "id": "c1_2.u01.rubric",
+      "criteria": [
+        {
+          "name_ar": "إنجاز المهمة",
+          "levels": {
+            "1": "شرح عام دون أمثلة.",
+            "2": "أمثلة دون شرح للمعنى الضمني.",
+            "3": "ثلاثة أمثلة مشروحة ونصائح للاستيضاح.",
+            "4": "شرح لبق ودقيق بأمثلة موفقة، ونصائح عملية لقراءة الأجواء، وتعابير اصطلاحية في موضعها، وإجابات مراعية لمشاعره."
+          }
+        },
+        {
+          "name_ar": "الطلاقة",
+          "levels": {
+            "1": "كلام متصل مع توقفات للبحث عن التعبير الدقيق.",
+            "2": "تدفق جيد مع بعض التكرار.",
+            "3": "تدفق طبيعي مع تنويع في التعابير.",
+            "4": "تدفق طبيعي بلا جهد ظاهر، ويختار التعبير المناسب للجمهور فوراً."
+          }
+        },
+        {
+          "name_ar": "الدقة",
+          "levels": {
+            "1": "أخطاء متفرقة في التراكيب المعقدة.",
+            "2": "دقة جيدة مع تعابير اصطلاحية في غير موضعها أحياناً.",
+            "3": "دقة عالية واستعمال صحيح للتعابير الاصطلاحية.",
+            "4": "دقة شبه كاملة، وتعابير اصطلاحية في موضعها، وأسلوب يناسب كل موقف."
+          }
+        },
+        {
+          "name_ar": "التفاعل",
+          "levels": {
+            "1": "يفهم المصرّح به فقط.",
+            "2": "يلتقط بعض المعنى الضمني.",
+            "3": "يلتقط المعنى الضمني ويرد عليه بلباقة.",
+            "4": "يقرأ ما بين السطور بدقة ويوجّه الحوار بمرونة ويدير المشاعر والخلاف."
+          }
+        }
+      ]
+    }
+  },
+  "note_ar": "في الثقافة العربية قد يكون الرفض صريحاً أو مغلّفاً بالمجاملة، وفي الإنجليزية البريطانية يكثر التهوين: interesting قد تعني «لا يعجبني»، و I'll bear it in mind قد تعني «لا». حين تشك، استوضح بلطف: Are you saying that...?"
+}
