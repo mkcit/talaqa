@@ -3,17 +3,17 @@
  "packs": {
   "a1": {
    "files": 1952,
-   "bytes": 39282928,
+   "bytes": 39291720,
    "version": "0a2b1bd0e69f"
   },
   "a2_1": {
    "files": 1998,
-   "bytes": 43719768,
+   "bytes": 43723804,
    "version": "9b77665239f7"
   },
   "a2_2": {
    "files": 1970,
-   "bytes": 41405272,
+   "bytes": 41407290,
    "version": "a29a61dd6c93"
   },
   "b1_1": {
@@ -33,7 +33,7 @@
   },
   "b2_2": {
    "files": 2150,
-   "bytes": 58386040,
+   "bytes": 58390076,
    "version": "3e5208c110ab"
   },
   "c1_1": {
@@ -53,7 +53,7 @@
   },
   "pre_a1": {
    "files": 1826,
-   "bytes": 31264504,
+   "bytes": 31265660,
    "version": "c78cc5b5e384"
   }
  },
@@ -56902,8 +56902,8 @@
   },
   "Good evening, everyone. I'll keep it brief, because I know it's late. I'd like to start by asking a question. Can I have a show of hands? Who has a child who reads less than ten minutes a day? ... As you can see, quite a few of us. The aim of this talk is to present our idea for a reading corner in every classroom. I've divided my talk into three parts: the problem, the plan and the cost. Please feel free to interrupt. So, the problem. Our children spend hours on screens and almost no time with books. Let me give you an example. In a survey of Grade 5, only four children out of thirty had read a book for fun this month. Moving on to the plan. Each class gets a shelf, thirty books and a reading time of fifteen minutes every morning. To put it simply, we bring the books to the children. This brings me to the cost, which is lower than you might think. What I'd like to stress is that parents can donate books instead of money. To sum up: small cost, big change. Thank you for your attention.": {
    "stage": "B2.2",
-   "normal": 190.9,
-   "slow": 166.5
+   "normal": 190.4,
+   "slow": 166.1
   },
   "Good evening, everyone. Thank you for coming. I'd like to talk about a problem that keeps happening outside our school. Every morning, cars stop in front of the gate, and the road becomes very busy. As a result, the children have to walk between the cars. It's getting worse every week. The main cause is simple: most parents drive to the gate because there's nowhere else to stop. I'd like to suggest two solutions. First, why don't we use the empty land behind the mosque as a parking area? Parents could park there and walk two minutes to school. Second, what if older students helped younger ones cross the road, with a teacher? The good thing about the first idea is that it costs almost nothing. The downside is that some parents will say it's too far. But if we don't do anything, someone will get hurt. It won't work unless everyone helps. Let's vote tonight and start next week.": {
    "stage": "B1.1",
@@ -56917,8 +56917,8 @@
   },
   "Good evening. A table for two? Yes, a table for two, please. Here you are. Are you ready to order? Not yet. Can I see the menu? ... What do you recommend? The soup of the day is very good, and the grilled chicken. Is the soup spicy? A little. OK, I'd like the soup and the chicken, without onions, please. I'll have the same. And could I have some water? Of course. Anything to drink for you? A glass of orange juice, please. Enjoy your meal!": {
    "stage": "A1",
-   "normal": 153.2,
-   "slow": 132.6
+   "normal": 152.2,
+   "slow": 131.9
   },
   "Good evening. Are you ready to order? Not yet. What do you recommend? The fish is very fresh today. And the mixed grill is popular. I'm not a big fan of fish. I'll have the mixed grill, please. I'd rather have something light. I'll have the lentil soup and a salad. Would you like something to drink? Just water, please. I'm trying to drink less juice. (Later) Would you like some dessert? No, thank you. I'm full. Could we have the bill, please?": {
    "stage": "A2.1",
@@ -56992,8 +56992,8 @@
   },
   "Good morning. Where to? To the university, please. How much is it to the university? Twenty shekels. OK. I'm in a hurry. I missed the bus, and my exam starts at nine. Don't worry. There's no traffic today. We'll be on time. Thank you. How long does it take? About fifteen minutes. ... OK, that's the main gate. Can you stop here, please? Sure. Just a moment... Here's twenty-five. Keep the change. Thanks. Good luck in your exam!": {
    "stage": "A2.2",
-   "normal": 161.1,
-   "slow": 136.0
+   "normal": 160.2,
+   "slow": 135.3
   },
   "Good point. I'll come back to that later.": {
    "stage": "B2.2",
@@ -57567,8 +57567,8 @@
   },
   "Hello! Can I help you? I'm looking for a bag for my son. What about this one? It's blue. Can I see it? ... It's small. Do you have a bigger one? Sorry, we don't have a bigger blue one. There's this black one. How much is it? It's sixty shekels. That's expensive. Hmm ... OK, I'll take it. Can I pay by card? Sorry, cash, please. OK. Here you are. Thank you. Your change.": {
    "stage": "Pre-A1",
-   "normal": 170.0,
-   "slow": 149.2
+   "normal": 169.7,
+   "slow": 149.0
   },
   "Hello! Good morning. My name is Rana. R-A-N-A. I'm from Gaza. I'm thirty years old. I'm new in the English class. Nice to meet you! I don't understand a lot of English. Slowly, please. Again, please. This is my friend, Huda. She is new too. Thank you, and see you tomorrow. Goodbye!": {
    "stage": "Pre-A1",
@@ -57612,8 +57612,8 @@
   },
   "Hello. Can I help you? Yes, I'm looking for a winter jacket for my son. What size is he? He's ten. Do you have this one in blue? Yes, here you are. It's sixty shekels. Can he try it on? ... Hmm, it's too big. Have you got a smaller one? Here. This one is smaller, and it's cheaper than the other one: fifty shekels. It fits! It really suits you, Rami. Is there a discount if I take two? Two for ninety. That's a good deal. OK, I'll take them. Can I pay by card?": {
    "stage": "A2.1",
-   "normal": 184.8,
-   "slow": 156.6
+   "normal": 183.7,
+   "slow": 155.8
   },
   "Hello. Can I help you? Yes, I'm looking for a winter jacket. What size are you? Medium, I think. Can I try this one on? Of course. Hmm, it's too big. Do you have it in medium? And do you have it in blue? Here's a medium in blue. Yes, it fits well. How much is it? It's a hundred and twenty shekels. That's more expensive than the black one. Yes, but it's good quality. OK, I'll take it. Where can I pay? Over there. You can pay by card or cash.": {
    "stage": "A1",
@@ -71682,8 +71682,8 @@
   },
   "You look tired, Hassan. What's the matter? My back hurts. I carried boxes all day yesterday. Oh no! You should see a doctor. I'd like to see a doctor, but I don't have an appointment. Call the clinic now. Ask for an appointment today. Good idea. ... OK, at four o'clock. Great. You shouldn't carry heavy things this week. I hope you feel better. Thanks, Rana. Hassan! It's Thursday now. How's your back? I feel much better now, thank you!": {
    "stage": "A1",
-   "normal": 144.6,
-   "slow": 125.8
+   "normal": 144.1,
+   "slow": 124.9
   },
   "You look tired, Karim. Yes, it was a long day. I didn't have time for lunch. Oh no. Did you sleep well last night? No. Two days ago, I started a new job, and I'm still nervous. At first, I didn't understand anything. And today? Today was better. My manager helped me. After that, I finished my work early. Good! And what did you eat in the end? Let me see... I can't remember. A sandwich, I think! Sorry, when did you say you started? Monday? No, on Tuesday.": {
    "stage": "A2.2",

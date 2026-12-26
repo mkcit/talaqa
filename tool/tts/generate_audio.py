@@ -93,6 +93,9 @@ def main(catalog_path, model_dir, out_dir):
     cache = {}
 
     def line_at(text, name, target_wpm, variant, same_voice):
+        if not words(text):
+            # سطر من نقاط فقط: صمت المتكلم، لا شيء يُنطق.
+            return np.zeros(int(0.4 * SR), dtype=np.float32)
         k = (text, name, target_wpm, variant)
         if k in cache:
             return cache[k]
