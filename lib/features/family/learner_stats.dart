@@ -9,6 +9,7 @@ import '../../core/db/database.dart' show AppDatabase;
 import '../../core/providers.dart';
 import '../../core/audio/recording_store.dart' show RecordingEvents;
 import '../evaluation/evaluation_store.dart' show EvaluationEvents;
+import '../kids/kids_data.dart' show KidsEvents;
 import '../memory/card_store.dart' show CardEvents;
 import '../progress/progress_data.dart';
 import '../session/session_providers.dart';
@@ -25,6 +26,7 @@ class LearnerStats {
     required this.lessonsDone,
     required this.steps,
     required this.cardsReviewed,
+    this.kidsRounds = 0,
     required this.comprehension,
     required this.stageId,
     required this.lastLessonId,
@@ -41,6 +43,9 @@ class LearnerStats {
   /// الخطوات المكتملة لكل نوع نشاط.
   final Map<StepType, int> steps;
   final int cardsReviewed;
+
+  /// جولات ألعاب الكلمات المكتملة (شاشة الأطفال).
+  final int kidsRounds;
   final ({int correct, int total}) comprehension;
   final String? stageId;
   final String? lastLessonId;
@@ -78,7 +83,7 @@ LearnerStats computeLearnerStats(
   final seconds = {for (final d in week) d: 0.0};
   final steps = <StepType, int>{};
   final lessons = <String>{};
-  var reviewed = 0, correct = 0, answered = 0;
+  var reviewed = 0, correct = 0, answered = 0, kids = 0;
   String? stage, lastLesson;
   DateTime? lastActive;
   final metrics = <MetricRow>[];
@@ -98,6 +103,11 @@ LearnerStats computeLearnerStats(
         final d = _day(e.at);
         if (seconds.containsKey(d)) seconds[d] = seconds[d]! + ((p['durationMs'] as num?) ?? 0) / 1000;
         reviewed++;
+        lastActive = e.at;
+      case KidsEvents.round:
+        final d = _day(e.at);
+        if (seconds.containsKey(d)) seconds[d] = seconds[d]! + ((p['elapsedSec'] as num?) ?? 0);
+        if (p['completed'] == true) kids++;
         lastActive = e.at;
       case SessionEvents.completed:
         if (p['lessonId'] case final String id) {
@@ -151,6 +161,7 @@ LearnerStats computeLearnerStats(
     lessonsDone: lessons.length,
     steps: steps,
     cardsReviewed: reviewed,
+    kidsRounds: kids,
     comprehension: (correct: correct, total: answered),
     stageId: stage,
     lastLessonId: lastLesson,
@@ -165,6 +176,7 @@ const statEventTypes = [
   SessionEvents.completed,
   SessionEvents.comprehension,
   CardEvents.reviewed,
+  KidsEvents.round,
   StageSettings.selectedEvent,
   RecordingEvents.saved,
   EvaluationEvents.applied,

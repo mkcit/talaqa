@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/providers.dart';
 import '../../core/ui/strings.dart';
+import '../kids/kids_home.dart';
 import '../shell/adaptive_shell.dart';
 import 'github_sync.dart';
 
@@ -43,7 +44,10 @@ class _ProfileGateState extends ConsumerState<ProfileGate> with WidgetsBindingOb
     final chosen = ref.watch(profileChosenProvider);
     if (local == null) return const Scaffold(body: Center(child: CircularProgressIndicator()));
     if (local.length > 1 && !chosen) return const ProfilePickerScreen(asGate: true);
-    return const AdaptiveShell();
+    final age = ref.watch(activeAgeGroupProvider).value;
+    if (age == null) return const Scaffold(body: Center(child: CircularProgressIndicator()));
+    // مفتاح لكل فئة: عند التبديل تُبنى الشاشة من جديد.
+    return age.isKid ? KidsHome(key: ValueKey(age), age: age) : const AdaptiveShell();
   }
 }
 
@@ -182,6 +186,17 @@ class _ProfileEditorState extends ConsumerState<_ProfileEditor> {
   late final _name = TextEditingController(text: widget.edit?.name ?? '');
   late String _avatar = widget.edit?.avatar ?? profileAvatars[1];
   late bool _parent = widget.edit?.isParent ?? false;
+  AgeGroup _age = AgeGroup.adult;
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.edit case final p?) {
+      ref.read(ageGroupProvider(p.id).future).then((a) {
+        if (mounted) setState(() => _age = a);
+      });
+    }
+  }
 
   @override
   void dispose() {
@@ -194,8 +209,15 @@ class _ProfileEditorState extends ConsumerState<_ProfileEditor> {
     if (name.isEmpty) return;
     if (widget.edit case final p?) {
       await updateProfile(ref, p.id, name: name, avatar: _avatar, isParent: _parent);
+      await setAgeGroup(ref, p.id, _parent ? AgeGroup.adult : _age);
     } else {
-      await addProfile(ref, name: name, avatar: _avatar, isParent: _parent);
+      await addProfile(
+        ref,
+        name: name,
+        avatar: _avatar,
+        isParent: _parent,
+        ageGroup: _parent ? AgeGroup.adult : _age,
+      );
     }
     if (mounted) Navigator.of(context).pop(true);
   }
@@ -203,7 +225,7 @@ class _ProfileEditorState extends ConsumerState<_ProfileEditor> {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    return Padding(
+    return SingleChildScrollView(
       padding: EdgeInsets.fromLTRB(20, 0, 20, 20 + MediaQuery.viewInsetsOf(context).bottom),
       child: Column(
         mainAxisSize: MainAxisSize.min,
@@ -245,6 +267,22 @@ class _ProfileEditorState extends ConsumerState<_ProfileEditor> {
                 ),
             ],
           ),
+          if (!_parent) ...[
+            Text(S.profileAge, style: theme.textTheme.titleSmall),
+            Wrap(
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                for (final a in AgeGroup.values)
+                  ChoiceChip(
+                    label: Text(S.ageGroup(a.name)),
+                    selected: a == _age,
+                    onSelected: (_) => setState(() => _age = a),
+                  ),
+              ],
+            ),
+            Text(S.ageGroupHint(_age.name), style: theme.textTheme.bodySmall),
+          ],
           SwitchListTile(
             contentPadding: EdgeInsets.zero,
             title: const Text(S.profileIsParent),

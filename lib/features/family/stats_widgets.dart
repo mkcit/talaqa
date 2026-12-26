@@ -78,6 +78,7 @@ class TrainingSummaryView extends StatelessWidget {
     final activities = [
       for (final t in StepType.values)
         if ((s.steps[t] ?? 0) > 0 && t != StepType.reflection) (label: t.labelAr, n: s.steps[t]!),
+      if (s.kidsRounds > 0) (label: S.kidsRoundsLabel, n: s.kidsRounds),
       if (s.cardsReviewed > 0) (label: S.cardsReviewedLabel, n: s.cardsReviewed),
     ];
     return Column(

@@ -16,6 +16,9 @@ abstract final class ProfileKeys {
 
   /// بصمة رمز الوالدين (لا يُحفظ الرمز نفسه).
   static const parentPin = 'parentPin';
+
+  /// الفئة العمرية (مفتاح لكل متعلم).
+  static const ageGroup = 'ageGroup';
 }
 
 /// مفتاح إعداد يخص متعلماً واحداً (المرحلة، سرعة الصوت، موعد التذكير).
@@ -25,6 +28,23 @@ String learnerKey(String key, String learnerId) => '$key@$learnerId';
 const profileAvatars = [
   'lion', 'rocket', 'ball', 'palette', 'book', 'star', 'moon', 'flower', 'music', 'bike', 'leaf', 'face', //
 ];
+
+/// الفئة العمرية للحساب: تحدد الشاشة التي يراها صاحبه، كما يحدد المستخدم قالب الصفحة.
+/// تُحفظ الفئة لا العمر، وهي إعداد للحساب على جهازه.
+enum AgeGroup {
+  adult,
+
+  /// من 9 إلى 12.
+  older,
+
+  /// من 6 إلى 8.
+  young,
+
+  /// من سنتين إلى 5.
+  little;
+
+  bool get isKid => this != adult;
+}
 
 typedef Profile = ({String id, String name, String avatar, bool isParent, bool local, String? homeDeviceId});
 
@@ -76,6 +96,29 @@ final activeProfileProvider = FutureProvider<Profile>((ref) async {
   return (await ref.watch(allProfilesProvider.future)).firstWhere((p) => p.id == id);
 });
 
+final ageGroupProvider = FutureProvider.family<AgeGroup, String>((ref, learnerId) async {
+  final db = ref.watch(databaseProvider);
+  final row = await (db.select(
+    db.appSettings,
+  )..where((s) => s.key.equals(learnerKey(ProfileKeys.ageGroup, learnerId)))).getSingleOrNull();
+  return AgeGroup.values.asNameMap()[row?.value] ?? AgeGroup.adult;
+});
+
+/// فئة الحساب المفتوح.
+final activeAgeGroupProvider = FutureProvider<AgeGroup>(
+  (ref) async => ref.watch(ageGroupProvider(await ref.watch(learnerIdProvider.future)).future),
+);
+
+Future<void> setAgeGroup(WidgetRef ref, String learnerId, AgeGroup group) async {
+  final db = ref.read(databaseProvider);
+  await db
+      .into(db.appSettings)
+      .insertOnConflictUpdate(
+        AppSettingsCompanion.insert(key: learnerKey(ProfileKeys.ageGroup, learnerId), value: group.name),
+      );
+  ref.invalidate(ageGroupProvider(learnerId));
+}
+
 /// هل اختار أحدٌ حسابه في هذا التشغيل؛ قبل ذلك تظهر «من يتعلّم الآن؟» إن كان في الجهاز أكثر من حساب.
 class ProfileChosen extends Notifier<bool> {
   @override
@@ -93,7 +136,13 @@ Future<void> switchProfile(WidgetRef ref, String id) async {
 }
 
 /// حساب جديد على هذا الجهاز، ويُفتح مباشرة.
-Future<String> addProfile(WidgetRef ref, {required String name, required String avatar, bool isParent = false}) async {
+Future<String> addProfile(
+  WidgetRef ref, {
+  required String name,
+  required String avatar,
+  bool isParent = false,
+  AgeGroup ageGroup = AgeGroup.adult,
+}) async {
   final db = ref.read(databaseProvider);
   final id = const Uuid().v4();
   await db
@@ -108,6 +157,7 @@ Future<String> addProfile(WidgetRef ref, {required String name, required String 
           homeDeviceId: Value(await ref.read(eventLogProvider).deviceId()),
         ),
       );
+  await setAgeGroup(ref, id, ageGroup);
   ref.invalidate(allProfilesProvider);
   await switchProfile(ref, id);
   return id;

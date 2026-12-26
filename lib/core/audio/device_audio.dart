@@ -121,8 +121,8 @@ class ClipSpeaker implements Speaker {
   Completer<void>? _playing;
 
   @override
-  Future<void> speak(String text, {bool slow = false}) async {
-    final file = manifest.fileFor(text, slow: slow);
+  Future<void> speak(String text, {bool slow = false, String? speaker}) async {
+    final file = manifest.fileFor(text, slow: slow, speaker: speaker);
     // بلا مقطع جاهز، أو حزمة المرحلة لم تُنزَّل بعد: صوت الجهاز.
     final source = file == null ? null : await packs.sourceFor(file);
     if (source == null) return fallback.speak(text, slow: slow);

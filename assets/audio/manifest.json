@@ -46,6 +46,11 @@
    "bytes": 65935530,
    "version": "90dc59496a85"
   },
+  "kids": {
+   "files": 870,
+   "bytes": 10035198,
+   "version": "bc5d9ed801ae"
+  },
   "pre_a1": {
    "files": 1776,
    "bytes": 32518944,
@@ -23740,6 +23745,1746 @@
   "Keep your password safe.": {
    "normal": "b1_1.u07/4ebaff69a25c8248.mp3",
    "slow": "b1_1.u07/9d83d5b027a6d9b6.mp3"
+  },
+  "Kids|A cat has got four legs.": {
+   "normal": "kids.u03/f693faa499010771.mp3",
+   "slow": "kids.u03/314b1b495452f1e5.mp3"
+  },
+  "Kids|A little bird is on the tree.": {
+   "normal": "kids.u01/42d73420fb61cf69.mp3",
+   "slow": "kids.u01/825fd0212ce6361d.mp3"
+  },
+  "Kids|An elephant is bigger than a horse.": {
+   "normal": "kids.u01/e98240f814296af3.mp3",
+   "slow": "kids.u01/f046603cd056eb3b.mp3"
+  },
+  "Kids|Be careful with the scissors.": {
+   "normal": "kids.u09/d987c6028466c014.mp3",
+   "slow": "kids.u09/a146e176d1cf5639.mp3"
+  },
+  "Kids|Can I have an orange, please?": {
+   "normal": "kids.u05/be002e209069684f.mp3",
+   "slow": "kids.u05/e5e6af816931cb66.mp3"
+  },
+  "Kids|Can I use your pencil?": {
+   "normal": "kids.u09/0096f85d1a779fc3.mp3",
+   "slow": "kids.u09/95a52c74daa7fb79.mp3"
+  },
+  "Kids|Can you open the window?": {
+   "normal": "kids.u08/bc430c7eef135139.mp3",
+   "slow": "kids.u08/8ad3dab3576e8686.mp3"
+  },
+  "Kids|Clap your hands and sing with me.": {
+   "normal": "kids.u14/6deda7a011519448.mp3",
+   "slow": "kids.u14/5409e57a84771a68.mp3"
+  },
+  "Kids|Dad is talking on the phone.": {
+   "normal": "kids.u08/ecc48e99c0115225.mp3",
+   "slow": "kids.u08/b58361688c509e68.mp3"
+  },
+  "Kids|Don't be angry with me.": {
+   "normal": "kids.u13/35c05ef6a06ebb95.mp3",
+   "slow": "kids.u13/09811cc2d265f742.mp3"
+  },
+  "Kids|Don't be scared, I am here.": {
+   "normal": "kids.u13/9f83e7d97b16a81d.mp3",
+   "slow": "kids.u13/644d48283801069f.mp3"
+  },
+  "Kids|Eight apples.": {
+   "normal": "kids.u03/6889dfd419fe0169.mp3",
+   "slow": "kids.u03/e4169bf1c671e593.mp3"
+  },
+  "Kids|Five apples.": {
+   "normal": "kids.u03/43055bca12d28170.mp3",
+   "slow": "kids.u03/87389a74fbcf6840.mp3"
+  },
+  "Kids|Four apples.": {
+   "normal": "kids.u03/a813fda4ee97403b.mp3",
+   "slow": "kids.u03/40eb18731bcb154e.mp3"
+  },
+  "Kids|Good job!": {
+   "normal": "kids.u00/d20df1ca129c4dd6.mp3",
+   "slow": "kids.u00/57d1860b6dadda32.mp3"
+  },
+  "Kids|Grandma made this scarf for me.": {
+   "normal": "kids.u07/da0c1b106515344e.mp3",
+   "slow": "kids.u07/e064dee8b740c6df.mp3"
+  },
+  "Kids|Great!": {
+   "normal": "kids.u00/c7b601ee5ebec593.mp3",
+   "slow": "kids.u00/939d4057edfa8355.mp3"
+  },
+  "Kids|He is sick, so he is at home.": {
+   "normal": "kids.u13/853647cfc170ba11.mp3",
+   "slow": "kids.u13/b024a79514dfe5b9.mp3"
+  },
+  "Kids|I am angry.": {
+   "normal": "kids.u13/67cea8d3b2debd86.mp3",
+   "slow": "kids.u13/d5b265be0783b9ef.mp3"
+  },
+  "Kids|I am cold.": {
+   "normal": "kids.u13/0913fe49ca9d94bc.mp3",
+   "slow": "kids.u13/5d3a6cef599052fb.mp3"
+  },
+  "Kids|I am cold. Where is my coat?": {
+   "normal": "kids.u13/6799e718bdaf4a4a.mp3",
+   "slow": "kids.u13/661a725f4509255a.mp3"
+  },
+  "Kids|I am happy because I am with my friends.": {
+   "normal": "kids.u13/7314885fbb9f8712.mp3",
+   "slow": "kids.u13/caf16842f5cc9e7b.mp3"
+  },
+  "Kids|I am happy.": {
+   "normal": "kids.u13/af53bba20165edaf.mp3",
+   "slow": "kids.u13/d81bbcfc92d71352.mp3"
+  },
+  "Kids|I am hot.": {
+   "normal": "kids.u13/eb72e1944335f860.mp3",
+   "slow": "kids.u13/0ef875798596ecd8.mp3"
+  },
+  "Kids|I am hot. Can I have some water?": {
+   "normal": "kids.u13/1fe282aee9d4c1a3.mp3",
+   "slow": "kids.u13/f0222871cb5beab9.mp3"
+  },
+  "Kids|I am sad.": {
+   "normal": "kids.u13/4a0a66daf5e2a950.mp3",
+   "slow": "kids.u13/4f4b3f05419df2e8.mp3"
+  },
+  "Kids|I am scared.": {
+   "normal": "kids.u13/0ff7d77ed92f527d.mp3",
+   "slow": "kids.u13/4da26e2128b3680d.mp3"
+  },
+  "Kids|I am sick.": {
+   "normal": "kids.u13/810896b4073dbdc1.mp3",
+   "slow": "kids.u13/84c04deb8c66e1f3.mp3"
+  },
+  "Kids|I am tired and I want to sleep.": {
+   "normal": "kids.u13/2bf077a3a6c52789.mp3",
+   "slow": "kids.u13/a63c4de6da7d5fd1.mp3"
+  },
+  "Kids|I am tired.": {
+   "normal": "kids.u13/2ed052fbb491fd4d.mp3",
+   "slow": "kids.u13/8b04af94d7041256.mp3"
+  },
+  "Kids|I am wearing a new shirt.": {
+   "normal": "kids.u07/2c083f580aa40150.mp3",
+   "slow": "kids.u07/a7e46607813cc31a.mp3"
+  },
+  "Kids|I brush my teeth every night.": {
+   "normal": "kids.u06/cb9cd5dd16ee7493.mp3",
+   "slow": "kids.u06/c05a1d24417bc29f.mp3"
+  },
+  "Kids|I can clap.": {
+   "normal": "kids.u14/8c9a3c9b55a0aadf.mp3",
+   "slow": "kids.u14/f527587abd732947.mp3"
+  },
+  "Kids|I can cook.": {
+   "normal": "kids.u14/6921fbd8fc6a7bbc.mp3",
+   "slow": "kids.u14/64235064bbc1d9bd.mp3"
+  },
+  "Kids|I can count to five.": {
+   "normal": "kids.u03/ab76bb37d6ae540d.mp3",
+   "slow": "kids.u03/176c30cf87016d8d.mp3"
+  },
+  "Kids|I can count to ten in English.": {
+   "normal": "kids.u03/ca07efdc1e32992a.mp3",
+   "slow": "kids.u03/956ac4429d396dba.mp3"
+  },
+  "Kids|I can hear with my ears.": {
+   "normal": "kids.u06/64199b2711d3a492.mp3",
+   "slow": "kids.u06/6ab33c8f9c4c26e0.mp3"
+  },
+  "Kids|I can run faster than you.": {
+   "normal": "kids.u14/b831770cd8845d21.mp3",
+   "slow": "kids.u14/3a6547a7740c979c.mp3"
+  },
+  "Kids|I can run.": {
+   "normal": "kids.u14/e3ad474dac3735d8.mp3",
+   "slow": "kids.u14/ed36c8f6b18a7dae.mp3"
+  },
+  "Kids|I can see the moon at night.": {
+   "normal": "kids.u12/5969bce75975d9e6.mp3",
+   "slow": "kids.u12/7928ac81829c9aef.mp3"
+  },
+  "Kids|I can see with my eyes.": {
+   "normal": "kids.u06/48b5d8c4abf0b53a.mp3",
+   "slow": "kids.u06/aeb5806165d966cc.mp3"
+  },
+  "Kids|I can smell with my nose.": {
+   "normal": "kids.u06/682e3a27969fe9a9.mp3",
+   "slow": "kids.u06/ce3deee4cb051550.mp3"
+  },
+  "Kids|I can swim.": {
+   "normal": "kids.u14/33da758cbbc19c0e.mp3",
+   "slow": "kids.u14/d2223235944af6de.mp3"
+  },
+  "Kids|I can walk.": {
+   "normal": "kids.u14/aeb6f798a913190a.mp3",
+   "slow": "kids.u14/b538bbe40531ff4d.mp3"
+  },
+  "Kids|I can write my name in English.": {
+   "normal": "kids.u14/83694bc6cd792ef5.mp3",
+   "slow": "kids.u14/292bb05d1992b50c.mp3"
+  },
+  "Kids|I can write.": {
+   "normal": "kids.u14/119709f996e5faf1.mp3",
+   "slow": "kids.u14/927e51e6bbfa475b.mp3"
+  },
+  "Kids|I can't find my other shoe.": {
+   "normal": "kids.u07/9c73bf8f41e4535e.mp3",
+   "slow": "kids.u07/4fcc0768652102e6.mp3"
+  },
+  "Kids|I draw a line with a ruler.": {
+   "normal": "kids.u09/bb4ac985295d6c07.mp3",
+   "slow": "kids.u09/19ca307c871e148c.mp3"
+  },
+  "Kids|I drink milk in the morning.": {
+   "normal": "kids.u05/ff8d74e355791ea5.mp3",
+   "slow": "kids.u05/48009c249c7bfd52.mp3"
+  },
+  "Kids|I eat an apple every day.": {
+   "normal": "kids.u05/0609523a4ef09d65.mp3",
+   "slow": "kids.u05/b370e5ca81671223.mp3"
+  },
+  "Kids|I eat my rice with a spoon.": {
+   "normal": "kids.u08/85f70b15156d7886.mp3",
+   "slow": "kids.u08/4012376b1ddc74b2.mp3"
+  },
+  "Kids|I go to bed at nine.": {
+   "normal": "kids.u08/e258a44be42dc9fd.mp3",
+   "slow": "kids.u08/2b9c2fd8dc147f17.mp3"
+  },
+  "Kids|I have a flower for my mum.": {
+   "normal": "kids.u12/cc164fa41c01e319.mp3",
+   "slow": "kids.u12/001ca7e268de680d.mp3"
+  },
+  "Kids|I have got an orange bag.": {
+   "normal": "kids.u02/6851e364d936a7e0.mp3",
+   "slow": "kids.u02/483ec53e557fe2d3.mp3"
+  },
+  "Kids|I have got one apple.": {
+   "normal": "kids.u03/5fa476061ce73785.mp3",
+   "slow": "kids.u03/d57ea675d28af2d9.mp3"
+  },
+  "Kids|I have got two hands.": {
+   "normal": "kids.u03/3f314e416e25fced.mp3",
+   "slow": "kids.u03/5c6eca52ffc11e4a.mp3"
+  },
+  "Kids|I have two eyes.": {
+   "normal": "kids.u06/39fe104ae58c82d6.mp3",
+   "slow": "kids.u06/77116e5df433656b.mp3"
+  },
+  "Kids|I kick the ball with my foot.": {
+   "normal": "kids.u06/99bfa14d6e18ae23.mp3",
+   "slow": "kids.u06/9b24113ca959556a.mp3"
+  },
+  "Kids|I laugh a lot.": {
+   "normal": "kids.u14/49839afaf1c8a3ce.mp3",
+   "slow": "kids.u14/ddd8f7fbb5a23055.mp3"
+  },
+  "Kids|I like apples.": {
+   "normal": "kids.u05/1fd4b4444b9f7a68.mp3",
+   "slow": "kids.u05/978f40171c8bd1f8.mp3"
+  },
+  "Kids|I like bananas.": {
+   "normal": "kids.u05/ed44f48b422f3ad4.mp3",
+   "slow": "kids.u05/ebfeab1544cc2b33.mp3"
+  },
+  "Kids|I like bread.": {
+   "normal": "kids.u05/1f8c0dd515cd2728.mp3",
+   "slow": "kids.u05/000e4aebc9242e5a.mp3"
+  },
+  "Kids|I like cheese.": {
+   "normal": "kids.u05/331af5c8b64e55da.mp3",
+   "slow": "kids.u05/7ca5230653cd383e.mp3"
+  },
+  "Kids|I like eggs.": {
+   "normal": "kids.u05/2c0584af97933890.mp3",
+   "slow": "kids.u05/2d224d8b8607883e.mp3"
+  },
+  "Kids|I like grapes.": {
+   "normal": "kids.u05/92f15fb7e2ff346f.mp3",
+   "slow": "kids.u05/9db926bbb006596b.mp3"
+  },
+  "Kids|I like milk.": {
+   "normal": "kids.u05/9d78831c5536c95e.mp3",
+   "slow": "kids.u05/f358190767428074.mp3"
+  },
+  "Kids|I like oranges.": {
+   "normal": "kids.u05/cb4083d2ac4d245d.mp3",
+   "slow": "kids.u05/31fbc2f2e853fee9.mp3"
+  },
+  "Kids|I like rice.": {
+   "normal": "kids.u05/e6b418b59610bb49.mp3",
+   "slow": "kids.u05/adc4202caf057ff4.mp3"
+  },
+  "Kids|I like snow.": {
+   "normal": "kids.u12/2983d97caa7d73a1.mp3",
+   "slow": "kids.u12/8aa8a7861806c1d8.mp3"
+  },
+  "Kids|I like the rain.": {
+   "normal": "kids.u12/28383e66d784d4fb.mp3",
+   "slow": "kids.u12/2a72550fee3ba8ca.mp3"
+  },
+  "Kids|I like the sea.": {
+   "normal": "kids.u12/a16e3db3b35d67b7.mp3",
+   "slow": "kids.u12/fc5b5238ae3aa974.mp3"
+  },
+  "Kids|I like tomatoes.": {
+   "normal": "kids.u05/be10fb7ee845db86.mp3",
+   "slow": "kids.u05/132228189c4d6ed3.mp3"
+  },
+  "Kids|I ride my bike after school.": {
+   "normal": "kids.u10/aa99fc56b7c1f683.mp3",
+   "slow": "kids.u10/08c68ef261760e9c.mp3"
+  },
+  "Kids|I sleep at night.": {
+   "normal": "kids.u14/8e2b0b4a51c34ed6.mp3",
+   "slow": "kids.u14/95b1e664a5fd503f.mp3"
+  },
+  "Kids|I sleep eight hours every night.": {
+   "normal": "kids.u14/d8f6f5b5ee800868.mp3",
+   "slow": "kids.u14/542f26c76845687d.mp3"
+  },
+  "Kids|I want an egg, please.": {
+   "normal": "kids.u05/28a3bb4138ba51cf.mp3",
+   "slow": "kids.u05/43056742ae9f2589.mp3"
+  },
+  "Kids|I want some bread and cheese.": {
+   "normal": "kids.u05/5c704356672bcf95.mp3",
+   "slow": "kids.u05/f72203693761499f.mp3"
+  },
+  "Kids|I want the red balloon.": {
+   "normal": "kids.u10/2a26476c9f31a6c9.mp3",
+   "slow": "kids.u10/d7d36141e11dee6f.mp3"
+  },
+  "Kids|I want to ride a horse.": {
+   "normal": "kids.u01/fea4da49a2c62c61.mp3",
+   "slow": "kids.u01/e2e13eb19bce2b48.mp3"
+  },
+  "Kids|I wear gloves in the winter.": {
+   "normal": "kids.u07/7e8879da993c13b7.mp3",
+   "slow": "kids.u07/c0a3728d0a9dfcd8.mp3"
+  },
+  "Kids|It is black.": {
+   "normal": "kids.u02/dd39b8e7b375d62c.mp3",
+   "slow": "kids.u02/de1440307e8cf3ef.mp3"
+  },
+  "Kids|It is blue.": {
+   "normal": "kids.u02/b483bb601173bd88.mp3",
+   "slow": "kids.u02/c6649cf0dbddb22e.mp3"
+  },
+  "Kids|It is brown.": {
+   "normal": "kids.u02/60f2379f937d09e1.mp3",
+   "slow": "kids.u02/01bf2630f3a9c338.mp3"
+  },
+  "Kids|It is cold, so wear your coat.": {
+   "normal": "kids.u07/faf417f0dce74e41.mp3",
+   "slow": "kids.u07/25f7fa96e4213bb4.mp3"
+  },
+  "Kids|It is green.": {
+   "normal": "kids.u02/4f06edc34f71cecb.mp3",
+   "slow": "kids.u02/08d2b620c9753dad.mp3"
+  },
+  "Kids|It is orange.": {
+   "normal": "kids.u02/b367ba811eaa5b05.mp3",
+   "slow": "kids.u02/ad44588a2f31a5a5.mp3"
+  },
+  "Kids|It is purple.": {
+   "normal": "kids.u02/d65cc982c1ba9394.mp3",
+   "slow": "kids.u02/5cef812b692c10e9.mp3"
+  },
+  "Kids|It is red.": {
+   "normal": "kids.u02/0b9800097c12d5df.mp3",
+   "slow": "kids.u02/d373a39bf7fa8da8.mp3"
+  },
+  "Kids|It is white.": {
+   "normal": "kids.u02/03bb094d1bf70565.mp3",
+   "slow": "kids.u02/8583837bf03216f0.mp3"
+  },
+  "Kids|It is yellow.": {
+   "normal": "kids.u02/a7e090caadc20a64.mp3",
+   "slow": "kids.u02/4c3cb13e6cc8e74f.mp3"
+  },
+  "Kids|Let's try again.": {
+   "normal": "kids.u00/bbd254d543da11de.mp3",
+   "slow": "kids.u00/04f1775961cd5c94.mp3"
+  },
+  "Kids|My bag is very heavy.": {
+   "normal": "kids.u09/2aa2fde25474ffdb.mp3",
+   "slow": "kids.u09/446872bcb333f3d4.mp3"
+  },
+  "Kids|My brother is older than me.": {
+   "normal": "kids.u04/1a04d0078c894350.mp3",
+   "slow": "kids.u04/d77373cca67116a3.mp3"
+  },
+  "Kids|My brother is playing the drum.": {
+   "normal": "kids.u10/57391e6c5af60dd5.mp3",
+   "slow": "kids.u10/ce79610b40c6bf5b.mp3"
+  },
+  "Kids|My dad can swim very well.": {
+   "normal": "kids.u14/1d93dde7e5126e74.mp3",
+   "slow": "kids.u14/eb2e39ee915273ea.mp3"
+  },
+  "Kids|My dad plays football with me.": {
+   "normal": "kids.u04/c9d909ec522b4dd4.mp3",
+   "slow": "kids.u04/7284c5ef71bd6f36.mp3"
+  },
+  "Kids|My favourite colour is red.": {
+   "normal": "kids.u02/2da685657aa97062.mp3",
+   "slow": "kids.u02/47188e39cdd6a914.mp3"
+  },
+  "Kids|My friends make me laugh.": {
+   "normal": "kids.u14/f7c821d3efa536ec.mp3",
+   "slow": "kids.u14/345d043aa7078be9.mp3"
+  },
+  "Kids|My grandma makes good bread.": {
+   "normal": "kids.u04/21da2e751ef34f6d.mp3",
+   "slow": "kids.u04/79ed48701fc7fa03.mp3"
+  },
+  "Kids|My grandpa tells funny stories.": {
+   "normal": "kids.u04/0908d296ca9ebf63.mp3",
+   "slow": "kids.u04/d390ac4489bba10f.mp3"
+  },
+  "Kids|My kite is flying very high.": {
+   "normal": "kids.u10/bd5ca5f763f4b6c3.mp3",
+   "slow": "kids.u10/c456d03d17d55c6b.mp3"
+  },
+  "Kids|My leg hurts a little.": {
+   "normal": "kids.u06/4486ed47233d833d.mp3",
+   "slow": "kids.u06/acaa333ab77991ba.mp3"
+  },
+  "Kids|My mum and I cook on Friday.": {
+   "normal": "kids.u14/31be0e484761aa6e.mp3",
+   "slow": "kids.u14/2f5714a53ea4280e.mp3"
+  },
+  "Kids|My mum reads me a story.": {
+   "normal": "kids.u04/8b42a56288dc4504.mp3",
+   "slow": "kids.u04/e4d1a20d7da5f6bc.mp3"
+  },
+  "Kids|My shoes are black.": {
+   "normal": "kids.u02/b5800790cd870aee.mp3",
+   "slow": "kids.u02/1773736816b229e8.mp3"
+  },
+  "Kids|My sister is eight.": {
+   "normal": "kids.u03/15db8f56cee9f8c8.mp3",
+   "slow": "kids.u03/06386277547dd8e4.mp3"
+  },
+  "Kids|My sister likes drawing.": {
+   "normal": "kids.u04/789d546b23ee9239.mp3",
+   "slow": "kids.u04/486273d5a0d20cc6.mp3"
+  },
+  "Kids|My socks are warm.": {
+   "normal": "kids.u07/caf2945bc80b6461.mp3",
+   "slow": "kids.u07/e9ca45df9faf203b.mp3"
+  },
+  "Kids|My teacher is kind and funny.": {
+   "normal": "kids.u09/6536f2b51c1a4c2f.mp3",
+   "slow": "kids.u09/303eff8b92ae5909.mp3"
+  },
+  "Kids|My teddy sleeps next to me.": {
+   "normal": "kids.u10/ce302beda42ec4c1.mp3",
+   "slow": "kids.u10/253d327b67f4afd9.mp3"
+  },
+  "Kids|My trousers are too long.": {
+   "normal": "kids.u07/458c0559a3ae1471.mp3",
+   "slow": "kids.u07/29439caa03c7d835.mp3"
+  },
+  "Kids|Nine apples.": {
+   "normal": "kids.u03/1f11c8c09c4a0c54.mp3",
+   "slow": "kids.u03/a63601f4437b1b7e.mp3"
+  },
+  "Kids|One apple.": {
+   "normal": "kids.u03/9325517a241c4003.mp3",
+   "slow": "kids.u03/0f7f597a557a032d.mp3"
+  },
+  "Kids|Open your book, please.": {
+   "normal": "kids.u09/7b68e174e4eeff2e.mp3",
+   "slow": "kids.u09/0b68c2af78785956.mp3"
+  },
+  "Kids|Open your mouth, please.": {
+   "normal": "kids.u06/9d709af64d96de20.mp3",
+   "slow": "kids.u06/1023cd7d70815390.mp3"
+  },
+  "Kids|Our car is old but it is good.": {
+   "normal": "kids.u11/b68d0eb1a38b4f3a.mp3",
+   "slow": "kids.u11/5344e194f7f94ca1.mp3"
+  },
+  "Kids|Our house is near the school.": {
+   "normal": "kids.u08/26fbe0a554c255a5.mp3",
+   "slow": "kids.u08/70bc0aa734bf2c6e.mp3"
+  },
+  "Kids|Please close the door.": {
+   "normal": "kids.u08/dbbf2d64980f93d4.mp3",
+   "slow": "kids.u08/22b91e511a222f9f.mp3"
+  },
+  "Kids|Seven apples.": {
+   "normal": "kids.u03/4ffb20166c0b32a9.mp3",
+   "slow": "kids.u03/bd41460b50903bf7.mp3"
+  },
+  "Kids|She has got a purple dress.": {
+   "normal": "kids.u02/f6dba1db91c32e58.mp3",
+   "slow": "kids.u02/e4df54bd167899b0.mp3"
+  },
+  "Kids|She is sad because she lost her toy.": {
+   "normal": "kids.u13/c2c9bdac0a2ce652.mp3",
+   "slow": "kids.u13/a160ea43de13f299.mp3"
+  },
+  "Kids|She is wearing a pretty dress.": {
+   "normal": "kids.u07/ace91bf83ae45aa7.mp3",
+   "slow": "kids.u07/242cd6e700811bfc.mp3"
+  },
+  "Kids|Sit on the chair, please.": {
+   "normal": "kids.u08/93e4c4b54fc1cf4f.mp3",
+   "slow": "kids.u08/680cdbd4fa047013.mp3"
+  },
+  "Kids|Six apples.": {
+   "normal": "kids.u03/00877189e55bbe31.mp3",
+   "slow": "kids.u03/aacfa0f5c26f5a1c.mp3"
+  },
+  "Kids|Take your coat, it is going to rain.": {
+   "normal": "kids.u12/46566b9f3bc71f08.mp3",
+   "slow": "kids.u12/a23ede0c86a825bc.mp3"
+  },
+  "Kids|Ten apples.": {
+   "normal": "kids.u03/b171f5abce423f00.mp3",
+   "slow": "kids.u03/81c65fdfb65e7bee.mp3"
+  },
+  "Kids|The baby is sleeping now.": {
+   "normal": "kids.u04/e946f91b7742f25c.mp3",
+   "slow": "kids.u04/0505ff6d083db9ac.mp3"
+  },
+  "Kids|The banana is yellow.": {
+   "normal": "kids.u02/99d4cab3db49fa9f.mp3",
+   "slow": "kids.u02/92314c0b4b8c73aa.mp3"
+  },
+  "Kids|The bell rings at eight.": {
+   "normal": "kids.u09/c0e9e0d7ad260269.mp3",
+   "slow": "kids.u09/457123329b9f3e19.mp3"
+  },
+  "Kids|The boat is on the sea.": {
+   "normal": "kids.u11/72d91d1111a29499.mp3",
+   "slow": "kids.u11/92012bd05f61b655.mp3"
+  },
+  "Kids|The cat is sleeping on my bed.": {
+   "normal": "kids.u01/017468f19b3265da.mp3",
+   "slow": "kids.u01/d401cbded7cbf437.mp3"
+  },
+  "Kids|The cow gives us milk.": {
+   "normal": "kids.u01/40f36dfb51a433ce.mp3",
+   "slow": "kids.u01/eef0bdead4a09703.mp3"
+  },
+  "Kids|The cup is on the table.": {
+   "normal": "kids.u08/e68e3e7d6e1e32f2.mp3",
+   "slow": "kids.u08/fade77ba39cf7eb1.mp3"
+  },
+  "Kids|The dog is running in the garden.": {
+   "normal": "kids.u01/4a6a0fa480a68d42.mp3",
+   "slow": "kids.u01/85f82caafba4614b.mp3"
+  },
+  "Kids|The farmer is driving a tractor.": {
+   "normal": "kids.u11/a715ac7cebaa9154.mp3",
+   "slow": "kids.u11/e8b7efce258b47f8.mp3"
+  },
+  "Kids|The fish can swim very fast.": {
+   "normal": "kids.u01/1567a285f26b6f2a.mp3",
+   "slow": "kids.u01/37462d086bd85b3e.mp3"
+  },
+  "Kids|The horse is brown.": {
+   "normal": "kids.u02/186b3a18de27960b.mp3",
+   "slow": "kids.u02/ac8b71c464cf5421.mp3"
+  },
+  "Kids|The key is under the chair.": {
+   "normal": "kids.u08/1b2a36e7f87507d1.mp3",
+   "slow": "kids.u08/9bae129deef4b014.mp3"
+  },
+  "Kids|The lion is big and strong.": {
+   "normal": "kids.u01/d6498e8d035b7d6a.mp3",
+   "slow": "kids.u01/c9abf8067f0deeae.mp3"
+  },
+  "Kids|The monkey likes bananas.": {
+   "normal": "kids.u01/34d79a9b954db00e.mp3",
+   "slow": "kids.u01/463950bfbf5acc2f.mp3"
+  },
+  "Kids|The rabbit has got long ears.": {
+   "normal": "kids.u01/0f3289b2003349f3.mp3",
+   "slow": "kids.u01/719a83bf6db579e1.mp3"
+  },
+  "Kids|The robot can walk and talk.": {
+   "normal": "kids.u10/7ef097d1e36b7ce7.mp3",
+   "slow": "kids.u10/776faa583837f7c7.mp3"
+  },
+  "Kids|The shop opens at nine.": {
+   "normal": "kids.u03/f3096ec3c3c45bde.mp3",
+   "slow": "kids.u03/95123359229537b9.mp3"
+  },
+  "Kids|The sky is blue today.": {
+   "normal": "kids.u02/76156a6d4ec0c8d6.mp3",
+   "slow": "kids.u02/802cc20aa055237f.mp3"
+  },
+  "Kids|The snow is very cold.": {
+   "normal": "kids.u12/fe0d2c1f69e21148.mp3",
+   "slow": "kids.u12/2a942a83cd635515.mp3"
+  },
+  "Kids|The snow is white and cold.": {
+   "normal": "kids.u02/45f884ff8a407502.mp3",
+   "slow": "kids.u02/2713e2ed5628df2e.mp3"
+  },
+  "Kids|The sun is hot today.": {
+   "normal": "kids.u12/ba906c7c7a891a0d.mp3",
+   "slow": "kids.u12/86aa2464a2e6475c.mp3"
+  },
+  "Kids|The train is very long.": {
+   "normal": "kids.u11/81ae84f83b05d2ef.mp3",
+   "slow": "kids.u11/ce25346a8c1070c0.mp3"
+  },
+  "Kids|The tree is tall and green.": {
+   "normal": "kids.u02/af349e9093587963.mp3",
+   "slow": "kids.u02/3fc60e61c5374a50.mp3"
+  },
+  "Kids|The truck carries fruit to the shop.": {
+   "normal": "kids.u11/2a5764298a78244b.mp3",
+   "slow": "kids.u11/da3ed03b411cebf7.mp3"
+  },
+  "Kids|There are many stars in the sky.": {
+   "normal": "kids.u12/316085df65c1e0f5.mp3",
+   "slow": "kids.u12/3dbda3b34650b445.mp3"
+  },
+  "Kids|There are seven days in a week.": {
+   "normal": "kids.u03/bd032af30b287d94.mp3",
+   "slow": "kids.u03/8c30c0c912c26498.mp3"
+  },
+  "Kids|There are six eggs in the box.": {
+   "normal": "kids.u03/7c9300a8d68ff134.mp3",
+   "slow": "kids.u03/5218debe9566dee2.mp3"
+  },
+  "Kids|There are three apples on the table.": {
+   "normal": "kids.u03/fbb3875992753f73.mp3",
+   "slow": "kids.u03/ef2420f08c2609b2.mp3"
+  },
+  "Kids|There is a tomato in the salad.": {
+   "normal": "kids.u05/62c85792fef66143.mp3",
+   "slow": "kids.u05/41f242fa010f24de.mp3"
+  },
+  "Kids|These are my gloves.": {
+   "normal": "kids.u07/13736ca71859e3ef.mp3",
+   "slow": "kids.u07/2369de567f0e4487.mp3"
+  },
+  "Kids|These are my socks.": {
+   "normal": "kids.u07/92e1b3528d2de0e3.mp3",
+   "slow": "kids.u07/cc4c987213e2864f.mp3"
+  },
+  "Kids|These are my trousers.": {
+   "normal": "kids.u07/672359eea4880a25.mp3",
+   "slow": "kids.u07/15ee3e36a912b79c.mp3"
+  },
+  "Kids|These are scissors.": {
+   "normal": "kids.u09/649ca225d90a73ba.mp3",
+   "slow": "kids.u09/6bbe349a11cd2a87.mp3"
+  },
+  "Kids|These grapes are small and sweet.": {
+   "normal": "kids.u05/6270ee86b79c2a5a.mp3",
+   "slow": "kids.u05/ddeff8ff1a80e0b6.mp3"
+  },
+  "Kids|This banana is very sweet.": {
+   "normal": "kids.u05/354d8ec85e2afb3d.mp3",
+   "slow": "kids.u05/add52ea7b1a7bd6a.mp3"
+  },
+  "Kids|This is a baby.": {
+   "normal": "kids.u04/963061bccdd07565.mp3",
+   "slow": "kids.u04/74dab79d3a220154.mp3"
+  },
+  "Kids|This is a bag.": {
+   "normal": "kids.u09/b4ce3f50080e1913.mp3",
+   "slow": "kids.u09/dc570459bb1ae491.mp3"
+  },
+  "Kids|This is a ball.": {
+   "normal": "kids.u10/3508fb0b36b00d61.mp3",
+   "slow": "kids.u10/cba8e3ff49823590.mp3"
+  },
+  "Kids|This is a balloon.": {
+   "normal": "kids.u10/aabe1fdb62b78c5f.mp3",
+   "slow": "kids.u10/b721e74302638941.mp3"
+  },
+  "Kids|This is a bed.": {
+   "normal": "kids.u08/e9f8f0016740e3f9.mp3",
+   "slow": "kids.u08/9768449701429f7e.mp3"
+  },
+  "Kids|This is a bell.": {
+   "normal": "kids.u09/82f2d38bcb72d153.mp3",
+   "slow": "kids.u09/55d653cea744ab63.mp3"
+  },
+  "Kids|This is a bike.": {
+   "normal": "kids.u10/58646ee55ad56287.mp3",
+   "slow": "kids.u10/e27e74b58b1fa6c4.mp3"
+  },
+  "Kids|This is a bird.": {
+   "normal": "kids.u01/0ba7f2044bd8388d.mp3",
+   "slow": "kids.u01/5573edd3ebac838d.mp3"
+  },
+  "Kids|This is a boat.": {
+   "normal": "kids.u11/2a55e8bdb900f573.mp3",
+   "slow": "kids.u11/f327b7863774acb7.mp3"
+  },
+  "Kids|This is a book.": {
+   "normal": "kids.u09/6612f635c6292512.mp3",
+   "slow": "kids.u09/3b29acca6b7d2b6e.mp3"
+  },
+  "Kids|This is a bus.": {
+   "normal": "kids.u11/d98a395d14e68a43.mp3",
+   "slow": "kids.u11/b64e1ba89758d041.mp3"
+  },
+  "Kids|This is a car.": {
+   "normal": "kids.u11/ec527df271c14065.mp3",
+   "slow": "kids.u11/fda56cc972e21bae.mp3"
+  },
+  "Kids|This is a cat.": {
+   "normal": "kids.u01/59e74a3524b573a5.mp3",
+   "slow": "kids.u01/61fa6f1f66aaeab0.mp3"
+  },
+  "Kids|This is a chair.": {
+   "normal": "kids.u08/18e5d11a052164c7.mp3",
+   "slow": "kids.u08/f682caa766c95424.mp3"
+  },
+  "Kids|This is a computer.": {
+   "normal": "kids.u09/50ccf331e9ca7746.mp3",
+   "slow": "kids.u09/3024169e80de7f17.mp3"
+  },
+  "Kids|This is a cow.": {
+   "normal": "kids.u01/7c6532e02841f97e.mp3",
+   "slow": "kids.u01/546b8aed1a1a7dbc.mp3"
+  },
+  "Kids|This is a cup.": {
+   "normal": "kids.u08/663bad0b840447f8.mp3",
+   "slow": "kids.u08/e0df74661efcb923.mp3"
+  },
+  "Kids|This is a dog.": {
+   "normal": "kids.u01/b751a9935c670806.mp3",
+   "slow": "kids.u01/00453452458436c9.mp3"
+  },
+  "Kids|This is a door.": {
+   "normal": "kids.u08/cebbaf85dcaab4be.mp3",
+   "slow": "kids.u08/6129785d0fd77022.mp3"
+  },
+  "Kids|This is a drum.": {
+   "normal": "kids.u10/cc95eabd34a9bb51.mp3",
+   "slow": "kids.u10/bdeb38cea9630686.mp3"
+  },
+  "Kids|This is a fish.": {
+   "normal": "kids.u01/39a0a7a3b96cecb4.mp3",
+   "slow": "kids.u01/1390e507a4c0a2d4.mp3"
+  },
+  "Kids|This is a flower.": {
+   "normal": "kids.u12/5cecad8873905332.mp3",
+   "slow": "kids.u12/ba65c34152138d18.mp3"
+  },
+  "Kids|This is a horse.": {
+   "normal": "kids.u01/d10d4e0c389d5b33.mp3",
+   "slow": "kids.u01/e8639d454ffc6e02.mp3"
+  },
+  "Kids|This is a house.": {
+   "normal": "kids.u08/7e9f402f2751f1b0.mp3",
+   "slow": "kids.u08/5963f1ee46f56708.mp3"
+  },
+  "Kids|This is a key.": {
+   "normal": "kids.u08/136fbec0fed786d0.mp3",
+   "slow": "kids.u08/1808b9c848cd09e8.mp3"
+  },
+  "Kids|This is a kite.": {
+   "normal": "kids.u10/6397b932dace3e92.mp3",
+   "slow": "kids.u10/89330fe668d388e8.mp3"
+  },
+  "Kids|This is a lion.": {
+   "normal": "kids.u01/3d80021a5bbaddc6.mp3",
+   "slow": "kids.u01/8b02ce659fa924da.mp3"
+  },
+  "Kids|This is a monkey.": {
+   "normal": "kids.u01/60e02aa1248bc5af.mp3",
+   "slow": "kids.u01/b7e76fdee1a87e3d.mp3"
+  },
+  "Kids|This is a pencil.": {
+   "normal": "kids.u09/451076c876a71004.mp3",
+   "slow": "kids.u09/725fa20535fc6991.mp3"
+  },
+  "Kids|This is a phone.": {
+   "normal": "kids.u08/0790fcde2ec731c7.mp3",
+   "slow": "kids.u08/6b9d409f2f5aa43f.mp3"
+  },
+  "Kids|This is a puzzle.": {
+   "normal": "kids.u10/7facd7efdfcdbfa5.mp3",
+   "slow": "kids.u10/6d41f2df745ea462.mp3"
+  },
+  "Kids|This is a rabbit.": {
+   "normal": "kids.u01/681d5eb18189da7d.mp3",
+   "slow": "kids.u01/8ccb084539d8e498.mp3"
+  },
+  "Kids|This is a robot.": {
+   "normal": "kids.u10/2ed6c194a5010738.mp3",
+   "slow": "kids.u10/e772cf87b29292de.mp3"
+  },
+  "Kids|This is a ruler.": {
+   "normal": "kids.u09/8ba422f959e2cdbe.mp3",
+   "slow": "kids.u09/b2dd3c48b72dc0d8.mp3"
+  },
+  "Kids|This is a spoon.": {
+   "normal": "kids.u08/5349fad27f8e3a61.mp3",
+   "slow": "kids.u08/068d53d36371fa2e.mp3"
+  },
+  "Kids|This is a star.": {
+   "normal": "kids.u12/5f48029c3868706f.mp3",
+   "slow": "kids.u12/00b199107e99381e.mp3"
+  },
+  "Kids|This is a taxi.": {
+   "normal": "kids.u11/4523949991445c5f.mp3",
+   "slow": "kids.u11/02fd05ab850692c2.mp3"
+  },
+  "Kids|This is a teddy.": {
+   "normal": "kids.u10/aeac83575712a92b.mp3",
+   "slow": "kids.u10/139e0d2fb53649d9.mp3"
+  },
+  "Kids|This is a tractor.": {
+   "normal": "kids.u11/96f71bc3f5a516fe.mp3",
+   "slow": "kids.u11/155c45879ee0a68f.mp3"
+  },
+  "Kids|This is a train.": {
+   "normal": "kids.u11/7b6c429bb764f291.mp3",
+   "slow": "kids.u11/8c8c8c7f75c8ec44.mp3"
+  },
+  "Kids|This is a tree.": {
+   "normal": "kids.u12/ca5f5070f387ba7d.mp3",
+   "slow": "kids.u12/9b23b455ccecfc05.mp3"
+  },
+  "Kids|This is a truck.": {
+   "normal": "kids.u11/21e22729fb4cca47.mp3",
+   "slow": "kids.u11/5540000216468044.mp3"
+  },
+  "Kids|This is a window.": {
+   "normal": "kids.u08/0d6efe87a5ee6693.mp3",
+   "slow": "kids.u08/fba888f0d0eddcc7.mp3"
+  },
+  "Kids|This is an elephant.": {
+   "normal": "kids.u01/7e9d3320c809446b.mp3",
+   "slow": "kids.u01/832f756514fda571.mp3"
+  },
+  "Kids|This is my brother.": {
+   "normal": "kids.u04/e745d0dfeef939ca.mp3",
+   "slow": "kids.u04/3ba8b6dfa9ab96a1.mp3"
+  },
+  "Kids|This is my coat.": {
+   "normal": "kids.u07/03aa85604ff3b60b.mp3",
+   "slow": "kids.u07/191ca80a2b6bd36e.mp3"
+  },
+  "Kids|This is my dad.": {
+   "normal": "kids.u04/2831fe66d0b2df48.mp3",
+   "slow": "kids.u04/b8dcce5662956688.mp3"
+  },
+  "Kids|This is my dress.": {
+   "normal": "kids.u07/b2d2ea9c9d2e943e.mp3",
+   "slow": "kids.u07/d81e9d454e5edefc.mp3"
+  },
+  "Kids|This is my ear.": {
+   "normal": "kids.u06/8c9cdffe4762b55a.mp3",
+   "slow": "kids.u06/67116414cc58db7f.mp3"
+  },
+  "Kids|This is my foot.": {
+   "normal": "kids.u06/a81a64a5dd867ab1.mp3",
+   "slow": "kids.u06/6482ceca649fc848.mp3"
+  },
+  "Kids|This is my grandma.": {
+   "normal": "kids.u04/e003d2149a939b1c.mp3",
+   "slow": "kids.u04/149a61f10caf4566.mp3"
+  },
+  "Kids|This is my grandpa.": {
+   "normal": "kids.u04/540d1a3ebe2a35ee.mp3",
+   "slow": "kids.u04/5911d0fcbc2ebe7c.mp3"
+  },
+  "Kids|This is my hand.": {
+   "normal": "kids.u06/12d256d719c7fe84.mp3",
+   "slow": "kids.u06/f09d3a2c9827cb79.mp3"
+  },
+  "Kids|This is my hat.": {
+   "normal": "kids.u07/3c338e55d9c41264.mp3",
+   "slow": "kids.u07/cf6609a3171b3d56.mp3"
+  },
+  "Kids|This is my leg.": {
+   "normal": "kids.u06/8c6fb5338cf0a498.mp3",
+   "slow": "kids.u06/06a878b34dd0ce3e.mp3"
+  },
+  "Kids|This is my mouth.": {
+   "normal": "kids.u06/e830a8ac6c117c22.mp3",
+   "slow": "kids.u06/52300f3443b720cd.mp3"
+  },
+  "Kids|This is my mum.": {
+   "normal": "kids.u04/700c148ba03e3c3b.mp3",
+   "slow": "kids.u04/5c6ed36d508b77c9.mp3"
+  },
+  "Kids|This is my nose.": {
+   "normal": "kids.u06/07bd05cc95dfc09a.mp3",
+   "slow": "kids.u06/9529306ce6b7ffa2.mp3"
+  },
+  "Kids|This is my scarf.": {
+   "normal": "kids.u07/66da62215ce2ec52.mp3",
+   "slow": "kids.u07/9791f5d232b30a59.mp3"
+  },
+  "Kids|This is my shirt.": {
+   "normal": "kids.u07/3a22089b7bc97cea.mp3",
+   "slow": "kids.u07/dcb2c8dcd91095b9.mp3"
+  },
+  "Kids|This is my shoe.": {
+   "normal": "kids.u07/b1f6b5f1483b21a2.mp3",
+   "slow": "kids.u07/892f496f3d089f31.mp3"
+  },
+  "Kids|This is my sister.": {
+   "normal": "kids.u04/b68289969b1c3a32.mp3",
+   "slow": "kids.u04/ab636de712528cce.mp3"
+  },
+  "Kids|This is my teacher.": {
+   "normal": "kids.u09/03a8645e05c8b010.mp3",
+   "slow": "kids.u09/ba4248046b9480ca.mp3"
+  },
+  "Kids|This is my tooth.": {
+   "normal": "kids.u06/ac76589976764eed.mp3",
+   "slow": "kids.u06/cc587f57e372db94.mp3"
+  },
+  "Kids|This is paper.": {
+   "normal": "kids.u09/9c51b11ef80635fd.mp3",
+   "slow": "kids.u09/2a85590622516739.mp3"
+  },
+  "Kids|This is soap.": {
+   "normal": "kids.u08/9ccaf6962c4427f4.mp3",
+   "slow": "kids.u08/375a0b29080fc890.mp3"
+  },
+  "Kids|This is the moon.": {
+   "normal": "kids.u12/08916303de2be77b.mp3",
+   "slow": "kids.u12/29b9caf3e9770e0b.mp3"
+  },
+  "Kids|This is the sun.": {
+   "normal": "kids.u12/96fb0a889b961a46.mp3",
+   "slow": "kids.u12/10e01733b3ac93db.mp3"
+  },
+  "Kids|This puzzle is very difficult.": {
+   "normal": "kids.u10/d8257dcf5f2e840d.mp3",
+   "slow": "kids.u10/2d45810e84cac354.mp3"
+  },
+  "Kids|Three apples.": {
+   "normal": "kids.u03/fe5a3612656fca68.mp3",
+   "slow": "kids.u03/b7c61294ec114793.mp3"
+  },
+  "Kids|Throw the ball to me!": {
+   "normal": "kids.u10/5cbd6ff6c2b14b14.mp3",
+   "slow": "kids.u10/f0ece3103e5589e8.mp3"
+  },
+  "Kids|Two apples.": {
+   "normal": "kids.u03/fd693600fed5cfdc.mp3",
+   "slow": "kids.u03/19516b84060105c7.mp3"
+  },
+  "Kids|Wash your hands before you eat.": {
+   "normal": "kids.u06/d4cd724dbda06072.mp3",
+   "slow": "kids.u06/7f0d92809380dc81.mp3"
+  },
+  "Kids|Wash your hands with soap.": {
+   "normal": "kids.u08/1a9141f79c414d18.mp3",
+   "slow": "kids.u08/1b3b3944fb94a7d5.mp3"
+  },
+  "Kids|We can take a taxi home.": {
+   "normal": "kids.u11/1b70f2cf6598e746.mp3",
+   "slow": "kids.u11/fb57696de2e1e861.mp3"
+  },
+  "Kids|We eat bread for breakfast.": {
+   "normal": "kids.u05/99b1b209c9231a10.mp3",
+   "slow": "kids.u05/0c9c23ec6f32e87d.mp3"
+  },
+  "Kids|We go to school by bus.": {
+   "normal": "kids.u11/b3ef616ea9c08594.mp3",
+   "slow": "kids.u11/044eb978a942d26a.mp3"
+  },
+  "Kids|We have rice for lunch.": {
+   "normal": "kids.u05/34cf2407962174b1.mp3",
+   "slow": "kids.u05/be4e9a9b512da62d.mp3"
+  },
+  "Kids|We learn English on the computer.": {
+   "normal": "kids.u09/6239126dc001eb93.mp3",
+   "slow": "kids.u09/49486cb570375f03.mp3"
+  },
+  "Kids|We sit under the big tree.": {
+   "normal": "kids.u12/4eb67bff920992f0.mp3",
+   "slow": "kids.u12/075b58f685283adf.mp3"
+  },
+  "Kids|We swim in the sea in summer.": {
+   "normal": "kids.u12/17f8e6861b24c02d.mp3",
+   "slow": "kids.u12/0d11986368649271.mp3"
+  },
+  "Kids|We walk to school every day.": {
+   "normal": "kids.u14/1f2440771c4b7c00.mp3",
+   "slow": "kids.u14/198d59bcb2bd8b3d.mp3"
+  },
+  "Kids|Wear a hat in the sun.": {
+   "normal": "kids.u07/e7fe9af531512208.mp3",
+   "slow": "kids.u07/6705d8a10644754b.mp3"
+  },
+  "Kids|Well done!": {
+   "normal": "kids.u00/82b7f329f1362e61.mp3",
+   "slow": "kids.u00/b8558271986fffb1.mp3"
+  },
+  "Kids|Where are the eyes?": {
+   "normal": "kids.u06/918ee65d65d7c6d3.mp3",
+   "slow": "kids.u06/2f208f9f79bc911f.mp3"
+  },
+  "Kids|Where are the grapes?": {
+   "normal": "kids.u05/8f73b6d4a7370798.mp3",
+   "slow": "kids.u05/2d2129982fc5f777.mp3"
+  },
+  "Kids|Where is black?": {
+   "normal": "kids.u02/f17e5e37e4233902.mp3",
+   "slow": "kids.u02/8edfac5948159f66.mp3"
+  },
+  "Kids|Where is blue?": {
+   "normal": "kids.u02/6d4f90d8bfff8d38.mp3",
+   "slow": "kids.u02/ef6d2ec2beb98888.mp3"
+  },
+  "Kids|Where is brown?": {
+   "normal": "kids.u02/c4adc952fcfc7d57.mp3",
+   "slow": "kids.u02/c3f650da4e91a8f3.mp3"
+  },
+  "Kids|Where is dad?": {
+   "normal": "kids.u04/97fcc39cc1d44594.mp3",
+   "slow": "kids.u04/834f03b57658b06c.mp3"
+  },
+  "Kids|Where is grandma?": {
+   "normal": "kids.u04/73b708e86e2b1643.mp3",
+   "slow": "kids.u04/0070d857e6cd1b7a.mp3"
+  },
+  "Kids|Where is grandpa?": {
+   "normal": "kids.u04/e393681fa37f929d.mp3",
+   "slow": "kids.u04/9d15d4eb0ac57ddf.mp3"
+  },
+  "Kids|Where is green?": {
+   "normal": "kids.u02/f6ca12de36d07c48.mp3",
+   "slow": "kids.u02/9cee6651fa8a4168.mp3"
+  },
+  "Kids|Where is mum?": {
+   "normal": "kids.u04/b582fc920caa78cc.mp3",
+   "slow": "kids.u04/f39901fd2ee8c51c.mp3"
+  },
+  "Kids|Where is orange?": {
+   "normal": "kids.u02/6844cad9804a837c.mp3",
+   "slow": "kids.u02/c54ae1f69410a32e.mp3"
+  },
+  "Kids|Where is purple?": {
+   "normal": "kids.u02/31563ea802b3733c.mp3",
+   "slow": "kids.u02/2cd54f0c59dc8545.mp3"
+  },
+  "Kids|Where is red?": {
+   "normal": "kids.u02/80c092feba4f0025.mp3",
+   "slow": "kids.u02/adf6c55df7f98db1.mp3"
+  },
+  "Kids|Where is the apple?": {
+   "normal": "kids.u05/9345165ad71bffda.mp3",
+   "slow": "kids.u05/080e0379b2a678ec.mp3"
+  },
+  "Kids|Where is the baby?": {
+   "normal": "kids.u04/00ba7e8a751c6353.mp3",
+   "slow": "kids.u04/57fc79e500435036.mp3"
+  },
+  "Kids|Where is the ball?": {
+   "normal": "kids.u10/438d2ae539b454f8.mp3",
+   "slow": "kids.u10/0c60dccb80a61d32.mp3"
+  },
+  "Kids|Where is the balloon?": {
+   "normal": "kids.u10/4b32734e4f374d5a.mp3",
+   "slow": "kids.u10/68f180a0479a8fa0.mp3"
+  },
+  "Kids|Where is the banana?": {
+   "normal": "kids.u05/5fe4982608ede551.mp3",
+   "slow": "kids.u05/89954e1c452afe40.mp3"
+  },
+  "Kids|Where is the bike?": {
+   "normal": "kids.u10/ed8f1a9deebd9704.mp3",
+   "slow": "kids.u10/48a756d43941bf87.mp3"
+  },
+  "Kids|Where is the bird?": {
+   "normal": "kids.u01/f72fe2ec74350954.mp3",
+   "slow": "kids.u01/eac0f843a8e398e8.mp3"
+  },
+  "Kids|Where is the boat?": {
+   "normal": "kids.u11/4928e6370861fcea.mp3",
+   "slow": "kids.u11/33dc40506a7d777d.mp3"
+  },
+  "Kids|Where is the bread?": {
+   "normal": "kids.u05/beef1c20f050f329.mp3",
+   "slow": "kids.u05/f7d72eca0b74d025.mp3"
+  },
+  "Kids|Where is the brother?": {
+   "normal": "kids.u04/857b66374e653bf2.mp3",
+   "slow": "kids.u04/f7ca725a58d72b7d.mp3"
+  },
+  "Kids|Where is the bus?": {
+   "normal": "kids.u11/3de4015e3415830d.mp3",
+   "slow": "kids.u11/6c62c06c51ceb7dd.mp3"
+  },
+  "Kids|Where is the car?": {
+   "normal": "kids.u11/18102163ffcd2904.mp3",
+   "slow": "kids.u11/a6e589a4cdbf876a.mp3"
+  },
+  "Kids|Where is the cat?": {
+   "normal": "kids.u01/9a216418f660e5ed.mp3",
+   "slow": "kids.u01/4bb0f8f6d42c2060.mp3"
+  },
+  "Kids|Where is the cheese?": {
+   "normal": "kids.u05/3ca8aef968ca4a9b.mp3",
+   "slow": "kids.u05/369fab486607e060.mp3"
+  },
+  "Kids|Where is the cow?": {
+   "normal": "kids.u01/86fa0f2b7d15c581.mp3",
+   "slow": "kids.u01/3d35e97ae557f4f7.mp3"
+  },
+  "Kids|Where is the dog?": {
+   "normal": "kids.u01/6d7c47cb6f04279a.mp3",
+   "slow": "kids.u01/70f82e7829aecf58.mp3"
+  },
+  "Kids|Where is the drum?": {
+   "normal": "kids.u10/eaac6aa3f19c8367.mp3",
+   "slow": "kids.u10/5ddf500c44b4f44c.mp3"
+  },
+  "Kids|Where is the ear?": {
+   "normal": "kids.u06/3bb0d660daefc075.mp3",
+   "slow": "kids.u06/64ea0d9a6d9dd8fd.mp3"
+  },
+  "Kids|Where is the egg?": {
+   "normal": "kids.u05/c5adefcac933d2f6.mp3",
+   "slow": "kids.u05/b18c040604550ea0.mp3"
+  },
+  "Kids|Where is the elephant?": {
+   "normal": "kids.u01/92946b54677ac1af.mp3",
+   "slow": "kids.u01/91c5c80c86247f22.mp3"
+  },
+  "Kids|Where is the fish?": {
+   "normal": "kids.u01/0161d3ad973d4302.mp3",
+   "slow": "kids.u01/3c253458d96df02e.mp3"
+  },
+  "Kids|Where is the flower?": {
+   "normal": "kids.u12/212cf2b67f5d8a90.mp3",
+   "slow": "kids.u12/f354765f97cf414c.mp3"
+  },
+  "Kids|Where is the foot?": {
+   "normal": "kids.u06/2678760860dfa722.mp3",
+   "slow": "kids.u06/3f6101c99487b0cd.mp3"
+  },
+  "Kids|Where is the hand?": {
+   "normal": "kids.u06/980502d8692530a5.mp3",
+   "slow": "kids.u06/8c7711cf739a642e.mp3"
+  },
+  "Kids|Where is the horse?": {
+   "normal": "kids.u01/44d9c19758b8456e.mp3",
+   "slow": "kids.u01/9b259443528afe1c.mp3"
+  },
+  "Kids|Where is the kite?": {
+   "normal": "kids.u10/519fa38ec9f36f6d.mp3",
+   "slow": "kids.u10/01fe71bda511d8df.mp3"
+  },
+  "Kids|Where is the leg?": {
+   "normal": "kids.u06/b0cfc246d81109d7.mp3",
+   "slow": "kids.u06/d30c1ab01a8858cf.mp3"
+  },
+  "Kids|Where is the lion?": {
+   "normal": "kids.u01/89196ea38448d05f.mp3",
+   "slow": "kids.u01/04b2ba7f341005e3.mp3"
+  },
+  "Kids|Where is the milk?": {
+   "normal": "kids.u05/aa3dfbcce253edee.mp3",
+   "slow": "kids.u05/b8edfb3c77a2dc82.mp3"
+  },
+  "Kids|Where is the monkey?": {
+   "normal": "kids.u01/b847009b982336e7.mp3",
+   "slow": "kids.u01/521f63559f27afc8.mp3"
+  },
+  "Kids|Where is the moon?": {
+   "normal": "kids.u12/a0443bc697bb96f2.mp3",
+   "slow": "kids.u12/09951a276e62a78e.mp3"
+  },
+  "Kids|Where is the mouth?": {
+   "normal": "kids.u06/0751ed953e10b17e.mp3",
+   "slow": "kids.u06/de7f24f3570a4514.mp3"
+  },
+  "Kids|Where is the nose?": {
+   "normal": "kids.u06/cd8b4ba6223b5c58.mp3",
+   "slow": "kids.u06/8f453c1a3d7b7509.mp3"
+  },
+  "Kids|Where is the orange?": {
+   "normal": "kids.u05/ba314a72a8ad865a.mp3",
+   "slow": "kids.u05/9991e1dd3b1edf15.mp3"
+  },
+  "Kids|Where is the puzzle?": {
+   "normal": "kids.u10/4fb17cf607f1f9e2.mp3",
+   "slow": "kids.u10/2c0e05bfe723d89d.mp3"
+  },
+  "Kids|Where is the rabbit?": {
+   "normal": "kids.u01/f93146251dd4f08f.mp3",
+   "slow": "kids.u01/b3ceaf795ef70cdb.mp3"
+  },
+  "Kids|Where is the rain?": {
+   "normal": "kids.u12/c6fc4f99da969041.mp3",
+   "slow": "kids.u12/a1f7faf50c0bdd12.mp3"
+  },
+  "Kids|Where is the rice?": {
+   "normal": "kids.u05/f5c833e36ed1d90f.mp3",
+   "slow": "kids.u05/14a1bd5524a75719.mp3"
+  },
+  "Kids|Where is the robot?": {
+   "normal": "kids.u10/a9c753b4d02a8de2.mp3",
+   "slow": "kids.u10/d42211b9c226cb1d.mp3"
+  },
+  "Kids|Where is the sea?": {
+   "normal": "kids.u12/5e9ab1de9e0183d0.mp3",
+   "slow": "kids.u12/f682b352b8ea34d5.mp3"
+  },
+  "Kids|Where is the sister?": {
+   "normal": "kids.u04/163fab7c18da17fb.mp3",
+   "slow": "kids.u04/44f60f0445f293fe.mp3"
+  },
+  "Kids|Where is the snow?": {
+   "normal": "kids.u12/5cdad4a84db6ef41.mp3",
+   "slow": "kids.u12/e942abbc119f1fd9.mp3"
+  },
+  "Kids|Where is the star?": {
+   "normal": "kids.u12/53592266381f5234.mp3",
+   "slow": "kids.u12/c9624097fc0422d2.mp3"
+  },
+  "Kids|Where is the sun?": {
+   "normal": "kids.u12/bad2ec313d5a86b2.mp3",
+   "slow": "kids.u12/4de4da352420a128.mp3"
+  },
+  "Kids|Where is the taxi?": {
+   "normal": "kids.u11/07b6417e72c64936.mp3",
+   "slow": "kids.u11/79c9389bd8497fed.mp3"
+  },
+  "Kids|Where is the teddy?": {
+   "normal": "kids.u10/abe78a0611b6074c.mp3",
+   "slow": "kids.u10/7bb40586762a97e4.mp3"
+  },
+  "Kids|Where is the tomato?": {
+   "normal": "kids.u05/df75bafc218d22e9.mp3",
+   "slow": "kids.u05/eb92bfd3eaa53087.mp3"
+  },
+  "Kids|Where is the tooth?": {
+   "normal": "kids.u06/cdf0f8576d6401c8.mp3",
+   "slow": "kids.u06/75ba0070cbdb6306.mp3"
+  },
+  "Kids|Where is the tractor?": {
+   "normal": "kids.u11/88f5f7f88fe4db82.mp3",
+   "slow": "kids.u11/c2e7002b7fee0225.mp3"
+  },
+  "Kids|Where is the train?": {
+   "normal": "kids.u11/c161d01d9bd056b5.mp3",
+   "slow": "kids.u11/4e4795a412009441.mp3"
+  },
+  "Kids|Where is the tree?": {
+   "normal": "kids.u12/ed6196e5f514cf9e.mp3",
+   "slow": "kids.u12/f67aa1f410268099.mp3"
+  },
+  "Kids|Where is the truck?": {
+   "normal": "kids.u11/9fdb10706020d8f2.mp3",
+   "slow": "kids.u11/87578afe5e748dfc.mp3"
+  },
+  "Kids|Where is white?": {
+   "normal": "kids.u02/4f739236e7001f55.mp3",
+   "slow": "kids.u02/c4b1ef2368c98693.mp3"
+  },
+  "Kids|Where is yellow?": {
+   "normal": "kids.u02/25ce64d3107009a9.mp3",
+   "slow": "kids.u02/effa6e161bb26666.mp3"
+  },
+  "Kids|Write your name on the paper.": {
+   "normal": "kids.u09/83dbe21333e19fa3.mp3",
+   "slow": "kids.u09/4b585aa0d042bcaa.mp3"
+  },
+  "Kids|Yes, that's right!": {
+   "normal": "kids.u00/cd898905a2a69d87.mp3",
+   "slow": "kids.u00/b555b99884add0d4.mp3"
+  },
+  "Kids|You did it! See you soon.": {
+   "normal": "kids.u00/b8f4bb6aa0261989.mp3",
+   "slow": "kids.u00/3cf0ada9e7629874.mp3"
+  },
+  "Kids|angry": {
+   "normal": "kids.u13/9d3cc7f7bf9163a3.mp3",
+   "slow": "kids.u13/2def77717f56edbb.mp3"
+  },
+  "Kids|apple": {
+   "normal": "kids.u05/cc75c88f3ac07399.mp3",
+   "slow": "kids.u05/0d4f430e87eb9a92.mp3"
+  },
+  "Kids|baby": {
+   "normal": "kids.u04/78ed727be9ec80da.mp3",
+   "slow": "kids.u04/be86745938f05a81.mp3"
+  },
+  "Kids|bag": {
+   "normal": "kids.u09/4bfb2aad17bde05b.mp3",
+   "slow": "kids.u09/6e22ed7a00d37ab2.mp3"
+  },
+  "Kids|ball": {
+   "normal": "kids.u10/96bab984b14b875c.mp3",
+   "slow": "kids.u10/c9d80e922a43c6e6.mp3"
+  },
+  "Kids|balloon": {
+   "normal": "kids.u10/cc3974e98571509a.mp3",
+   "slow": "kids.u10/571b5eaeb8d005c1.mp3"
+  },
+  "Kids|banana": {
+   "normal": "kids.u05/262dc14ef7062e35.mp3",
+   "slow": "kids.u05/4cd487bdf4805ccc.mp3"
+  },
+  "Kids|bed": {
+   "normal": "kids.u08/b7ddbac2c5bec47d.mp3",
+   "slow": "kids.u08/5c32fade8dc3597c.mp3"
+  },
+  "Kids|bell": {
+   "normal": "kids.u09/c154a2d0b1d3bec7.mp3",
+   "slow": "kids.u09/d37ee8ab29e06ef0.mp3"
+  },
+  "Kids|bike": {
+   "normal": "kids.u10/45c26abb5be1d9f9.mp3",
+   "slow": "kids.u10/00e5047eb16336a0.mp3"
+  },
+  "Kids|bird": {
+   "normal": "kids.u01/11a81f0e0b5e7efa.mp3",
+   "slow": "kids.u01/5880a1b65e10195e.mp3"
+  },
+  "Kids|black": {
+   "normal": "kids.u02/78159acc1bf3bb94.mp3",
+   "slow": "kids.u02/1b097f306c22c913.mp3"
+  },
+  "Kids|blue": {
+   "normal": "kids.u02/cbceebf3fa006083.mp3",
+   "slow": "kids.u02/6be305b59728b253.mp3"
+  },
+  "Kids|boat": {
+   "normal": "kids.u11/d9a02d0db3885371.mp3",
+   "slow": "kids.u11/848976fe6f65e359.mp3"
+  },
+  "Kids|book": {
+   "normal": "kids.u09/2a7b8d02caa0eafb.mp3",
+   "slow": "kids.u09/b24355091a8a8657.mp3"
+  },
+  "Kids|bread": {
+   "normal": "kids.u05/3a04871ce63dd3eb.mp3",
+   "slow": "kids.u05/96bc0ea9f93e96ce.mp3"
+  },
+  "Kids|brother": {
+   "normal": "kids.u04/74e6266ddd225502.mp3",
+   "slow": "kids.u04/759443fc33c54a27.mp3"
+  },
+  "Kids|brown": {
+   "normal": "kids.u02/baf86d8ef09681d2.mp3",
+   "slow": "kids.u02/18fc0756aad447bb.mp3"
+  },
+  "Kids|bus": {
+   "normal": "kids.u11/c9679885e8b20b8f.mp3",
+   "slow": "kids.u11/5830c7a5070524aa.mp3"
+  },
+  "Kids|car": {
+   "normal": "kids.u11/c3d54927a4fa0995.mp3",
+   "slow": "kids.u11/618a7ae5aeef987e.mp3"
+  },
+  "Kids|cat": {
+   "normal": "kids.u01/256a1741ec41f5b6.mp3",
+   "slow": "kids.u01/503f25a93a181293.mp3"
+  },
+  "Kids|chair": {
+   "normal": "kids.u08/32cd90d9cd84a542.mp3",
+   "slow": "kids.u08/c2ec674182153f2a.mp3"
+  },
+  "Kids|cheese": {
+   "normal": "kids.u05/189afd0f5ef658ca.mp3",
+   "slow": "kids.u05/c47d29cf15253c21.mp3"
+  },
+  "Kids|clap": {
+   "normal": "kids.u14/541d806773cd0166.mp3",
+   "slow": "kids.u14/2ba5ef3a7970555a.mp3"
+  },
+  "Kids|coat": {
+   "normal": "kids.u07/448b4a28ba863cc3.mp3",
+   "slow": "kids.u07/9d879d28d28676e0.mp3"
+  },
+  "Kids|cold": {
+   "normal": "kids.u13/b60c5cbb5101f1cd.mp3",
+   "slow": "kids.u13/1f746f09e300b0f6.mp3"
+  },
+  "Kids|computer": {
+   "normal": "kids.u09/eb32711510833510.mp3",
+   "slow": "kids.u09/346c4646fa98735d.mp3"
+  },
+  "Kids|cook": {
+   "normal": "kids.u14/5c898d3b57d86a85.mp3",
+   "slow": "kids.u14/8f14e15362183806.mp3"
+  },
+  "Kids|cow": {
+   "normal": "kids.u01/6021ee960f18c5e2.mp3",
+   "slow": "kids.u01/0d1333a8b82e1b25.mp3"
+  },
+  "Kids|cup": {
+   "normal": "kids.u08/95c2e8f50e52cffd.mp3",
+   "slow": "kids.u08/5028d3a568a7106a.mp3"
+  },
+  "Kids|dad": {
+   "normal": "kids.u04/9af6018bd041fb05.mp3",
+   "slow": "kids.u04/eaef135f92653845.mp3"
+  },
+  "Kids|dog": {
+   "normal": "kids.u01/f15bd4bdb90f4a9d.mp3",
+   "slow": "kids.u01/78143da16da8bd6d.mp3"
+  },
+  "Kids|door": {
+   "normal": "kids.u08/2ffc63f486b41bfb.mp3",
+   "slow": "kids.u08/7a1cd4237cc6ebd9.mp3"
+  },
+  "Kids|dress": {
+   "normal": "kids.u07/a31f1e7b60dbde90.mp3",
+   "slow": "kids.u07/8e76654ae7a29fbc.mp3"
+  },
+  "Kids|drum": {
+   "normal": "kids.u10/0651b85600f4bfcf.mp3",
+   "slow": "kids.u10/d5cc1dfa196482c3.mp3"
+  },
+  "Kids|ear": {
+   "normal": "kids.u06/735477308b62e983.mp3",
+   "slow": "kids.u06/92c0ba11ed05a589.mp3"
+  },
+  "Kids|egg": {
+   "normal": "kids.u05/064d9ce9735282ca.mp3",
+   "slow": "kids.u05/924af508af3d215a.mp3"
+  },
+  "Kids|eight": {
+   "normal": "kids.u03/c9df79d3a159a23c.mp3",
+   "slow": "kids.u03/c31cb01a1a88af84.mp3"
+  },
+  "Kids|elephant": {
+   "normal": "kids.u01/97246fbff181c777.mp3",
+   "slow": "kids.u01/464e75e1b891da47.mp3"
+  },
+  "Kids|eyes": {
+   "normal": "kids.u06/efddd787589af09a.mp3",
+   "slow": "kids.u06/da2353547ac07753.mp3"
+  },
+  "Kids|fish": {
+   "normal": "kids.u01/dd3d478b8a2957bc.mp3",
+   "slow": "kids.u01/05689273799a3365.mp3"
+  },
+  "Kids|five": {
+   "normal": "kids.u03/93fd32e0364691f0.mp3",
+   "slow": "kids.u03/04e756e35486f776.mp3"
+  },
+  "Kids|flower": {
+   "normal": "kids.u12/a171ca4f77a1e5a9.mp3",
+   "slow": "kids.u12/a241f79e53ef85c4.mp3"
+  },
+  "Kids|foot": {
+   "normal": "kids.u06/1036e873a60b8ed4.mp3",
+   "slow": "kids.u06/74e1530d06a16daa.mp3"
+  },
+  "Kids|four": {
+   "normal": "kids.u03/2e8796e1686d2791.mp3",
+   "slow": "kids.u03/cbb9f442f1155370.mp3"
+  },
+  "Kids|gloves": {
+   "normal": "kids.u07/e9b4ae77f19665ca.mp3",
+   "slow": "kids.u07/bd674f593a99455a.mp3"
+  },
+  "Kids|grandma": {
+   "normal": "kids.u04/29eb74f26b110907.mp3",
+   "slow": "kids.u04/b75f6e405da8d137.mp3"
+  },
+  "Kids|grandpa": {
+   "normal": "kids.u04/4af2177a89ded32d.mp3",
+   "slow": "kids.u04/ff43041f1534d334.mp3"
+  },
+  "Kids|grapes": {
+   "normal": "kids.u05/90dd6a248c923a35.mp3",
+   "slow": "kids.u05/3109390949351501.mp3"
+  },
+  "Kids|green": {
+   "normal": "kids.u02/023173379cf75557.mp3",
+   "slow": "kids.u02/6d881e6c3dab6e4b.mp3"
+  },
+  "Kids|hand": {
+   "normal": "kids.u06/1f9a30f97141930f.mp3",
+   "slow": "kids.u06/dca2766598a5d42c.mp3"
+  },
+  "Kids|happy": {
+   "normal": "kids.u13/053f13e7f3d25543.mp3",
+   "slow": "kids.u13/ce678961d4f48848.mp3"
+  },
+  "Kids|hat": {
+   "normal": "kids.u07/49d651199a7bfd20.mp3",
+   "slow": "kids.u07/67b5fcf9f1b62d73.mp3"
+  },
+  "Kids|horse": {
+   "normal": "kids.u01/f70ef6469fa3cccb.mp3",
+   "slow": "kids.u01/52f4ce2a0d7811d0.mp3"
+  },
+  "Kids|hot": {
+   "normal": "kids.u13/61112ad5c51d1973.mp3",
+   "slow": "kids.u13/64026bba6191a30f.mp3"
+  },
+  "Kids|house": {
+   "normal": "kids.u08/1117799e39246e66.mp3",
+   "slow": "kids.u08/4a652e52ddc9e8c1.mp3"
+  },
+  "Kids|key": {
+   "normal": "kids.u08/d0b7f110e11d7944.mp3",
+   "slow": "kids.u08/c37b8069495c3a1a.mp3"
+  },
+  "Kids|kite": {
+   "normal": "kids.u10/72923654c33fea88.mp3",
+   "slow": "kids.u10/5977b131b6fd5cf4.mp3"
+  },
+  "Kids|laugh": {
+   "normal": "kids.u14/e3cfbcaf24ddaf9c.mp3",
+   "slow": "kids.u14/ad039a29bb4f540d.mp3"
+  },
+  "Kids|leg": {
+   "normal": "kids.u06/1883825d3ee938f8.mp3",
+   "slow": "kids.u06/458b2e887c351c59.mp3"
+  },
+  "Kids|lion": {
+   "normal": "kids.u01/b991ee971f968666.mp3",
+   "slow": "kids.u01/3471a9fb1c4b443c.mp3"
+  },
+  "Kids|milk": {
+   "normal": "kids.u05/85b268a4f36546b9.mp3",
+   "slow": "kids.u05/385bb6a0f9caa0ea.mp3"
+  },
+  "Kids|monkey": {
+   "normal": "kids.u01/933a5e9db296f049.mp3",
+   "slow": "kids.u01/70cf50d06420ed5c.mp3"
+  },
+  "Kids|moon": {
+   "normal": "kids.u12/e29f033db29ee8d7.mp3",
+   "slow": "kids.u12/5c4cef3792f85b77.mp3"
+  },
+  "Kids|mouth": {
+   "normal": "kids.u06/3b7a8127c68dda1c.mp3",
+   "slow": "kids.u06/0237431414317aaa.mp3"
+  },
+  "Kids|mum": {
+   "normal": "kids.u04/61edaf38468e5439.mp3",
+   "slow": "kids.u04/c6e45764b4abe922.mp3"
+  },
+  "Kids|nine": {
+   "normal": "kids.u03/a2deac87e9b6de32.mp3",
+   "slow": "kids.u03/db2eb38dbae60e19.mp3"
+  },
+  "Kids|nose": {
+   "normal": "kids.u06/f542b217c5f0bc72.mp3",
+   "slow": "kids.u06/85e6f8c37e54eda2.mp3"
+  },
+  "Kids|one": {
+   "normal": "kids.u03/60f293e2c3466919.mp3",
+   "slow": "kids.u03/85d726e1807c40b7.mp3"
+  },
+  "Kids|orange": {
+   "normal": "kids.u02/c0bd0922cd09654e.mp3",
+   "slow": "kids.u02/dfa003a070caa844.mp3"
+  },
+  "Kids|paper": {
+   "normal": "kids.u09/0dff7b9745b8f896.mp3",
+   "slow": "kids.u09/7be3f6be2dce8889.mp3"
+  },
+  "Kids|pencil": {
+   "normal": "kids.u09/e66e016e792e8e3e.mp3",
+   "slow": "kids.u09/d355dff9f40c6884.mp3"
+  },
+  "Kids|phone": {
+   "normal": "kids.u08/7daf075fd01818c0.mp3",
+   "slow": "kids.u08/d4306d904158189c.mp3"
+  },
+  "Kids|purple": {
+   "normal": "kids.u02/30a2745e1f84130d.mp3",
+   "slow": "kids.u02/f5b6b327d1000005.mp3"
+  },
+  "Kids|puzzle": {
+   "normal": "kids.u10/34b56a4ad49c600f.mp3",
+   "slow": "kids.u10/e987cdeef5bcca9f.mp3"
+  },
+  "Kids|rabbit": {
+   "normal": "kids.u01/23e4e5136825c755.mp3",
+   "slow": "kids.u01/f20fb0eed044ad44.mp3"
+  },
+  "Kids|rain": {
+   "normal": "kids.u12/513d1cc221c6674c.mp3",
+   "slow": "kids.u12/4fabf4e7046e9084.mp3"
+  },
+  "Kids|red": {
+   "normal": "kids.u02/40736ae9785835f3.mp3",
+   "slow": "kids.u02/c0743247c0c55005.mp3"
+  },
+  "Kids|rice": {
+   "normal": "kids.u05/ccf0c6555f2bb7b6.mp3",
+   "slow": "kids.u05/9c61a7daa1a79253.mp3"
+  },
+  "Kids|robot": {
+   "normal": "kids.u10/e68ad9ae6a889658.mp3",
+   "slow": "kids.u10/19a6210592eca22c.mp3"
+  },
+  "Kids|ruler": {
+   "normal": "kids.u09/72f448e3ed2608ee.mp3",
+   "slow": "kids.u09/da193f993edb833a.mp3"
+  },
+  "Kids|run": {
+   "normal": "kids.u14/d7ab15737a41545f.mp3",
+   "slow": "kids.u14/dbb614275fd125fc.mp3"
+  },
+  "Kids|sad": {
+   "normal": "kids.u13/341b9b9c0a50585a.mp3",
+   "slow": "kids.u13/145ae270c3a081c5.mp3"
+  },
+  "Kids|scared": {
+   "normal": "kids.u13/b9be9dffe5979fe6.mp3",
+   "slow": "kids.u13/c66e5766d87939cb.mp3"
+  },
+  "Kids|scarf": {
+   "normal": "kids.u07/55a8450b4cc67bc8.mp3",
+   "slow": "kids.u07/7c8a9c997951cf2a.mp3"
+  },
+  "Kids|scissors": {
+   "normal": "kids.u09/a346ce8e62218447.mp3",
+   "slow": "kids.u09/b52dafb37ca3c4d6.mp3"
+  },
+  "Kids|sea": {
+   "normal": "kids.u12/8b95fff531031c16.mp3",
+   "slow": "kids.u12/661a425df11465e0.mp3"
+  },
+  "Kids|seven": {
+   "normal": "kids.u03/394595e3a88ee927.mp3",
+   "slow": "kids.u03/cfd95941d3ffbc73.mp3"
+  },
+  "Kids|shirt": {
+   "normal": "kids.u07/40f89fcea35c4720.mp3",
+   "slow": "kids.u07/e9a6e954a113466a.mp3"
+  },
+  "Kids|shoe": {
+   "normal": "kids.u07/8183a0d9b045d4ad.mp3",
+   "slow": "kids.u07/b40780cf05bfe3f9.mp3"
+  },
+  "Kids|sick": {
+   "normal": "kids.u13/2daea555dbdf19d1.mp3",
+   "slow": "kids.u13/04d3a5fd81d456b5.mp3"
+  },
+  "Kids|sister": {
+   "normal": "kids.u04/f6aa924ec75326c0.mp3",
+   "slow": "kids.u04/75a0c7a7a06c7c36.mp3"
+  },
+  "Kids|six": {
+   "normal": "kids.u03/acd704fc25cdf2be.mp3",
+   "slow": "kids.u03/9b464056ff3683df.mp3"
+  },
+  "Kids|sleep": {
+   "normal": "kids.u14/3c6bbb8aff8cb0e2.mp3",
+   "slow": "kids.u14/66ef460181608267.mp3"
+  },
+  "Kids|snow": {
+   "normal": "kids.u12/d7914530a752a0af.mp3",
+   "slow": "kids.u12/5689ba1fa10c71d4.mp3"
+  },
+  "Kids|soap": {
+   "normal": "kids.u08/eda4c53bc0797426.mp3",
+   "slow": "kids.u08/3675f2583006fe05.mp3"
+  },
+  "Kids|socks": {
+   "normal": "kids.u07/7afa5cf045251ea4.mp3",
+   "slow": "kids.u07/79344086576a8d32.mp3"
+  },
+  "Kids|spoon": {
+   "normal": "kids.u08/76d820f12f01dbc9.mp3",
+   "slow": "kids.u08/cd619db77879aeef.mp3"
+  },
+  "Kids|star": {
+   "normal": "kids.u12/53c07db2ed1d8fa1.mp3",
+   "slow": "kids.u12/eb0192df9fb8cd81.mp3"
+  },
+  "Kids|sun": {
+   "normal": "kids.u12/be5b908a6cff74f6.mp3",
+   "slow": "kids.u12/bb992b74d80076b8.mp3"
+  },
+  "Kids|swim": {
+   "normal": "kids.u14/0edac0474005ce67.mp3",
+   "slow": "kids.u14/39622ef1a00ac523.mp3"
+  },
+  "Kids|taxi": {
+   "normal": "kids.u11/da649b2e9932321e.mp3",
+   "slow": "kids.u11/d23eb54ae6eec075.mp3"
+  },
+  "Kids|teacher": {
+   "normal": "kids.u09/09047966f6dc3e91.mp3",
+   "slow": "kids.u09/90c6e7f712eb356b.mp3"
+  },
+  "Kids|teddy": {
+   "normal": "kids.u10/e6213b72967ba594.mp3",
+   "slow": "kids.u10/359cb45380d7cc72.mp3"
+  },
+  "Kids|ten": {
+   "normal": "kids.u03/22e86ad1ba4d9333.mp3",
+   "slow": "kids.u03/cc90a79e228c42a2.mp3"
+  },
+  "Kids|three": {
+   "normal": "kids.u03/a2d5910c3de1ae54.mp3",
+   "slow": "kids.u03/3482d1a5b86433a8.mp3"
+  },
+  "Kids|tired": {
+   "normal": "kids.u13/e78908bd3a05d9af.mp3",
+   "slow": "kids.u13/04d50e7c18aa76db.mp3"
+  },
+  "Kids|tomato": {
+   "normal": "kids.u05/a228c890b655376f.mp3",
+   "slow": "kids.u05/e140b32542068187.mp3"
+  },
+  "Kids|tooth": {
+   "normal": "kids.u06/6b737b1f0f5d9e50.mp3",
+   "slow": "kids.u06/6d83bf9342174694.mp3"
+  },
+  "Kids|tractor": {
+   "normal": "kids.u11/cf8495caf864dcfb.mp3",
+   "slow": "kids.u11/6c20186f55228cba.mp3"
+  },
+  "Kids|train": {
+   "normal": "kids.u11/2d05dd9750a8b23b.mp3",
+   "slow": "kids.u11/65b95ee6997e2fa0.mp3"
+  },
+  "Kids|tree": {
+   "normal": "kids.u12/ce967262dc7d5ecd.mp3",
+   "slow": "kids.u12/adc59ef82a11d5e9.mp3"
+  },
+  "Kids|trousers": {
+   "normal": "kids.u07/96a93d7248198fc0.mp3",
+   "slow": "kids.u07/dbc619a78370b11d.mp3"
+  },
+  "Kids|truck": {
+   "normal": "kids.u11/17481126eae1f508.mp3",
+   "slow": "kids.u11/de60c4307eef8f8d.mp3"
+  },
+  "Kids|two": {
+   "normal": "kids.u03/976ecc1fc97f5ea5.mp3",
+   "slow": "kids.u03/915ff951be97fb9d.mp3"
+  },
+  "Kids|walk": {
+   "normal": "kids.u14/8ddc3858187f8072.mp3",
+   "slow": "kids.u14/dd46f421dc687fe0.mp3"
+  },
+  "Kids|white": {
+   "normal": "kids.u02/bf667bd02d58d7b1.mp3",
+   "slow": "kids.u02/a612c96695a65079.mp3"
+  },
+  "Kids|window": {
+   "normal": "kids.u08/1db105ec02c2bb2d.mp3",
+   "slow": "kids.u08/fc70ce85053873a1.mp3"
+  },
+  "Kids|write": {
+   "normal": "kids.u14/c6426b2766897ae4.mp3",
+   "slow": "kids.u14/43054c7403c0e2a7.mp3"
+  },
+  "Kids|yellow": {
+   "normal": "kids.u02/a8969289c99128bc.mp3",
+   "slow": "kids.u02/a1b1bf0d00085b66.mp3"
   },
   "Kunafa?": {
    "normal": "a1.u03/695f3625cc2a88cb.mp3",
@@ -60414,6 +62159,41 @@
    "stage": "C1.2",
    "normal": 185.1,
    "slow": 168.2
+  },
+  "Kids|He is sick, so he is at home.": {
+   "stage": "Pre-A1",
+   "normal": 195.1,
+   "slow": 191.2
+  },
+  "Kids|I am happy because I am with my friends.": {
+   "stage": "Pre-A1",
+   "normal": 155.2,
+   "slow": 155.2
+  },
+  "Kids|I am hot. Can I have some water?": {
+   "stage": "Pre-A1",
+   "normal": 172.0,
+   "slow": 170.8
+  },
+  "Kids|I am tired and I want to sleep.": {
+   "stage": "Pre-A1",
+   "normal": 179.8,
+   "slow": 179.8
+  },
+  "Kids|Our car is old but it is good.": {
+   "stage": "Pre-A1",
+   "normal": 190.5,
+   "slow": 190.5
+  },
+  "Kids|She is sad because she lost her toy.": {
+   "stage": "Pre-A1",
+   "normal": 172.7,
+   "slow": 171.4
+  },
+  "Kids|Take your coat, it is going to rain.": {
+   "stage": "Pre-A1",
+   "normal": 165.5,
+   "slow": 165.5
   },
   "Last Friday, I went to a new restaurant near the sea with my wife. We asked for a table for two. The waiter was very nice. I asked, \"What do you recommend?\" He said, \"The fish soup.\" My wife had grilled chicken without onions. I had the fish soup. It was a bit spicy, but it was delicious. We had some water and a glass of orange juice. We were full, so we didn't have dessert. The bill was eighty shekels. Service was included. I want to go again!": {
    "stage": "A1",

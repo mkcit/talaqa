@@ -24,7 +24,16 @@ Future<bool> downloadPackWithProgress(BuildContext context, WidgetRef ref, Audio
 }
 
 /// بعد اختيار مرحلة في التطبيق المثبّت: إن لم يكن صوتها منزّلاً، يُعرض تنزيله.
-Future<void> offerStagePack(BuildContext context, WidgetRef ref, String stageId, String code) async {
+Future<void> offerStagePack(BuildContext context, WidgetRef ref, String stageId, String code) =>
+    offerPack(context, ref, stageId, title: S.packAskTitle(code), body: S.packAskBody);
+
+Future<void> offerPack(
+  BuildContext context,
+  WidgetRef ref,
+  String stageId, {
+  required String title,
+  required String Function(int bytes) body,
+}) async {
   final store = await ref.read(audioPackStoreProvider.future);
   if (store.streams) return;
   final info = await ref.read(packStateProvider(stageId).future);
@@ -32,8 +41,8 @@ Future<void> offerStagePack(BuildContext context, WidgetRef ref, String stageId,
   final yes = await showDialog<bool>(
     context: context,
     builder: (c) => AlertDialog(
-      title: Text(S.packAskTitle(code)),
-      content: Text(S.packAskBody(info.pack.bytes)),
+      title: Text(title),
+      content: Text(body(info.pack.bytes)),
       actions: [
         TextButton(onPressed: () => Navigator.pop(c, false), child: const Text(S.packLater)),
         FilledButton(onPressed: () => Navigator.pop(c, true), child: const Text(S.packDownload)),
@@ -117,11 +126,14 @@ class AudioPacksScreen extends ConsumerWidget {
           child: ListView(padding: const EdgeInsets.all(16), children: [
             const Text(S.audioPacksHint),
             const SizedBox(height: 12),
-            for (final s in stages)
+            for (final s in [
+              for (final s in stages) (id: s.id, name: S.level(s.code)),
+              (id: 'kids', name: S.kidsPack),
+            ])
               if (ref.watch(packStateProvider(s.id)).value case final info?)
                 Card(
                   child: ListTile(
-                    title: Text(S.level(s.code), textDirection: TextDirection.ltr, textAlign: TextAlign.start,
+                    title: Text(s.name, textDirection: s.id == 'kids' ? null : TextDirection.ltr, textAlign: TextAlign.start,
                         style: const TextStyle(fontWeight: FontWeight.w700)),
                     subtitle: Text('${switch (info.state) {
                       PackState.installed => S.packInstalled,

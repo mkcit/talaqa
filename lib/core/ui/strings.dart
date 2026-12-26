@@ -491,4 +491,55 @@ abstract final class S {
   static const syncRemove = 'إيقاف المزامنة على هذا الجهاز';
   static const syncHelp =
       'أنشئ مستودعاً خاصاً على GitHub، ثم رمز وصول محدوداً بهذا المستودع وحده بصلاحية Contents: Read and write. أدخلهما هنا في كل جهاز من أجهزة الأسرة.';
+
+  // العمر وشاشة الأطفال
+  static const profileAge = 'العمر';
+  static String ageGroup(String g) => switch (g) {
+    'little' => 'من 2 إلى 5 سنوات',
+    'young' => 'من 6 إلى 8 سنوات',
+    'older' => 'من 9 إلى 12 سنة',
+    _ => '13 فأكثر',
+  };
+  static String ageGroupHint(String g) => switch (g) {
+    'little' => 'صور كبيرة وصوت، بلا قراءة ولا درجات. الأفضل أن يجلس معه أحد الكبار.',
+    'young' => 'ألعاب كلمات قصيرة بالصور: استماع وقراءة ونطق.',
+    'older' => 'ألعاب كلمات وجمل وتركيب حروف، مع درس اليوم من المستوى المناسب.',
+    _ => 'الشاشة الكاملة: المستويات والدروس والمراجعة.',
+  };
+  static const kidsRoundsLabel = 'ألعاب الكلمات';
+  static const kidsPack = 'ألعاب الأطفال';
+  static const kidsPackAsk = 'صوت ألعاب الأطفال';
+  static String kidsPackBody(int bytes) =>
+      'صوت الألعاب غير منزَّل بعد (${packSize(bytes)}). تنزيله الآن يجعله يعمل بالصوت الطبيعي دون إنترنت.';
+  static String kidsHello(String name) => 'أهلاً $name';
+  static String kidsStars(int n) => 'عدد النجوم: $n';
+  static const kidsParents = 'للوالدين';
+  static const kidsHoldToExit = 'للخروج: ضغطة طويلة';
+  static const kidsLesson = 'درس اليوم';
+  static const kidsLessonHint = 'نتوقف متى نشاء ونكمل لاحقاً';
+  static const kidsReview = 'مراجعتي';
+  static const kidsProgress = 'تقدّمي';
+  static const kidsGames = 'ألعاب الكلمات';
+  static String kidsActivity(String a) => switch (a) {
+    'look' => 'صور وكلمات',
+    'listen' => 'أسمع وأختار',
+    'read' => 'أقرأ وأختار',
+    'spell' => 'أركّب الكلمة',
+    _ => 'أقول وأسمع صوتي',
+  };
+  static const kidsHearAgain = 'أسمع مرة ثانية';
+  static const kidsNext = 'التالي';
+  static const kidsPickHeard = 'أين الصورة التي سمعتها؟';
+  static const kidsPickRead = 'أين صورة هذه الكلمة؟';
+  static const kidsSpellAsk = 'ما حروف هذه الكلمة؟';
+  static const kidsRecord = 'أقولها الآن';
+  static const kidsStop = 'انتهيت';
+  static const kidsMyVoice = 'صوتي';
+  static const kidsNotSaved = 'الصوت لا يُحفظ ولا يُرسل.';
+  static const kidsMicFailed = 'الميكروفون لا يعمل الآن. نقولها بصوت عالٍ ثم نكمل.';
+  static const kidsRoundDone = 'أحسنت!';
+  static const kidsStarWon = 'نجمة جديدة';
+  static const kidsAlmost = 'جولة أخرى وتأتي النجمة';
+  static const kidsPlayAgain = 'جولة أخرى';
+  static const kidsBack = 'رجوع';
 }

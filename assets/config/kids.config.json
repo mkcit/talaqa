@@ -1,0 +1,11 @@
+{
+  "_doc": "شاشة الأطفال حسب الفئة العمرية للحساب. little: من سنتين إلى 5، young: من 6 إلى 8، older: من 9 إلى 12. activities بالترتيب: look صور وكلمات، listen أسمع وأختار الصورة، read أقرأ وأختار، spell أركّب الكلمة من حروفها، say أقول وأسمع صوتي. wordsPerRound عدد الكلمات في الجولة، choices عدد الصور في السؤال، sentence الجملة المعروضة مع الكلمة (none أو short أو long). starAt نسبة الصواب من أول محاولة لنيل النجمة. exitHoldMs مدة الضغط للخروج من شاشة الصغار. maxRoundMinutes أقصى وقت يُحسب للجولة إن تُرك الجهاز مفتوحاً.",
+  "starAt": 0.6,
+  "exitHoldMs": 1500,
+  "maxRoundMinutes": 10,
+  "groups": {
+    "little": { "activities": ["look", "listen"], "wordsPerRound": 5, "choices": 2, "sentence": "none", "tileExtent": 260 },
+    "young": { "activities": ["look", "listen", "read", "say"], "wordsPerRound": 6, "choices": 3, "sentence": "short", "tileExtent": 200 },
+    "older": { "activities": ["look", "listen", "spell", "say"], "wordsPerRound": 8, "choices": 4, "sentence": "long", "tileExtent": 180 }
+  }
+}

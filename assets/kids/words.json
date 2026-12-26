@@ -1,0 +1,1173 @@
+{
+ "praise": [
+  "Good job!",
+  "Well done!",
+  "Great!",
+  "Yes, that's right!"
+ ],
+ "again": "Let's try again.",
+ "done": "You did it! See you soon.",
+ "themes": [
+  {
+   "id": "animals",
+   "ar": "الحيوانات",
+   "colour": "#F2A33A",
+   "img": "theme_animals",
+   "little": true,
+   "words": [
+    {
+     "id": "animals.cat",
+     "en": "cat",
+     "ar": "قطة",
+     "img": "animals_cat",
+     "q": "Where is the cat?",
+     "short": "This is a cat.",
+     "long": "The cat is sleeping on my bed."
+    },
+    {
+     "id": "animals.dog",
+     "en": "dog",
+     "ar": "كلب",
+     "img": "animals_dog",
+     "q": "Where is the dog?",
+     "short": "This is a dog.",
+     "long": "The dog is running in the garden."
+    },
+    {
+     "id": "animals.rabbit",
+     "en": "rabbit",
+     "ar": "أرنب",
+     "img": "animals_rabbit",
+     "q": "Where is the rabbit?",
+     "short": "This is a rabbit.",
+     "long": "The rabbit has got long ears."
+    },
+    {
+     "id": "animals.bird",
+     "en": "bird",
+     "ar": "عصفور",
+     "img": "animals_bird",
+     "q": "Where is the bird?",
+     "short": "This is a bird.",
+     "long": "A little bird is on the tree."
+    },
+    {
+     "id": "animals.fish",
+     "en": "fish",
+     "ar": "سمكة",
+     "img": "animals_fish",
+     "q": "Where is the fish?",
+     "short": "This is a fish.",
+     "long": "The fish can swim very fast."
+    },
+    {
+     "id": "animals.cow",
+     "en": "cow",
+     "ar": "بقرة",
+     "img": "animals_cow",
+     "q": "Where is the cow?",
+     "short": "This is a cow.",
+     "long": "The cow gives us milk."
+    },
+    {
+     "id": "animals.horse",
+     "en": "horse",
+     "ar": "حصان",
+     "img": "animals_horse",
+     "q": "Where is the horse?",
+     "short": "This is a horse.",
+     "long": "I want to ride a horse."
+    },
+    {
+     "id": "animals.lion",
+     "en": "lion",
+     "ar": "أسد",
+     "img": "animals_lion",
+     "q": "Where is the lion?",
+     "short": "This is a lion.",
+     "long": "The lion is big and strong."
+    },
+    {
+     "id": "animals.elephant",
+     "en": "elephant",
+     "ar": "فيل",
+     "img": "animals_elephant",
+     "q": "Where is the elephant?",
+     "short": "This is an elephant.",
+     "long": "An elephant is bigger than a horse."
+    },
+    {
+     "id": "animals.monkey",
+     "en": "monkey",
+     "ar": "قرد",
+     "img": "animals_monkey",
+     "q": "Where is the monkey?",
+     "short": "This is a monkey.",
+     "long": "The monkey likes bananas."
+    }
+   ]
+  },
+  {
+   "id": "colours",
+   "ar": "الألوان",
+   "colour": "#E4574C",
+   "img": "theme_colours",
+   "little": true,
+   "words": [
+    {
+     "id": "colours.red",
+     "en": "red",
+     "ar": "أحمر",
+     "img": "colours_red",
+     "q": "Where is red?",
+     "short": "It is red.",
+     "long": "My favourite colour is red."
+    },
+    {
+     "id": "colours.blue",
+     "en": "blue",
+     "ar": "أزرق",
+     "img": "colours_blue",
+     "q": "Where is blue?",
+     "short": "It is blue.",
+     "long": "The sky is blue today."
+    },
+    {
+     "id": "colours.yellow",
+     "en": "yellow",
+     "ar": "أصفر",
+     "img": "colours_yellow",
+     "q": "Where is yellow?",
+     "short": "It is yellow.",
+     "long": "The banana is yellow."
+    },
+    {
+     "id": "colours.green",
+     "en": "green",
+     "ar": "أخضر",
+     "img": "colours_green",
+     "q": "Where is green?",
+     "short": "It is green.",
+     "long": "The tree is tall and green."
+    },
+    {
+     "id": "colours.orange",
+     "en": "orange",
+     "ar": "برتقالي",
+     "img": "colours_orange",
+     "q": "Where is orange?",
+     "short": "It is orange.",
+     "long": "I have got an orange bag."
+    },
+    {
+     "id": "colours.purple",
+     "en": "purple",
+     "ar": "بنفسجي",
+     "img": "colours_purple",
+     "q": "Where is purple?",
+     "short": "It is purple.",
+     "long": "She has got a purple dress."
+    },
+    {
+     "id": "colours.brown",
+     "en": "brown",
+     "ar": "بني",
+     "img": "colours_brown",
+     "q": "Where is brown?",
+     "short": "It is brown.",
+     "long": "The horse is brown."
+    },
+    {
+     "id": "colours.black",
+     "en": "black",
+     "ar": "أسود",
+     "img": "colours_black",
+     "q": "Where is black?",
+     "short": "It is black.",
+     "long": "My shoes are black."
+    },
+    {
+     "id": "colours.white",
+     "en": "white",
+     "ar": "أبيض",
+     "img": "colours_white",
+     "q": "Where is white?",
+     "short": "It is white.",
+     "long": "The snow is white and cold."
+    }
+   ]
+  },
+  {
+   "id": "numbers",
+   "ar": "الأعداد",
+   "colour": "#4C7DE0",
+   "img": "n:3",
+   "little": false,
+   "words": [
+    {
+     "id": "numbers.one",
+     "en": "one",
+     "ar": "واحد",
+     "img": "n:1",
+     "short": "One apple.",
+     "long": "I have got one apple."
+    },
+    {
+     "id": "numbers.two",
+     "en": "two",
+     "ar": "اثنان",
+     "img": "n:2",
+     "short": "Two apples.",
+     "long": "I have got two hands."
+    },
+    {
+     "id": "numbers.three",
+     "en": "three",
+     "ar": "ثلاثة",
+     "img": "n:3",
+     "short": "Three apples.",
+     "long": "There are three apples on the table."
+    },
+    {
+     "id": "numbers.four",
+     "en": "four",
+     "ar": "أربعة",
+     "img": "n:4",
+     "short": "Four apples.",
+     "long": "A cat has got four legs."
+    },
+    {
+     "id": "numbers.five",
+     "en": "five",
+     "ar": "خمسة",
+     "img": "n:5",
+     "short": "Five apples.",
+     "long": "I can count to five."
+    },
+    {
+     "id": "numbers.six",
+     "en": "six",
+     "ar": "ستة",
+     "img": "n:6",
+     "short": "Six apples.",
+     "long": "There are six eggs in the box."
+    },
+    {
+     "id": "numbers.seven",
+     "en": "seven",
+     "ar": "سبعة",
+     "img": "n:7",
+     "short": "Seven apples.",
+     "long": "There are seven days in a week."
+    },
+    {
+     "id": "numbers.eight",
+     "en": "eight",
+     "ar": "ثمانية",
+     "img": "n:8",
+     "short": "Eight apples.",
+     "long": "My sister is eight."
+    },
+    {
+     "id": "numbers.nine",
+     "en": "nine",
+     "ar": "تسعة",
+     "img": "n:9",
+     "short": "Nine apples.",
+     "long": "The shop opens at nine."
+    },
+    {
+     "id": "numbers.ten",
+     "en": "ten",
+     "ar": "عشرة",
+     "img": "n:10",
+     "short": "Ten apples.",
+     "long": "I can count to ten in English."
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "ar": "العائلة",
+   "colour": "#D9558A",
+   "img": "theme_family",
+   "little": true,
+   "words": [
+    {
+     "id": "family.mum",
+     "en": "mum",
+     "ar": "أمي",
+     "img": "family_mum",
+     "q": "Where is mum?",
+     "short": "This is my mum.",
+     "long": "My mum reads me a story."
+    },
+    {
+     "id": "family.dad",
+     "en": "dad",
+     "ar": "أبي",
+     "img": "family_dad",
+     "q": "Where is dad?",
+     "short": "This is my dad.",
+     "long": "My dad plays football with me."
+    },
+    {
+     "id": "family.baby",
+     "en": "baby",
+     "ar": "طفل صغير",
+     "img": "family_baby",
+     "q": "Where is the baby?",
+     "short": "This is a baby.",
+     "long": "The baby is sleeping now."
+    },
+    {
+     "id": "family.grandma",
+     "en": "grandma",
+     "ar": "جدتي",
+     "img": "family_grandma",
+     "q": "Where is grandma?",
+     "short": "This is my grandma.",
+     "long": "My grandma makes good bread."
+    },
+    {
+     "id": "family.grandpa",
+     "en": "grandpa",
+     "ar": "جدي",
+     "img": "family_grandpa",
+     "q": "Where is grandpa?",
+     "short": "This is my grandpa.",
+     "long": "My grandpa tells funny stories."
+    },
+    {
+     "id": "family.sister",
+     "en": "sister",
+     "ar": "أختي",
+     "img": "family_sister",
+     "q": "Where is the sister?",
+     "short": "This is my sister.",
+     "long": "My sister likes drawing."
+    },
+    {
+     "id": "family.brother",
+     "en": "brother",
+     "ar": "أخي",
+     "img": "family_brother",
+     "q": "Where is the brother?",
+     "short": "This is my brother.",
+     "long": "My brother is older than me."
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "ar": "الطعام",
+   "colour": "#5BA547",
+   "img": "theme_food",
+   "little": true,
+   "words": [
+    {
+     "id": "food.apple",
+     "en": "apple",
+     "ar": "تفاحة",
+     "img": "food_apple",
+     "q": "Where is the apple?",
+     "short": "I like apples.",
+     "long": "I eat an apple every day."
+    },
+    {
+     "id": "food.banana",
+     "en": "banana",
+     "ar": "موزة",
+     "img": "food_banana",
+     "q": "Where is the banana?",
+     "short": "I like bananas.",
+     "long": "This banana is very sweet."
+    },
+    {
+     "id": "food.bread",
+     "en": "bread",
+     "ar": "خبز",
+     "img": "food_bread",
+     "q": "Where is the bread?",
+     "short": "I like bread.",
+     "long": "We eat bread for breakfast."
+    },
+    {
+     "id": "food.milk",
+     "en": "milk",
+     "ar": "حليب",
+     "img": "food_milk",
+     "q": "Where is the milk?",
+     "short": "I like milk.",
+     "long": "I drink milk in the morning."
+    },
+    {
+     "id": "food.egg",
+     "en": "egg",
+     "ar": "بيضة",
+     "img": "food_egg",
+     "q": "Where is the egg?",
+     "short": "I like eggs.",
+     "long": "I want an egg, please."
+    },
+    {
+     "id": "food.orange",
+     "en": "orange",
+     "ar": "برتقالة",
+     "img": "food_orange",
+     "q": "Where is the orange?",
+     "short": "I like oranges.",
+     "long": "Can I have an orange, please?"
+    },
+    {
+     "id": "food.cheese",
+     "en": "cheese",
+     "ar": "جبن",
+     "img": "food_cheese",
+     "q": "Where is the cheese?",
+     "short": "I like cheese.",
+     "long": "I want some bread and cheese."
+    },
+    {
+     "id": "food.rice",
+     "en": "rice",
+     "ar": "أرز",
+     "img": "food_rice",
+     "q": "Where is the rice?",
+     "short": "I like rice.",
+     "long": "We have rice for lunch."
+    },
+    {
+     "id": "food.tomato",
+     "en": "tomato",
+     "ar": "بندورة",
+     "img": "food_tomato",
+     "q": "Where is the tomato?",
+     "short": "I like tomatoes.",
+     "long": "There is a tomato in the salad."
+    },
+    {
+     "id": "food.grapes",
+     "en": "grapes",
+     "ar": "عنب",
+     "img": "food_grapes",
+     "q": "Where are the grapes?",
+     "short": "I like grapes.",
+     "long": "These grapes are small and sweet."
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "ar": "جسمي",
+   "colour": "#E88B5A",
+   "img": "theme_body",
+   "little": true,
+   "words": [
+    {
+     "id": "body.eyes",
+     "en": "eyes",
+     "ar": "عينان",
+     "img": "body_eyes",
+     "q": "Where are the eyes?",
+     "short": "I have two eyes.",
+     "long": "I can see with my eyes."
+    },
+    {
+     "id": "body.nose",
+     "en": "nose",
+     "ar": "أنف",
+     "img": "body_nose",
+     "q": "Where is the nose?",
+     "short": "This is my nose.",
+     "long": "I can smell with my nose."
+    },
+    {
+     "id": "body.ear",
+     "en": "ear",
+     "ar": "أذن",
+     "img": "body_ear",
+     "q": "Where is the ear?",
+     "short": "This is my ear.",
+     "long": "I can hear with my ears."
+    },
+    {
+     "id": "body.mouth",
+     "en": "mouth",
+     "ar": "فم",
+     "img": "body_mouth",
+     "q": "Where is the mouth?",
+     "short": "This is my mouth.",
+     "long": "Open your mouth, please."
+    },
+    {
+     "id": "body.hand",
+     "en": "hand",
+     "ar": "يد",
+     "img": "body_hand",
+     "q": "Where is the hand?",
+     "short": "This is my hand.",
+     "long": "Wash your hands before you eat."
+    },
+    {
+     "id": "body.foot",
+     "en": "foot",
+     "ar": "قدم",
+     "img": "body_foot",
+     "q": "Where is the foot?",
+     "short": "This is my foot.",
+     "long": "I kick the ball with my foot."
+    },
+    {
+     "id": "body.leg",
+     "en": "leg",
+     "ar": "ساق",
+     "img": "body_leg",
+     "q": "Where is the leg?",
+     "short": "This is my leg.",
+     "long": "My leg hurts a little."
+    },
+    {
+     "id": "body.tooth",
+     "en": "tooth",
+     "ar": "سن",
+     "img": "body_tooth",
+     "q": "Where is the tooth?",
+     "short": "This is my tooth.",
+     "long": "I brush my teeth every night."
+    }
+   ]
+  },
+  {
+   "id": "clothes",
+   "ar": "الملابس",
+   "colour": "#7A6BD1",
+   "img": "theme_clothes",
+   "little": false,
+   "words": [
+    {
+     "id": "clothes.shirt",
+     "en": "shirt",
+     "ar": "قميص",
+     "img": "clothes_shirt",
+     "short": "This is my shirt.",
+     "long": "I am wearing a new shirt."
+    },
+    {
+     "id": "clothes.trousers",
+     "en": "trousers",
+     "ar": "بنطال",
+     "img": "clothes_trousers",
+     "short": "These are my trousers.",
+     "long": "My trousers are too long."
+    },
+    {
+     "id": "clothes.dress",
+     "en": "dress",
+     "ar": "فستان",
+     "img": "clothes_dress",
+     "short": "This is my dress.",
+     "long": "She is wearing a pretty dress."
+    },
+    {
+     "id": "clothes.shoe",
+     "en": "shoe",
+     "ar": "حذاء",
+     "img": "clothes_shoe",
+     "short": "This is my shoe.",
+     "long": "I can't find my other shoe."
+    },
+    {
+     "id": "clothes.socks",
+     "en": "socks",
+     "ar": "جوارب",
+     "img": "clothes_socks",
+     "short": "These are my socks.",
+     "long": "My socks are warm."
+    },
+    {
+     "id": "clothes.coat",
+     "en": "coat",
+     "ar": "معطف",
+     "img": "clothes_coat",
+     "short": "This is my coat.",
+     "long": "It is cold, so wear your coat."
+    },
+    {
+     "id": "clothes.hat",
+     "en": "hat",
+     "ar": "قبعة",
+     "img": "clothes_hat",
+     "short": "This is my hat.",
+     "long": "Wear a hat in the sun."
+    },
+    {
+     "id": "clothes.scarf",
+     "en": "scarf",
+     "ar": "وشاح",
+     "img": "clothes_scarf",
+     "short": "This is my scarf.",
+     "long": "Grandma made this scarf for me."
+    },
+    {
+     "id": "clothes.gloves",
+     "en": "gloves",
+     "ar": "قفازات",
+     "img": "clothes_gloves",
+     "short": "These are my gloves.",
+     "long": "I wear gloves in the winter."
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "ar": "البيت",
+   "colour": "#2E9E8F",
+   "img": "theme_home",
+   "little": false,
+   "words": [
+    {
+     "id": "home.house",
+     "en": "house",
+     "ar": "بيت",
+     "img": "home_house",
+     "short": "This is a house.",
+     "long": "Our house is near the school."
+    },
+    {
+     "id": "home.door",
+     "en": "door",
+     "ar": "باب",
+     "img": "home_door",
+     "short": "This is a door.",
+     "long": "Please close the door."
+    },
+    {
+     "id": "home.window",
+     "en": "window",
+     "ar": "نافذة",
+     "img": "home_window",
+     "short": "This is a window.",
+     "long": "Can you open the window?"
+    },
+    {
+     "id": "home.bed",
+     "en": "bed",
+     "ar": "سرير",
+     "img": "home_bed",
+     "short": "This is a bed.",
+     "long": "I go to bed at nine."
+    },
+    {
+     "id": "home.chair",
+     "en": "chair",
+     "ar": "كرسي",
+     "img": "home_chair",
+     "short": "This is a chair.",
+     "long": "Sit on the chair, please."
+    },
+    {
+     "id": "home.key",
+     "en": "key",
+     "ar": "مفتاح",
+     "img": "home_key",
+     "short": "This is a key.",
+     "long": "The key is under the chair."
+    },
+    {
+     "id": "home.cup",
+     "en": "cup",
+     "ar": "كوب",
+     "img": "home_cup",
+     "short": "This is a cup.",
+     "long": "The cup is on the table."
+    },
+    {
+     "id": "home.spoon",
+     "en": "spoon",
+     "ar": "ملعقة",
+     "img": "home_spoon",
+     "short": "This is a spoon.",
+     "long": "I eat my rice with a spoon."
+    },
+    {
+     "id": "home.soap",
+     "en": "soap",
+     "ar": "صابون",
+     "img": "home_soap",
+     "short": "This is soap.",
+     "long": "Wash your hands with soap."
+    },
+    {
+     "id": "home.phone",
+     "en": "phone",
+     "ar": "هاتف",
+     "img": "home_phone",
+     "short": "This is a phone.",
+     "long": "Dad is talking on the phone."
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "ar": "المدرسة",
+   "colour": "#3E8FC9",
+   "img": "theme_school",
+   "little": false,
+   "words": [
+    {
+     "id": "school.book",
+     "en": "book",
+     "ar": "كتاب",
+     "img": "school_book",
+     "short": "This is a book.",
+     "long": "Open your book, please."
+    },
+    {
+     "id": "school.pencil",
+     "en": "pencil",
+     "ar": "قلم رصاص",
+     "img": "school_pencil",
+     "short": "This is a pencil.",
+     "long": "Can I use your pencil?"
+    },
+    {
+     "id": "school.bag",
+     "en": "bag",
+     "ar": "حقيبة",
+     "img": "school_bag",
+     "short": "This is a bag.",
+     "long": "My bag is very heavy."
+    },
+    {
+     "id": "school.ruler",
+     "en": "ruler",
+     "ar": "مسطرة",
+     "img": "school_ruler",
+     "short": "This is a ruler.",
+     "long": "I draw a line with a ruler."
+    },
+    {
+     "id": "school.scissors",
+     "en": "scissors",
+     "ar": "مقص",
+     "img": "school_scissors",
+     "short": "These are scissors.",
+     "long": "Be careful with the scissors."
+    },
+    {
+     "id": "school.paper",
+     "en": "paper",
+     "ar": "ورقة",
+     "img": "school_paper",
+     "short": "This is paper.",
+     "long": "Write your name on the paper."
+    },
+    {
+     "id": "school.teacher",
+     "en": "teacher",
+     "ar": "معلمة",
+     "img": "school_teacher",
+     "short": "This is my teacher.",
+     "long": "My teacher is kind and funny."
+    },
+    {
+     "id": "school.computer",
+     "en": "computer",
+     "ar": "حاسوب",
+     "img": "school_computer",
+     "short": "This is a computer.",
+     "long": "We learn English on the computer."
+    },
+    {
+     "id": "school.bell",
+     "en": "bell",
+     "ar": "جرس",
+     "img": "school_bell",
+     "short": "This is a bell.",
+     "long": "The bell rings at eight."
+    }
+   ]
+  },
+  {
+   "id": "toys",
+   "ar": "الألعاب",
+   "colour": "#C9569F",
+   "img": "theme_toys",
+   "little": true,
+   "words": [
+    {
+     "id": "toys.ball",
+     "en": "ball",
+     "ar": "كرة",
+     "img": "toys_ball",
+     "q": "Where is the ball?",
+     "short": "This is a ball.",
+     "long": "Throw the ball to me!"
+    },
+    {
+     "id": "toys.teddy",
+     "en": "teddy",
+     "ar": "دب لعبة",
+     "img": "toys_teddy",
+     "q": "Where is the teddy?",
+     "short": "This is a teddy.",
+     "long": "My teddy sleeps next to me."
+    },
+    {
+     "id": "toys.kite",
+     "en": "kite",
+     "ar": "طائرة ورقية",
+     "img": "toys_kite",
+     "q": "Where is the kite?",
+     "short": "This is a kite.",
+     "long": "My kite is flying very high."
+    },
+    {
+     "id": "toys.bike",
+     "en": "bike",
+     "ar": "دراجة",
+     "img": "toys_bike",
+     "q": "Where is the bike?",
+     "short": "This is a bike.",
+     "long": "I ride my bike after school."
+    },
+    {
+     "id": "toys.drum",
+     "en": "drum",
+     "ar": "طبلة",
+     "img": "toys_drum",
+     "q": "Where is the drum?",
+     "short": "This is a drum.",
+     "long": "My brother is playing the drum."
+    },
+    {
+     "id": "toys.robot",
+     "en": "robot",
+     "ar": "رجل آلي",
+     "img": "toys_robot",
+     "q": "Where is the robot?",
+     "short": "This is a robot.",
+     "long": "The robot can walk and talk."
+    },
+    {
+     "id": "toys.puzzle",
+     "en": "puzzle",
+     "ar": "أحجية",
+     "img": "toys_puzzle",
+     "q": "Where is the puzzle?",
+     "short": "This is a puzzle.",
+     "long": "This puzzle is very difficult."
+    },
+    {
+     "id": "toys.balloon",
+     "en": "balloon",
+     "ar": "بالون",
+     "img": "toys_balloon",
+     "q": "Where is the balloon?",
+     "short": "This is a balloon.",
+     "long": "I want the red balloon."
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "ar": "المواصلات",
+   "colour": "#D98A1F",
+   "img": "theme_transport",
+   "little": true,
+   "words": [
+    {
+     "id": "transport.car",
+     "en": "car",
+     "ar": "سيارة",
+     "img": "transport_car",
+     "q": "Where is the car?",
+     "short": "This is a car.",
+     "long": "Our car is old but it is good."
+    },
+    {
+     "id": "transport.bus",
+     "en": "bus",
+     "ar": "حافلة",
+     "img": "transport_bus",
+     "q": "Where is the bus?",
+     "short": "This is a bus.",
+     "long": "We go to school by bus."
+    },
+    {
+     "id": "transport.train",
+     "en": "train",
+     "ar": "قطار",
+     "img": "transport_train",
+     "q": "Where is the train?",
+     "short": "This is a train.",
+     "long": "The train is very long."
+    },
+    {
+     "id": "transport.boat",
+     "en": "boat",
+     "ar": "قارب",
+     "img": "transport_boat",
+     "q": "Where is the boat?",
+     "short": "This is a boat.",
+     "long": "The boat is on the sea."
+    },
+    {
+     "id": "transport.tractor",
+     "en": "tractor",
+     "ar": "جرار",
+     "img": "transport_tractor",
+     "q": "Where is the tractor?",
+     "short": "This is a tractor.",
+     "long": "The farmer is driving a tractor."
+    },
+    {
+     "id": "transport.taxi",
+     "en": "taxi",
+     "ar": "سيارة أجرة",
+     "img": "transport_taxi",
+     "q": "Where is the taxi?",
+     "short": "This is a taxi.",
+     "long": "We can take a taxi home."
+    },
+    {
+     "id": "transport.truck",
+     "en": "truck",
+     "ar": "شاحنة",
+     "img": "transport_truck",
+     "q": "Where is the truck?",
+     "short": "This is a truck.",
+     "long": "The truck carries fruit to the shop."
+    }
+   ]
+  },
+  {
+   "id": "nature",
+   "ar": "الطبيعة",
+   "colour": "#3FA66B",
+   "img": "theme_nature",
+   "little": true,
+   "words": [
+    {
+     "id": "nature.sun",
+     "en": "sun",
+     "ar": "شمس",
+     "img": "nature_sun",
+     "q": "Where is the sun?",
+     "short": "This is the sun.",
+     "long": "The sun is hot today."
+    },
+    {
+     "id": "nature.moon",
+     "en": "moon",
+     "ar": "قمر",
+     "img": "nature_moon",
+     "q": "Where is the moon?",
+     "short": "This is the moon.",
+     "long": "I can see the moon at night."
+    },
+    {
+     "id": "nature.star",
+     "en": "star",
+     "ar": "نجمة",
+     "img": "nature_star",
+     "q": "Where is the star?",
+     "short": "This is a star.",
+     "long": "There are many stars in the sky."
+    },
+    {
+     "id": "nature.tree",
+     "en": "tree",
+     "ar": "شجرة",
+     "img": "nature_tree",
+     "q": "Where is the tree?",
+     "short": "This is a tree.",
+     "long": "We sit under the big tree."
+    },
+    {
+     "id": "nature.flower",
+     "en": "flower",
+     "ar": "زهرة",
+     "img": "nature_flower",
+     "q": "Where is the flower?",
+     "short": "This is a flower.",
+     "long": "I have a flower for my mum."
+    },
+    {
+     "id": "nature.rain",
+     "en": "rain",
+     "ar": "مطر",
+     "img": "nature_rain",
+     "q": "Where is the rain?",
+     "short": "I like the rain.",
+     "long": "Take your coat, it is going to rain."
+    },
+    {
+     "id": "nature.sea",
+     "en": "sea",
+     "ar": "بحر",
+     "img": "nature_sea",
+     "q": "Where is the sea?",
+     "short": "I like the sea.",
+     "long": "We swim in the sea in summer."
+    },
+    {
+     "id": "nature.snow",
+     "en": "snow",
+     "ar": "ثلج",
+     "img": "nature_snow",
+     "q": "Where is the snow?",
+     "short": "I like snow.",
+     "long": "The snow is very cold."
+    }
+   ]
+  },
+  {
+   "id": "feelings",
+   "ar": "المشاعر",
+   "colour": "#E0B020",
+   "img": "theme_feelings",
+   "little": false,
+   "words": [
+    {
+     "id": "feelings.happy",
+     "en": "happy",
+     "ar": "سعيد",
+     "img": "feelings_happy",
+     "short": "I am happy.",
+     "long": "I am happy because I am with my friends."
+    },
+    {
+     "id": "feelings.sad",
+     "en": "sad",
+     "ar": "حزين",
+     "img": "feelings_sad",
+     "short": "I am sad.",
+     "long": "She is sad because she lost her toy."
+    },
+    {
+     "id": "feelings.angry",
+     "en": "angry",
+     "ar": "غاضب",
+     "img": "feelings_angry",
+     "short": "I am angry.",
+     "long": "Don't be angry with me."
+    },
+    {
+     "id": "feelings.tired",
+     "en": "tired",
+     "ar": "تعبان",
+     "img": "feelings_tired",
+     "short": "I am tired.",
+     "long": "I am tired and I want to sleep."
+    },
+    {
+     "id": "feelings.scared",
+     "en": "scared",
+     "ar": "خائف",
+     "img": "feelings_scared",
+     "short": "I am scared.",
+     "long": "Don't be scared, I am here."
+    },
+    {
+     "id": "feelings.sick",
+     "en": "sick",
+     "ar": "مريض",
+     "img": "feelings_sick",
+     "short": "I am sick.",
+     "long": "He is sick, so he is at home."
+    },
+    {
+     "id": "feelings.hot",
+     "en": "hot",
+     "ar": "حرّان",
+     "img": "feelings_hot",
+     "short": "I am hot.",
+     "long": "I am hot. Can I have some water?"
+    },
+    {
+     "id": "feelings.cold",
+     "en": "cold",
+     "ar": "بردان",
+     "img": "feelings_cold",
+     "short": "I am cold.",
+     "long": "I am cold. Where is my coat?"
+    }
+   ]
+  },
+  {
+   "id": "actions",
+   "ar": "الأفعال",
+   "colour": "#5B6CD9",
+   "img": "theme_actions",
+   "little": false,
+   "words": [
+    {
+     "id": "actions.run",
+     "en": "run",
+     "ar": "يركض",
+     "img": "actions_run",
+     "short": "I can run.",
+     "long": "I can run faster than you."
+    },
+    {
+     "id": "actions.walk",
+     "en": "walk",
+     "ar": "يمشي",
+     "img": "actions_walk",
+     "short": "I can walk.",
+     "long": "We walk to school every day."
+    },
+    {
+     "id": "actions.swim",
+     "en": "swim",
+     "ar": "يسبح",
+     "img": "actions_swim",
+     "short": "I can swim.",
+     "long": "My dad can swim very well."
+    },
+    {
+     "id": "actions.sleep",
+     "en": "sleep",
+     "ar": "ينام",
+     "img": "actions_sleep",
+     "short": "I sleep at night.",
+     "long": "I sleep eight hours every night."
+    },
+    {
+     "id": "actions.write",
+     "en": "write",
+     "ar": "يكتب",
+     "img": "actions_write",
+     "short": "I can write.",
+     "long": "I can write my name in English."
+    },
+    {
+     "id": "actions.clap",
+     "en": "clap",
+     "ar": "يصفّق",
+     "img": "actions_clap",
+     "short": "I can clap.",
+     "long": "Clap your hands and sing with me."
+    },
+    {
+     "id": "actions.cook",
+     "en": "cook",
+     "ar": "يطبخ",
+     "img": "actions_cook",
+     "short": "I can cook.",
+     "long": "My mum and I cook on Friday."
+    },
+    {
+     "id": "actions.laugh",
+     "en": "laugh",
+     "ar": "يضحك",
+     "img": "actions_laugh",
+     "short": "I laugh a lot.",
+     "long": "My friends make me laugh."
+    }
+   ]
+  }
+ ]
+}

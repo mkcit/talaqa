@@ -28,5 +28,39 @@ void main(List<String> args) {
       out.add({...item.toJson(), 'unitId': unit.id, 'stageCode': code});
     }
   }
+  out.addAll(kidsCatalog(jsonDecode(File('$root/assets/kids/words.json').readAsStringSync()) as Map<String, dynamic>));
   stdout.writeln(const JsonEncoder.withIndent(' ').convert(out));
+}
+
+/// مقاطع شاشة الأطفال: وحدة صوت لكل موضوع (kids.u01...) وواحدة للتشجيع (kids.u00).
+/// المفتاح مسبوق بـ«Kids|» حتى لا يستبدل مقطع كلمة مشتركة مع الدروس (milk مثلاً).
+List<Map<String, Object?>> kidsCatalog(Map<String, dynamic> j) {
+  final out = <String, Map<String, Object?>>{};
+  void add(String unit, String text, {String? spoken}) {
+    final key = speechKey(text, speaker: 'Kids');
+    out.putIfAbsent(
+      key,
+      () => {
+        ...SpeechItem(key: key, lines: [SpokenLine(spoken ?? text, speaker: 'Kids')], kind: 'kids').toJson(),
+        'unitId': unit,
+        'stageCode': 'Pre-A1',
+      },
+    );
+  }
+
+  for (final t in [...(j['praise'] as List).cast<String>(), j['again'] as String, j['done'] as String]) {
+    add('kids.u00', t);
+  }
+  for (final (i, t) in (j['themes'] as List).cast<Map<String, dynamic>>().indexed) {
+    final unit = 'kids.u${'${i + 1}'.padLeft(2, '0')}';
+    for (final w in (t['words'] as List).cast<Map<String, dynamic>>()) {
+      final en = w['en'] as String;
+      // الكلمة المفردة تُنطق جملةً قصيرة بنقطة في آخرها، فتأتي نبرتها طبيعية.
+      add(unit, en, spoken: '${en[0].toUpperCase()}${en.substring(1)}.');
+      for (final k in ['q', 'short', 'long']) {
+        if (w[k] case final String s) add(unit, s);
+      }
+    }
+  }
+  return out.values.toList();
 }
