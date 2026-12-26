@@ -1,0 +1,114 @@
+# يولّد مقاطع الصوت لكل المستويات بالتوازي ويفحصها، ثم يحفظها في المستودع وينشر الموقع.
+# يُشغَّل يدوياً فقط من تبويب Actions، بعد تغيير المحتوى أو الأصوات أو السرعات. ما لم يتغير لا يُعاد توليده.
+name: generate-audio
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: audio
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      parts: ${{ steps.split.outputs.parts }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            packages
+            tool
+            assets/content
+            assets/kids
+          sparse-checkout-cone-mode: false
+      - uses: dart-lang/setup-dart@v1
+      - id: split
+        run: |
+          (cd packages/session_engine && dart pub get >/dev/null && dart run tool/speech_catalog.dart ../..) | sed -n '/^\[/,$p' > catalog.json
+          python3 tool/tts/split_catalog.py catalog.json parts >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog
+          path: |
+            catalog.json
+            parts/
+
+  voice:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        part: ${{ fromJSON(needs.plan.outputs.parts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: catalog
+          path: work
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: النماذج والأدوات
+        run: bash tool/tts/setup.sh models
+      - name: التوليد والفحص
+        env:
+          TTS_PARTIAL: '1'
+          TTS_CHECK: models/sherpa-onnx-whisper-base.en
+          TTS_REPORT: out/report-${{ matrix.part }}.json
+        run: |
+          mkdir -p out
+          touch .start
+          python3 tool/tts/generate_audio.py work/parts/${{ matrix.part }}.json models assets/audio | tail -n 5
+          # الجديد وحده، بمساراته نفسها.
+          find assets/audio tool/tts/measure -type f -newer .start -not -name manifest.json | tar cf out/new-${{ matrix.part }}.tar -T -
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ matrix.part }}
+          path: out/
+          compression-level: 0
+
+  save:
+    needs: voice
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: catalog
+          path: work
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: voice-*
+          path: got
+          merge-multiple: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: البيان وحذف القديم
+        run: |
+          bash tool/tts/setup.sh models
+          for t in got/new-*.tar; do tar xf "$t"; done
+          mkdir -p tool/tts/reports
+          python3 tool/tts/merge_reports.py got tool/tts/reports/rejected.json
+          python3 tool/tts/generate_audio.py work/catalog.json models assets/audio | tail -n 3
+      - name: الحفظ والنشر
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -rf work got models
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/audio tool/tts
+          git diff --cached --quiet && exit 0
+          git commit -q -m 'Regenerate course audio'
+          git push
+          # الرفع من داخل Actions لا يشغّل بقية الأعمال وحده.
+          gh workflow run web.yml --ref main
+          gh workflow run windows.yml --ref main
