@@ -1,0 +1,611 @@
+[
+ {
+  "text": "...",
+  "voice": "man5",
+  "variant": "normal",
+  "score": 0.0,
+  "heard": "alright"
+ },
+ {
+  "text": "...",
+  "voice": "man5",
+  "variant": "slow",
+  "score": 0.0,
+  "heard": "alright"
+ },
+ {
+  "text": "...",
+  "voice": "man4",
+  "variant": "normal",
+  "score": 0.0,
+  "heard": "there"
+ },
+ {
+  "text": "...",
+  "voice": "man4",
+  "variant": "slow",
+  "score": 0.0,
+  "heard": "there"
+ },
+ {
+  "text": "...",
+  "voice": "woman",
+  "variant": "normal",
+  "score": 0.0,
+  "heard": "static"
+ },
+ {
+  "text": "...",
+  "voice": "woman",
+  "variant": "slow",
+  "score": 0.0,
+  "heard": "static"
+ },
+ {
+  "text": "...",
+  "voice": "woman2",
+  "variant": "normal",
+  "score": 0.0,
+  "heard": "static"
+ },
+ {
+  "text": "...",
+  "voice": "woman2",
+  "variant": "slow",
+  "score": 0.0,
+  "heard": "static"
+ },
+ {
+  "text": "...",
+  "voice": "woman",
+  "variant": "normal",
+  "score": 0.0,
+  "heard": "static"
+ },
+ {
+  "text": "...",
+  "voice": "woman",
+  "variant": "slow",
+  "score": 0.0,
+  "heard": "static"
+ },
+ {
+  "text": "...",
+  "voice": "woman4",
+  "variant": "normal",
+  "score": 0.0,
+  "heard": "you"
+ },
+ {
+  "text": "...",
+  "voice": "woman4",
+  "variant": "slow",
+  "score": 0.0,
+  "heard": "you"
+ },
+ {
+  "text": "Ha.",
+  "voice": "man",
+  "variant": "normal",
+  "score": 0.0,
+  "heard": "bye"
+ },
+ {
+  "text": "Hmm.",
+  "voice": "woman5",
+  "variant": "normal",
+  "score": 0.2,
+  "heard": "mumbles"
+ },
+ {
+  "text": "Hmm.",
+  "voice": "man2",
+  "variant": "normal",
+  "score": 0.33,
+  "heard": "come"
+ },
+ {
+  "text": "Hmm.",
+  "voice": "man2",
+  "variant": "slow",
+  "score": 0.33,
+  "heard": "come"
+ },
+ {
+  "text": "Wow.",
+  "voice": "woman3",
+  "variant": "normal",
+  "score": 0.33,
+  "heard": "well"
+ },
+ {
+  "text": "Ha!",
+  "voice": "woman5",
+  "variant": "normal",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Ha!",
+  "voice": "woman5",
+  "variant": "slow",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Ha!",
+  "voice": "woman2",
+  "variant": "normal",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Ha!",
+  "voice": "woman2",
+  "variant": "slow",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Ha!",
+  "voice": "woman",
+  "variant": "normal",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Ha!",
+  "voice": "woman",
+  "variant": "slow",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Ha!",
+  "voice": "man3",
+  "variant": "normal",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Ha!",
+  "voice": "man3",
+  "variant": "slow",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Ha!",
+  "voice": "man",
+  "variant": "normal",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Ha!",
+  "voice": "man",
+  "variant": "slow",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Ha!",
+  "voice": "woman2",
+  "variant": "normal",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Ha!",
+  "voice": "woman2",
+  "variant": "slow",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Ha!",
+  "voice": "man3",
+  "variant": "normal",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Ha!",
+  "voice": "man3",
+  "variant": "slow",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Ha.",
+  "voice": "man",
+  "variant": "slow",
+  "score": 0.4,
+  "heard": "hi"
+ },
+ {
+  "text": "Hmm ...",
+  "voice": "man4",
+  "variant": "normal",
+  "score": 0.4,
+  "heard": "how am i"
+ },
+ {
+  "text": "Hmm ...",
+  "voice": "man4",
+  "variant": "slow",
+  "score": 0.4,
+  "heard": "how am i"
+ },
+ {
+  "text": "O-M-A-R.",
+  "voice": "man4",
+  "variant": "slow",
+  "score": 0.4,
+  "heard": "so mr"
+ },
+ {
+  "text": "It takes about ten days.",
+  "voice": "woman2",
+  "variant": "normal",
+  "score": 0.44,
+  "heard": "it it it it takes it takes it it takes it"
+ },
+ {
+  "text": "Six.",
+  "voice": "man3",
+  "variant": "normal",
+  "score": 0.44,
+  "heard": "zexa"
+ },
+ {
+  "text": "Six.",
+  "voice": "man3",
+  "variant": "slow",
+  "score": 0.44,
+  "heard": "lexa"
+ },
+ {
+  "text": "I can't stand ironing!",
+  "voice": "man",
+  "variant": "normal",
+  "score": 0.45,
+  "heard": "i can"
+ },
+ {
+  "text": "Ha!",
+  "voice": "woman6",
+  "variant": "normal",
+  "score": 0.5,
+  "heard": "huh"
+ },
+ {
+  "text": "It is.",
+  "voice": "man",
+  "variant": "slow",
+  "score": 0.5,
+  "heard": "air is"
+ },
+ {
+  "text": "Kunafa?",
+  "voice": "man3",
+  "variant": "normal",
+  "score": 0.5,
+  "heard": "kanafe"
+ },
+ {
+  "text": "Kunafa?",
+  "voice": "man3",
+  "variant": "slow",
+  "score": 0.5,
+  "heard": "kanafe"
+ },
+ {
+  "text": "It takes about ten days.",
+  "voice": "woman2",
+  "variant": "slow",
+  "score": 0.54,
+  "heard": "it takes"
+ },
+ {
+  "text": "Cup.",
+  "voice": "man",
+  "variant": "normal",
+  "score": 0.57,
+  "heard": "copy"
+ },
+ {
+  "text": "Cup.",
+  "voice": "man",
+  "variant": "slow",
+  "score": 0.57,
+  "heard": "copy"
+ },
+ {
+  "text": "Hmm.",
+  "voice": "woman2",
+  "variant": "normal",
+  "score": 0.57,
+  "heard": "home"
+ },
+ {
+  "text": "Hmm.",
+  "voice": "woman2",
+  "variant": "slow",
+  "score": 0.57,
+  "heard": "home"
+ },
+ {
+  "text": "Hmm.",
+  "voice": "man4",
+  "variant": "normal",
+  "score": 0.57,
+  "heard": "hemmed"
+ },
+ {
+  "text": "Hmm.",
+  "voice": "man4",
+  "variant": "slow",
+  "score": 0.57,
+  "heard": "hemmed"
+ },
+ {
+  "text": "I'll believe it when I see it!",
+  "voice": "woman2",
+  "variant": "normal",
+  "score": 0.59,
+  "heard": "i'll believe"
+ },
+ {
+  "text": "I'll believe it when I see it!",
+  "voice": "woman2",
+  "variant": "slow",
+  "score": 0.59,
+  "heard": "i'll believe"
+ },
+ {
+  "text": "First, details beat adjectives.",
+  "voice": "woman2",
+  "variant": "normal",
+  "score": 0.65,
+  "heard": "first details"
+ },
+ {
+  "text": "Ahmad, why?",
+  "voice": "man2",
+  "variant": "normal",
+  "score": 0.67,
+  "heard": "omid why"
+ },
+ {
+  "text": "Ahmad, why?",
+  "voice": "man2",
+  "variant": "slow",
+  "score": 0.67,
+  "heard": "omid why"
+ },
+ {
+  "text": "Fish.",
+  "voice": "woman",
+  "variant": "normal",
+  "score": 0.67,
+  "heard": "vish"
+ },
+ {
+  "text": "Hmm.",
+  "voice": "woman5",
+  "variant": "slow",
+  "score": 0.67,
+  "heard": "hem"
+ },
+ {
+  "text": "Hmm.",
+  "voice": "woman3",
+  "variant": "normal",
+  "score": 0.67,
+  "heard": "hemme"
+ },
+ {
+  "text": "Hmm.",
+  "voice": "woman3",
+  "variant": "slow",
+  "score": 0.67,
+  "heard": "hem"
+ },
+ {
+  "text": "I'm Ahmad.",
+  "voice": "man4",
+  "variant": "normal",
+  "score": 0.67,
+  "heard": "i'm ahmed"
+ },
+ {
+  "text": "I'm Ahmad.",
+  "voice": "man4",
+  "variant": "slow",
+  "score": 0.67,
+  "heard": "i'm ahmed"
+ },
+ {
+  "text": "It is.",
+  "voice": "man",
+  "variant": "normal",
+  "score": 0.67,
+  "heard": "here is"
+ },
+ {
+  "text": "Me too.",
+  "voice": "woman6",
+  "variant": "normal",
+  "score": 0.67,
+  "heard": "may two"
+ },
+ {
+  "text": "Me too.",
+  "voice": "woman6",
+  "variant": "slow",
+  "score": 0.67,
+  "heard": "my two"
+ },
+ {
+  "text": "Mum.",
+  "voice": "girl",
+  "variant": "normal",
+  "score": 0.67,
+  "heard": "mom"
+ },
+ {
+  "text": "Mum.",
+  "voice": "girl",
+  "variant": "slow",
+  "score": 0.67,
+  "heard": "mom"
+ },
+ {
+  "text": "See you!",
+  "voice": "woman6",
+  "variant": "normal",
+  "score": 0.67,
+  "heard": "say you"
+ },
+ {
+  "text": "See you!",
+  "voice": "woman6",
+  "variant": "slow",
+  "score": 0.67,
+  "heard": "say you"
+ },
+ {
+  "text": "You want 2,000, I offer 1,000. What if we met halfway?",
+  "voice": "man2",
+  "variant": "normal",
+  "score": 0.67,
+  "heard": "you want 2000 i offer 1000 what if we met half way"
+ },
+ {
+  "text": "You want 2,000, I offer 1,000. What if we met halfway?",
+  "voice": "man2",
+  "variant": "slow",
+  "score": 0.67,
+  "heard": "you want 2000 i offer 1000 what if we met halfway"
+ },
+ {
+  "text": "Can we take a step back?",
+  "voice": "woman2",
+  "variant": "normal",
+  "score": 0.69,
+  "heard": "can we take a step back back back back back back"
+ },
+ {
+  "text": "Imagine you won a hundred thousand dollars tomorrow.",
+  "voice": "man4",
+  "variant": "normal",
+  "score": 0.69,
+  "heard": "imagine you want 100 000 tomorrow"
+ },
+ {
+  "text": "Imagine you won a hundred thousand dollars tomorrow.",
+  "voice": "man4",
+  "variant": "slow",
+  "score": 0.69,
+  "heard": "imagine you want 100 000 tomorrow"
+ },
+ {
+  "text": "Our start-up costs are about five thousand dollars.",
+  "voice": "man3",
+  "variant": "normal",
+  "score": 0.71,
+  "heard": "our startup costs are about five 000"
+ },
+ {
+  "text": "Our start-up costs are about five thousand dollars.",
+  "voice": "man3",
+  "variant": "slow",
+  "score": 0.71,
+  "heard": "our startup costs are about five 000"
+ },
+ {
+  "text": "So, out of ten?",
+  "voice": "woman4",
+  "variant": "normal",
+  "score": 0.74,
+  "heard": "so of ten"
+ },
+ {
+  "text": "Fifteen hundred. That's our final offer.",
+  "voice": "woman2",
+  "variant": "normal",
+  "score": 0.76,
+  "heard": "1500 that's our final offer"
+ },
+ {
+  "text": "Fifteen hundred. That's our final offer.",
+  "voice": "woman2",
+  "variant": "slow",
+  "score": 0.76,
+  "heard": "1500 that's our final offer"
+ },
+ {
+  "text": "Three thousand? That's a bit more than we had in mind.",
+  "voice": "woman",
+  "variant": "normal",
+  "score": 0.77,
+  "heard": "three 000 that's a bit more than we had in mind"
+ },
+ {
+  "text": "Three thousand? That's a bit more than we had in mind.",
+  "voice": "woman",
+  "variant": "slow",
+  "score": 0.77,
+  "heard": "three 000 that's a bit more than we had in mind"
+ },
+ {
+  "text": "See you at eight!",
+  "voice": "man4",
+  "variant": "normal",
+  "score": 0.78,
+  "heard": "see you are eight"
+ },
+ {
+  "text": "To be more specific, we need two thousand dollars for equipment.",
+  "voice": "man",
+  "variant": "normal",
+  "score": 0.78,
+  "heard": "to be more specific we need two 000 for equipment"
+ },
+ {
+  "text": "To be more specific, we need two thousand dollars for equipment.",
+  "voice": "man",
+  "variant": "slow",
+  "score": 0.78,
+  "heard": "to be more specific we need two 000 for equipment"
+ },
+ {
+  "text": "For me, one kunafa.",
+  "voice": "man3",
+  "variant": "normal",
+  "score": 0.79,
+  "heard": "for me one can offer"
+ },
+ {
+  "text": "For me, one kunafa.",
+  "voice": "man3",
+  "variant": "slow",
+  "score": 0.79,
+  "heard": "for me one can offer"
+ },
+ {
+  "text": "Ten thousand people in a small square? That doesn't add up.",
+  "voice": "man",
+  "variant": "normal",
+  "score": 0.79,
+  "heard": "ten 000 people in a small square that doesn't add up"
+ },
+ {
+  "text": "Ten thousand people in a small square? That doesn't add up.",
+  "voice": "man",
+  "variant": "slow",
+  "score": 0.79,
+  "heard": "ten 000 people in a small square that doesn't add up"
+ }
+]
