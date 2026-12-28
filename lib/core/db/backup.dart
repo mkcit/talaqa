@@ -17,13 +17,14 @@ abstract final class Backup {
   static const formatVersion = 1;
 
   /// إعدادات تخص هذا الجهاز فلا تُنسخ ولا تُستبدل: معرّفه، والتذكير، والحساب المفتوح،
-  /// ورمز الوالدين، وبيانات المزامنة (الرمز السري لا يخرج من الجهاز في ملف نسخة).
+  /// ورمز الوالدين وكلمات المرور (فلا تمحوها استعادة نسخة)، وبيانات المزامنة (الرمز السري لا يخرج من الجهاز في ملف نسخة).
   static const localSettings = {
     'deviceId',
     'reminderTime',
     lastBackupKey,
     'activeLearner',
     'parentPin',
+    'password',
     'syncRepo',
     'syncToken',
     'syncLastAt',

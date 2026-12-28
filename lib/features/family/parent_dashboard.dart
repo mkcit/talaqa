@@ -8,6 +8,7 @@ import '../../core/ui/en_text.dart';
 import '../../core/ui/strings.dart';
 import 'github_sync.dart';
 import 'learner_stats.dart';
+import 'password_dialogs.dart';
 import 'profile_screens.dart';
 import 'stats_widgets.dart';
 
@@ -22,6 +23,17 @@ Future<void> openParentDashboard(BuildContext context, WidgetRef ref) async {
 /// يعيد true إن أُدخل الرمز الصحيح أو أُنشئ رمز جديد.
 Future<bool> askParentPin(BuildContext context, WidgetRef ref, {bool forceCreate = false}) async {
   final create = forceCreate || !await ref.read(hasParentPinProvider.future);
+  if (create && !forceCreate) {
+    // الرمز الأول يضعه أحد الوالدين من حسابه. إن لم يكن على الجهاز حساب والدين فلا مانع.
+    final local = await ref.read(localProfilesProvider.future);
+    final active = await ref.read(activeProfileProvider.future);
+    if (local.any((p) => p.isParent) && !active.isParent) {
+      if (context.mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text(S.pinByParentOnly)));
+      }
+      return false;
+    }
+  }
   if (!context.mounted) return false;
   final ok = await showDialog<bool>(
     context: context,
@@ -241,10 +253,30 @@ class _MemberCard extends ConsumerWidget {
           if (profile.local)
             Align(
               alignment: AlignmentDirectional.centerStart,
-              child: TextButton.icon(
-                icon: const Icon(Icons.edit_outlined),
-                label: const Text(S.editProfile),
-                onPressed: () => showProfileEditor(context, ref, edit: profile, allowHide: true),
+              child: Wrap(
+                children: [
+                  TextButton.icon(
+                    icon: const Icon(Icons.edit_outlined),
+                    label: const Text(S.editProfile),
+                    onPressed: () => showProfileEditor(context, ref, edit: profile, allowHide: true),
+                  ),
+                  TextButton.icon(
+                    icon: const Icon(Icons.key_rounded),
+                    label: const Text(S.passwordReset),
+                    onPressed: () async {
+                      if (await createPassword(context, ref, profile) && context.mounted) {
+                        ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text(S.passwordSaved)));
+                      }
+                    },
+                  ),
+                  if (ref.watch(ageGroupProvider(profile.id)).value == AgeGroup.little &&
+                      (ref.watch(hasPasswordProvider(profile.id)).value ?? false))
+                    TextButton.icon(
+                      icon: const Icon(Icons.lock_open_rounded),
+                      label: const Text(S.passwordRemove),
+                      onPressed: () => removePassword(ref, profile.id),
+                    ),
+                ],
               ),
             ),
         ],

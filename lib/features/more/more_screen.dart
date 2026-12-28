@@ -11,6 +11,7 @@ import '../reminder/reminder_screen.dart';
 import '../audio/speed_control.dart';
 import '../stages/stage_picker.dart';
 import '../family/parent_dashboard.dart';
+import '../family/password_dialogs.dart';
 import '../family/profile_screens.dart';
 
 import '../../core/ui/strings.dart';
@@ -29,7 +30,7 @@ class MoreScreen extends ConsumerWidget {
           title: const Text(S.switchProfile),
           subtitle: Text(S.learningAs(ref.watch(activeProfileProvider).value?.name ?? '')),
           trailing: const Icon(Icons.chevron_left_rounded),
-          onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const ProfilePickerScreen())),
+          onTap: () => openProfilePicker(context, ref),
         ),
         ListTile(
           leading: const Icon(Icons.edit_outlined),
@@ -38,6 +39,18 @@ class MoreScreen extends ConsumerWidget {
             if (ref.read(activeProfileProvider).value case final p?) await showProfileEditor(context, ref, edit: p);
           },
         ),
+        if (ref.watch(activeProfileProvider).value case final p?)
+          ListTile(
+            leading: const Icon(Icons.key_rounded),
+            title: Text(ref.watch(hasPasswordProvider(p.id)).value ?? false ? S.passwordChange : S.passwordSet),
+            onTap: () async {
+              final has = await ref.read(hasPasswordProvider(p.id).future);
+              if (has && (!context.mounted || !await askPassword(context, ref, p))) return;
+              if (context.mounted && await createPassword(context, ref, p) && context.mounted) {
+                ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text(S.passwordSaved)));
+              }
+            },
+          ),
         ListTile(
           leading: const Icon(Icons.family_restroom_rounded),
           title: const Text(S.parentDashboard),

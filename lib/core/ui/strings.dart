@@ -542,4 +542,25 @@ abstract final class S {
   static const kidsAlmost = 'جولة أخرى وتأتي النجمة';
   static const kidsPlayAgain = 'جولة أخرى';
   static const kidsBack = 'رجوع';
+
+  // كلمة مرور الحساب
+  static const password = 'كلمة المرور';
+  static const passwordOptional = 'كلمة المرور (اختيارية)';
+  static const passwordRepeat = 'كلمة المرور مرة ثانية';
+  static String passwordOf(String name) => 'حساب $name';
+  static String passwordNewFor(String name) => 'كلمة مرور لحساب $name';
+  static String passwordNewHint(int min) => 'حروف أو أرقام، $min على الأقل.';
+  static String passwordShort(int min) => 'كلمة المرور قصيرة. أقل طول هو $min.';
+  static const passwordMismatch = 'الكلمتان غير متطابقتين.';
+  static const passwordWrong = 'كلمة المرور غير صحيحة.';
+  static const passwordForgot = 'نسيت كلمة المرور؟';
+  static const passwordNoPin = 'لا يوجد رمز للوالدين على هذا الجهاز. تُعاد كلمة المرور من لوحة الوالدين.';
+  static const passwordReset = 'كلمة مرور جديدة';
+  static const passwordRemove = 'إلغاء كلمة المرور';
+  static const passwordChange = 'تغيير كلمة المرور';
+  static const passwordSet = 'وضع كلمة مرور للحساب';
+  static const passwordSaved = 'حُفظت كلمة المرور.';
+  static const passwordShow = 'إظهار كلمة المرور';
+  static const passwordHide = 'إخفاء كلمة المرور';
+  static const pinByParentOnly = 'رمز الوالدين يضعه أحد الوالدين من حسابه أولاً.';
 }

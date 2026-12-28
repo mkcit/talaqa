@@ -149,7 +149,7 @@ class _KidsHomeState extends ConsumerState<KidsHome> {
           Expanded(child: Text(profile.name, style: text.headlineSmall)),
           _HoldButton(
             holdMs: ref.watch(kidsContentProvider).value?.exitHoldMs ?? 1500,
-            onHeld: () => _push(const ProfilePickerScreen()),
+            onHeld: () => openProfilePicker(context, ref),
           ),
         ],
       );
@@ -161,7 +161,7 @@ class _KidsHomeState extends ConsumerState<KidsHome> {
           child: KidsTap(
             label: S.switchProfile,
             radius: 32,
-            onTap: () => _push(const ProfilePickerScreen()),
+            onTap: () => openProfilePicker(context, ref),
             child: ProfileAvatar(profile.avatar, size: 56),
           ),
         ),

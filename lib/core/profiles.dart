@@ -17,6 +17,9 @@ abstract final class ProfileKeys {
   /// بصمة رمز الوالدين (لا يُحفظ الرمز نفسه).
   static const parentPin = 'parentPin';
 
+  /// بصمة كلمة مرور الحساب (مفتاح لكل متعلم).
+  static const password = 'password';
+
   /// الفئة العمرية (مفتاح لكل متعلم).
   static const ageGroup = 'ageGroup';
 }
@@ -119,19 +122,24 @@ Future<void> setAgeGroup(WidgetRef ref, String learnerId, AgeGroup group) async 
   ref.invalidate(ageGroupProvider(learnerId));
 }
 
-/// هل اختار أحدٌ حسابه في هذا التشغيل؛ قبل ذلك تظهر «من يتعلّم الآن؟» إن كان في الجهاز أكثر من حساب.
-class ProfileChosen extends Notifier<bool> {
+/// حال الباب: بداية التشغيل (تظهر «من يتعلّم الآن؟» إن لزم)، أو مقفل بعد «تبديل الحساب»، أو مفتوح.
+enum GateState { start, locked, open }
+
+class ProfileGateState extends Notifier<GateState> {
   @override
-  bool build() => false;
-  void set() => state = true;
+  GateState build() => GateState.start;
+  void set(GateState s) => state = s;
 }
 
-final profileChosenProvider = NotifierProvider<ProfileChosen, bool>(ProfileChosen.new);
+final profileGateProvider = NotifierProvider<ProfileGateState, GateState>(ProfileGateState.new);
+
+/// يقفل الحساب المفتوح ويعود إلى اختيار الحساب، مثل إنهاء الجلسة: من يدخل بعدها يكتب كلمة مروره.
+void lockProfile(WidgetRef ref) => ref.read(profileGateProvider.notifier).set(GateState.locked);
 
 Future<void> switchProfile(WidgetRef ref, String id) async {
   final db = ref.read(databaseProvider);
   await db.into(db.appSettings).insertOnConflictUpdate(AppSettingsCompanion.insert(key: ProfileKeys.active, value: id));
-  ref.read(profileChosenProvider.notifier).set();
+  ref.read(profileGateProvider.notifier).set(GateState.open);
   ref.invalidate(learnerIdProvider);
 }
 
@@ -142,6 +150,7 @@ Future<String> addProfile(
   required String avatar,
   bool isParent = false,
   AgeGroup ageGroup = AgeGroup.adult,
+  String? password,
 }) async {
   final db = ref.read(databaseProvider);
   final id = const Uuid().v4();
@@ -158,6 +167,7 @@ Future<String> addProfile(
         ),
       );
   await setAgeGroup(ref, id, ageGroup);
+  if (password != null) await setPassword(ref, id, password);
   ref.invalidate(allProfilesProvider);
   await switchProfile(ref, id);
   return id;
@@ -181,6 +191,57 @@ Future<void> updateProfile(
     ),
   );
   ref.invalidate(allProfilesProvider);
+}
+
+// ─── كلمة مرور الحساب ─────────────────────────────────────────────────────
+// لكل حساب كلمته، تُحفظ بصمتها على هذا الجهاز وحده ولا تدخل في المزامنة ولا في ملف النسخة.
+
+/// الأرقام العربية (٠-٩) والفارسية تساوي 0-9: تختلف لوحة المفاتيح بين الآيفون والحاسوب.
+String normalizePassword(String p) =>
+    p.replaceAllMapped(RegExp('[\u0660-\u0669\u06F0-\u06F9]'), (m) => '${(m[0]!.codeUnitAt(0) - 0x0660) % 0x90}');
+
+String _passwordHash(String salt, String password) {
+  // تكرار البصمة يبطئ التخمين إن نُسخت قاعدة البيانات.
+  var h = utf8.encode('$salt:${normalizePassword(password)}') as List<int>;
+  for (var i = 0; i < 5000; i++) {
+    h = sha256.convert(h).bytes;
+  }
+  return base64.encode(h);
+}
+
+final hasPasswordProvider = FutureProvider.family<bool, String>((ref, learnerId) async {
+  final db = ref.watch(databaseProvider);
+  final key = learnerKey(ProfileKeys.password, learnerId);
+  return await (db.select(db.appSettings)..where((s) => s.key.equals(key))).getSingleOrNull() != null;
+});
+
+Future<void> setPassword(WidgetRef ref, String learnerId, String password) async {
+  final db = ref.read(databaseProvider);
+  final salt = const Uuid().v4();
+  await db
+      .into(db.appSettings)
+      .insertOnConflictUpdate(
+        AppSettingsCompanion.insert(
+          key: learnerKey(ProfileKeys.password, learnerId),
+          value: '$salt\$${_passwordHash(salt, password)}',
+        ),
+      );
+  ref.invalidate(hasPasswordProvider(learnerId));
+}
+
+Future<void> removePassword(WidgetRef ref, String learnerId) async {
+  final db = ref.read(databaseProvider);
+  await (db.delete(db.appSettings)..where((s) => s.key.equals(learnerKey(ProfileKeys.password, learnerId)))).go();
+  ref.invalidate(hasPasswordProvider(learnerId));
+}
+
+Future<bool> checkPassword(WidgetRef ref, String learnerId, String password) async {
+  final db = ref.read(databaseProvider);
+  final key = learnerKey(ProfileKeys.password, learnerId);
+  final row = await (db.select(db.appSettings)..where((s) => s.key.equals(key))).getSingleOrNull();
+  if (row == null) return false;
+  final i = row.value.indexOf('\$');
+  return _passwordHash(row.value.substring(0, i), password) == row.value.substring(i + 1);
 }
 
 // ─── رمز الوالدين ─────────────────────────────────────────────────────────

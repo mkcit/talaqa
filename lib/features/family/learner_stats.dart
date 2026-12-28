@@ -192,11 +192,11 @@ Future<List<LoggedEvent>> loadStatEvents(AppDatabase db, String learnerId) async
 }
 
 /// إعدادات المتابعة العائلية.
-typedef FamilyConfig = ({int inactiveAlertDays});
+typedef FamilyConfig = ({int inactiveAlertDays, int passwordMinLength});
 
 final familyConfigProvider = FutureProvider<FamilyConfig>((ref) async {
   final j = jsonDecode(await ref.read(assetReaderProvider)('assets/config/family.config.json')) as Map<String, dynamic>;
-  return (inactiveAlertDays: j['inactiveAlertDays'] as int);
+  return (inactiveAlertDays: j['inactiveAlertDays'] as int, passwordMinLength: j['passwordMinLength'] as int);
 });
 
 final _streakMinProvider = FutureProvider<Map<String, int>>((ref) async {

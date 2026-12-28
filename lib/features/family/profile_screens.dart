@@ -6,6 +6,8 @@ import '../../core/ui/strings.dart';
 import '../kids/kids_home.dart';
 import '../shell/adaptive_shell.dart';
 import 'github_sync.dart';
+import 'learner_stats.dart' show familyConfigProvider;
+import 'password_dialogs.dart';
 
 /// أول ما يظهر: إن كان على الجهاز أكثر من حساب ولم يختر أحدٌ حسابه في هذا التشغيل
 /// تظهر «من يتعلّم الآن؟»، وإلا فالتطبيق مباشرة.
@@ -41,9 +43,14 @@ class _ProfileGateState extends ConsumerState<ProfileGate> with WidgetsBindingOb
   @override
   Widget build(BuildContext context) {
     final local = ref.watch(localProfilesProvider).value;
-    final chosen = ref.watch(profileChosenProvider);
+    final gate = ref.watch(profileGateProvider);
     if (local == null) return const Scaffold(body: Center(child: CircularProgressIndicator()));
-    if (local.length > 1 && !chosen) return const ProfilePickerScreen(asGate: true);
+    if (gate == GateState.locked) return const ProfilePickerScreen();
+    if (gate == GateState.start) {
+      final hasPassword = ref.watch(hasPasswordProvider(local.first.id)).value;
+      if (hasPassword == null) return const Scaffold(body: Center(child: CircularProgressIndicator()));
+      if (local.length > 1 || hasPassword) return const ProfilePickerScreen();
+    }
     final age = ref.watch(activeAgeGroupProvider).value;
     if (age == null) return const Scaffold(body: Center(child: CircularProgressIndicator()));
     // مفتاح لكل فئة: عند التبديل تُبنى الشاشة من جديد.
@@ -51,24 +58,25 @@ class _ProfileGateState extends ConsumerState<ProfileGate> with WidgetsBindingOb
   }
 }
 
+/// «تبديل الحساب»: يقفل الحساب المفتوح أولاً، فلا يعود إليه أحد بزر الرجوع.
+void openProfilePicker(BuildContext context, WidgetRef ref) {
+  Navigator.of(context).popUntil((r) => r.isFirst);
+  lockProfile(ref);
+}
+
+/// «من يتعلّم الآن؟». لا رجوع منها: الدخول بكلمة مرور الحساب.
 class ProfilePickerScreen extends ConsumerWidget {
-  const ProfilePickerScreen({super.key, this.asGate = false});
+  const ProfilePickerScreen({super.key});
 
-  /// في البداية لا رجوع منها؛ من «تبديل الحساب» تُغلق بعد الاختيار.
-  final bool asGate;
-
-  Future<void> _pick(BuildContext context, WidgetRef ref, String id) async {
-    await switchProfile(ref, id);
-    if (!asGate && context.mounted) Navigator.of(context).pop();
+  Future<void> _pick(BuildContext context, WidgetRef ref, Profile p) async {
+    if (await unlockProfile(context, ref, p)) await switchProfile(ref, p.id);
   }
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final theme = Theme.of(context);
     final profiles = ref.watch(localProfilesProvider).value ?? const [];
-    final active = ref.watch(learnerIdProvider).value;
     return Scaffold(
-      appBar: asGate ? null : AppBar(title: const Text(S.switchProfile)),
       body: SafeArea(
         child: Center(
           child: SingleChildScrollView(
@@ -88,17 +96,10 @@ class ProfilePickerScreen extends ConsumerWidget {
                         avatar: p.avatar,
                         name: p.name,
                         badge: p.isParent ? S.parentBadge : null,
-                        selected: !asGate && p.id == active,
-                        onTap: () => _pick(context, ref, p.id),
+                        locked: ref.watch(hasPasswordProvider(p.id)).value ?? false,
+                        onTap: () => _pick(context, ref, p),
                       ),
-                    _ProfileTile(
-                      avatar: '+',
-                      name: S.addProfile,
-                      onTap: () async {
-                        final created = await showProfileEditor(context, ref);
-                        if (created && !asGate && context.mounted) Navigator.of(context).pop();
-                      },
-                    ),
+                    _ProfileTile(avatar: '+', name: S.addProfile, onTap: () => showProfileEditor(context, ref)),
                   ],
                 ),
               ],
@@ -111,17 +112,11 @@ class ProfilePickerScreen extends ConsumerWidget {
 }
 
 class _ProfileTile extends StatelessWidget {
-  const _ProfileTile({
-    required this.avatar,
-    required this.name,
-    required this.onTap,
-    this.badge,
-    this.selected = false,
-  });
+  const _ProfileTile({required this.avatar, required this.name, required this.onTap, this.badge, this.locked = false});
   final String avatar;
   final String name;
   final String? badge;
-  final bool selected;
+  final bool locked;
   final VoidCallback onTap;
 
   @override
@@ -145,14 +140,23 @@ class _ProfileTile extends StatelessWidget {
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: selected ? c.primaryContainer : c.surfaceContainerHigh,
-                  border: Border.all(color: selected ? c.primary : c.outlineVariant, width: selected ? 3 : 1),
+                  color: c.surfaceContainerHigh,
+                  border: Border.all(color: c.outlineVariant),
                 ),
                 child: avatar == '+'
                     ? Icon(Icons.add_rounded, size: 40, color: c.primary)
                     : ProfileAvatar(avatar, size: 72),
               ),
-              Text(name, textAlign: TextAlign.center, maxLines: 2, style: theme.textTheme.titleSmall),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                spacing: 4,
+                children: [
+                  if (locked) Icon(Icons.lock_rounded, size: 14, color: c.onSurfaceVariant),
+                  Flexible(
+                    child: Text(name, textAlign: TextAlign.center, maxLines: 2, style: theme.textTheme.titleSmall),
+                  ),
+                ],
+              ),
               if (badge != null) Text(badge!, style: theme.textTheme.labelSmall?.copyWith(color: c.primary)),
             ],
           ),
@@ -187,6 +191,8 @@ class _ProfileEditorState extends ConsumerState<_ProfileEditor> {
   late String _avatar = widget.edit?.avatar ?? profileAvatars[1];
   late bool _parent = widget.edit?.isParent ?? false;
   AgeGroup _age = AgeGroup.adult;
+  final _password = TextEditingController();
+  String? _passwordError;
 
   @override
   void initState() {
@@ -201,6 +207,7 @@ class _ProfileEditorState extends ConsumerState<_ProfileEditor> {
   @override
   void dispose() {
     _name.dispose();
+    _password.dispose();
     super.dispose();
   }
 
@@ -211,12 +218,21 @@ class _ProfileEditorState extends ConsumerState<_ProfileEditor> {
       await updateProfile(ref, p.id, name: name, avatar: _avatar, isParent: _parent);
       await setAgeGroup(ref, p.id, _parent ? AgeGroup.adult : _age);
     } else {
+      final min = (await ref.read(familyConfigProvider.future)).passwordMinLength;
+      final password = _password.text;
+      // للصغار اختيارية: من لا يقرأ لا يكتب كلمة مرور.
+      final optional = !_parent && _age == AgeGroup.little;
+      if (password.length < min && !(optional && password.isEmpty)) {
+        if (mounted) setState(() => _passwordError = S.passwordShort(min));
+        return;
+      }
       await addProfile(
         ref,
         name: name,
         avatar: _avatar,
         isParent: _parent,
         ageGroup: _parent ? AgeGroup.adult : _age,
+        password: password.isEmpty ? null : password,
       );
     }
     if (mounted) Navigator.of(context).pop(true);
@@ -290,6 +306,14 @@ class _ProfileEditorState extends ConsumerState<_ProfileEditor> {
             value: _parent,
             onChanged: (v) => setState(() => _parent = v),
           ),
+          if (widget.edit == null)
+            PasswordField(
+              controller: _password,
+              label: !_parent && _age == AgeGroup.little ? S.passwordOptional : S.password,
+              helper: S.passwordNewHint(ref.watch(familyConfigProvider).value?.passwordMinLength ?? 4),
+              error: _passwordError,
+              onChanged: (_) => setState(() => _passwordError = null),
+            ),
           FilledButton(onPressed: _save, child: const Text(S.save)),
           if (widget.allowHide && widget.edit != null)
             TextButton.icon(
@@ -357,8 +381,7 @@ class ProfileButton extends ConsumerWidget {
         child: ActionChip(
           avatar: ProfileAvatar(p.avatar, size: 24),
           label: Text(p.name),
-          onPressed: () =>
-              Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const ProfilePickerScreen())),
+          onPressed: () => openProfilePicker(context, ref),
         ),
       ),
     );
