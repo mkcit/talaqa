@@ -3,58 +3,58 @@
  "packs": {
   "a1": {
    "files": 1954,
-   "bytes": 36936056,
-   "version": "562d8e79e2d7"
+   "bytes": 36950744,
+   "version": "ae5cfba8a005"
   },
   "a2_1": {
    "files": 2004,
-   "bytes": 41601936,
-   "version": "81d8ffbba8fc"
+   "bytes": 41603952,
+   "version": "6231648df815"
   },
   "a2_2": {
    "files": 1962,
-   "bytes": 39570408,
-   "version": "2930bdd85283"
+   "bytes": 39572136,
+   "version": "2fd4759fd717"
   },
   "b1_1": {
    "files": 1958,
-   "bytes": 46945864,
-   "version": "e14957255728"
+   "bytes": 46946728,
+   "version": "ddc4bc693b07"
   },
   "b1_2": {
    "files": 2084,
-   "bytes": 48544192,
-   "version": "fb78d7b29528"
+   "bytes": 48546352,
+   "version": "74109b354098"
   },
   "b2_1": {
    "files": 1976,
-   "bytes": 50552416,
-   "version": "8208979763d4"
+   "bytes": 50550688,
+   "version": "a82216ccdf30"
   },
   "b2_2": {
    "files": 2156,
-   "bytes": 57749248,
-   "version": "12a732e86fc8"
+   "bytes": 57745216,
+   "version": "134c3587b16c"
   },
   "c1_1": {
    "files": 2174,
-   "bytes": 63598744,
-   "version": "968a1997a430"
+   "bytes": 63600472,
+   "version": "5f22eefb037d"
   },
   "c1_2": {
    "files": 2318,
-   "bytes": 64975816,
-   "version": "248911269c51"
+   "bytes": 64977112,
+   "version": "437d837fa603"
   },
   "kids": {
    "files": 870,
-   "bytes": 8707944,
-   "version": "cde7bf25bf8f"
+   "bytes": 8709672,
+   "version": "0bff94d7b355"
   },
   "pre_a1": {
    "files": 1828,
-   "bytes": 28464176,
-   "version": "86f818f7a788"
+   "bytes": 28458704,
+   "version": "92fecf04c3f1"
   }
  },
  "items": {
@@ -979,8 +979,8 @@
    "slow": "a1.u03/172c32f332c891b8.mp3"
   },
   "Adam|Ha!": {
-   "normal": "b2_2.u08/c9a43c35d0f26eb0.mp3",
-   "slow": "b2_2.u08/07a37f9537979632.mp3"
+   "normal": "b2_2.u08/2025bcb374b37282.mp3",
+   "slow": "b2_2.u08/eccc9bfd9b4bde46.mp3"
   },
   "Adam|Have you ever thought about a career change?": {
    "normal": "b1_1.u02/ebf4e6b81973bcf9.mp3",
@@ -1515,8 +1515,8 @@
    "slow": "b1_2.u05/b1f0b93c82250893.mp3"
   },
   "Adam|No.": {
-   "normal": "b2_2.u06/9be52c00f7473de5.mp3",
-   "slow": "b2_2.u06/18a2239123b6508e.mp3"
+   "normal": "b2_2.u06/3643aad7dc6692f3.mp3",
+   "slow": "b2_2.u06/3a55c4f5914fd151.mp3"
   },
   "Adam|Normal, like calculators.": {
    "normal": "b2_1.u03/bba3473470fc27fe.mp3",
@@ -1587,8 +1587,8 @@
    "slow": "b1_2.u03/45f37b7f4b50531d.mp3"
   },
   "Adam|Six.": {
-   "normal": "c1_1.u07/425246e757520812.mp3",
-   "slow": "c1_1.u07/70befc4331cdcf49.mp3"
+   "normal": "c1_1.u07/79030509b4a9b0b9.mp3",
+   "slow": "c1_1.u07/abd2e5bbd3e95898.mp3"
   },
   "Adam|So it might be better to put your question first next time, and keep the friendly part short.": {
    "normal": "b2_2.u08/4e230dfc46481144.mp3",
@@ -1859,8 +1859,8 @@
    "slow": "a1.u07/69b600779db2e9e5.mp3"
   },
   "Adam|Wow, five!": {
-   "normal": "a2_1.u04/fd74e1620ec1029f.mp3",
-   "slow": "a2_1.u04/2451a5a6b975d0fc.mp3"
+   "normal": "a2_1.u04/6debecfd55d5e34e.mp3",
+   "slow": "a2_1.u04/b6e5932099c23ffd.mp3"
   },
   "Adam|Yes, please!": {
    "normal": "a1.u03/becfcddef9855d80.mp3",
@@ -2115,12 +2115,12 @@
    "slow": "c1_1.u05/ed4245dd209c0ecf.mp3"
   },
   "Ahmad, can you start?": {
-   "normal": "a2_1.u01/3f3f7e9b093cc132.mp3",
-   "slow": "a2_1.u01/daa7af1eef509f15.mp3"
+   "normal": "a2_1.u01/8e499b5b001a8822.mp3",
+   "slow": "a2_1.u01/74ff05bdf379ad6b.mp3"
   },
   "Ahmad, why?": {
-   "normal": "b2_2.u06/6201dcaecdfdb9c1.mp3",
-   "slow": "b2_2.u06/a45927ad596a4533.mp3"
+   "normal": "b2_2.u06/a36b3e8dd6178973.mp3",
+   "slow": "b2_2.u06/f4d88ac2384a3bb9.mp3"
   },
   "Ahmad|A big family!": {
    "normal": "pre_a1.u02/d98fc4de5f04c9a6.mp3",
@@ -2287,8 +2287,8 @@
    "slow": "a2_1.u06/e8e52a415a1b2102.mp3"
   },
   "Ahmad|I'm Ahmad.": {
-   "normal": "pre_a1.u02/97b868b530d1d898.mp3",
-   "slow": "pre_a1.u02/53f48a81f87b9b69.mp3"
+   "normal": "pre_a1.u02/6ba2697da4ffbfcf.mp3",
+   "slow": "pre_a1.u02/451c05e8e9c79feb.mp3"
   },
   "Ahmad|I'm a university student, and on weekdays I'm always in a hurry.": {
    "normal": "a2_1.u04/acfc23d1e0cf42ac.mp3",
@@ -2363,8 +2363,8 @@
    "slow": "b2_1.u06/c50ce79abd1ba1ca.mp3"
   },
   "Ahmad|My name is Ahmad.": {
-   "normal": "a2_1.u01/2a4fd3802d148955.mp3",
-   "slow": "a2_1.u01/1806794acbfee48e.mp3"
+   "normal": "a2_1.u01/c2b44afbfeb9af25.mp3",
+   "slow": "a2_1.u01/99ea724b1740f742.mp3"
   },
   "Ahmad|My phone number is 059 214 7836.": {
    "normal": "pre_a1.u02/3bef94708ef90cba.mp3",
@@ -3779,8 +3779,8 @@
    "slow": "pre_a1.u03/1be91e9c97de3039.mp3"
   },
   "Are you married, Sami? Yes, I am. This is my wife. Her name is Lina. Do you have children? Yes. These are my children. This is my son, Ali, and this is my daughter, Sara. How old is your son? He's six. And my daughter is four. Where do your parents live? They live in Gaza, with my grandmother. That's nice. I have a small family: my husband and me.": {
-   "normal": "pre_a1.u03/c893190a911bd9b8.mp3",
-   "slow": "pre_a1.u03/73c203da3de77eaa.mp3"
+   "normal": "pre_a1.u03/26d97fe5b8617043.mp3",
+   "slow": "pre_a1.u03/e4a8e824ebf8b69a.mp3"
   },
   "Are you married?": {
    "normal": "pre_a1.u03/ca4add611d42181d.mp3",
@@ -4975,8 +4975,8 @@
    "slow": "b1_2.u04/fcf3936b5095899c.mp3"
   },
   "By the way, did you hear about the accident on Salah al-Din Street? No! Was anyone hurt? According to the radio, a bus hit a car at the traffic lights. Luckily, nobody was hurt. Thank God. When did it happen? If I remember correctly, at about eight this morning. The road was closed for two hours. That's why my husband was late! He told me that there was a lot of traffic, but he didn't know why. And word has it that they're going to put new traffic lights there. Sorry, who said that? The driver I spoke to. But it might not be true. New traffic lights? I'll believe it when I see it!": {
-   "normal": "b1_2.u04/4fc4e2d754e6096a.mp3",
-   "slow": "b1_2.u04/beaa37a97abdd898.mp3"
+   "normal": "b1_2.u04/4769629a3f0635c8.mp3",
+   "slow": "b1_2.u04/b51ce85c0cce168e.mp3"
   },
   "By then, AI will have changed every office.": {
    "normal": "b2_1.u02/273d4ee20a6123f6.mp3",
@@ -5023,8 +5023,8 @@
    "slow": "c1_2.u01/a8127e22ba1a6f25.mp3"
   },
   "Can I ask you something, between you and me? In the meeting, when Karim said, \"Some of us managed to finish our reports on time,\" was that a dig at me? Honestly? Yes, I think it was. But I wouldn't take it too seriously. I didn't catch the irony at first. I thought he was just giving information. With Karim, you have to take everything with a pinch of salt. Half of what he says is tongue in cheek. Well, I'm not going to beat about the bush. I'll talk to him. How can I put this delicately? Karim doesn't take criticism well, if you know what I mean. What are you getting at? Just that if you go in angry, it'll get worse. Start with a joke. Something like, \"I hear some of us finish our reports on time. Could you teach me your secret?\" Ha! That's one way of putting it. So I use his irony against him. Exactly. And then you can talk seriously. Calling his comment 'unhelpful' would be an understatement, but you'll get further with a smile.": {
-   "normal": "c1_2.u01/00e74c5d77212f3c.mp3",
-   "slow": "c1_2.u01/1f5381328806eefc.mp3"
+   "normal": "c1_2.u01/d1b74138e1200a08.mp3",
+   "slow": "c1_2.u01/b7a8ce9480787a0a.mp3"
   },
   "Can I change it?": {
    "normal": "a1.u04/446482e99fefb74c.mp3",
@@ -5275,8 +5275,8 @@
    "slow": "c1_2.u03/12769204267b6651.mp3"
   },
   "Can you read this email before I send it? It's to the electricity company. \"I've been waiting for three weeks. Fix my meter now or I'll go to the newspapers.\" Hmm. You might want to tone it down a bit. But I'm furious! I know, and you have every right to be. But angry emails usually go to the bottom of the pile. Let me rephrase that more formally: \"Further to my call on 3 May, I am writing to request urgent repair of my electricity meter. I would be grateful if you could confirm a date for the visit by Friday.\" It sounds so polite. Won't they ignore it? Polite isn't weak. Add a clear consequence, but calmly: \"If I do not receive a reply by then, I will have no choice but to contact the regulatory authority.\" That's stronger than the newspapers, actually. Exactly. Formal language can be very firm. Thanks a million. I'll send it now. No worries. And send me a quick note when they reply.": {
-   "normal": "c1_2.u03/5fcfeb6be4705785.mp3",
-   "slow": "c1_2.u03/6fa6817d2af85d7f.mp3"
+   "normal": "c1_2.u03/9cfbe26a8c63a4e2.mp3",
+   "slow": "c1_2.u03/4fd7ba981230eb77.mp3"
   },
   "Can you recall three facts from it?": {
    "normal": "b2_2.u01/b154412fa74495fa.mp3",
@@ -6087,8 +6087,8 @@
    "slow": "b1_2.u04/d5cf0f9dab70dea6.mp3"
   },
   "Did you hear about the exams? No. What happened? Apparently, they've been moved. It was announced that the exams were delayed by two weeks. Are you sure? Where did you hear that? Dr Hassan said that the new dates were on the website. And Lina told me that she saw them this morning. What did he say exactly? He said that the main hall was closed for repairs. He didn't say why it's taking so long. Two more weeks to study! That's great news! For you, maybe. I booked a trip for after the exams. What a shame. Anyway, check the website. Keep me posted!": {
-   "normal": "b1_2.u04/40dc63f014403fa9.mp3",
-   "slow": "b1_2.u04/6ef6568ec56edaf4.mp3"
+   "normal": "b1_2.u04/38b5defb1688dc76.mp3",
+   "slow": "b1_2.u04/1802c8d02d3a12be.mp3"
   },
   "Did you hear about the fire in the market?": {
    "normal": "b1_2.u04/1ab7363975fce593.mp3",
@@ -6099,8 +6099,8 @@
    "slow": "b2_2.u04/9c1156589ef06ade.mp3"
   },
   "Did you know that many great discoveries happened by accident? Like what? Penicillin, for example. In 1928, Alexander Fleming went on holiday and left some dishes of bacteria in his lab. When he came back, he noticed a mould that had killed the bacteria around it. It turns out that the mould was producing a natural medicine. It was a breakthrough that has saved millions of lives. Wow. But I find that hard to believe. He just got lucky? Not exactly. It is believed that many scientists had seen something similar before, but Fleming was curious enough to ask why. Where was I? Oh yes, so the lesson is that luck helps only people who pay attention. That reminds me of an article I read. It said people who drink coffee live longer. Where does that come from? Remember, correlation isn't causation. Maybe coffee drinkers are just richer or more active. As far as we know, it hasn't been proven yet.": {
-   "normal": "b2_2.u04/3ab4ef752454e10a.mp3",
-   "slow": "b2_2.u04/f507bf69f80a0656.mp3"
+   "normal": "b2_2.u04/72d1ee39e6a229dc.mp3",
+   "slow": "b2_2.u04/ef079a50781c1e5c.mp3"
   },
   "Did you meet halfway?": {
    "normal": "b2_1.u08/a014c2ba3d9cf01c.mp3",
@@ -6111,8 +6111,8 @@
    "slow": "b2_1.u05/991df1676cdff134.mp3"
   },
   "Did you see the video about the bakery? It went viral last night. Yes. According to the post, they sold old bread. But who's behind it? It's an anonymous account. It is said to be from a customer. Take it with a pinch of salt. The headline is misleading. This morning the owner denied that the bread was old, and he admitted that one batch had burned. So the video was taken out of context? Correct me if I'm wrong, but the video doesn't show the date either. That doesn't add up. Hmm. I shared it already. What struck me was how fast people believed it. Always check the facts first.": {
-   "normal": "b2_1.u05/f5933dfebc0e83d5.mp3",
-   "slow": "b2_1.u05/2f40317ab4d8113b.mp3"
+   "normal": "b2_1.u05/7a0350c63ba92f38.mp3",
+   "slow": "b2_1.u05/79339cc1d3255e8c.mp3"
   },
   "Did you sleep well last night?": {
    "normal": "a2_2.u01/553272a1b155958e.mp3",
@@ -7155,8 +7155,8 @@
    "slow": "a1.u04/f7a3002cc419eff8.mp3"
   },
   "Eighty?": {
-   "normal": "a1.u04/fade02b431cbc520.mp3",
-   "slow": "a1.u04/24a13eacaf524bca.mp3"
+   "normal": "a1.u04/08a5c82a8759914a.mp3",
+   "slow": "a1.u04/cb167185a3a7d946.mp3"
   },
   "Eighty? Can you make it cheaper?": {
    "normal": "a1.u04/c5eff2c7a447a752.mp3",
@@ -7779,8 +7779,8 @@
    "slow": "pre_a1.u02/580d70f5c0310747.mp3"
   },
   "Fix my meter now or I'll go to the newspapers.\" Hmm.": {
-   "normal": "c1_2.u03/250d257065089a63.mp3",
-   "slow": "c1_2.u03/5c246963d5c64599.mp3"
+   "normal": "c1_2.u03/e1255accc12f94b9.mp3",
+   "slow": "c1_2.u03/6487bd5386832a03.mp3"
   },
   "Flexibility is important. I couldn't agree more.": {
    "normal": "b2_1.u01/1186c2c91ccf71ad.mp3",
@@ -8251,8 +8251,8 @@
    "slow": "b1_1.u04/5c9414b2acf380f5.mp3"
   },
   "Good evening, everyone. Today we're going to talk about ourselves. Ahmad, can you start? OK. Let me think... My name is Ahmad. I'm married with three children. I work as a driver. Thank you, Ahmad. What do you like doing? In my free time, I play football with my friends. I really like cooking too, but I'm not very good at it! Ha! Me neither. And why are you here? I'm learning English because I want a better job. Great. Now, this is my friend Huda. She's new in our class. Hello, everyone. I'm a student at the university. I have two brothers and one sister. Sorry, I didn't catch your name. It's Huda. How do you spell that? H-U-D-A. What about your family, Huda? Does your family speak English at home? Could you say that again, please? Of course. Does your family speak English at home? Not really. But my father speaks it at work. He works in a hotel. Really? That's interesting.": {
-   "normal": "a2_1.u01/70f80f11c4b0b0ab.mp3",
-   "slow": "a2_1.u01/1a871046499adee9.mp3"
+   "normal": "a2_1.u01/6bebcc42dc485794.mp3",
+   "slow": "a2_1.u01/f9e925b019c67ecb.mp3"
   },
   "Good evening.": {
    "normal": "a1.u03/8b7c2d617c554c94.mp3",
@@ -8271,8 +8271,8 @@
    "slow": "a1.u03/4119315e04327d60.mp3"
   },
   "Good evening. Are you ready to order? Not yet. What do you recommend? The fish is very fresh today. And the mixed grill is popular. I'm not a big fan of fish. I'll have the mixed grill, please. I'd rather have something light. I'll have the lentil soup and a salad. Would you like something to drink? Just water, please. I'm trying to drink less juice. (Later) Would you like some dessert? No, thank you. I'm full. Could we have the bill, please?": {
-   "normal": "a2_1.u05/7237cbc19a9295dc.mp3",
-   "slow": "a2_1.u05/a249dc2e94f674bf.mp3"
+   "normal": "a2_1.u05/2c4c68147f6355af.mp3",
+   "slow": "a2_1.u05/795218dca21b96aa.mp3"
   },
   "Good evening. Here is the local news. A new water station was opened in Nuseirat this morning. According to the municipality, it will give clean drinking water to about twenty thousand people. The project was paid for by local businesses and an international organisation. The mayor said that the station was just the beginning. He told reporters that two more stations would be built before the summer. However, some residents we spoke to were not so sure. One man told us that the same promise was made last year. \"I'll believe it when I see it,\" he said. In other news, the main road near the hospital was closed for three hours after a lorry lost part of its load. Nobody was hurt, but drivers were asked to use the coast road. Police said that the road was open again by midday. And finally, students at Al-Amal School won first prize in a national science competition. Their teacher said that she was very proud. That's all for tonight.": {
    "normal": "b1_2.u04/3fb841d2a56e9fcc.mp3",
@@ -8331,8 +8331,8 @@
    "slow": "pre_a1.u01/2cc14198c7182144.mp3"
   },
   "Good morning! Let me introduce myself. My name is Sami. I live in the building across the street. Oh, hello! Nice to meet you. I'm Lina. Nice to meet you too. Where are you from, Lina? I'm from Nablus, but I live in Gaza now. How about you? I'm originally from Rafah. What do you do? I work as a nurse at the hospital. And you? I'm a teacher. I teach maths at a school in this street. Do you live near here? Yes, just around the corner. Me too! So we're neighbours. Great! Sorry, my bus is here. It was nice talking to you. You too. See you later! See you! Have a nice day.": {
-   "normal": "a2_1.u01/eaf6572d43395449.mp3",
-   "slow": "a2_1.u01/9e5a02029c903d46.mp3"
+   "normal": "a2_1.u01/10681b044d089fe3.mp3",
+   "slow": "a2_1.u01/569950a0a2fedece.mp3"
   },
   "Good morning! Lovely day, isn't it?": {
    "normal": "a2_2.u04/4f4b47616e162eb2.mp3",
@@ -8391,8 +8391,8 @@
    "slow": "pre_a1.u08/cd405777d65d776d.mp3"
   },
   "Good morning. Can I help you? Yes, please. Do you have tomatoes? Yes, they're over there. How much are they? Five shekels a kilo. That's cheap! A kilo of tomatoes, please, and a bottle of water. Here you are. Anything else? No, that's all. How much is it? Seven shekels. Here you are. Thank you very much. Have a nice day!": {
-   "normal": "pre_a1.u08/51cd8cd943807c74.mp3",
-   "slow": "pre_a1.u08/6d0878eb241fc999.mp3"
+   "normal": "pre_a1.u08/b38cf859a8766faa.mp3",
+   "slow": "pre_a1.u08/406712d7bd894f5a.mp3"
   },
   "Good morning. I'd like to see a doctor.": {
    "normal": "a1.u08/27126e1eae47272e.mp3",
@@ -8723,12 +8723,12 @@
    "slow": "a2_1.u01/f712453aa5fae3c4.mp3"
   },
   "Ha!": {
-   "normal": "a2_1.u01/a04e149d097947c1.mp3",
-   "slow": "a2_1.u01/1076605bacd74d8a.mp3"
+   "normal": "a2_1.u01/adc69a0658194d8d.mp3",
+   "slow": "a2_1.u01/b1f77aae9ab5d8dd.mp3"
   },
   "Ha.": {
-   "normal": "b2_2.u07/624e2af02571394e.mp3",
-   "slow": "b2_2.u07/0df2b9c306b5bc2b.mp3"
+   "normal": "b2_2.u07/059515d35aecd278.mp3",
+   "slow": "b2_2.u07/91f6207d6ad5e8ca.mp3"
   },
   "Habits free the brain for more important things.": {
    "normal": "c1_2.u06/ebeed895d5bba760.mp3",
@@ -8923,16 +8923,16 @@
    "slow": "pre_a1.u03/a454812672ba469c.mp3"
   },
   "Hassan|Hi Rana.": {
-   "normal": "a1.u01/0fd611780e2962ee.mp3",
-   "slow": "a1.u01/1fba64c0e87be2dc.mp3"
+   "normal": "a1.u01/c1cd79d690f65d45.mp3",
+   "slow": "a1.u01/875a4ca98a015e64.mp3"
   },
   "Hassan|His name is Ahmad.": {
-   "normal": "pre_a1.u03/1a5a8b170fb3c445.mp3",
-   "slow": "pre_a1.u03/610b925b675ba81f.mp3"
+   "normal": "pre_a1.u03/c727e9ba7d20e90a.mp3",
+   "slow": "pre_a1.u03/188d9c083d2c5732.mp3"
   },
   "Hassan|Hmm, it's too big.": {
-   "normal": "a1.u04/86b683e313c44777.mp3",
-   "slow": "a1.u04/3a951faf2a983f52.mp3"
+   "normal": "a1.u04/8e1413ab6cc19064.mp3",
+   "slow": "a1.u04/bdf36fb63f6b3655.mp3"
   },
   "Hassan|How much is it?": {
    "normal": "a1.u04/d822e248e5449e1b.mp3",
@@ -9155,8 +9155,8 @@
    "slow": "pre_a1.u08/cf219df0b35a0de6.mp3"
   },
   "Hassan|That's cheap!": {
-   "normal": "pre_a1.u08/8a7a8f802af54ca1.mp3",
-   "slow": "pre_a1.u08/ad56fc1dcd29cd81.mp3"
+   "normal": "pre_a1.u08/d9ec7e236b865ef7.mp3",
+   "slow": "pre_a1.u08/d3e0628b656e368c.mp3"
   },
   "Hassan|That's early!": {
    "normal": "a1.u01/878658389de12ed9.mp3",
@@ -9815,8 +9815,8 @@
    "slow": "a2_2.u03/a3ec0b2519e4eaa4.mp3"
   },
   "He's six.": {
-   "normal": "pre_a1.u03/777d8de74f56964a.mp3",
-   "slow": "pre_a1.u03/582c6de96fc6624b.mp3"
+   "normal": "pre_a1.u03/098a7c9c9373c066.mp3",
+   "slow": "pre_a1.u03/839811d8faa53e3d.mp3"
   },
   "He's slow.": {
    "normal": "b1_2.u02/d6c4ddcd9273c274.mp3",
@@ -9983,8 +9983,8 @@
    "slow": "pre_a1.u01/ccc29d09732224d7.mp3"
   },
   "Hello! Can I help you? I'm looking for a bag for my son. What about this one? It's blue. Can I see it? ... It's small. Do you have a bigger one? Sorry, we don't have a bigger blue one. There's this black one. How much is it? It's sixty shekels. That's expensive. Hmm ... OK, I'll take it. Can I pay by card? Sorry, cash, please. OK. Here you are. Thank you. Here's your change.": {
-   "normal": "pre_a1.u08/a71d93c2e3458a97.mp3",
-   "slow": "pre_a1.u08/6716b6754f656f67.mp3"
+   "normal": "pre_a1.u08/a97397b5ac252c3e.mp3",
+   "slow": "pre_a1.u08/138f8227bf162b53.mp3"
   },
   "Hello! Good morning. My name is Rana. R-A-N-A. I'm from Gaza. I'm thirty years old. I'm new in the English class. Nice to meet you! I don't understand a lot of English. Slowly, please. Again, please. This is my friend, Huda. She is new too. Thank you, and see you tomorrow. Goodbye!": {
    "normal": "pre_a1.u01/6dee4744cb191cdc.mp3",
@@ -10039,8 +10039,8 @@
    "slow": "a2_2.u07/944ac06591e72350.mp3"
   },
   "Hello, this is Ahmad. Is Mona there?": {
-   "normal": "a2_2.u07/fb2c1d885738a452.mp3",
-   "slow": "a2_2.u07/bb4bdd2d18cf363a.mp3"
+   "normal": "a2_2.u07/25bfcd83e4cd8964.mp3",
+   "slow": "a2_2.u07/04d92c72ff5e083c.mp3"
   },
   "Hello, this is Omar Hassan.": {
    "normal": "a2_2.u07/a94527616ee64721.mp3",
@@ -10067,12 +10067,12 @@
    "slow": "a1.u04/2a1f1b46367063fd.mp3"
   },
   "Hello. Can I help you? Yes, I'm looking for a winter jacket for my son. What size is he? He's ten. Do you have this one in blue? Yes, here you are. It's sixty shekels. Can he try it on? ... Hmm, it's too big. Have you got a smaller one? Here. This one is smaller, and it's cheaper than the other one: fifty shekels. It fits! It really suits you, Rami. Is there a discount if I take two? Two for ninety. That's a good deal. OK, I'll take them. Can I pay by card?": {
-   "normal": "a2_1.u06/2fbfd213dfed1e22.mp3",
-   "slow": "a2_1.u06/930e8276568b9b72.mp3"
+   "normal": "a2_1.u06/841088cdabe46a9f.mp3",
+   "slow": "a2_1.u06/5b662d8a036b1651.mp3"
   },
   "Hello. Can I help you? Yes, I'm looking for a winter jacket. What size are you? Medium, I think. Can I try this one on? Of course. Hmm, it's too big. Do you have it in medium? And do you have it in blue? Here's a medium in blue. Yes, it fits well. How much is it? It's a hundred and twenty shekels. That's more expensive than the black one. Yes, but it's good quality. OK, I'll take it. Where can I pay? Over there. You can pay by card or cash.": {
-   "normal": "a1.u04/198506ffca4dd77d.mp3",
-   "slow": "a1.u04/5ac1959c18afd79b.mp3"
+   "normal": "a1.u04/a6c8252da6fc8730.mp3",
+   "slow": "a1.u04/385f67cabb9abd12.mp3"
   },
   "Hello. Can I help you? Yes, please. Do you have anything for a cough? My son has had a cough for three days. How old is he? He's seven. Are you allergic to anything? I mean, is he? No, he isn't. OK, this syrup is good. Look, it says here: Take this twice a day, after meals. Sorry, how often should he take it? Twice a day. Five millilitres each time. That's one small spoon. Thank you. You're welcome. And for your son: get well soon!": {
    "normal": "a2_2.u03/dee0cfe14c42e26d.mp3",
@@ -10283,12 +10283,12 @@
    "slow": "pre_a1.u02/4194074c3f92644e.mp3"
   },
   "Hi Rana.": {
-   "normal": "a1.u01/0fd611780e2962ee.mp3",
-   "slow": "a1.u01/1fba64c0e87be2dc.mp3"
+   "normal": "a1.u01/c1cd79d690f65d45.mp3",
+   "slow": "a1.u01/875a4ca98a015e64.mp3"
   },
   "Hi Rana. What time do you get up? I get up at five thirty. I usually pray, and then I have breakfast. Five thirty? That's early! Yes. I go to work at seven. It takes twenty minutes by bus. What time do you start work? I start work at seven thirty, and I finish work at one. After that, I have lunch with my children. And in the evening? In the evening, I sometimes cook, and I go to bed at ten. What about you? I get up at seven. I never have breakfast! I go to work on foot. Really? Every day? Yes, every day. I'm very busy.": {
-   "normal": "a1.u01/50c7317ebe696a0d.mp3",
-   "slow": "a1.u01/131a2dc78d69b0df.mp3"
+   "normal": "a1.u01/aea6e487ce21234e.mp3",
+   "slow": "a1.u01/862e1d46a916002e.mp3"
   },
   "Hi Sara, how are you?": {
    "normal": "pre_a1.u01/e9f6410bf5bab2be.mp3",
@@ -10311,8 +10311,8 @@
    "slow": "a2_2.u01/2daf24227e318ade.mp3"
   },
   "Hi! I'm Ahmad. I'm forty years old. I have two children. My son is ten, and my daughter is six. I have three brothers and one sister. A big family! My birthday is in May. My phone number is 059 214 7836. I repeat: 059 214 7836. Thank you!": {
-   "normal": "pre_a1.u02/31296a1e92d72beb.mp3",
-   "slow": "pre_a1.u02/643c0e00af4d2421.mp3"
+   "normal": "pre_a1.u02/abab375301cbac4d.mp3",
+   "slow": "pre_a1.u02/f680655f89662e41.mp3"
   },
   "Hi, Huda.": {
    "normal": "a2_2.u05/b4acd026c92be1f4.mp3",
@@ -10423,8 +10423,8 @@
    "slow": "pre_a1.u03/3d4e073f0f670b1e.mp3"
   },
   "His name is Ahmad.": {
-   "normal": "pre_a1.u03/1a5a8b170fb3c445.mp3",
-   "slow": "pre_a1.u03/610b925b675ba81f.mp3"
+   "normal": "pre_a1.u03/c727e9ba7d20e90a.mp3",
+   "slow": "pre_a1.u03/188d9c083d2c5732.mp3"
   },
   "His name is Ali.": {
    "normal": "pre_a1.u03/d46ff53462c3a125.mp3",
@@ -10475,24 +10475,24 @@
    "slow": "b2_1.u02/3e67b73e1c07e2ce.mp3"
   },
   "Hmm ...": {
-   "normal": "pre_a1.u08/64bc502ff0e8fac8.mp3",
-   "slow": "pre_a1.u08/5d49aef9d76b9895.mp3"
+   "normal": "pre_a1.u08/146d9b6dfbf44a45.mp3",
+   "slow": "pre_a1.u08/72584165ab02b20d.mp3"
   },
   "Hmm, I'm not so sure about that.": {
-   "normal": "b1_1.u06/0c3f6688b4f153e1.mp3",
-   "slow": "b1_1.u06/a8f3a2bcef495b88.mp3"
+   "normal": "b1_1.u06/d9d46dfbc4d607ba.mp3",
+   "slow": "b1_1.u06/6a691e235b874b40.mp3"
   },
   "Hmm, I'm not sure that's quite right.": {
-   "normal": "b2_2.u08/1aaab3e074852120.mp3",
-   "slow": "b2_2.u08/5f76be3f4ec54cc8.mp3"
+   "normal": "b2_2.u08/3a0b224c8c2b30ac.mp3",
+   "slow": "b2_2.u08/7e00e0e09b52f75f.mp3"
   },
   "Hmm, it's too big.": {
-   "normal": "a1.u04/86b683e313c44777.mp3",
-   "slow": "a1.u04/3a951faf2a983f52.mp3"
+   "normal": "a1.u04/8e1413ab6cc19064.mp3",
+   "slow": "a1.u04/bdf36fb63f6b3655.mp3"
   },
   "Hmm.": {
-   "normal": "a1.u04/07be409aca2718cf.mp3",
-   "slow": "a1.u04/0ce2dde0017e22f9.mp3"
+   "normal": "a1.u04/3141af6697bcabf9.mp3",
+   "slow": "a1.u04/3ef32abd366fb03a.mp3"
   },
   "Hold on a moment.": {
    "normal": "a2_2.u07/50cd2d4e4aeb9bf5.mp3",
@@ -10571,8 +10571,8 @@
    "slow": "c1_1.u01/6024f0e4e4b2a4d8.mp3"
   },
   "Host|Ahmad, why?": {
-   "normal": "b2_2.u06/6201dcaecdfdb9c1.mp3",
-   "slow": "b2_2.u06/a45927ad596a4533.mp3"
+   "normal": "b2_2.u06/a36b3e8dd6178973.mp3",
+   "slow": "b2_2.u06/f4d88ac2384a3bb9.mp3"
   },
   "Host|And Rami asked a very good question: \"What if we did these things on a normal day, too?\" That's a tough question.": {
    "normal": "b1_2.u08/fd6487ef68e2e9c2.mp3",
@@ -11135,8 +11135,8 @@
    "slow": "b1_2.u08/5216c385c0dad10a.mp3"
   },
   "Host|Then, if it still hasn't been sorted out, you can say, \"On Monday, Ahmad told me that a new one would arrive in three days.\" That's very hard to argue with.": {
-   "normal": "b1_2.u01/9526dc9b8dc4e2d7.mp3",
-   "slow": "b1_2.u01/71a6513abf734867.mp3"
+   "normal": "b1_2.u01/7495217a40706c2e.mp3",
+   "slow": "b1_2.u01/0517a4106604b7b9.mp3"
   },
   "Host|There are no dramatic images of explosions or crowds.": {
    "normal": "c1_1.u07/d5e1f060e69643b3.mp3",
@@ -11447,8 +11447,8 @@
    "slow": "b2_1.u06/eec7b7fa79d7e9f8.mp3"
   },
   "How are you getting by with these prices? It's hard. The cost of living has risen sharply. Roughly speaking, food is now half of our budget. What does that mean in practice? Let me give you an example. A sack of flour costs twice as much as it did last year, and the price of cooking gas has doubled. But salaries have stayed the same. So how do you make ends meet? We've cut back on meat and we're on a tight budget. I still try to put a little money aside, even fifty shekels. It all adds up. The more prices rise, the less people buy, and then shops close. It's a vicious circle.": {
-   "normal": "b2_1.u06/0244a618bd94c126.mp3",
-   "slow": "b2_1.u06/919be40ea616ab95.mp3"
+   "normal": "b2_1.u06/a1bfc15758a92f14.mp3",
+   "slow": "b2_1.u06/08f89b3360fc11b2.mp3"
   },
   "How are you today?": {
    "normal": "pre_a1.u01/5e280cccf79669db.mp3",
@@ -12143,8 +12143,8 @@
    "slow": "a1.u04/7635745c06621d1e.mp3"
   },
   "How much are these sandals? Eighty shekels. Eighty? That's a lot. Is there a discount? They're very good quality. Can you make it cheaper? What about sixty? Sixty is too low. Seventy-five. That's my last price. Hmm. These ones are cheaper than those, but I prefer these. Seventy, for you. OK, deal. Can I change them if they're too small? Yes, within a week, with the receipt. Great. Thank you!": {
-   "normal": "a1.u04/9b68ff0950cfffe5.mp3",
-   "slow": "a1.u04/67ed5f10b0cb6659.mp3"
+   "normal": "a1.u04/431cbce63b327434.mp3",
+   "slow": "a1.u04/a64538c7974f13a7.mp3"
   },
   "How much are these shoes?": {
    "normal": "a1.u04/1f9f7d3e8f0c32e3.mp3",
@@ -12819,8 +12819,8 @@
    "slow": "a2_1.u01/f712453aa5fae3c4.mp3"
   },
   "Huda|Ha!": {
-   "normal": "b2_2.u05/5af54da8ce7bb4c5.mp3",
-   "slow": "b2_2.u05/0ddd31b4d3bd98a0.mp3"
+   "normal": "b2_2.u05/3d2ed7ec0b26b007.mp3",
+   "slow": "b2_2.u05/de237fef281fce17.mp3"
   },
   "Huda|Have you got a smaller one?": {
    "normal": "a2_1.u06/383d79c0072734e9.mp3",
@@ -12871,12 +12871,12 @@
    "slow": "a2_2.u01/6081f618e1107543.mp3"
   },
   "Huda|Hmm, it's too big.": {
-   "normal": "a2_1.u06/9acc2d67e669c4d4.mp3",
-   "slow": "a2_1.u06/3a672b2198476d58.mp3"
+   "normal": "a2_1.u06/cdcf5d3b9d4a0177.mp3",
+   "slow": "a2_1.u06/3932cf8229693250.mp3"
   },
   "Huda|Hmm.": {
-   "normal": "b2_1.u05/68636bd51757c5bf.mp3",
-   "slow": "b2_1.u05/678b94294e200748.mp3"
+   "normal": "b2_1.u05/d1d358ec067f61c0.mp3",
+   "slow": "b2_1.u05/da4ad9c844b5c979.mp3"
   },
   "Huda|How can I put it?": {
    "normal": "b1_1.u01/5162a474185d8f7b.mp3",
@@ -13255,8 +13255,8 @@
    "slow": "c1_1.u04/180f9c19d7f9ca34.mp3"
   },
   "Huda|No!": {
-   "normal": "b1_2.u04/2482ad16aaa40aea.mp3",
-   "slow": "b1_2.u04/3b28bb49b520c3ba.mp3"
+   "normal": "b1_2.u04/f463ad310e20aab0.mp3",
+   "slow": "b1_2.u04/e12d743cd8943448.mp3"
   },
   "Huda|No, he isn't.": {
    "normal": "a2_2.u03/c15aebbb4875f2e4.mp3",
@@ -13395,8 +13395,8 @@
    "slow": "a1.u02/cca227d6937c2338.mp3"
   },
   "Huda|Six.": {
-   "normal": "b1_2.u05/94ea98371b708fca.mp3",
-   "slow": "b1_2.u05/16f44eef84eaef28.mp3"
+   "normal": "b1_2.u05/b115ce93e4ba1d46.mp3",
+   "slow": "b1_2.u05/a2317b92d8700e31.mp3"
   },
   "Huda|Sleep more anyway.": {
    "normal": "c1_1.u03/17fbdfb242ffe6d7.mp3",
@@ -14563,8 +14563,8 @@
    "slow": "b2_2.u08/ca88d786ea02ec9a.mp3"
   },
   "I got an email from our new partner in the Netherlands. It just says, 'The report is late. Send it today.' No 'hello', nothing. I'm really upset. Don't take it personally. It's a cultural thing. Dutch people tend to be very direct. They get straight to the point. But here, we always start with small talk. Asking about family is considered polite. Exactly, and for them, that can feel like wasting time. I can see why you thought it was rude, but he probably just meant 'it's urgent'. That explains a lot! Last month, I wrote three paragraphs before the question, and he replied, 'What do you need exactly?' Ha! So it might be better to put your question first next time, and keep the friendly part short. And should I tell him that his emails sound cold? Perhaps you could do it gently, in a video call. The way I see it, nobody was wrong. You just need to be on the same page.": {
-   "normal": "b2_2.u08/fa20a11ea3c7081c.mp3",
-   "slow": "b2_2.u08/90188913d4a837f9.mp3"
+   "normal": "b2_2.u08/bc50b45c29c4749b.mp3",
+   "slow": "b2_2.u08/30072c05f26d5fd8.mp3"
   },
   "I got ill, and I had to stop for a month.": {
    "normal": "b2_2.u03/ad0255d8ec97610c.mp3",
@@ -15335,8 +15335,8 @@
    "slow": "b1_2.u08/eadd5ca031324546.mp3"
   },
   "I need your advice. My company wants to send me to Dubai for two years. The salary is double, but my wife doesn't want to move. If I were you, I'd talk to her again, calmly. What exactly is she worried about? Her parents are old, and she'd be far from them. I see your point, but two years isn't forever. Let me put it another way: would she be happy if you went alone? No! And I'd never go without them. Then I wouldn't accept it if I were you. Not now. Hypothetically, if they offered you a job here with a better salary, would you take it? Of course. Then ask for that. If I were in your shoes, I'd think twice before saying yes to Dubai.": {
-   "normal": "b1_2.u08/822cbc8896bd7a4a.mp3",
-   "slow": "b1_2.u08/4594f7b197eceae4.mp3"
+   "normal": "b1_2.u08/3727d5c2bbb43b84.mp3",
+   "slow": "b1_2.u08/3be6e2990f4fea15.mp3"
   },
   "I needed English for work. That's why I started this course.": {
    "normal": "b1_1.u02/2d10a7fa39b59599.mp3",
@@ -17047,12 +17047,12 @@
    "slow": "pre_a1.u02/cc063b25df09fbb3.mp3"
   },
   "I'm Ahmad.": {
-   "normal": "pre_a1.u02/97b868b530d1d898.mp3",
-   "slow": "pre_a1.u02/53f48a81f87b9b69.mp3"
+   "normal": "pre_a1.u02/6ba2697da4ffbfcf.mp3",
+   "slow": "pre_a1.u02/451c05e8e9c79feb.mp3"
   },
   "I'm Lina.": {
-   "normal": "a2_1.u01/d03b926e34029e4b.mp3",
-   "slow": "a2_1.u01/19c33864152c034b.mp3"
+   "normal": "a2_1.u01/a7eb8be21908b360.mp3",
+   "slow": "a2_1.u01/c61a8eb5db2caa94.mp3"
   },
   "I'm Mona.": {
    "normal": "pre_a1.u01/1078cc39365a6910.mp3",
@@ -17331,8 +17331,8 @@
    "slow": "a2_1.u05/ee011e9928fd5119.mp3"
   },
   "I'm full.": {
-   "normal": "a1.u03/575bea0017ff3836.mp3",
-   "slow": "a1.u03/219843d0166098e4.mp3"
+   "normal": "a1.u03/0d4c02a9fa73da15.mp3",
+   "slow": "a1.u03/e3de1fa43c0c8cd4.mp3"
   },
   "I'm glad I didn't fall out with him.": {
    "normal": "b2_1.u07/9c64a810f3a51a53.mp3",
@@ -18087,8 +18087,8 @@
    "slow": "b1_1.u05/0c986d612cebf9dc.mp3"
   },
   "I've always wanted to open a small bakery. Really? What's stopping you? Money, mostly. And I doubt my family will agree. They want me to stay in my job. Go for it! You can start step by step. What if you sell from home first? Hmm. I might try that. The reason I want to do it is that I love baking more than anything. Then you've got nothing to lose. Start next month! OK. I'm going to talk to my wife tonight. I'll probably start with bread and cakes. I'll be your first customer.": {
-   "normal": "b1_1.u05/576e4b9b001df0d7.mp3",
-   "slow": "b1_1.u05/cc9f98e0b95f74a6.mp3"
+   "normal": "b1_1.u05/b358f9e0060b6d03.mp3",
+   "slow": "b1_1.u05/0417527d642d513f.mp3"
   },
   "I've always wanted to write a book.": {
    "normal": "b1_1.u05/c145307c3748d279.mp3",
@@ -18243,8 +18243,8 @@
    "slow": "b2_2.u06/2664f082cc5bf886.mp3"
   },
   "I've got a moral dilemma. My best friend at work has been taking money from the office supplies budget. Not much, but every month. Oh no. Does anyone else know? No. If I tell the manager, he'll lose his job. If I say nothing, I'm part of it. It goes against my principles. That's tough. There's no right answer. Have you weighed the pros and cons? For a week. I'm not saying he's a bad person, but it's wrong. What would you have done if he had told you himself? I would have told him to give it back. Then do that now. Talk to him first. If he refuses, you'll have to decide. And if he gets angry? At least you'll have tried. I'd have done the same, honestly. Follow your heart, but give him a chance.": {
-   "normal": "b2_2.u06/c8a79af95e495b2e.mp3",
-   "slow": "b2_2.u06/c574a7f9517dd49c.mp3"
+   "normal": "b2_2.u06/e50b88c0c4c8722d.mp3",
+   "slow": "b2_2.u06/9c68af585d4a226b.mp3"
   },
   "I've got a sore throat.": {
    "normal": "a1.u08/52bbd9ae4a3b6937.mp3",
@@ -19031,8 +19031,8 @@
    "slow": "b1_2.u08/a9ba2b238d087717.mp3"
   },
   "Imagine you won a hundred thousand dollars tomorrow. What would you do? Wow. That's a tough question. The first thing I'd do is pay for my brother's university. That makes sense. And then? If I had more money left, I would open a small bakery. I've always wanted one. Would you stop working at the bank? It depends. I'd rather work for myself than for someone else. On the other hand, a bakery wouldn't be easy. What if it failed? I'd probably go back to the bank! And you? If I could choose, I'd travel for a year. It would be amazing. Are you serious? With a family? As long as they came with me!": {
-   "normal": "b1_2.u08/7f2ab3a56c6b05a5.mp3",
-   "slow": "b1_2.u08/79a5391031c5cfdb.mp3"
+   "normal": "b1_2.u08/f1a4c51d0ee48c01.mp3",
+   "slow": "b1_2.u08/6090376ea0104f66.mp3"
   },
   "Imagine your city in twenty years. Describe it.": {
    "normal": "b2_1.u04/57055788610b5777.mp3",
@@ -19699,8 +19699,8 @@
    "slow": "b2_2.u07/ab9b6c33c78b2083.mp3"
   },
   "Investor|Ha.": {
-   "normal": "b2_2.u07/624e2af02571394e.mp3",
-   "slow": "b2_2.u07/0df2b9c306b5bc2b.mp3"
+   "normal": "b2_2.u07/059515d35aecd278.mp3",
+   "slow": "b2_2.u07/91f6207d6ad5e8ca.mp3"
   },
   "Investor|Home food, local jobs and a good return?": {
    "normal": "b2_2.u07/171a3364344d45ce.mp3",
@@ -21983,8 +21983,8 @@
    "slow": "a2_1.u04/d1211c671225f424.mp3"
   },
   "It's hard.": {
-   "normal": "b2_1.u06/dcc03535a32a006d.mp3",
-   "slow": "b2_1.u06/c1a8d44016010494.mp3"
+   "normal": "b2_1.u06/f59ba07513c255a5.mp3",
+   "slow": "b2_1.u06/d391282d310eab43.mp3"
   },
   "It's hot today. You can say that again!": {
    "normal": "c1_2.u01/02239159ce35280c.mp3",
@@ -22963,8 +22963,8 @@
    "slow": "b2_1.u02/80ab9fb5884d957f.mp3"
   },
   "Karim|Ha!": {
-   "normal": "b2_2.u03/3d68a6db3ee70610.mp3",
-   "slow": "b2_2.u03/9d987490f095fa1f.mp3"
+   "normal": "b2_2.u03/61bb4c191af5c8f4.mp3",
+   "slow": "b2_2.u03/c92a292895139805.mp3"
   },
   "Karim|Half now, for the wedding, and the rest over a year.": {
    "normal": "c1_2.u02/0b7f074a1ad415c4.mp3",
@@ -23455,16 +23455,16 @@
    "slow": "c1_1.u04/5fec2dd05d538643.mp3"
   },
   "Karim|No!": {
-   "normal": "pre_a1.u04/6b1664fbabb5fb8a.mp3",
-   "slow": "pre_a1.u04/f924d8b4647bb2a5.mp3"
+   "normal": "pre_a1.u04/30afb51515c07da4.mp3",
+   "slow": "pre_a1.u04/ff1decd101c118e0.mp3"
   },
   "Karim|No, on Tuesday.": {
    "normal": "a2_2.u01/58ef306320d88470.mp3",
    "slow": "a2_2.u01/c5a99350d4497187.mp3"
   },
   "Karim|No.": {
-   "normal": "pre_a1.u04/fe607b958dde759e.mp3",
-   "slow": "pre_a1.u04/71e43301e2643f1d.mp3"
+   "normal": "pre_a1.u04/72bb450fd92edcf1.mp3",
+   "slow": "pre_a1.u04/446a415ddc366400.mp3"
   },
   "Karim|Not really.": {
    "normal": "b1_2.u07/84d4f91eb72e352c.mp3",
@@ -23487,8 +23487,8 @@
    "slow": "c1_2.u08/ca8efd2c781be890.mp3"
   },
   "Karim|Oh no!": {
-   "normal": "pre_a1.u04/4a2aea69ce6b06e6.mp3",
-   "slow": "pre_a1.u04/9cfad76118574eec.mp3"
+   "normal": "pre_a1.u04/0cf649cf1abc2b1b.mp3",
+   "slow": "pre_a1.u04/568bb019f1b7365a.mp3"
   },
   "Karim|On the ground, there was no alternative.": {
    "normal": "c1_2.u05/6278e183ead809a5.mp3",
@@ -23903,8 +23903,8 @@
    "slow": "kids.u13/d18850ab0dc5b97c.mp3"
   },
   "Kids|Eight apples.": {
-   "normal": "kids.u03/c2f285cdf4ce5335.mp3",
-   "slow": "kids.u03/397657d3847490f2.mp3"
+   "normal": "kids.u03/1e432e9629a6a1f5.mp3",
+   "slow": "kids.u03/4a5d92cbe7c78400.mp3"
   },
   "Kids|Five apples.": {
    "normal": "kids.u03/cbd0ef4cecae16b1.mp3",
@@ -25139,16 +25139,16 @@
    "slow": "kids.u10/022a2c06dd038df9.mp3"
   },
   "Kids|balloon": {
-   "normal": "kids.u10/72b9cddaa69d49cb.mp3",
-   "slow": "kids.u10/a41df4751475105d.mp3"
+   "normal": "kids.u10/091df553259f1750.mp3",
+   "slow": "kids.u10/91686ac9d5b0fb85.mp3"
   },
   "Kids|banana": {
    "normal": "kids.u05/a2195cb4af5b52a7.mp3",
    "slow": "kids.u05/6485f5bdb5502894.mp3"
   },
   "Kids|bed": {
-   "normal": "kids.u08/8ca6b4a3b173fc7b.mp3",
-   "slow": "kids.u08/009369ba9942c59c.mp3"
+   "normal": "kids.u08/8bb6e3585aedcb0a.mp3",
+   "slow": "kids.u08/1e68c419392e7bb6.mp3"
   },
   "Kids|bell": {
    "normal": "kids.u09/69c6f87328792b2f.mp3",
@@ -25175,16 +25175,16 @@
    "slow": "kids.u11/e2e171f6966d345d.mp3"
   },
   "Kids|book": {
-   "normal": "kids.u09/f547521c720be312.mp3",
-   "slow": "kids.u09/9b7fb381a45e9cb5.mp3"
+   "normal": "kids.u09/1f2c6095c5db0069.mp3",
+   "slow": "kids.u09/d13e618a41064a11.mp3"
   },
   "Kids|bread": {
    "normal": "kids.u05/7f9445c71deaeffa.mp3",
    "slow": "kids.u05/988fdb162896c429.mp3"
   },
   "Kids|brother": {
-   "normal": "kids.u04/63045b3fd96d4a99.mp3",
-   "slow": "kids.u04/d18aa41f7c44d28d.mp3"
+   "normal": "kids.u04/9cb91e13a3b7871d.mp3",
+   "slow": "kids.u04/02752397e0b1fca6.mp3"
   },
   "Kids|brown": {
    "normal": "kids.u02/2658c1cad9c8eec0.mp3",
@@ -25203,8 +25203,8 @@
    "slow": "kids.u01/364ce2a60c200fd4.mp3"
   },
   "Kids|chair": {
-   "normal": "kids.u08/52866cd1ea7894e5.mp3",
-   "slow": "kids.u08/1d9bd9f0d1f03950.mp3"
+   "normal": "kids.u08/4756f2fdad2f1bd5.mp3",
+   "slow": "kids.u08/0f8c3938c8d76c2a.mp3"
   },
   "Kids|cheese": {
    "normal": "kids.u05/fefb47b93c468697.mp3",
@@ -25227,8 +25227,8 @@
    "slow": "kids.u09/7481be27d9128e57.mp3"
   },
   "Kids|cook": {
-   "normal": "kids.u14/86e03a5af897d780.mp3",
-   "slow": "kids.u14/f37ac76a360a9380.mp3"
+   "normal": "kids.u14/f65ba3ba065608b0.mp3",
+   "slow": "kids.u14/49eee0ad449cc39c.mp3"
   },
   "Kids|cow": {
    "normal": "kids.u01/32417b9e748db8eb.mp3",
@@ -25255,16 +25255,16 @@
    "slow": "kids.u07/6d777b61db97b1fc.mp3"
   },
   "Kids|drum": {
-   "normal": "kids.u10/c213c05152c56d14.mp3",
-   "slow": "kids.u10/7b6ea530ba6f8214.mp3"
+   "normal": "kids.u10/ee3046952fc115c4.mp3",
+   "slow": "kids.u10/e5e6dedd3b28abcd.mp3"
   },
   "Kids|ear": {
-   "normal": "kids.u06/e5b94e0e01dfe58c.mp3",
-   "slow": "kids.u06/f3444d7b5d7c9f86.mp3"
+   "normal": "kids.u06/b2763b0b107141e6.mp3",
+   "slow": "kids.u06/2110a70fa7869e8f.mp3"
   },
   "Kids|egg": {
-   "normal": "kids.u05/df0029ac339afa9e.mp3",
-   "slow": "kids.u05/5e9b61373afa9aec.mp3"
+   "normal": "kids.u05/c0f8d18647162546.mp3",
+   "slow": "kids.u05/1dfefbdc27345202.mp3"
   },
   "Kids|eight": {
    "normal": "kids.u03/fceeffc940cca060.mp3",
@@ -25279,8 +25279,8 @@
    "slow": "kids.u06/64d8fcd389a820f6.mp3"
   },
   "Kids|fish": {
-   "normal": "kids.u01/54c031313991a9a4.mp3",
-   "slow": "kids.u01/853e970a8abc2970.mp3"
+   "normal": "kids.u01/27afdc6a4f4fe0be.mp3",
+   "slow": "kids.u01/fecbc397398bc28b.mp3"
   },
   "Kids|five": {
    "normal": "kids.u03/e679bf01d71b0e40.mp3",
@@ -25331,24 +25331,24 @@
    "slow": "kids.u07/7f83b9ae2a31b8a8.mp3"
   },
   "Kids|horse": {
-   "normal": "kids.u01/2166031cae3a715b.mp3",
-   "slow": "kids.u01/7655d7a3ef2e9752.mp3"
+   "normal": "kids.u01/db00901f7eac0747.mp3",
+   "slow": "kids.u01/34a797fb004560f7.mp3"
   },
   "Kids|hot": {
-   "normal": "kids.u13/b2fc302617f18f79.mp3",
-   "slow": "kids.u13/57dbc7b54ce198f1.mp3"
+   "normal": "kids.u13/2400c61a6873898e.mp3",
+   "slow": "kids.u13/756b03a86ed33ba1.mp3"
   },
   "Kids|house": {
    "normal": "kids.u08/4f82987a1c1adc50.mp3",
    "slow": "kids.u08/d17c8e5790cbe7a6.mp3"
   },
   "Kids|key": {
-   "normal": "kids.u08/e7b4109f9d383b55.mp3",
-   "slow": "kids.u08/7c256d7169264ffd.mp3"
+   "normal": "kids.u08/796f9a08efde1a08.mp3",
+   "slow": "kids.u08/0613e1f72d8e8741.mp3"
   },
   "Kids|kite": {
-   "normal": "kids.u10/1af2923ac1966427.mp3",
-   "slow": "kids.u10/feb2e6763f9d829e.mp3"
+   "normal": "kids.u10/a6064dd6b3cd4eea.mp3",
+   "slow": "kids.u10/ac2151ba6173f299.mp3"
   },
   "Kids|laugh": {
    "normal": "kids.u14/164bcf39c0af19ee.mp3",
@@ -25423,8 +25423,8 @@
    "slow": "kids.u01/d70f7512ece2dae1.mp3"
   },
   "Kids|rain": {
-   "normal": "kids.u12/e3334c5add60d27e.mp3",
-   "slow": "kids.u12/97f377aa5a3dcb24.mp3"
+   "normal": "kids.u12/49565150207729d4.mp3",
+   "slow": "kids.u12/f9d329327a73a460.mp3"
   },
   "Kids|red": {
    "normal": "kids.u02/1c7739d96d24d509.mp3",
@@ -25471,24 +25471,24 @@
    "slow": "kids.u03/713bf0669bea6c36.mp3"
   },
   "Kids|shirt": {
-   "normal": "kids.u07/7105d4048b664cd4.mp3",
-   "slow": "kids.u07/2c9805f4993397ea.mp3"
+   "normal": "kids.u07/c8034358fab2def8.mp3",
+   "slow": "kids.u07/4ccb5c02e786a684.mp3"
   },
   "Kids|shoe": {
-   "normal": "kids.u07/4de63ddcb715d99e.mp3",
-   "slow": "kids.u07/598c3bd6bcbb6f0a.mp3"
+   "normal": "kids.u07/2372da840d5e6500.mp3",
+   "slow": "kids.u07/d26c13959b4efeb2.mp3"
   },
   "Kids|sick": {
-   "normal": "kids.u13/9a7cf046226a2f44.mp3",
-   "slow": "kids.u13/94555e59a9363266.mp3"
+   "normal": "kids.u13/90f49f235d3d648b.mp3",
+   "slow": "kids.u13/bcc5a7666b7baa08.mp3"
   },
   "Kids|sister": {
    "normal": "kids.u04/065e23650dff1095.mp3",
    "slow": "kids.u04/d00d8d72680b18d1.mp3"
   },
   "Kids|six": {
-   "normal": "kids.u03/b3dbe2a60e5708de.mp3",
-   "slow": "kids.u03/36a9f463bd6a9800.mp3"
+   "normal": "kids.u03/08ea526af728f146.mp3",
+   "slow": "kids.u03/d359af2f7b46a55b.mp3"
   },
   "Kids|sleep": {
    "normal": "kids.u14/592b92196f14cc57.mp3",
@@ -25535,12 +25535,12 @@
    "slow": "kids.u10/394e9615610a09e5.mp3"
   },
   "Kids|ten": {
-   "normal": "kids.u03/e6296bdea15841fd.mp3",
-   "slow": "kids.u03/7f79d30a9fdd7b25.mp3"
+   "normal": "kids.u03/c18e692177bef330.mp3",
+   "slow": "kids.u03/fe49aceb1597403b.mp3"
   },
   "Kids|three": {
-   "normal": "kids.u03/fba39a81784774cc.mp3",
-   "slow": "kids.u03/d2c1e006ceaa83e2.mp3"
+   "normal": "kids.u03/4b218b4c628dcda7.mp3",
+   "slow": "kids.u03/e38fb4e7a0b60596.mp3"
   },
   "Kids|tired": {
    "normal": "kids.u13/9335d47297709575.mp3",
@@ -25555,16 +25555,16 @@
    "slow": "kids.u06/43cb8f69fdd883df.mp3"
   },
   "Kids|tractor": {
-   "normal": "kids.u11/c87030ed61b57ed1.mp3",
-   "slow": "kids.u11/13ba38a7a30d91f0.mp3"
+   "normal": "kids.u11/a979f15e4ac7f736.mp3",
+   "slow": "kids.u11/8bfa8ff7970926cb.mp3"
   },
   "Kids|train": {
    "normal": "kids.u11/13b01e31127ce2aa.mp3",
    "slow": "kids.u11/9a4026c17414a04c.mp3"
   },
   "Kids|tree": {
-   "normal": "kids.u12/a584a7bb46613340.mp3",
-   "slow": "kids.u12/8de669aaebf1ceb4.mp3"
+   "normal": "kids.u12/bb33476ebabcfb63.mp3",
+   "slow": "kids.u12/7b28fbebeef7a82e.mp3"
   },
   "Kids|trousers": {
    "normal": "kids.u07/f23d52b387e06c7f.mp3",
@@ -26183,8 +26183,8 @@
    "slow": "b2_2.u07/6f219e38e7136bf8.mp3"
   },
   "Let me play devil's advocate. What if it doesn't work? What if the food makes someone ill? That's a valid concern. Every cook gets training and a health check, and we visit their kitchens every month. And how do you plan to find customers? I'm glad you asked that. At first, through word of mouth and social media. In the first year, we'll focus on two neighbourhoods only. Then, if it works, we'll scale up. And if a big company copies you? We have a plan B. Our cooks are our strength. Big companies can't copy Grandma's maqluba! Ha. So, what's in it for me? You'd get a fair share of the profits: twenty per cent for three years. It's a risk, but I think it's a risk worth taking. Home food, local jobs and a good return? I'm sold! Send me the full plan by Sunday.": {
-   "normal": "b2_2.u07/27242ed863a3662f.mp3",
-   "slow": "b2_2.u07/289b0e0fbb382150.mp3"
+   "normal": "b2_2.u07/abd3e913ebb34b72.mp3",
+   "slow": "b2_2.u07/6d0e4a1b6340bb94.mp3"
   },
   "Let me play devil's advocate: why would anyone buy your product?": {
    "normal": "b2_2.u07/e009f86912d3e11d.mp3",
@@ -26871,8 +26871,8 @@
    "slow": "a2_1.u08/aa782bded2377e45.mp3"
   },
   "Lina|Ha!": {
-   "normal": "c1_2.u03/21d0d254744ead0e.mp3",
-   "slow": "c1_2.u03/ff8b0ba3815ebe40.mp3"
+   "normal": "c1_2.u03/96548c9400eb3487.mp3",
+   "slow": "c1_2.u03/38de52c9c86a2457.mp3"
   },
   "Lina|Happy birthday!": {
    "normal": "pre_a1.u02/144ec18f902a47f8.mp3",
@@ -27031,8 +27031,8 @@
    "slow": "b1_2.u06/1daee11da983addc.mp3"
   },
   "Lina|I'm Lina.": {
-   "normal": "a2_1.u01/d03b926e34029e4b.mp3",
-   "slow": "a2_1.u01/19c33864152c034b.mp3"
+   "normal": "a2_1.u01/a7eb8be21908b360.mp3",
+   "slow": "a2_1.u01/c61a8eb5db2caa94.mp3"
   },
   "Lina|I'm afraid I can't.": {
    "normal": "a2_1.u08/b7d69cd3948525b4.mp3",
@@ -27999,8 +27999,8 @@
    "slow": "c1_1.u02/623720ebb98818fc.mp3"
   },
   "Manager|Hmm.": {
-   "normal": "c1_1.u02/5ed0ec91c1a042aa.mp3",
-   "slow": "c1_1.u02/4aab4cdfacb7ff90.mp3"
+   "normal": "c1_1.u02/3123566711cfdb01.mp3",
+   "slow": "c1_1.u02/8ac2ed8e51564c53.mp3"
   },
   "Manager|I see where you're coming from, but we've promised the client.": {
    "normal": "c1_1.u02/5d46f630fded83c2.mp3",
@@ -28231,8 +28231,8 @@
    "slow": "b2_1.u01/4967bdfad25355ee.mp3"
   },
   "Maya|Ha!": {
-   "normal": "a2_1.u07/38e2d08fb3bcbc6c.mp3",
-   "slow": "a2_1.u07/62346180a5dd5886.mp3"
+   "normal": "a2_1.u07/bc058744688aeae3.mp3",
+   "slow": "a2_1.u07/fedfde5fdf9ad70a.mp3"
   },
   "Maya|Having said that, it depends on the person.": {
    "normal": "b2_1.u01/6401b8503faeb1f8.mp3",
@@ -28807,8 +28807,8 @@
    "slow": "a1.u05/4795df0cf0d8d135.mp3"
   },
   "Mona|Ha!": {
-   "normal": "c1_2.u01/976530514ac19e2c.mp3",
-   "slow": "c1_2.u01/638a55c0f7364c07.mp3"
+   "normal": "c1_2.u01/5f05a01335ff838c.mp3",
+   "slow": "c1_2.u01/86edf2761a9bcdb2.mp3"
   },
   "Mona|He is a teacher.": {
    "normal": "pre_a1.u03/61a2131e71cf25b5.mp3",
@@ -29391,8 +29391,8 @@
    "slow": "b1_2.u05/b64ef37d3375a03a.mp3"
   },
   "Mona|Wow.": {
-   "normal": "b1_2.u08/49e3b0480f60473d.mp3",
-   "slow": "b1_2.u08/2ee6827129954019.mp3"
+   "normal": "b1_2.u08/377a9631a07c5d8d.mp3",
+   "slow": "b1_2.u08/93803cc533104fca.mp3"
   },
   "Mona|Yes, I'm interested in photography.": {
    "normal": "a2_2.u05/e40f938a89a6472a.mp3",
@@ -29727,8 +29727,8 @@
    "slow": "b1_1.u06/5cd6b2958cab8d21.mp3"
   },
   "My cousin says the healthiest diet is no bread at all. Hmm, I'm not so sure about that. Studies show that wholemeal bread is actually good for you. So what's a healthy lifestyle, in your opinion? Eating everything in moderation, getting enough sleep, and moving every day. I couldn't agree more about sleep. But exercise every day? It's not that simple with three kids. It's easier said than done, I know. Try playing football with the kids. That's exercise too! Good idea. You ought to be a doctor.": {
-   "normal": "b1_1.u06/cb98e5a797ce5c9f.mp3",
-   "slow": "b1_1.u06/ac14c24563cc59ef.mp3"
+   "normal": "b1_1.u06/6c935bde2fb1665b.mp3",
+   "slow": "b1_1.u06/854e6a2d3b86d0de.mp3"
   },
   "My daughter has got brown eyes.": {
    "normal": "a1.u02/38bb585c8f7cda8d.mp3",
@@ -29751,8 +29751,8 @@
    "slow": "a2_1.u04/ed8beb6057a92f2a.mp3"
   },
   "My day starts early. I usually get up at five. The first thing I do is pray. Then I make coffee for everyone. Wow, five! I hardly ever get up before seven. I'm a morning person. After having breakfast, I drive to the hospital. It takes me about twenty minutes. And when do you finish? It depends. On weekdays I usually get home at four. After that, I have a nap. How often do you work at night? Once a week. It's hard, but I'm used to it. What about you? I stay up late and I'm always in a hurry in the morning!": {
-   "normal": "a2_1.u04/39b03f35dee9d7fb.mp3",
-   "slow": "a2_1.u04/72a421bfef70b2f7.mp3"
+   "normal": "a2_1.u04/757e817879fd3765.mp3",
+   "slow": "a2_1.u04/1d3e1134f0c5cf50.mp3"
   },
   "My exams are in June, and I'm a little nervous, but I'm looking forward to working in a hospital.": {
    "normal": "a2_2.u08/fb672a9374d7d6bd.mp3",
@@ -29915,8 +29915,8 @@
    "slow": "b2_2.u06/6a3a571358b500c1.mp3"
   },
   "My guest today left a well-paid engineering job at forty to become a primary school teacher. Ahmad, why? It's hard to say in one sentence. For years, I had everything I was supposed to want: a good salary, a car, a nice office. But every Saturday evening, I felt sick about going back to work. Was there a turning point? Yes. My son was struggling with reading, and I started helping him every night. It was the best part of my day. Looking back, that's when I realised I'd chosen engineering because my father wanted it, not because I did. Do you regret those years? Not really. If I hadn't been an engineer, I wouldn't teach maths the way I do now. I show children how bridges and buildings use the numbers they learn. In hindsight, I should have made the change earlier, but I don't think it was time wasted. What about the money? I earn less than half of what I used to. That was the lesser of two evils: less money, or a life I didn't want. We weighed the pros and cons as a family for a whole year before I resigned. What would you say to someone in the same situation? Don't follow your heart blindly, but don't ignore it either. Plan carefully, talk to the people you love, and then be brave.": {
-   "normal": "b2_2.u06/a9a653638805b421.mp3",
-   "slow": "b2_2.u06/443e2f698f75e8ba.mp3"
+   "normal": "b2_2.u06/80dd3cd9650c3fcf.mp3",
+   "slow": "b2_2.u06/70dd8659dc91876d.mp3"
   },
   "My heart sank.": {
    "normal": "c1_1.u04/29dbf8c0e8b8a6ba.mp3",
@@ -29995,8 +29995,8 @@
    "slow": "pre_a1.u01/c996542eb6d807ec.mp3"
   },
   "My name is Ahmad.": {
-   "normal": "pre_a1.u01/d7b2611a904f722a.mp3",
-   "slow": "pre_a1.u01/9486c369d5e01c2b.mp3"
+   "normal": "pre_a1.u01/f2b37172f27d2ba8.mp3",
+   "slow": "pre_a1.u01/de73bd28831f17a2.mp3"
   },
   "My name is Lina.": {
    "normal": "pre_a1.u01/a0dcdce60ad9714d.mp3",
@@ -30439,8 +30439,8 @@
    "slow": "c1_2.u03/834d2bd12ff595bc.mp3"
   },
   "No!": {
-   "normal": "b1_2.u04/2482ad16aaa40aea.mp3",
-   "slow": "b1_2.u04/3b28bb49b520c3ba.mp3"
+   "normal": "b1_2.u04/f463ad310e20aab0.mp3",
+   "slow": "b1_2.u04/e12d743cd8943448.mp3"
   },
   "No, I don't like coffee.": {
    "normal": "pre_a1.u05/7b21b034b19d89c6.mp3",
@@ -30507,8 +30507,8 @@
    "slow": "b1_1.u01/5f0ad238e21c518b.mp3"
   },
   "No.": {
-   "normal": "pre_a1.u01/2e762899b18a8756.mp3",
-   "slow": "pre_a1.u01/415f54cebc9a0f5d.mp3"
+   "normal": "pre_a1.u01/7b6c7470848ea7d7.mp3",
+   "slow": "pre_a1.u01/73b360d663423dff.mp3"
   },
   "Nobody in the villages was trained to repair them, nobody knows where to buy spare parts, and nobody feels the pumps belong to them.": {
    "normal": "c1_2.u05/7c1e9fd979e204fa.mp3",
@@ -30863,8 +30863,8 @@
    "slow": "b1_2.u02/5d1109e6114567b0.mp3"
   },
   "Nour|Hmm, I'm not so sure about that.": {
-   "normal": "b1_1.u06/0c3f6688b4f153e1.mp3",
-   "slow": "b1_1.u06/a8f3a2bcef495b88.mp3"
+   "normal": "b1_1.u06/d9d46dfbc4d607ba.mp3",
+   "slow": "b1_1.u06/6a691e235b874b40.mp3"
   },
   "Nour|How about you?": {
    "normal": "a1.u07/f918fceb10ee879b.mp3",
@@ -31015,8 +31015,8 @@
    "slow": "b1_2.u06/a5cc6b25d71fdf86.mp3"
   },
   "Nour|I'm full.": {
-   "normal": "a1.u03/0b0257ce71ba0282.mp3",
-   "slow": "a1.u03/942249f1f2d4311b.mp3"
+   "normal": "a1.u03/cd0f9114214da6c0.mp3",
+   "slow": "a1.u03/4bcc563e710ce59c.mp3"
   },
   "Nour|I'm good at drawing faces.": {
    "normal": "a1.u07/7f30c638d60ce348.mp3",
@@ -31191,8 +31191,8 @@
    "slow": "a2_1.u04/d1211c671225f424.mp3"
   },
   "Nour|It's hard.": {
-   "normal": "b2_1.u06/dcc03535a32a006d.mp3",
-   "slow": "b2_1.u06/c1a8d44016010494.mp3"
+   "normal": "b2_1.u06/f59ba07513c255a5.mp3",
+   "slow": "b2_1.u06/d391282d310eab43.mp3"
   },
   "Nour|It's not as straightforward as that.": {
    "normal": "b2_1.u02/5de60c7cbb58194c.mp3",
@@ -31303,8 +31303,8 @@
    "slow": "a1.u03/3a67b7678dcef1b1.mp3"
   },
   "Nour|No.": {
-   "normal": "b1_2.u04/a3617abb21efab3e.mp3",
-   "slow": "b1_2.u04/441af37dd9cfde24.mp3"
+   "normal": "b1_2.u04/05ca50ae636f7f70.mp3",
+   "slow": "b1_2.u04/98c9503555895dc5.mp3"
   },
   "Nour|Not exactly.": {
    "normal": "c1_2.u01/8bcc964436404875.mp3",
@@ -31343,8 +31343,8 @@
    "slow": "c1_2.u01/9880df6b3501c291.mp3"
   },
   "Nour|Oh no!": {
-   "normal": "b1_1.u01/4f5499e7e0a77410.mp3",
-   "slow": "b1_1.u01/168ade351db61423.mp3"
+   "normal": "b1_1.u01/e87c6351e8f9ab7e.mp3",
+   "slow": "b1_1.u01/4c0c15e451ed0842.mp3"
   },
   "Nour|On weekdays I usually get home at four.": {
    "normal": "a2_1.u04/49c9c7062215651d.mp3",
@@ -32019,16 +32019,16 @@
    "slow": "c1_2.u01/9880df6b3501c291.mp3"
   },
   "Oh no!": {
-   "normal": "a1.u08/df56e6cc0b9b2ded.mp3",
-   "slow": "a1.u08/6f22778444064b14.mp3"
+   "normal": "a1.u08/282b81800649c14e.mp3",
+   "slow": "a1.u08/a4889b00cea084d1.mp3"
   },
   "Oh no! That's terrible.": {
    "normal": "b1_1.u01/deb60b7f6526af00.mp3",
    "slow": "b1_1.u01/e17370e9aeb9c69b.mp3"
   },
   "Oh no! Where is my phone? It's not in my bag. My bag is black and small. My keys are in the bag. My pen is in the bag. But my phone? No! Is it on the table? No. Is it under the book? Yes! Here it is. It's under the big blue book. My new phone. I like it.": {
-   "normal": "pre_a1.u04/042be6c5eaf1a7ba.mp3",
-   "slow": "pre_a1.u04/7cc3b89f5d582fa3.mp3"
+   "normal": "pre_a1.u04/5b8cc901fff73f39.mp3",
+   "slow": "pre_a1.u04/a33faed0367b8fcb.mp3"
   },
   "Oh no, I'm late!": {
    "normal": "pre_a1.u07/9cc52eac37ffcf3b.mp3",
@@ -32499,16 +32499,16 @@
    "slow": "b2_1.u07/5338661e4e362d87.mp3"
   },
   "Omar|Hmm ...": {
-   "normal": "pre_a1.u08/64bc502ff0e8fac8.mp3",
-   "slow": "pre_a1.u08/5d49aef9d76b9895.mp3"
+   "normal": "pre_a1.u08/146d9b6dfbf44a45.mp3",
+   "slow": "pre_a1.u08/72584165ab02b20d.mp3"
   },
   "Omar|Hmm, I'm not sure that's quite right.": {
-   "normal": "b2_2.u08/1aaab3e074852120.mp3",
-   "slow": "b2_2.u08/5f76be3f4ec54cc8.mp3"
+   "normal": "b2_2.u08/3a0b224c8c2b30ac.mp3",
+   "slow": "b2_2.u08/7e00e0e09b52f75f.mp3"
   },
   "Omar|Hmm.": {
-   "normal": "b1_1.u05/1c774c5fe366d12b.mp3",
-   "slow": "b1_1.u05/2d1759ca73fb73aa.mp3"
+   "normal": "b1_1.u05/f5634f6a46e88f07.mp3",
+   "slow": "b1_1.u05/76c929dcd2536e47.mp3"
   },
   "Omar|How about Tuesday morning?": {
    "normal": "a2_1.u08/6a7a5aeb7410d8d8.mp3",
@@ -32667,8 +32667,8 @@
    "slow": "pre_a1.u01/fa7476589a91d460.mp3"
   },
   "Omar|I'm full.": {
-   "normal": "a2_1.u05/0b87d1a396d1b5cc.mp3",
-   "slow": "a2_1.u05/3549b856e7c67c1b.mp3"
+   "normal": "a2_1.u05/bfe1fbc77587c71b.mp3",
+   "slow": "a2_1.u05/3c6f7d10ab594d47.mp3"
   },
   "Omar|I'm glad I didn't fall out with him.": {
    "normal": "b2_1.u07/9c64a810f3a51a53.mp3",
@@ -32907,16 +32907,16 @@
    "slow": "b2_2.u08/47634c3ccfd277ba.mp3"
   },
   "Omar|No!": {
-   "normal": "b1_2.u08/9433d3f3d661fb8d.mp3",
-   "slow": "b1_2.u08/85167254eb0628c6.mp3"
+   "normal": "b1_2.u08/8d0097b219f4aee6.mp3",
+   "slow": "b1_2.u08/a9cae60400580f51.mp3"
   },
   "Omar|No, thank you.": {
    "normal": "a2_1.u05/bb5104cfb09a8947.mp3",
    "slow": "a2_1.u05/be942e05d09d708e.mp3"
   },
   "Omar|No.": {
-   "normal": "pre_a1.u04/08dfa5873194f344.mp3",
-   "slow": "pre_a1.u04/3ffd3dc09b2e05fb.mp3"
+   "normal": "pre_a1.u04/19cd9c7c4ac19ea4.mp3",
+   "slow": "pre_a1.u04/56d36060e605dfac.mp3"
   },
   "Omar|Nobody planned it; these are the unintended consequences.": {
    "normal": "c1_1.u05/5138a91a4b232a51.mp3",
@@ -35171,8 +35171,8 @@
    "slow": "a1.u02/a0e12ac98cfc62f2.mp3"
   },
   "Rana|Eighty?": {
-   "normal": "a1.u04/fade02b431cbc520.mp3",
-   "slow": "a1.u04/24a13eacaf524bca.mp3"
+   "normal": "a1.u04/08a5c82a8759914a.mp3",
+   "slow": "a1.u04/cb167185a3a7d946.mp3"
   },
   "Rana|Even so, I accept that a ban alone isn't enough.": {
    "normal": "c1_1.u01/87648d4eee148c19.mp3",
@@ -35263,8 +35263,8 @@
    "slow": "pre_a1.u08/0b8945cbbe296fb2.mp3"
   },
   "Rana|Hmm.": {
-   "normal": "a1.u04/07be409aca2718cf.mp3",
-   "slow": "a1.u04/0ce2dde0017e22f9.mp3"
+   "normal": "a1.u04/3141af6697bcabf9.mp3",
+   "slow": "a1.u04/3ef32abd366fb03a.mp3"
   },
   "Rana|How did it go?": {
    "normal": "b2_1.u03/c97aa9eea13426f9.mp3",
@@ -35599,8 +35599,8 @@
    "slow": "a1.u04/a39fec264b655840.mp3"
   },
   "Rana|Oh no!": {
-   "normal": "a1.u08/df56e6cc0b9b2ded.mp3",
-   "slow": "a1.u08/6f22778444064b14.mp3"
+   "normal": "a1.u08/282b81800649c14e.mp3",
+   "slow": "a1.u08/a4889b00cea084d1.mp3"
   },
   "Rana|Oh no.": {
    "normal": "a2_2.u01/0309a4accf8a6929.mp3",
@@ -35727,8 +35727,8 @@
    "slow": "a1.u04/d508972ffbd8a3f0.mp3"
   },
   "Rana|That's cheap!": {
-   "normal": "pre_a1.u08/3394ba220cef00ab.mp3",
-   "slow": "pre_a1.u08/7ca12a7dd1dc9fdc.mp3"
+   "normal": "pre_a1.u08/7b151cee7cd10c72.mp3",
+   "slow": "pre_a1.u08/c4210a7043d5f262.mp3"
   },
   "Rana|That's lovely.": {
    "normal": "b1_2.u03/97d71ef3ac74d22d.mp3",
@@ -35911,8 +35911,8 @@
    "slow": "b1_2.u02/9fe82e3a6dc66bf0.mp3"
   },
   "Rana|Wow.": {
-   "normal": "b2_2.u04/43a11e875a26e79b.mp3",
-   "slow": "b2_2.u04/0eff699298738f37.mp3"
+   "normal": "b2_2.u04/4a926271151b1a2e.mp3",
+   "slow": "b2_2.u04/76b52d77cff69085.mp3"
   },
   "Rana|Yes, please.": {
    "normal": "pre_a1.u08/50d76243e6ee1b85.mp3",
@@ -37163,8 +37163,8 @@
    "slow": "b2_2.u02/050aff291416b021.mp3"
   },
   "Sami|Fix my meter now or I'll go to the newspapers.\" Hmm.": {
-   "normal": "c1_2.u03/250d257065089a63.mp3",
-   "slow": "c1_2.u03/5c246963d5c64599.mp3"
+   "normal": "c1_2.u03/e1255accc12f94b9.mp3",
+   "slow": "c1_2.u03/6487bd5386832a03.mp3"
   },
   "Sami|Formal language can be very firm.": {
    "normal": "c1_2.u03/96ab6c8863ec07c3.mp3",
@@ -37191,8 +37191,8 @@
    "slow": "c1_2.u01/95a8cfc6c6d20451.mp3"
   },
   "Sami|He's six.": {
-   "normal": "pre_a1.u03/777d8de74f56964a.mp3",
-   "slow": "pre_a1.u03/582c6de96fc6624b.mp3"
+   "normal": "pre_a1.u03/098a7c9c9373c066.mp3",
+   "slow": "pre_a1.u03/839811d8faa53e3d.mp3"
   },
   "Sami|He's slow.": {
    "normal": "b1_2.u02/d6c4ddcd9273c274.mp3",
@@ -39647,8 +39647,8 @@
    "slow": "c1_2.u02/6c837b438cf3282e.mp3"
   },
   "Six.": {
-   "normal": "b1_2.u05/94ea98371b708fca.mp3",
-   "slow": "b1_2.u05/16f44eef84eaef28.mp3"
+   "normal": "b1_2.u05/b115ce93e4ba1d46.mp3",
+   "slow": "b1_2.u05/a2317b92d8700e31.mp3"
   },
   "Sixty is too low.": {
    "normal": "a1.u04/1c646cd09d038529.mp3",
@@ -39859,8 +39859,8 @@
    "slow": "c1_1.u02/ff0bf03b622fc5df.mp3"
   },
   "So we're agreed: we launch the app on the first of March. Could I come in here? I'm not sure I'd agree with that date. Why not? Marketing is ready. With all due respect, marketing isn't the problem. What concerns me is the payment system. It failed two tests last week. I see where you're coming from, but we've promised the client. Point taken. And yet, if the payments fail on day one, we lose the client anyway. Wouldn't it be better to launch two weeks later with a working system? Two weeks is a long time in this market. Hear me out. I wonder if we might launch on the first with payments switched off, and add them on the fifteenth. That way we keep our promise. Hmm. If I've understood you correctly, the client gets the app on time but pays later. Exactly. Fair enough. Let's not lose sight of the client, though. Prepare a short note explaining it.": {
-   "normal": "c1_1.u02/fba7ccdd18ae574f.mp3",
-   "slow": "c1_1.u02/8a96ea3adbfc668b.mp3"
+   "normal": "c1_1.u02/a9846730730bb93a.mp3",
+   "slow": "c1_1.u02/5e3a0cc960bc9b64.mp3"
   },
   "So we're in an echo chamber.": {
    "normal": "c1_2.u07/d29f457f561097e6.mp3",
@@ -40023,8 +40023,8 @@
    "slow": "b2_2.u08/230f419b7702f155.mp3"
   },
   "So, we'll deliver the first part in two weeks, as agreed. Hmm, I'm not sure that's quite right. I think there's been a misunderstanding. We said 'two weeks' for the design, not for the whole first part. Oh. I think we're talking about different things. Could you clarify what you mean by 'the first part'? Of course. Let me rephrase that. The design takes two weeks. The first part includes the design and the testing, so four weeks. I see. Sorry, I didn't mean to push you. No offence taken. And sorry if I wasn't clear. When I said 'insha'Allah, two weeks', what I meant was 'we'll do our best'. I guess that got lost in translation. That explains a lot! In English, it sounded like a promise. Perhaps we could write everything in a short summary after each meeting, so we're on the same page. Good idea.": {
-   "normal": "b2_2.u08/1a92575e565f2fb8.mp3",
-   "slow": "b2_2.u08/8ee7e3ae0e6aaa50.mp3"
+   "normal": "b2_2.u08/21bdaeadfb43e9e4.mp3",
+   "slow": "b2_2.u08/495dd300e2ad0fdd.mp3"
   },
   "So, what did you do at the weekend?": {
    "normal": "a2_2.u01/c53dfe0b78d7d058.mp3",
@@ -40035,8 +40035,8 @@
    "slow": "c1_1.u07/52aa271154e57821.mp3"
   },
   "So, what did you make of it? Honestly? It didn't live up to my expectations. Everyone said it was a masterpiece. Really? I thought it was gripping from the first scene. And it's beautifully shot. I'll give you that. The camera work is stunning. What lets it down is the pacing. The middle hour is overlong, and nothing happens. I can see why some people find it slow, but for me that's where the characters are well drawn. You get to know the family. Maybe. But the ending was predictable. Without giving too much away, I guessed it in the first twenty minutes. Each to their own! The ending really resonated with me. The grandmother's last words stayed with me all the way home. I'll admit it's a moving, if a little slow, film. It's worth seeing for the music alone. So, out of ten? Six. Maybe seven. It might grow on me. Nine, for me. In a nutshell: a sad film that stays with you.": {
-   "normal": "c1_1.u07/e9c3c06545d3b9f5.mp3",
-   "slow": "c1_1.u07/e57f3342d6af54f4.mp3"
+   "normal": "c1_1.u07/29801dc59fe2fe5c.mp3",
+   "slow": "c1_1.u07/bc44879e4ba4b1ef.mp3"
   },
   "So, what do you do?": {
    "normal": "a2_1.u03/6b42cd561e1fc470.mp3",
@@ -41095,8 +41095,8 @@
    "slow": "c1_1.u01/f1bf6ad320866e62.mp3"
   },
   "Teacher|Ahmad, can you start?": {
-   "normal": "a2_1.u01/3f3f7e9b093cc132.mp3",
-   "slow": "a2_1.u01/daa7af1eef509f15.mp3"
+   "normal": "a2_1.u01/8e499b5b001a8822.mp3",
+   "slow": "a2_1.u01/74ff05bdf379ad6b.mp3"
   },
   "Teacher|And finally, be aware of your own code.": {
    "normal": "b2_2.u08/b61f2e3b4b917408.mp3",
@@ -41175,8 +41175,8 @@
    "slow": "a2_1.u01/2ecbbf65c475cff5.mp3"
   },
   "Teacher|Ha!": {
-   "normal": "a2_1.u01/a04e149d097947c1.mp3",
-   "slow": "a2_1.u01/1076605bacd74d8a.mp3"
+   "normal": "a2_1.u01/adc69a0658194d8d.mp3",
+   "slow": "a2_1.u01/b1f77aae9ab5d8dd.mp3"
   },
   "Teacher|Hello, everyone.": {
    "normal": "pre_a1.u07/ce43461fbe44f7d6.mp3",
@@ -41343,8 +41343,8 @@
    "slow": "pre_a1.u07/73125f34d74f15e7.mp3"
   },
   "Teacher|Thank you, Ahmad.": {
-   "normal": "a2_1.u01/077f2c576580969c.mp3",
-   "slow": "a2_1.u01/9d446bd506500c47.mp3"
+   "normal": "a2_1.u01/5729568da56460ba.mp3",
+   "slow": "a2_1.u01/64956bab4ede8418.mp3"
   },
   "Teacher|Thank you.": {
    "normal": "pre_a1.u01/cf600bbd9eae858b.mp3",
@@ -41671,8 +41671,8 @@
    "slow": "b1_1.u01/981dcfd38266f561.mp3"
   },
   "Tell me about your first job interview. Do you remember it? Oh, I'll never forget it. It happened when I was twenty-two. At first, I was really nervous. I was waiting outside the office when, suddenly, the power went off. Oh no! That's terrible. What happened next? Let me think ... We waited in the dark for a while. Then the manager came out with a phone light and said, 'Let's do the interview in the garden.' In the garden? I can't believe it! How did you feel? To be honest, I felt better outside. It was the first time I'd talked to a manager like a normal person. In the end, it turned out that they liked me, and I got the job. That sounds amazing! You must have been so happy. I was so relieved. It was a strange day, but it was worth it.": {
-   "normal": "b1_1.u01/563754b2d91440ce.mp3",
-   "slow": "b1_1.u01/5972d4d51004a242.mp3"
+   "normal": "b1_1.u01/c941036ec8575c3a.mp3",
+   "slow": "b1_1.u01/4f26faea3980af32.mp3"
   },
   "Tell me about your home.": {
    "normal": "pre_a1.u06/fb0a087e8af1944f.mp3",
@@ -41799,8 +41799,8 @@
    "slow": "pre_a1.u01/8fa752fa8228444a.mp3"
   },
   "Thank you, Ahmad.": {
-   "normal": "a2_1.u01/077f2c576580969c.mp3",
-   "slow": "a2_1.u01/9d446bd506500c47.mp3"
+   "normal": "a2_1.u01/5729568da56460ba.mp3",
+   "slow": "a2_1.u01/64956bab4ede8418.mp3"
   },
   "Thank you, Omar.": {
    "normal": "pre_a1.u01/c8e1b5f3dc7ead2c.mp3",
@@ -41855,8 +41855,8 @@
    "slow": "a1.u03/73244800e4242107.mp3"
   },
   "Thank you. It was delicious. Oh, what's that? It smells good! That's our kunafa. Something for dessert? No, thank you. I'm full. Yes, please! For me, one kunafa. Oh, I'm sorry. That was the last one. We don't have any kunafa now. We have fruit salad. OK, fruit salad. What's in it? Apples, oranges and bananas. Great. Excuse me! Could we have the bill, please? Here you are. Ninety shekels. Is service included? Yes, it is. Here's a hundred. Keep the change.": {
-   "normal": "a1.u03/39141a93100a5ff8.mp3",
-   "slow": "a1.u03/45adb656910e38a4.mp3"
+   "normal": "a1.u03/b4e82be942a387ee.mp3",
+   "slow": "a1.u03/d1d981ddff50f12b.mp3"
   },
   "Thanks a lot.": {
    "normal": "a2_2.u07/a49b2defa18549b3.mp3",
@@ -42283,8 +42283,8 @@
    "slow": "b2_2.u01/5f4b79f29fa8d6eb.mp3"
   },
   "That's cheap!": {
-   "normal": "pre_a1.u08/3394ba220cef00ab.mp3",
-   "slow": "pre_a1.u08/7ca12a7dd1dc9fdc.mp3"
+   "normal": "pre_a1.u08/7b151cee7cd10c72.mp3",
+   "slow": "pre_a1.u08/c4210a7043d5f262.mp3"
   },
   "That's cheap.": {
    "normal": "pre_a1.u08/ca8f48e33929375c.mp3",
@@ -44091,8 +44091,8 @@
    "slow": "c1_2.u03/f0447ec34ae64dfe.mp3"
   },
   "The trip to Jericho is cancelled because of the road closure, and I have to tell three different groups. Can you help me strike the right tone? Sure. Who's the audience? First, the ministry. Then the parents. Then the students' group chat. For the ministry, keep it formal: \"We regret to inform you that the school trip planned for 12 March has been cancelled due to the closure of the main road. A new date will be proposed in due course.\" That's perfect. For the parents, I wrote, \"Dear parents, we regret to inform you...\" That's a bit too stiff for parents. Try: \"Dear parents, I'm sorry to let you know that Thursday's trip can't go ahead because the road is closed. Your money will be returned next week. Please do not hesitate to contact me with any questions.\" Much better. And the students? \"Hey everyone! Bad news, the Jericho trip is off because of the road. Don't worry, we'll go another time!\" Ha! Isn't that too chatty? For a group chat of fourteen-year-olds? It's just right.": {
-   "normal": "c1_2.u03/0b3517a9ee61b4b9.mp3",
-   "slow": "c1_2.u03/396ae88ca0eb919d.mp3"
+   "normal": "c1_2.u03/4abd6a76ad89c55f.mp3",
+   "slow": "c1_2.u03/b4f5cc9051f4067e.mp3"
   },
   "The trip? It was wonderful.": {
    "normal": "a1.u07/4f9c361b4c5685b7.mp3",
@@ -44411,8 +44411,8 @@
    "slow": "b1_1.u05/7fc79be03815ebb2.mp3"
   },
   "Then, if it still hasn't been sorted out, you can say, \"On Monday, Ahmad told me that a new one would arrive in three days.\" That's very hard to argue with.": {
-   "normal": "b1_2.u01/9526dc9b8dc4e2d7.mp3",
-   "slow": "b1_2.u01/71a6513abf734867.mp3"
+   "normal": "b1_2.u01/7495217a40706c2e.mp3",
+   "slow": "b1_2.u01/0517a4106604b7b9.mp3"
   },
   "Then, if it works, we'll scale up.": {
    "normal": "b2_2.u07/6d413afa35a97497.mp3",
@@ -45703,8 +45703,8 @@
    "slow": "pre_a1.u08/50801211855dee6a.mp3"
   },
   "Today, I'm at the market. I'm looking for tomatoes and bread. A kilo of tomatoes is five shekels. That's cheap! A bottle of water is two shekels. Bread is three shekels. I'm looking for a bag too. The black bag is sixty shekels. That's expensive! I don't take it. I pay cash. That's all. Have a nice day!": {
-   "normal": "pre_a1.u08/c9b424325b847555.mp3",
-   "slow": "pre_a1.u08/0c397a987a9391e6.mp3"
+   "normal": "pre_a1.u08/772a7a04f2f65d43.mp3",
+   "slow": "pre_a1.u08/d9234b6220d2adf8.mp3"
   },
   "Today, her company employs twenty-two women and sells in three cities.": {
    "normal": "b2_2.u07/ba41c0010fb7b130.mp3",
@@ -47139,8 +47139,8 @@
    "slow": "b1_2.u01/b515ad9884d20b1f.mp3"
   },
   "Welcome to \"Smart Shopper\". Today's question comes from a listener: \"I've already complained three times, and nothing happens. What am I doing wrong?\" Well, here are my three tips. First, stay calm. If you shout, the person on the phone stops listening. Start with something like, \"I'm afraid there's a problem with my order,\" and then explain what exactly happened, with dates. Second, know what you want. Do you want a refund? A replacement? A repair? If you don't say it, they'll choose for you, and you might not like their choice. Third, keep records. Write down the date, the name of the person you spoke to and what they promised. Then, if it still hasn't been sorted out, you can say, \"On Monday, Ahmad told me that a new one would arrive in three days.\" That's very hard to argue with. And finally, to be fair, say thank you when someone helps. Good service should be noticed, too. See you next week!": {
-   "normal": "b1_2.u01/054961e523ecc428.mp3",
-   "slow": "b1_2.u01/986516c9a2b9f106.mp3"
+   "normal": "b1_2.u01/7205da05cb9b4973.mp3",
+   "slow": "b1_2.u01/81e6429264e96c48.mp3"
   },
   "Welcome to my home!": {
    "normal": "pre_a1.u06/57253911b3c4960e.mp3",
@@ -47415,8 +47415,8 @@
    "slow": "pre_a1.u03/454e5586e0c5e746.mp3"
   },
   "What a nice photo! Who is this? This is my father. His name is Ahmad. He is a driver. And who is this? This is my mother. Her name is Huda. She is a teacher. Do you have brothers and sisters? Yes. This is my brother, Karim, and this is my sister, Nour. You have a big family! Yes, and I love my family.": {
-   "normal": "pre_a1.u03/cd721c6d1e960347.mp3",
-   "slow": "pre_a1.u03/b7fea2f2f163f20f.mp3"
+   "normal": "pre_a1.u03/7f2102bb08e7b085.mp3",
+   "slow": "pre_a1.u03/821d280b15851970.mp3"
   },
   "What a shame.": {
    "normal": "b1_2.u04/ac0380d26e371eee.mp3",
@@ -49979,8 +49979,8 @@
    "slow": "b2_2.u05/020ed7302d9432ae.mp3"
   },
   "When I visited your family, they kept filling my coffee cup. I didn't know how to stop! Ha! It might seem strange, but in my culture, you shake the cup a little to say 'no more'. If you don't, we tend to keep pouring. That's interesting, because in England we just say 'No, thank you'. You can say that too, but it's considered rude to refuse the first cup. Offering coffee is a sign of respect. How shall I put it? It's more than just a drink. It's a way of saying 'you're welcome in my home'. I've never thought of it that way. Is it the same everywhere in Palestine? More or less, but it varies from family to family. Some people serve tea first, whereas others start with coffee. And the younger generation? Do they still follow these rules? On the whole, yes. Things are changing, but hospitality is part of who we are.": {
-   "normal": "b2_2.u05/91e606d3778f1f65.mp3",
-   "slow": "b2_2.u05/dd850b3fae529875.mp3"
+   "normal": "b2_2.u05/52263e2a358368c6.mp3",
+   "slow": "b2_2.u05/26a1491c88542477.mp3"
   },
   "When I was a kid, ...": {
    "normal": "b1_2.u07/8587a111e4237771.mp3",
@@ -50427,8 +50427,8 @@
    "slow": "pre_a1.u04/0a2e60341c1dbd99.mp3"
   },
   "Where is my phone? Your phone? It's on the table. Thank you. And where are my keys? Let me see ... They're in the bag. Here you are. Thanks! What's this? It's a pen. Is this yours? No. My pen is blue. This pen is red. Oh, it's mine!": {
-   "normal": "pre_a1.u04/294eec8c18acbabd.mp3",
-   "slow": "pre_a1.u04/29c6d09ec6653502.mp3"
+   "normal": "pre_a1.u04/b26934d6ac68155a.mp3",
+   "slow": "pre_a1.u04/3e5f0bbc8b630882.mp3"
   },
   "Where is the ...?": {
    "normal": "pre_a1.u08/45d3a6c1e0136c1e.mp3",
@@ -50751,8 +50751,8 @@
    "slow": "b1_1.u02/ad2579ef67e459e1.mp3"
   },
   "Who did you see?": {
-   "normal": "a2_2.u01/643face143acffb8.mp3",
-   "slow": "a2_2.u01/6cf36f21eb27df5b.mp3"
+   "normal": "a2_2.u01/8798997feda17a79.mp3",
+   "slow": "a2_2.u01/50bc384a0e0c3f13.mp3"
   },
   "Who do you call most often?": {
    "normal": "a2_2.u07/511a732b60ddf34d.mp3",
@@ -50787,8 +50787,8 @@
    "slow": "a2_1.u07/579f1822febbdfb1.mp3"
   },
   "Who does the housework in your family, Ali? We all help. My wife does the cooking, and I do the dishes. I don't mind washing the dishes. And the children? They make their beds every morning and tidy up their room. And they take out the rubbish, but they always argue: \"It's your turn!\" \"No, it's YOUR turn!\" Ha! And the laundry? We do the laundry twice a week. The worst job is ironing. I can't stand ironing! Me neither. I only iron on Thursdays.": {
-   "normal": "a2_1.u07/4947efba2dcd2085.mp3",
-   "slow": "a2_1.u07/6e2a06d0716409de.mp3"
+   "normal": "a2_1.u07/2715779a0f45e6a7.mp3",
+   "slow": "a2_1.u07/cc5f708f2767aae9.mp3"
   },
   "Who does the housework in your home?": {
    "normal": "a2_1.u07/ce941dfdc13adbed.mp3",
@@ -51595,8 +51595,8 @@
    "slow": "b1_1.u01/958ed4602960c7be.mp3"
   },
   "Wow, five!": {
-   "normal": "a2_1.u04/fd74e1620ec1029f.mp3",
-   "slow": "a2_1.u04/2451a5a6b975d0fc.mp3"
+   "normal": "a2_1.u04/6debecfd55d5e34e.mp3",
+   "slow": "a2_1.u04/b6e5932099c23ffd.mp3"
   },
   "Wow, it smells good!": {
    "normal": "a1.u03/946fc4d4f53c5e7c.mp3",
@@ -51611,8 +51611,8 @@
    "slow": "b1_2.u05/3291f5a28073cb93.mp3"
   },
   "Wow.": {
-   "normal": "b1_2.u08/49e3b0480f60473d.mp3",
-   "slow": "b1_2.u08/2ee6827129954019.mp3"
+   "normal": "b1_2.u08/377a9631a07c5d8d.mp3",
+   "slow": "b1_2.u08/93803cc533104fca.mp3"
   },
   "Wow. So what happened in the end?": {
    "normal": "c1_1.u04/498e34434294cb96.mp3",
@@ -51835,8 +51835,8 @@
    "slow": "b2_2.u03/199b6a95da94ae72.mp3"
   },
   "You always seem so calm, Karim. What's your secret? Ha! I wasn't always like this. Five years ago, my work-life balance was terrible. I answered emails at midnight. I wish I had learned to set boundaries earlier. What changed? I got ill, and I had to stop for a month. How can I put this? It was a wake-up call. Now I prioritise. I take a break every two hours, and my phone goes off at nine. I find it hard to say no to people. I always feel guilty. So did I. But saying no isn't rude. And if you make a mistake, it's not the end of the world. What helps you most? What helps me is a walk by the sea every Friday. No phone, no work, just the sea. I wish I had a beach near my house!": {
-   "normal": "b2_2.u03/9c1c022291929a0f.mp3",
-   "slow": "b2_2.u03/f5e81a8d496c2f0b.mp3"
+   "normal": "b2_2.u03/2963a4e2a2d67f99.mp3",
+   "slow": "b2_2.u03/ad2fb6692bb33018.mp3"
   },
   "You are here, and the post office is here.": {
    "normal": "a1.u05/1cf3738ca99cb44b.mp3",
@@ -52083,16 +52083,16 @@
    "slow": "a1.u08/024740c3e46741f0.mp3"
   },
   "You look tired, Hassan. What's the matter? My back hurts. I carried boxes all day yesterday. Oh no! You should see a doctor. I'd like to see a doctor, but I don't have an appointment. Call the clinic now. Ask for an appointment today. Good idea. ... OK, at four o'clock. Great. You shouldn't carry heavy things this week. I hope you feel better. Thanks, Rana. (On Thursday) Good morning, Hassan. It's Thursday already! How's your back? I feel much better now, thank you!": {
-   "normal": "a1.u08/decd2d801b174f1b.mp3",
-   "slow": "a1.u08/fdf859809c651300.mp3"
+   "normal": "a1.u08/0140cddf96e14633.mp3",
+   "slow": "a1.u08/2745b83953de96bc.mp3"
   },
   "You look tired, Karim.": {
    "normal": "a2_2.u01/a0efc2e616282c48.mp3",
    "slow": "a2_2.u01/f14995ecb3ebe93b.mp3"
   },
   "You look tired, Karim. Yes, it was a long day. I didn't have time for lunch. Oh no. Did you sleep well last night? No. Two days ago, I started a new job, and I'm still nervous. At first, I didn't understand anything. And today? Today was better. My manager helped me. After that, I finished my work early. Good! And what did you eat in the end? Let me see... I can't remember. A sandwich, I think! Sorry, when did you say you started? Monday? No, on Tuesday.": {
-   "normal": "a2_2.u01/1b1a41b586d6d5ea.mp3",
-   "slow": "a2_2.u01/3a7768cd4dda70bb.mp3"
+   "normal": "a2_2.u01/5e1bd6345de4de95.mp3",
+   "slow": "a2_2.u01/65b64755c7b70d09.mp3"
   },
   "You look tired. What's the matter?": {
    "normal": "a1.u08/e6144ef8e28e1040.mp3",
@@ -52519,8 +52519,8 @@
    "slow": "b1_2.u07/36ac72bf18fb97f5.mp3"
   },
   "You've changed, Karim. Compared to ten years ago, you're much calmer than before. Really? Well, I've become more patient since my daughter was born. I remember you used to lose your temper over everything! Don't remind me! As far as I remember, I once argued with a bus driver about one shekel. Ha! Do you miss your student days? Not really. I miss my friends, but I'm glad that I have a stable job now. I wish I had travelled more, though. Do you mean when you were young? Yes. In those days, I had time but no money. Now I have money but no time! Look at this photo. It reminds me of our first class together. I'll never forget that day.": {
-   "normal": "b1_2.u07/e749559d962719b8.mp3",
-   "slow": "b1_2.u07/69340add423abf41.mp3"
+   "normal": "b1_2.u07/8aa1a2c259879efa.mp3",
+   "slow": "b1_2.u07/ca7169c690bcc0b6.mp3"
   },
   "You've got a cold.": {
    "normal": "a1.u08/ac71a7b7e5f77612.mp3",
@@ -52559,8 +52559,8 @@
    "slow": "a1.u02/e69a920368a72db3.mp3"
   },
   "Your change.": {
-   "normal": "pre_a1.u08/012042494fde0ffd.mp3",
-   "slow": "pre_a1.u08/a3f971dc979251f4.mp3"
+   "normal": "pre_a1.u08/96e54dfd7cf92468.mp3",
+   "slow": "pre_a1.u08/8d8eda41d676feb3.mp3"
   },
   "Your change. Here you are.": {
    "normal": "pre_a1.u08/0b07e34ac48f04ed.mp3",
@@ -52623,8 +52623,8 @@
    "slow": "b1_2.u05/ecd039f433239814.mp3"
   },
   "Your lentil soup is the best. Could you give me the recipe? It's easy. Let me see... First, chop two onions and fry them in a little oil. Once it's all golden, add two cups of red lentils and six cups of water. Sorry, how much did you say? Six cups? Six. Then add cumin, a pinch of salt and some pepper. Leave it for about thirty minutes on a low heat, until it's soft. Stir it sometimes. Don't let it burn. How long does it take to make, then? About forty minutes. The secret is fresh lemon juice at the end, and good bread. I'm going to try it tonight!": {
-   "normal": "b1_2.u05/7dd3737a27d5a880.mp3",
-   "slow": "b1_2.u05/f94b2daa3168530a.mp3"
+   "normal": "b1_2.u05/e47c9fea54e2fab8.mp3",
+   "slow": "b1_2.u05/d1b5f15c469f2a7b.mp3"
   },
   "Your manager wants everyone to work on Fridays. Respond.": {
    "normal": "c1_1.u02/a0556b7935fa4ffc.mp3",
@@ -52699,8 +52699,8 @@
    "slow": "pre_a1.u05/216e628d95951878.mp3"
   },
   "a bag": {
-   "normal": "pre_a1.u04/4e9bbc9db7ab3536.mp3",
-   "slow": "pre_a1.u04/1e51362db46b727a.mp3"
+   "normal": "pre_a1.u04/0a6438bfd78e1520.mp3",
+   "slow": "pre_a1.u04/b7aba7b47e90e783.mp3"
   },
   "a balcony": {
    "normal": "pre_a1.u06/da1e186a64dbd0ad.mp3",
@@ -52787,16 +52787,16 @@
    "slow": "pre_a1.u08/2200fbc8581d74e3.mp3"
   },
   "a little": {
-   "normal": "a2_1.u05/0b4e2e2921b833bc.mp3",
-   "slow": "a2_1.u05/baf10f556c1aaf38.mp3"
+   "normal": "a2_1.u05/62e68b5f581026d1.mp3",
+   "slow": "a2_1.u05/56057249c6025dd3.mp3"
   },
   "a masterpiece": {
    "normal": "c1_1.u07/7cb413908c47f17e.mp3",
    "slow": "c1_1.u07/cb0d652c5b7069b8.mp3"
   },
   "a meeting": {
-   "normal": "a2_1.u03/9bfc0458d0f66bf9.mp3",
-   "slow": "a2_1.u03/edadb4e7c776b4d4.mp3"
+   "normal": "a2_1.u03/c99b02a3f79b9a03.mp3",
+   "slow": "a2_1.u03/7303fd9a824654c4.mp3"
   },
   "a moral dilemma": {
    "normal": "b2_2.u06/0b600fd00bc96945.mp3",
@@ -52807,8 +52807,8 @@
    "slow": "c1_1.u06/a43438db94c29dc2.mp3"
   },
   "a pen": {
-   "normal": "pre_a1.u04/adf621f12a518a6b.mp3",
-   "slow": "pre_a1.u04/eee412416ab807c1.mp3"
+   "normal": "pre_a1.u04/8b64e269fe9aba19.mp3",
+   "slow": "pre_a1.u04/1821126ddeccc34c.mp3"
   },
   "a pinch of salt": {
    "normal": "b1_2.u05/3592a0ef786fed72.mp3",
@@ -53391,8 +53391,8 @@
    "slow": "a2_1.u05/d8bc29cc43e991d2.mp3"
   },
   "hotter than": {
-   "normal": "a2_2.u04/94fd68827c80fc7a.mp3",
-   "slow": "a2_2.u04/34e4dc688f5b8e71.mp3"
+   "normal": "a2_2.u04/031450abef44cfb3.mp3",
+   "slow": "a2_2.u04/adcfe2d6b36ddf8b.mp3"
   },
   "hurt someone's feelings": {
    "normal": "b2_1.u07/a52f9ecfcb68fcde.mp3",
@@ -54451,8 +54451,8 @@
    "slow": "c1_2.u03/ff9bfbdf47705df6.mp3"
   },
   "too stiff": {
-   "normal": "c1_2.u03/1acd2691de1f16fb.mp3",
-   "slow": "c1_2.u03/b8a4c8ee073b67c4.mp3"
+   "normal": "c1_2.u03/d6d28476a49d4b71.mp3",
+   "slow": "c1_2.u03/1aa62d69396bca64.mp3"
   },
   "traditional food": {
    "normal": "a2_1.u05/ae728c86f9f74cd2.mp3",
@@ -54495,8 +54495,8 @@
    "slow": "c1_1.u06/e6c89c0d9da77c94.mp3"
   },
   "unless": {
-   "normal": "b1_1.u04/782c9e7ba731a485.mp3",
-   "slow": "b1_1.u04/bac2be755522a03f.mp3"
+   "normal": "b1_1.u04/9f0644b09c6d120c.mp3",
+   "slow": "b1_1.u04/47bf878bf5ba5305.mp3"
   },
   "until it's soft": {
    "normal": "b1_2.u05/3e5f02e60034efc1.mp3",
@@ -54575,8 +54575,8 @@
    "slow": "b2_2.u03/8009524267e06932.mp3"
   },
   "would later": {
-   "normal": "c1_2.u04/a3acd3ca70eaa5dc.mp3",
-   "slow": "c1_2.u04/1e329d36cb9d5753.mp3"
+   "normal": "c1_2.u04/cb212509cae62879.mp3",
+   "slow": "c1_2.u04/b68848591de364a1.mp3"
   }
  },
  "measuredWpm": {
@@ -55883,7 +55883,7 @@
   "Are you married, Sami? Yes, I am. This is my wife. Her name is Lina. Do you have children? Yes. These are my children. This is my son, Ali, and this is my daughter, Sara. How old is your son? He's six. And my daughter is four. Where do your parents live? They live in Gaza, with my grandmother. That's nice. I have a small family: my husband and me.": {
    "stage": "Pre-A1",
    "normal": 194.1,
-   "slow": 171.1
+   "slow": 171.3
   },
   "Are you saying that the project might be cancelled?": {
    "stage": "C1.2",
@@ -56197,8 +56197,8 @@
   },
   "Can you read this email before I send it? It's to the electricity company. \"I've been waiting for three weeks. Fix my meter now or I'll go to the newspapers.\" Hmm. You might want to tone it down a bit. But I'm furious! I know, and you have every right to be. But angry emails usually go to the bottom of the pile. Let me rephrase that more formally: \"Further to my call on 3 May, I am writing to request urgent repair of my electricity meter. I would be grateful if you could confirm a date for the visit by Friday.\" It sounds so polite. Won't they ignore it? Polite isn't weak. Add a clear consequence, but calmly: \"If I do not receive a reply by then, I will have no choice but to contact the regulatory authority.\" That's stronger than the newspapers, actually. Exactly. Formal language can be very firm. Thanks a million. I'll send it now. No worries. And send me a quick note when they reply.": {
    "stage": "C1.2",
-   "normal": 199.5,
-   "slow": 167.7
+   "normal": 198.8,
+   "slow": 167.4
   },
   "Charity helps, but we must tackle the root causes.": {
    "stage": "C1.2",
@@ -56452,8 +56452,8 @@
   },
   "Did you see the video about the bakery? It went viral last night. Yes. According to the post, they sold old bread. But who's behind it? It's an anonymous account. It is said to be from a customer. Take it with a pinch of salt. The headline is misleading. This morning the owner denied that the bread was old, and he admitted that one batch had burned. So the video was taken out of context? Correct me if I'm wrong, but the video doesn't show the date either. That doesn't add up. Hmm. I shared it already. What struck me was how fast people believed it. Always check the facts first.": {
    "stage": "B2.1",
-   "normal": 195.4,
-   "slow": 166.3
+   "normal": 195.3,
+   "slow": 167.0
   },
   "Did you watch the match? No, I didn't.": {
    "stage": "A2.2",
@@ -56987,8 +56987,8 @@
   },
   "Good evening, everyone. Today we're going to talk about ourselves. Ahmad, can you start? OK. Let me think... My name is Ahmad. I'm married with three children. I work as a driver. Thank you, Ahmad. What do you like doing? In my free time, I play football with my friends. I really like cooking too, but I'm not very good at it! Ha! Me neither. And why are you here? I'm learning English because I want a better job. Great. Now, this is my friend Huda. She's new in our class. Hello, everyone. I'm a student at the university. I have two brothers and one sister. Sorry, I didn't catch your name. It's Huda. How do you spell that? H-U-D-A. What about your family, Huda? Does your family speak English at home? Could you say that again, please? Of course. Does your family speak English at home? Not really. But my father speaks it at work. He works in a hotel. Really? That's interesting.": {
    "stage": "A2.1",
-   "normal": 189.0,
-   "slow": 160.4
+   "normal": 189.4,
+   "slow": 160.1
   },
   "Good evening. A table for two? Yes, a table for two, please. Here you are. Are you ready to order? Not yet. Can I see the menu? ... What do you recommend? The soup of the day is very good, and the grilled chicken. Is the soup spicy? A little. OK, I'd like the soup and the chicken, without onions, please. I'll have the same. And could I have some water? Of course. Anything to drink for you? A glass of orange juice, please. Enjoy your meal!": {
    "stage": "A1",
@@ -57038,7 +57038,7 @@
   "Good morning. Can I help you? Yes, please. Do you have tomatoes? Yes, they're over there. How much are they? Five shekels a kilo. That's cheap! A kilo of tomatoes, please, and a bottle of water. Here you are. Anything else? No, that's all. How much is it? Seven shekels. Here you are. Thank you very much. Have a nice day!": {
    "stage": "Pre-A1",
    "normal": 180.1,
-   "slow": 158.4
+   "slow": 158.2
   },
   "Good morning. I'd like to see a doctor.": {
    "stage": "A1",
@@ -57687,8 +57687,8 @@
   },
   "Hello! Can I help you? I'm looking for a bag for my son. What about this one? It's blue. Can I see it? ... It's small. Do you have a bigger one? Sorry, we don't have a bigger blue one. There's this black one. How much is it? It's sixty shekels. That's expensive. Hmm ... OK, I'll take it. Can I pay by card? Sorry, cash, please. OK. Here you are. Thank you. Here's your change.": {
    "stage": "Pre-A1",
-   "normal": 188.7,
-   "slow": 165.7
+   "normal": 187.8,
+   "slow": 166.1
   },
   "Hello! Good morning. My name is Rana. R-A-N-A. I'm from Gaza. I'm thirty years old. I'm new in the English class. Nice to meet you! I don't understand a lot of English. Slowly, please. Again, please. This is my friend, Huda. She is new too. Thank you, and see you tomorrow. Goodbye!": {
    "stage": "Pre-A1",
@@ -57727,13 +57727,13 @@
   },
   "Hello. Can I help you? Yes, I'm looking for a winter jacket for my son. What size is he? He's ten. Do you have this one in blue? Yes, here you are. It's sixty shekels. Can he try it on? ... Hmm, it's too big. Have you got a smaller one? Here. This one is smaller, and it's cheaper than the other one: fifty shekels. It fits! It really suits you, Rami. Is there a discount if I take two? Two for ninety. That's a good deal. OK, I'll take them. Can I pay by card?": {
    "stage": "A2.1",
-   "normal": 189.1,
-   "slow": 163.1
+   "normal": 188.2,
+   "slow": 162.8
   },
   "Hello. Can I help you? Yes, I'm looking for a winter jacket. What size are you? Medium, I think. Can I try this one on? Of course. Hmm, it's too big. Do you have it in medium? And do you have it in blue? Here's a medium in blue. Yes, it fits well. How much is it? It's a hundred and twenty shekels. That's more expensive than the black one. Yes, but it's good quality. OK, I'll take it. Where can I pay? Over there. You can pay by card or cash.": {
    "stage": "A1",
-   "normal": 187.8,
-   "slow": 158.5
+   "normal": 187.1,
+   "slow": 156.7
   },
   "Hello. Can I help you? Yes, please. Do you have anything for a cough? My son has had a cough for three days. How old is he? He's seven. Are you allergic to anything? I mean, is he? No, he isn't. OK, this syrup is good. Look, it says here: Take this twice a day, after meals. Sorry, how often should he take it? Twice a day. Five millilitres each time. That's one small spoon. Thank you. You're welcome. And for your son: get well soon!": {
    "stage": "A2.2",
@@ -57792,8 +57792,8 @@
   },
   "Hi Rana. What time do you get up? I get up at five thirty. I usually pray, and then I have breakfast. Five thirty? That's early! Yes. I go to work at seven. It takes twenty minutes by bus. What time do you start work? I start work at seven thirty, and I finish work at one. After that, I have lunch with my children. And in the evening? In the evening, I sometimes cook, and I go to bed at ten. What about you? I get up at seven. I never have breakfast! I go to work on foot. Really? Every day? Yes, every day. I'm very busy.": {
    "stage": "A1",
-   "normal": 182.3,
-   "slow": 155.3
+   "normal": 183.6,
+   "slow": 155.1
   },
   "Hi! How are you? I'm fine, thank you. And you? I'm fine. This is my brother. His name is Ali. Hello, Ali. Nice to meet you. Sorry? I don't understand. Again, please. Nice to meet you. Oh, yes! Nice to meet you too. Goodbye, Sara. See you tomorrow. Goodbye!": {
    "stage": "Pre-A1",
@@ -57802,8 +57802,8 @@
   },
   "Hi! I'm Ahmad. I'm forty years old. I have two children. My son is ten, and my daughter is six. I have three brothers and one sister. A big family! My birthday is in May. My phone number is 059 214 7836. I repeat: 059 214 7836. Thank you!": {
    "stage": "Pre-A1",
-   "normal": 139.5,
-   "slow": 121.4
+   "normal": 140.5,
+   "slow": 121.8
   },
   "Hi, Huda. We're going for a picnic by the sea on Friday. Would you like to come? I'd love to! But sorry, which day? Friday. Let me check... Oh, I'm sorry, I can't. I have to visit my grandmother on Friday. How about Saturday? Do you want to join us on Saturday? Saturday is good. Where shall we meet? At the bus station. Let's take the bus together. Great. What time shall we meet? At nine. Thanks for inviting me. See you then!": {
    "stage": "A2.2",
@@ -58297,8 +58297,8 @@
   },
   "Host|Then, if it still hasn't been sorted out, you can say, \"On Monday, Ahmad told me that a new one would arrive in three days.\" That's very hard to argue with.": {
    "stage": "B1.2",
-   "normal": 173.8,
-   "slow": 139.1
+   "normal": 176.1,
+   "slow": 139.8
   },
   "Host|There are no dramatic images of explosions or crowds.": {
    "stage": "C1.1",
@@ -58697,8 +58697,8 @@
   },
   "How much are these sandals? Eighty shekels. Eighty? That's a lot. Is there a discount? They're very good quality. Can you make it cheaper? What about sixty? Sixty is too low. Seventy-five. That's my last price. Hmm. These ones are cheaper than those, but I prefer these. Seventy, for you. OK, deal. Can I change them if they're too small? Yes, within a week, with the receipt. Great. Thank you!": {
    "stage": "A1",
-   "normal": 171.3,
-   "slow": 149.4
+   "normal": 168.4,
+   "slow": 149.5
   },
   "How much is the room? Is breakfast included?": {
    "stage": "B1.1",
@@ -59632,7 +59632,7 @@
   },
   "I got an email from our new partner in the Netherlands. It just says, 'The report is late. Send it today.' No 'hello', nothing. I'm really upset. Don't take it personally. It's a cultural thing. Dutch people tend to be very direct. They get straight to the point. But here, we always start with small talk. Asking about family is considered polite. Exactly, and for them, that can feel like wasting time. I can see why you thought it was rude, but he probably just meant 'it's urgent'. That explains a lot! Last month, I wrote three paragraphs before the question, and he replied, 'What do you need exactly?' Ha! So it might be better to put your question first next time, and keep the friendly part short. And should I tell him that his emails sound cold? Perhaps you could do it gently, in a video call. The way I see it, nobody was wrong. You just need to be on the same page.": {
    "stage": "B2.2",
-   "normal": 196.1,
+   "normal": 196.5,
    "slow": 166.1
   },
   "I got involved because my neighbour needed help.": {
@@ -59847,7 +59847,7 @@
   },
   "I need your advice. My company wants to send me to Dubai for two years. The salary is double, but my wife doesn't want to move. If I were you, I'd talk to her again, calmly. What exactly is she worried about? Her parents are old, and she'd be far from them. I see your point, but two years isn't forever. Let me put it another way: would she be happy if you went alone? No! And I'd never go without them. Then I wouldn't accept it if I were you. Not now. Hypothetically, if they offered you a job here with a better salary, would you take it? Of course. Then ask for that. If I were in your shoes, I'd think twice before saying yes to Dubai.": {
    "stage": "B1.2",
-   "normal": 195.3,
+   "normal": 193.7,
    "slow": 162.3
   },
   "I needed English for work. That's why I started this course.": {
@@ -60432,8 +60432,8 @@
   },
   "I've always wanted to open a small bakery. Really? What's stopping you? Money, mostly. And I doubt my family will agree. They want me to stay in my job. Go for it! You can start step by step. What if you sell from home first? Hmm. I might try that. The reason I want to do it is that I love baking more than anything. Then you've got nothing to lose. Start next month! OK. I'm going to talk to my wife tonight. I'll probably start with bread and cakes. I'll be your first customer.": {
    "stage": "B1.1",
-   "normal": 197.1,
-   "slow": 167.1
+   "normal": 197.4,
+   "slow": 166.4
   },
   "I've been under a lot of pressure at work lately.": {
    "stage": "B2.2",
@@ -60837,7 +60837,7 @@
   },
   "Imagine you won a hundred thousand dollars tomorrow. What would you do? Wow. That's a tough question. The first thing I'd do is pay for my brother's university. That makes sense. And then? If I had more money left, I would open a small bakery. I've always wanted one. Would you stop working at the bank? It depends. I'd rather work for myself than for someone else. On the other hand, a bakery wouldn't be easy. What if it failed? I'd probably go back to the bank! And you? If I could choose, I'd travel for a year. It would be amazing. Are you serious? With a family? As long as they came with me!": {
    "stage": "B1.2",
-   "normal": 191.7,
+   "normal": 190.6,
    "slow": 164.2
   },
   "Imagine your city in twenty years. Describe it.": {
@@ -64112,8 +64112,8 @@
   },
   "My cousin says the healthiest diet is no bread at all. Hmm, I'm not so sure about that. Studies show that wholemeal bread is actually good for you. So what's a healthy lifestyle, in your opinion? Eating everything in moderation, getting enough sleep, and moving every day. I couldn't agree more about sleep. But exercise every day? It's not that simple with three kids. It's easier said than done, I know. Try playing football with the kids. That's exercise too! Good idea. You ought to be a doctor.": {
    "stage": "B1.1",
-   "normal": 171.7,
-   "slow": 146.1
+   "normal": 171.5,
+   "slow": 145.9
   },
   "My daughter takes after her father: she's very calm.": {
    "stage": "A2.1",
@@ -64122,8 +64122,8 @@
   },
   "My day starts early. I usually get up at five. The first thing I do is pray. Then I make coffee for everyone. Wow, five! I hardly ever get up before seven. I'm a morning person. After having breakfast, I drive to the hospital. It takes me about twenty minutes. And when do you finish? It depends. On weekdays I usually get home at four. After that, I have a nap. How often do you work at night? Once a week. It's hard, but I'm used to it. What about you? I stay up late and I'm always in a hurry in the morning!": {
    "stage": "A2.1",
-   "normal": 194.6,
-   "slow": 164.2
+   "normal": 193.0,
+   "slow": 164.0
   },
   "My father usually works in Gaza, but this month he's working in Rafah.": {
    "stage": "A2.1",
@@ -64157,7 +64157,7 @@
   },
   "My guest today left a well-paid engineering job at forty to become a primary school teacher. Ahmad, why? It's hard to say in one sentence. For years, I had everything I was supposed to want: a good salary, a car, a nice office. But every Saturday evening, I felt sick about going back to work. Was there a turning point? Yes. My son was struggling with reading, and I started helping him every night. It was the best part of my day. Looking back, that's when I realised I'd chosen engineering because my father wanted it, not because I did. Do you regret those years? Not really. If I hadn't been an engineer, I wouldn't teach maths the way I do now. I show children how bridges and buildings use the numbers they learn. In hindsight, I should have made the change earlier, but I don't think it was time wasted. What about the money? I earn less than half of what I used to. That was the lesser of two evils: less money, or a life I didn't want. We weighed the pros and cons as a family for a whole year before I resigned. What would you say to someone in the same situation? Don't follow your heart blindly, but don't ignore it either. Plan carefully, talk to the people you love, and then be brave.": {
    "stage": "B2.2",
-   "normal": 194.0,
+   "normal": 194.6,
    "slow": 166.3
   },
   "My manager likes to get straight to the point.": {
@@ -64783,7 +64783,7 @@
   "Oh no! Where is my phone? It's not in my bag. My bag is black and small. My keys are in the bag. My pen is in the bag. But my phone? No! Is it on the table? No. Is it under the book? Yes! Here it is. It's under the big blue book. My new phone. I like it.": {
    "stage": "Pre-A1",
    "normal": 179.7,
-   "slow": 156.5
+   "slow": 157.2
   },
   "Old Man|The post office is on the corner, between the bank and the school.": {
    "stage": "A1",
@@ -67177,8 +67177,8 @@
   },
   "Sami|Fix my meter now or I'll go to the newspapers.\" Hmm.": {
    "stage": "C1.2",
-   "normal": 196.4,
-   "slow": 163.4
+   "normal": 187.0,
+   "slow": 159.0
   },
   "Sami|He's working in Qatar now, so we don't see each other often.": {
    "stage": "A2.1",
@@ -68202,8 +68202,8 @@
   },
   "So we're agreed: we launch the app on the first of March. Could I come in here? I'm not sure I'd agree with that date. Why not? Marketing is ready. With all due respect, marketing isn't the problem. What concerns me is the payment system. It failed two tests last week. I see where you're coming from, but we've promised the client. Point taken. And yet, if the payments fail on day one, we lose the client anyway. Wouldn't it be better to launch two weeks later with a working system? Two weeks is a long time in this market. Hear me out. I wonder if we might launch on the first with payments switched off, and add them on the fifteenth. That way we keep our promise. Hmm. If I've understood you correctly, the client gets the app on time but pays later. Exactly. Fair enough. Let's not lose sight of the client, though. Prepare a short note explaining it.": {
    "stage": "C1.1",
-   "normal": 199.4,
-   "slow": 171.0
+   "normal": 199.1,
+   "slow": 170.8
   },
   "So what you're saying is that I have to wait?": {
    "stage": "B1.2",
@@ -68242,7 +68242,7 @@
   },
   "So, we'll deliver the first part in two weeks, as agreed. Hmm, I'm not sure that's quite right. I think there's been a misunderstanding. We said 'two weeks' for the design, not for the whole first part. Oh. I think we're talking about different things. Could you clarify what you mean by 'the first part'? Of course. Let me rephrase that. The design takes two weeks. The first part includes the design and the testing, so four weeks. I see. Sorry, I didn't mean to push you. No offence taken. And sorry if I wasn't clear. When I said 'insha'Allah, two weeks', what I meant was 'we'll do our best'. I guess that got lost in translation. That explains a lot! In English, it sounded like a promise. Perhaps we could write everything in a short summary after each meeting, so we're on the same page. Good idea.": {
    "stage": "B2.2",
-   "normal": 191.5,
+   "normal": 191.4,
    "slow": 163.0
   },
   "So, what did you make of it? Honestly? It didn't live up to my expectations. Everyone said it was a masterpiece. Really? I thought it was gripping from the first scene. And it's beautifully shot. I'll give you that. The camera work is stunning. What lets it down is the pacing. The middle hour is overlong, and nothing happens. I can see why some people find it slow, but for me that's where the characters are well drawn. You get to know the family. Maybe. But the ending was predictable. Without giving too much away, I guessed it in the first twenty minutes. Each to their own! The ending really resonated with me. The grandmother's last words stayed with me all the way home. I'll admit it's a moving, if a little slow, film. It's worth seeing for the music alone. So, out of ten? Six. Maybe seven. It might grow on me. Nine, for me. In a nutshell: a sad film that stays with you.": {
@@ -69017,7 +69017,7 @@
   },
   "Tell me about your first job interview. Do you remember it? Oh, I'll never forget it. It happened when I was twenty-two. At first, I was really nervous. I was waiting outside the office when, suddenly, the power went off. Oh no! That's terrible. What happened next? Let me think ... We waited in the dark for a while. Then the manager came out with a phone light and said, 'Let's do the interview in the garden.' In the garden? I can't believe it! How did you feel? To be honest, I felt better outside. It was the first time I'd talked to a manager like a normal person. In the end, it turned out that they liked me, and I got the job. That sounds amazing! You must have been so happy. I was so relieved. It was a strange day, but it was worth it.": {
    "stage": "B1.1",
-   "normal": 193.2,
+   "normal": 193.3,
    "slow": 165.8
   },
   "Tell me about your last weekend from morning to evening.": {
@@ -70447,8 +70447,8 @@
   },
   "Welcome to \"Smart Shopper\". Today's question comes from a listener: \"I've already complained three times, and nothing happens. What am I doing wrong?\" Well, here are my three tips. First, stay calm. If you shout, the person on the phone stops listening. Start with something like, \"I'm afraid there's a problem with my order,\" and then explain what exactly happened, with dates. Second, know what you want. Do you want a refund? A replacement? A repair? If you don't say it, they'll choose for you, and you might not like their choice. Third, keep records. Write down the date, the name of the person you spoke to and what they promised. Then, if it still hasn't been sorted out, you can say, \"On Monday, Ahmad told me that a new one would arrive in three days.\" That's very hard to argue with. And finally, to be fair, say thank you when someone helps. Good service should be noticed, too. See you next week!": {
    "stage": "B1.2",
-   "normal": 175.7,
-   "slow": 148.6
+   "normal": 176.1,
+   "slow": 148.7
   },
   "Welcome to my home! Come in. I live in a flat near the sea. It's on the second floor. It's small but nice. There is a kitchen, a living room and a bathroom. There are two bedrooms. There is a balcony, but there isn't a garden. The kitchen is next to the living room. Please sit down!": {
    "stage": "Pre-A1",
@@ -70552,8 +70552,8 @@
   },
   "What a nice photo! Who is this? This is my father. His name is Ahmad. He is a driver. And who is this? This is my mother. Her name is Huda. She is a teacher. Do you have brothers and sisters? Yes. This is my brother, Karim, and this is my sister, Nour. You have a big family! Yes, and I love my family.": {
    "stage": "Pre-A1",
-   "normal": 174.9,
-   "slow": 148.7
+   "normal": 174.8,
+   "slow": 146.6
   },
   "What about your family? Are they here too?": {
    "stage": "A2.1",
@@ -71207,7 +71207,7 @@
   },
   "When I visited your family, they kept filling my coffee cup. I didn't know how to stop! Ha! It might seem strange, but in my culture, you shake the cup a little to say 'no more'. If you don't, we tend to keep pouring. That's interesting, because in England we just say 'No, thank you'. You can say that too, but it's considered rude to refuse the first cup. Offering coffee is a sign of respect. How shall I put it? It's more than just a drink. It's a way of saying 'you're welcome in my home'. I've never thought of it that way. Is it the same everywhere in Palestine? More or less, but it varies from family to family. Some people serve tea first, whereas others start with coffee. And the younger generation? Do they still follow these rules? On the whole, yes. Things are changing, but hospitality is part of who we are.": {
    "stage": "B2.2",
-   "normal": 192.1,
+   "normal": 192.3,
    "slow": 165.3
   },
   "When I was a kid, I spent every summer at the beach.": {
@@ -71332,8 +71332,8 @@
   },
   "Where is my phone? Your phone? It's on the table. Thank you. And where are my keys? Let me see ... They're in the bag. Here you are. Thanks! What's this? It's a pen. Is this yours? No. My pen is blue. This pen is red. Oh, it's mine!": {
    "stage": "Pre-A1",
-   "normal": 195.8,
-   "slow": 173.4
+   "normal": 196.2,
+   "slow": 173.3
   },
   "Where is the nearest bakery to your home?": {
    "stage": "A2.2",
@@ -71417,8 +71417,8 @@
   },
   "Who does the housework in your family, Ali? We all help. My wife does the cooking, and I do the dishes. I don't mind washing the dishes. And the children? They make their beds every morning and tidy up their room. And they take out the rubbish, but they always argue: \"It's your turn!\" \"No, it's YOUR turn!\" Ha! And the laundry? We do the laundry twice a week. The worst job is ironing. I can't stand ironing! Me neither. I only iron on Thursdays.": {
    "stage": "A2.1",
-   "normal": 164.9,
-   "slow": 142.9
+   "normal": 165.5,
+   "slow": 143.4
   },
   "Who is the best leader you've known personally?": {
    "stage": "C1.2",
@@ -71678,7 +71678,7 @@
   "You always seem so calm, Karim. What's your secret? Ha! I wasn't always like this. Five years ago, my work-life balance was terrible. I answered emails at midnight. I wish I had learned to set boundaries earlier. What changed? I got ill, and I had to stop for a month. How can I put this? It was a wake-up call. Now I prioritise. I take a break every two hours, and my phone goes off at nine. I find it hard to say no to people. I always feel guilty. So did I. But saying no isn't rude. And if you make a mistake, it's not the end of the world. What helps you most? What helps me is a walk by the sea every Friday. No phone, no work, just the sea. I wish I had a beach near my house!": {
    "stage": "B2.2",
    "normal": 197.2,
-   "slow": 167.4
+   "slow": 167.5
   },
   "You both want peace and quiet. Where's the common ground?": {
    "stage": "C1.2",
@@ -71772,13 +71772,13 @@
   },
   "You look tired, Hassan. What's the matter? My back hurts. I carried boxes all day yesterday. Oh no! You should see a doctor. I'd like to see a doctor, but I don't have an appointment. Call the clinic now. Ask for an appointment today. Good idea. ... OK, at four o'clock. Great. You shouldn't carry heavy things this week. I hope you feel better. Thanks, Rana. (On Thursday) Good morning, Hassan. It's Thursday already! How's your back? I feel much better now, thank you!": {
    "stage": "A1",
-   "normal": 163.7,
-   "slow": 138.9
+   "normal": 162.6,
+   "slow": 137.8
   },
   "You look tired, Karim. Yes, it was a long day. I didn't have time for lunch. Oh no. Did you sleep well last night? No. Two days ago, I started a new job, and I'm still nervous. At first, I didn't understand anything. And today? Today was better. My manager helped me. After that, I finished my work early. Good! And what did you eat in the end? Let me see... I can't remember. A sandwich, I think! Sorry, when did you say you started? Monday? No, on Tuesday.": {
    "stage": "A2.2",
-   "normal": 167.1,
-   "slow": 143.7
+   "normal": 167.3,
+   "slow": 142.6
   },
   "You look upset. What happened? Karim didn't come to my brother's engagement. I felt a bit let down. He must have had a good reason. Did he say anything? Nothing. And he can't have forgotten; I reminded him the day before. He might have had a problem at home. Give him the benefit of the doubt. Maybe. But we're drifting apart. We used to talk every day. It might be worth calling him. Say how it made you feel, without blaming him. You're right. I'll say, \"I was wondering if everything's OK.\" Let's clear the air. (Later) His father was in hospital. I'm glad I didn't fall out with him.": {
    "stage": "B2.1",
@@ -71923,7 +71923,7 @@
   "You've changed, Karim. Compared to ten years ago, you're much calmer than before. Really? Well, I've become more patient since my daughter was born. I remember you used to lose your temper over everything! Don't remind me! As far as I remember, I once argued with a bus driver about one shekel. Ha! Do you miss your student days? Not really. I miss my friends, but I'm glad that I have a stable job now. I wish I had travelled more, though. Do you mean when you were young? Yes. In those days, I had time but no money. Now I have money but no time! Look at this photo. It reminds me of our first class together. I'll never forget that day.": {
    "stage": "B1.2",
    "normal": 182.5,
-   "slow": 154.0
+   "slow": 154.2
   },
   "You've got a fever. You should drink a lot of water.": {
    "stage": "A1",
@@ -71957,7 +71957,7 @@
   },
   "Your lentil soup is the best. Could you give me the recipe? It's easy. Let me see... First, chop two onions and fry them in a little oil. Once it's all golden, add two cups of red lentils and six cups of water. Sorry, how much did you say? Six cups? Six. Then add cumin, a pinch of salt and some pepper. Leave it for about thirty minutes on a low heat, until it's soft. Stir it sometimes. Don't let it burn. How long does it take to make, then? About forty minutes. The secret is fresh lemon juice at the end, and good bread. I'm going to try it tonight!": {
    "stage": "B1.2",
-   "normal": 185.5,
+   "normal": 185.9,
    "slow": 158.9
   },
   "Your manager wants everyone to work on Fridays. Respond.": {
