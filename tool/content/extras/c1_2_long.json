@@ -7,7 +7,7 @@
       "questions": [
         {"q": "What might 'With the greatest respect' signal?", "options": ["A polite way of saying you're completely wrong", "Deep admiration", "The end of the meeting"], "answer": 0},
         {"q": "According to the lecturer, why do British people speak indirectly?", "options": ["To avoid conflict and as a shared form of humour", "Because they are shy", "Because English grammar requires it"], "answer": 0},
-        {"q": "What does the lecturer admit at the end?", "options": ["He also misses people's irony sometimes.", "He never understands British people.", "He is British."], "answer": 0}
+        {"q": "What does the lecturer admit at the end?", "options": ["The lecturer sometimes misses people's irony, too.", "He never understands British people.", "He is British."], "answer": 0}
       ]
     },
     "c1_2.u02": {

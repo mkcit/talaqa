@@ -414,7 +414,7 @@
       "title_ar": "محاضرة عن ميناء غزة",
       "audio": "audio/c1_2/u04/t2.opus",
       "durationSec": 130,
-      "transcript": "Lecturer: Today, Gaza's port is a small fishing harbour. But for most of its history, it was one of the most important trading points on the eastern Mediterranean.\nLecturer: Ancient records shed light on its role. Caravans brought spices and incense from southern Arabia, and ships carried them on to Greece and Rome. The town was to become a meeting point of empires, and it would later be fought over by Egyptians, Persians, Greeks and Romans.\nLecturer: Historians disagree on many details, of course. How large was the port? How many ships used it each year? The official version, written by the empires themselves, is not always reliable. History is written by the winners, and the people of Gaza rarely wrote their own.\nStudent: Hang on, which period are you talking about now?\nLecturer: Good question. I'm talking about roughly 500 BC to AD 600. In retrospect, the arrival of new sea routes around Africa, much later, was a turning point. Trade moved away, and the port slowly lost its importance.\nStudent: How reliable are the ancient sources?\nLecturer: Not very, on their own. That's why archaeology matters: what's under the ground often tells a different story.",
+      "transcript": "Lecturer: Today, Gaza's port is a small fishing harbour. But for most of its history, it was one of the most important trading points on the eastern Mediterranean.\nLecturer: Ancient records shed light on its role. Caravans brought spices and incense from southern Arabia, and ships carried them on to Greece and Rome. The town was to become a meeting point of empires, and it would later be fought over by Egyptians, Persians, Greeks and Romans.\nLecturer: Historians disagree on many details, of course. How large was the port? How many ships used it each year? The official version, written by the empires themselves, is not always reliable. History is written by the winners, and the people of Gaza rarely wrote their own.\nStudent: Hang on, which period are you talking about now?\nLecturer: Good question. I'm talking about roughly 500 BC to AD 600. In retrospect, the rise of other ports and trade routes, much later, was a turning point. Trade moved away, and the port slowly lost its importance.\nStudent: How reliable are the ancient sources?\nLecturer: Not very, on their own. That's why archaeology matters: what's under the ground often tells a different story.",
       "targetChunkIds": [
         "c1_2.u04.c03",
         "c1_2.u04.c04",
@@ -446,7 +446,7 @@
         {
           "q": "What caused the port to lose importance?",
           "options": [
-            "New sea routes around Africa moved trade away.",
+            "Other ports and trade routes took the trade away.",
             "The Romans closed it.",
             "A great earthquake"
           ],

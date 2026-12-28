@@ -107,7 +107,7 @@
       }
     },
     "a2_2.u08": {
-      "note_ar": "في going to لا ننسى am / is / are: I'm going to visit لا I going to visit. وللخطة غير المحسومة نقول Maybe I'll ... أو I'm not sure yet بدل «إن شاء الله سأفعل» وحدها.",
+      "note_ar": "في going to لا ننسى am / is / are: I'm going to visit لا I going to visit. وللخطة غير المحسومة نقول Maybe I'll ... أو I'm not sure yet.",
       "questions": {
         "a2_2.u08.t1": [
           {"q": "What is Nour going to do first this weekend?", "options": ["Clean the house", "Visit her grandmother", "Go to the beach"], "answer": 0},

@@ -57,9 +57,9 @@
     },
     "pre_a1.u07": {
       "title_ar": "إعلان: موعد الصف",
-      "transcript": "Teacher: Hello, everyone. The English class is on Monday and on Friday.\nTeacher: It starts at five o'clock in the evening. It finishes at half past six.\nTeacher: Please be on time. Don't be late!\nTeacher: There is no class at the weekend.\nTeacher: See you on Monday at five. Thank you!",
+      "transcript": "Teacher: Hello, everyone. The English class is on Monday and on Wednesday.\nTeacher: It starts at five o'clock in the evening. It finishes at half past six.\nTeacher: Please be on time. Don't be late!\nTeacher: There is no class at the weekend.\nTeacher: See you on Monday at five. Thank you!",
       "questions": [
-        {"q": "في أي يومين الصف؟", "options": ["الاثنين والجمعة", "السبت والأحد", "كل يوم"], "answer": 0},
+        {"q": "في أي يومين الصف؟", "options": ["الاثنين والأربعاء", "السبت والأحد", "كل يوم"], "answer": 0},
         {"q": "متى يبدأ الصف؟", "options": ["الساعة الخامسة مساءً", "الساعة السادسة والنصف", "الساعة الخامسة صباحاً"], "answer": 0},
         {"q": "متى ينتهي؟", "options": ["السادسة والنصف", "الخامسة", "السابعة"], "answer": 0}
       ]

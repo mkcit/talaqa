@@ -28,7 +28,7 @@ UNIT = {
         ("That's fascinating!", "هذا مدهش!", "reacting", "B2", 1, "Octopuses have three hearts? That's fascinating!"),
         ("I find that hard to believe.", "يصعب عليّ تصديق ذلك.", "reacting", "B2", 2, "We only use ten per cent of our brain? I find that hard to believe."),
         ("Where does that come from?", "من أين جاء ذلك؟", "asking", "B2", 2, "Interesting claim. Where does that come from?"),
-        ("How does it actually work?", "كيف يعمل فعلياً؟", "asking", "B2", 1, "Solar panels are great, but how does it actually work?"),
+        ("How does it actually work?", "كيف يعمل فعلياً؟", "asking", "B2", 1, "A solar panel is great, but how does it actually work?"),
         ("in simple terms", "بعبارات بسيطة", "linking", "B2", 2, "In simple terms, the body attacks the virus."),
         ("Let me put it this way.", "دعني أقولها هكذا.", "repair", "B2", 2, "Let me put it this way: it's like a filter."),
         ("I'm no expert, but ...", "لست خبيراً، لكن ...", "opinion", "B2", 1, "I'm no expert, but I think it's safe."),

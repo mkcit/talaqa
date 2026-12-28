@@ -48,7 +48,7 @@ UNIT = {
     "prompts": [
         ["Where did you grow up?", "What was it like?", "Is it the same now?"],
         ["What did you use to do when you were a kid?", "What didn't you use to do?", "Do you miss it?"],
-        ["How have you changed in the last ten years?", "What have you become more of?", "Are you glad?"],
+        ["How have you changed in the last ten years?", "Have you become more patient or less patient?", "Are you glad?"],
         ["Compare shopping now and when you were young.", "What's much better than before?", "What isn't as good as it used to be?"],
         ["Tell me about a song or a smell that reminds you of the past.", "What does it remind you of?", "Why?"],
         ["Is there anything you wish you had done differently?", "Why?", "What would you tell your younger self?"],

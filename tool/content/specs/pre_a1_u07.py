@@ -34,7 +34,7 @@ UNIT = {
     ],
     "texts": [
         ("كم الساعة؟", "Ali: Excuse me, what time is it?\nSara: It's half past eight.\nAli: Half past eight? Oh no, I'm late!\nSara: When is your class?\nAli: It starts at nine o'clock and it finishes at eleven.\nSara: Hurry up! The bus is here.\nAli: Thank you! See you tomorrow.\nSara: See you!", 38),
-        ("موعد", "Karim: Are you free on Friday?\nNour: Friday? Sorry, I'm busy. I visit my parents on Friday.\nKarim: Are you free at the weekend, on Saturday?\nNour: Yes, I'm free on Saturday in the evening.\nKarim: OK, no problem. Let's study English on Saturday.\nNour: Good idea. What time?\nKarim: At six o'clock?\nNour: OK. See you at six. Please be on time!\nKarim: I'm always on time!", 42),
+        ("موعد", "Karim: Are you free on Friday?\nNour: Friday? Sorry, I'm busy. I visit my parents on Friday.\nKarim: Are you free at the weekend, on Saturday?\nNour: Yes, I'm free on Saturday evening.\nKarim: OK, no problem. Let's study English on Saturday.\nNour: Good idea. What time?\nKarim: At six o'clock?\nNour: OK. See you at six. Please be on time!\nKarim: I'm always on time!", 42),
     ],
     "scenarios": [
         ("Sara, a stranger at the bus stop", "تنتظر الحافلة وتريد أن تعرف الوقت.", "اسأل عن الوقت بأدب، وقل متى يبدأ عملك أو درسك.", [4, 1, 2, 3, 15, 17], 6),
@@ -44,8 +44,8 @@ UNIT = {
     "prompts": [
         ["What time is it now?", "What day is it today?", "What time do you get up?"],
         ["When is your English class?", "What do you do on Friday?", "Are you free tomorrow?"],
-        ["What do you do in the morning?", "What time does your work start?", "Are you busy at the weekend?"],
-        ["What do you do in the evening?", "Are you always on time?", "What time do you sleep?"],
+        ["What do you do in the morning?", "What time do you start work?", "Are you busy at the weekend?"],
+        ["What do you do in the evening?", "Are you always on time?", "What time do you go to bed?"],
         ["Tell me about your week: what do you do each day?", "When are you free?", "What do you do every day?"],
         ["Make a plan to meet me this week.", "What time is good for you?", "See you at five?"],
     ],

@@ -20,7 +20,7 @@ UNIT = {
         ("full-time", "دوام كامل", "describing", "A2", 2, "I work full-time, from eight to four."),
         ("part-time", "دوام جزئي", "describing", "A2", 2, "My wife works part-time."),
         ("The best part is ...", "أفضل ما فيه ...", "opinion", "A2", 2, "The best part is working with children."),
-        ("The worst part is ...", "أسوأ ما فيه ...", "opinion", "A2", 2, "The worst part is the long road."),
+        ("The worst part is ...", "أسوأ ما فيه ...", "opinion", "A2", 2, "The worst part is the long journey."),
         ("It's quite stressful.", "إنه مرهق إلى حد ما.", "opinion", "A2", 2, "I like my job, but it's quite stressful."),
         ("I really enjoy it.", "أستمتع به حقاً.", "opinion", "A2", 2, "Teaching is hard, but I really enjoy it."),
         ("my colleagues", "زملائي", "describing", "A2", 2, "My colleagues are very helpful."),

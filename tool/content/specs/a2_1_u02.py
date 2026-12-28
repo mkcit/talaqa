@@ -6,7 +6,7 @@ UNIT = {
         ("المقارنة بين الأشخاص", "older/younger than  ·  the oldest  ·  as tall as", "er + than لمقارنة اثنين، و the + est للأعلى بين الجميع.", ["My brother is two years older than me.", "I'm the youngest in my family.", "She's as tall as her mother."]),
     ],
     "chunks": [
-        ("I come from a big family.", "أنا من عائلة كبيرة.", "introducing", "A2", 2, "I come from a big family: we're nine."),
+        ("I come from a big family.", "أنا من عائلة كبيرة.", "introducing", "A2", 2, "I come from a big family: there are nine of us."),
         ("I'm the oldest.", "أنا الأكبر.", "describing", "A2", 2, "I have four brothers. I'm the oldest."),
         ("I'm the youngest.", "أنا الأصغر.", "describing", "A2", 2, "I'm the youngest, so everyone helps me."),
         ("He's two years older than me.", "هو أكبر مني بسنتين.", "describing", "A2", 2, "My brother is two years older than me."),

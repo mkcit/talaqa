@@ -154,7 +154,7 @@
     {
       "id": "a2_2.u03.c10",
       "text_en": "for three days",
-      "meaning_ar": "منذ ثلاثة أيام",
+      "meaning_ar": "لمدة ثلاثة أيام",
       "function": "describing",
       "cefr": "A2",
       "freqBand": 1,
@@ -193,7 +193,7 @@
     {
       "id": "a2_2.u03.c13",
       "text_en": "You should rest.",
-      "meaning_ar": "يجب أن ترتاح.",
+      "meaning_ar": "ينبغي أن ترتاح.",
       "function": "advice",
       "cefr": "B1",
       "freqBand": 1,
@@ -206,7 +206,7 @@
     {
       "id": "a2_2.u03.c14",
       "text_en": "You should drink a lot of water.",
-      "meaning_ar": "يجب أن تشرب الكثير من الماء.",
+      "meaning_ar": "ينبغي أن تشرب الكثير من الماء.",
       "function": "advice",
       "cefr": "A2",
       "freqBand": 1,
@@ -219,7 +219,7 @@
     {
       "id": "a2_2.u03.c15",
       "text_en": "You shouldn't ...",
-      "meaning_ar": "لا يجب أن ...",
+      "meaning_ar": "لا ينبغي أن ...",
       "function": "advice",
       "cefr": "A2",
       "freqBand": 2,
@@ -349,7 +349,7 @@
     {
       "id": "a2_2.u03.c25",
       "text_en": "How often should I take it?",
-      "meaning_ar": "كم مرة يجب أن آخذه؟",
+      "meaning_ar": "كم مرة آخذه؟",
       "function": "asking",
       "cefr": "A2",
       "freqBand": 2,
@@ -416,7 +416,7 @@
       "title_ar": "في الصيدلية",
       "audio": "audio/a2_2/u03/t2.opus",
       "durationSec": 55,
-      "transcript": "Pharmacist: Hello. Can I help you?\nHuda: Yes, please. Do you have anything for a cough? My son has had a cough for three days.\nPharmacist: How old is he?\nHuda: He's seven.\nPharmacist: Are you allergic to anything? I mean, is he?\nHuda: No, he isn't.\nPharmacist: OK, this syrup is good. Take this twice a day, after meals.\nHuda: Sorry, how often should he take it?\nPharmacist: Twice a day. Five millilitres. Millilitres means a small spoon.\nHuda: Thank you.\nPharmacist: You're welcome. Get well soon to your son!",
+      "transcript": "Pharmacist: Hello. Can I help you?\nHuda: Yes, please. Do you have anything for a cough? My son has had a cough for three days.\nPharmacist: How old is he?\nHuda: He's seven.\nPharmacist: Are you allergic to anything? I mean, is he?\nHuda: No, he isn't.\nPharmacist: OK, this syrup is good. Look, it says here: Take this twice a day, after meals.\nHuda: Sorry, how often should he take it?\nPharmacist: Twice a day. Five millilitres each time. That's one small spoon.\nHuda: Thank you.\nPharmacist: You're welcome. And for your son: get well soon!",
       "targetChunkIds": [
         "a2_2.u03.c10",
         "a2_2.u03.c16",
@@ -698,7 +698,7 @@
           "type": "guided_production",
           "minutes": 5,
           "prompts": [
-            "When were you ill last time?",
+            "When were you last ill?",
             "How long did you have it?",
             "What did the doctor say?"
           ]
@@ -806,7 +806,7 @@
           "minutes": 5,
           "prompts": [
             "What's the matter? You look tired.",
-            "Since when?",
+            "How long have you felt like this?",
             "What should you do now?"
           ]
         },

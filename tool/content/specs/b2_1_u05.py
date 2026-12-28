@@ -6,7 +6,7 @@ UNIT = {
         ("المبني للمجهول للنقل والتحفظ", "It is said / reported / believed that ... · X is said to ...", "يستعمله الإعلام حين لا يُذكر المصدر بدقة.", ["It is reported that ten people were injured.", "The company is said to be in trouble.", "It is believed that the deal will be signed tomorrow."]),
     ],
     "chunks": [
-        ("According to ...", "وفقاً لـ ...", "describing", "B2", 1, "According to the BBC, the talks have failed."),
+        ("According to ...", "وفقاً لـ ...", "describing", "B2", 1, "According to local radio, the talks have failed."),
         ("It is reported that ...", "أفادت التقارير بأن ...", "describing", "B2", 3, "It is reported that prices have doubled."),
         ("is said to ...", "يقال إنه ...", "describing", "B2", 3, "The new law is said to help small shops."),
         ("He claimed that ...", "زعم أن ...", "describing", "B2", 2, "He claimed that the numbers were wrong."),

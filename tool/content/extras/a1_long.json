@@ -30,10 +30,10 @@
     },
     "a1.u04": {
       "title_ar": "إعلان إذاعي: تخفيضات في المتجر",
-      "transcript": "Rami: Are you looking for new clothes for the winter? Come to Rami's Shop in the city centre!\nRami: This week, there is a big discount on jackets and shoes. A good quality jacket is only ninety shekels. It's cheaper than in the market!\nRami: We have all sizes: small, medium and large. You can try it on in the shop.\nRami: You can pay by card or cash. Do you want to change it? No problem. You can change it in one week, with the receipt.\nRami: Rami's Shop. Open every day from nine to nine!",
+      "transcript": "Rami: Are you looking for new clothes for the winter? Come to Rami's Shop in the city centre!\nRami: This week, there is a big discount on jackets and shoes. A good-quality jacket is only ninety shekels. It's cheaper than in the market!\nRami: We have all sizes: small, medium and large. You can try it on in the shop.\nRami: You can pay by card or cash. Do you want to change it? No problem. You can change it within one week, with the receipt.\nRami: Rami's Shop. Open every day from nine to nine!",
       "questions": [
         {"q": "ما سعر الجاكيت؟", "options": ["Ninety shekels", "Nineteen shekels", "Nine shekels"], "answer": 0},
-        {"q": "متى يمكنك تبديل ما اشتريت؟", "options": ["In one week, with the receipt", "Any time", "You can't change it."], "answer": 0},
+        {"q": "متى يمكنك تبديل ما اشتريت؟", "options": ["Within one week, with the receipt", "Any time", "You can't change it."], "answer": 0},
         {"q": "متى يفتح المتجر؟", "options": ["Every day, nine to nine", "Only at the weekend", "Monday to Thursday"], "answer": 0}
       ]
     },
@@ -66,11 +66,11 @@
     },
     "a1.u08": {
       "title_ar": "رسالة صوتية إلى المدير",
-      "transcript": "Nour: Good morning, Mr Hassan. It's Nour.\nNour: I'm sorry, I can't come to work today. I don't feel well. I've got a fever and a sore throat since yesterday.\nNour: I saw the doctor this morning. She said it's nothing serious, but I should rest for two days. I shouldn't go to work.\nNour: I'm taking the medicine three times a day, after meals.\nNour: I hope I feel better on Thursday. I can send you my work by email.\nNour: Thank you, and sorry again.",
+      "transcript": "Nour: Good morning, Mr Hassan. It's Nour.\nNour: I'm sorry, I can't come to work today. I don't feel well. I've got a fever and a sore throat. I've had them since yesterday.\nNour: I saw the doctor this morning. She said it's nothing serious, but I should rest for two days. I shouldn't go to work.\nNour: I'm taking the medicine three times a day, after meals.\nNour: I hope I'll feel better by Thursday. I can send you my work by email.\nNour: Thank you, and sorry again.",
       "questions": [
         {"q": "ما مرض نور؟", "options": ["A fever and a sore throat", "A broken arm", "A headache only"], "answer": 0},
         {"q": "ماذا قالت الطبيبة؟", "options": ["Rest for two days.", "Go to hospital.", "Go to work."], "answer": 0},
-        {"q": "متى تأمل أن تتحسن؟", "options": ["On Thursday", "Tomorrow", "Next week"], "answer": 0}
+        {"q": "متى تأمل أن تتحسن؟", "options": ["By Thursday", "Tomorrow", "Next week"], "answer": 0}
       ]
     }
   }

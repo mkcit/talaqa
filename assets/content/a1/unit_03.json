@@ -323,7 +323,7 @@
     {
       "id": "a1.u03.c23",
       "text_en": "Something for dessert?",
-      "meaning_ar": "شيء للحلوى؟",
+      "meaning_ar": "هل تريد حلوى؟",
       "function": "asking",
       "cefr": "A2",
       "freqBand": 2,
@@ -416,7 +416,7 @@
       "title_ar": "الحساب",
       "audio": "audio/a1/u03/t2.opus",
       "durationSec": 72,
-      "transcript": "Adam: Mmm, it smells good! And it was delicious.\nWaiter: Something for dessert? We have kunafa today.\nNour: No, thank you. I'm full.\nAdam: Kunafa? Yes, please! For me, one kunafa.\nWaiter: Sorry, we don't have any kunafa now. We have fruit salad.\nAdam: OK, fruit salad. What's in it?\nWaiter: Apples, oranges and bananas.\nAdam: Great.\nNour: Excuse me! Could we have the bill, please?\nWaiter: Here you are. Ninety shekels.\nAdam: Is service included?\nWaiter: Yes, it is.\nAdam: Here's a hundred. Keep the change.",
+      "transcript": "Adam: Thank you. It was delicious. Oh, what's that? It smells good!\nWaiter: That's our kunafa. Something for dessert?\nNour: No, thank you. I'm full.\nAdam: Yes, please! For me, one kunafa.\nWaiter: Oh, I'm sorry. That was the last one. We don't have any kunafa now. We have fruit salad.\nAdam: OK, fruit salad. What's in it?\nWaiter: Apples, oranges and bananas.\nAdam: Great.\nNour: Excuse me! Could we have the bill, please?\nWaiter: Here you are. Ninety shekels.\nAdam: Is service included?\nWaiter: Yes, it is.\nAdam: Here's a hundred. Keep the change.",
       "targetChunkIds": [
         "a1.u03.c06",
         "a1.u03.c08",

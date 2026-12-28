@@ -902,7 +902,7 @@
           "type": "guided_production",
           "minutes": 5,
           "prompts": [
-            "What are your long-run goals for your family?",
+            "What are your long-term goals for your family?",
             "What does it depend on?",
             "What will you do this week to get closer?"
           ]

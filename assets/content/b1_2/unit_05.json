@@ -122,7 +122,7 @@
       "audio": "audio/b1_2/u05/c07.opus",
       "image": null,
       "examples": [
-        "Mmm, this is delicious! What's in it?"
+        "Wow, this is delicious! What's in it?"
       ]
     },
     {
@@ -366,7 +366,7 @@
       "title_ar": "ضيف على العشاء",
       "audio": "audio/b1_2/u05/t1.opus",
       "durationSec": 80,
-      "transcript": "Mona: Welcome! Come in. Make yourself at home.\nAdam: Thank you. These are for you.\nMona: Flowers! You shouldn't have! Would you like something to drink?\nAdam: Some tea would be nice.\nMona: Here you are. Dinner is ready. It's maqluba. I hope you like it. Is there anything you don't eat?\nAdam: No, I eat everything. I'm just not keen on very spicy food.\nMona: Don't worry. Please, help yourself.\nAdam: This is delicious! What's in it?\nMona: It's made with rice, aubergine, chicken and lots of spices. More?\nAdam: I'd love some... Thank you, but now I'm fine, thanks. I'm really full.\nMona: There's dessert, too!\nAdam: Thank you for having me. It was a wonderful evening.",
+      "transcript": "Mona: Welcome! Come in. Make yourself at home.\nAdam: Thank you. These are for you.\nMona: Flowers! You shouldn't have! Would you like something to drink?\nAdam: Some tea would be nice.\nMona: Here you are. Dinner is ready. It's maqluba. I hope you like it. Is there anything you don't eat?\nAdam: No, I eat everything. I'm just not keen on very spicy food.\nMona: Don't worry. Please, help yourself.\nAdam: This is delicious! What's in it?\nMona: It's made with rice, aubergine, chicken and lots of spices. More?\nAdam: I'd love some, thank you.\nMona: And a little more salad?\nAdam: I'm fine, thanks. I'm really full.\nMona: There's dessert, too!\nAdam: Thank you for having me. It was a wonderful evening.",
       "targetChunkIds": [
         "b1_2.u05.c01",
         "b1_2.u05.c02",
@@ -481,8 +481,8 @@
       "id": "b1_2.u05.t3",
       "title_ar": "برنامج طبخ: المسخّن",
       "audio": "audio/b1_2/u05/t3.opus",
-      "durationSec": 61,
-      "transcript": "Host: Welcome back to \"Kitchen Stories\". Today we're making musakhan, a dish that's made with chicken, onions, bread and lots of sumac. My grandmother used to make it every olive season, when the new oil was ready.\nHost: First, cut a big chicken into four pieces and cook it in water with salt, pepper and cardamom. Leave it for about forty minutes, until it's soft.\nHost: While the chicken is cooking, slice six large onions. Yes, six! The secret is the onions. Cook them slowly in a lot of olive oil. Don't let them burn. Once they're soft and sweet, add three big spoons of sumac and a pinch of salt.\nHost: Now take the flat bread, put some onions on each piece, and put the chicken on top. Bake everything in the oven for fifteen minutes.\nHost: Musakhan is a dish for sharing, so everyone eats from the same plate, with their hands. When guests come, tell them, \"Help yourself!\" And if they say they're really full, don't believe them the first time!",
+      "durationSec": 60,
+      "transcript": "Host: Welcome back to \"Kitchen Stories\". Today we're making musakhan, a dish that's made with chicken, onions, bread and lots of sumac. My grandmother used to make it every olive season, when the new oil was ready.\nHost: First, cut a big chicken into four pieces and cook it in water with salt, pepper and cardamom. Leave it for about forty minutes, until it's soft.\nHost: While the chicken is cooking, slice six large onions. Yes, six! The secret is the onions. Cook them slowly in a lot of olive oil. Don't let them burn. Once they're soft and sweet, add three tablespoons of sumac and a pinch of salt.\nHost: Now take the flat bread, put some onions on each piece, and put the chicken on top. Bake everything in the oven for fifteen minutes.\nHost: Musakhan is a dish for sharing, so everyone eats from the same plate, with their hands. When guests come, tell them, \"Help yourself!\" And if they say they're really full, don't believe them the first time!",
       "targetChunkIds": [
         "b1_2.u05.c03",
         "b1_2.u05.c11",
@@ -584,7 +584,7 @@
       "recycled": [
         {
           "text_en": "It's too small.",
-          "meaning_ar": "إنها صغيرة جداً."
+          "meaning_ar": "إنها أصغر من اللازم."
         },
         {
           "text_en": "How do you mean?",

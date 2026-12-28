@@ -752,7 +752,7 @@
           "minutes": 5,
           "prompts": [
             "How have you changed in the last ten years?",
-            "What have you become more of?",
+            "Have you become more patient or less patient?",
             "Are you glad?"
           ]
         },

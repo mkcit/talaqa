@@ -37,7 +37,7 @@
         "b1_2.u03.t1": [
           {"q": "What was Karim's first impression of his manager?", "options": ["A bit bossy", "Very funny", "Lazy"], "answer": 0},
           {"q": "What example shows the manager is patient?", "options": ["He explained calmly after a colleague's mistake.", "He answered every email.", "He changed everything in a week."], "answer": 0},
-          {"q": "How does Karim feel about the manager now?", "options": ["Positive; he thinks they'll get on well.", "Worried about his job", "Bored"], "answer": 0}
+          {"q": "How does Karim feel about the manager now?", "options": ["Positive; they already get on really well.", "Worried about his job", "Bored"], "answer": 0}
         ],
         "b1_2.u03.t2": [
           {"q": "How did Adam's grandmother influence him?", "options": ["She taught him to read and was patient with him.", "She taught him to cook.", "She paid for his school."], "answer": 0},

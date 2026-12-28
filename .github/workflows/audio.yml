@@ -57,7 +57,7 @@ jobs:
       - name: التوليد والفحص
         env:
           TTS_PARTIAL: '1'
-          TTS_CHECK: models/sherpa-onnx-whisper-base.en
+          TTS_CHECK: models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8
           TTS_REPORT: out/report-${{ matrix.part }}.json
         run: |
           mkdir -p out

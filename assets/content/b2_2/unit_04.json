@@ -278,7 +278,7 @@
       "audio": "audio/b2_2/u04/c19.opus",
       "image": null,
       "examples": [
-        "Solar panels are great, but how does it actually work?"
+        "A solar panel is great, but how does it actually work?"
       ]
     },
     {
@@ -477,14 +477,14 @@
       "id": "b2_2.u04.t3",
       "title_ar": "تقرير: علماء النحل",
       "audio": "audio/b2_2/u04/t3.opus",
-      "durationSec": 76,
-      "transcript": "Reporter: For centuries, bees were thought to be simple creatures following simple rules. Recent research suggests that we may have seriously underestimated them.\nReporter: In one experiment carried out in London, scientists trained bees to pull a string to get a sugary reward. Other bees watched, and within days, they had learned the trick themselves. In other words, the bees weren't just following instinct; they were learning from each other.\nReporter: Another study found that bees seem to play. Researchers placed small wooden balls in a bee's path, and many bees rolled them again and again, even though there was no food involved. It is believed that this could be a form of play, although scientists are careful to say that it hasn't been proven yet.\nReporter: Why does this matter? Bees pollinate about a third of the food we eat, and their numbers are falling worldwide. If we understand how they think and learn, we might be able to protect them better.\nReporter: Not everyone is convinced, however. Some scientists warn against describing insect behaviour in human terms. \"We should be careful,\" one researcher told us. \"Correlation isn't causation, and a bee rolling a ball may simply be confused.\"\nReporter: As far as we know, the debate will continue. But one thing is clear: the humble bee is far more complex than we thought.",
+      "durationSec": 79,
+      "transcript": "Reporter: For centuries, bees were thought to be simple creatures following simple rules. Recent research suggests that we may have seriously underestimated them.\nReporter: In one experiment carried out in London, scientists trained bees to pull a string to get a sugary reward. Other bees watched, and within days, they had learned the trick themselves. In other words, the bees weren't just following instinct; they were learning from each other.\nReporter: Another study found that bees seem to play. Researchers placed small wooden balls in a bee's path, and many bees rolled them again and again, even though there was no food involved. It is believed that this could be a form of play, although scientists are careful to say that it hasn't been proven yet.\nReporter: Why does this matter? Bees and other insects help to produce about a third of the food we eat, and many wild species are in decline. If we understand how they think and learn, we might be able to protect them better.\nReporter: Not everyone is convinced, however. Some scientists warn against describing insect behaviour in human terms. \"We should be careful,\" one researcher told us. \"There's no evidence that bees feel joy, and a bee rolling a ball may simply be confused.\"\nReporter: As far as we know, the debate will continue. But one thing is clear: the humble bee is far more complex than we thought.",
       "targetChunkIds": [
         "b2_2.u04.c01",
         "b2_2.u04.c04",
         "b2_2.u04.c07",
+        "b2_2.u04.c11",
         "b2_2.u04.c12",
-        "b2_2.u04.c13",
         "b2_2.u04.c23"
       ],
       "questions": [
@@ -511,7 +511,7 @@
           "options": [
             "They are dangerous.",
             "They can be trained for jobs.",
-            "They pollinate much of our food and their numbers are falling."
+            "They help to produce much of our food, and many species are in decline."
           ],
           "answer": 2
         }

@@ -30,7 +30,7 @@
     },
     "a2_2.u04": {
       "title_ar": "النشرة الجوية في الإذاعة",
-      "transcript": "Reporter: And now, the weather for the weekend. Tomorrow, Friday, it's going to be sunny in the morning, with temperatures of about twenty degrees. In the afternoon, it's going to be cloudy and very windy by the sea, so be careful if you go fishing. On Saturday, it's going to rain in the north and in the centre. Take an umbrella if you go out. At night, it gets colder, about eight degrees, so you should wear a warm jacket. In the south, it's going to be drier and a little hotter than in the north. On Sunday, the sun is back! It's going to be a lovely day, perfect for a picnic. That's all from us. Have a good weekend!",
+      "transcript": "Reporter: And now, the weather for the weekend. Tomorrow, Friday, it's going to be sunny in the morning, with temperatures of about twenty degrees. In the afternoon, it's going to be cloudy and very windy by the sea, so be careful if you go fishing. On Saturday, it's going to rain in the north and in the centre. Take an umbrella if you go out. At night, it's going to be colder, about eight degrees, so you should wear a warm jacket. In the south, it's going to be drier and a little hotter than in the north. On Sunday, the sun is back! It's going to be a lovely day, perfect for a picnic. That's all from us. Have a good weekend!",
       "questions": [
         {"q": "What is the weather going to be like on Saturday in the north?", "options": ["Rainy", "Sunny and hot", "Very windy and dry"], "answer": 0},
         {"q": "Why should people be careful by the sea on Friday afternoon?", "options": ["It's going to be very windy.", "It's going to be very hot.", "It's going to snow."], "answer": 0},
@@ -57,7 +57,7 @@
     },
     "a2_2.u07": {
       "title_ar": "رسالة على المجيب الآلي",
-      "transcript": "Woman: Hello, this is a message for Mr Karim Hassan. This is Rana from the Al-Shifa Dental Clinic. I'm calling about your appointment on Tuesday at ten. I'm afraid Dr Sami is ill and can't come to the clinic on Tuesday. We're very sorry. Could you come on Wednesday at the same time instead? Or Thursday at four in the afternoon? Please call us back to tell us which day is better for you. Our number is 08 284 6321. I'll repeat that: 08 284 6321. We're open from eight to two every day except Friday. You can also send us a message on the same number. Thank you, and sorry again. Goodbye.",
+      "transcript": "Woman: Hello, this is a message for Mr Karim Hassan. This is Rana from Al-Shifa Dental Clinic. I'm calling about your appointment on Tuesday at ten. I'm afraid Dr Sami is ill and can't come to the clinic on Tuesday. We're very sorry. Could you come on Wednesday at the same time instead? Or Thursday at four in the afternoon? Please call us back to tell us which day is better for you. Our number is 08 284 6321. I'll repeat that: 08 284 6321. We're open from eight to two every day except Friday. You can also send us a message on the same number. Thank you, and sorry again. Goodbye.",
       "questions": [
         {"q": "Why is Rana calling Karim?", "options": ["His appointment must change because the doctor is ill.", "He forgot to pay.", "To remind him about Tuesday."], "answer": 0},
         {"q": "Which new times does she offer?", "options": ["Wednesday at ten or Thursday at four", "Tuesday at four or Friday at ten", "Monday at eight"], "answer": 0},

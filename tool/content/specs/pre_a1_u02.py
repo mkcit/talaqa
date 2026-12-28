@@ -35,7 +35,7 @@ UNIT = {
     ],
     "texts": [
         ("رقم الهاتف", "Sara: Hi Omar. What's your phone number?\nOmar: My number is 059 248 7316.\nSara: Slowly, please. 059 ...\nOmar: 059, 248, 7316.\nSara: 059 248 7316. Is that right?\nOmar: Yes, that's right.\nSara: Thank you. And how old are you, Omar?\nOmar: I'm thirty-four years old. And you?\nSara: I'm twenty-nine.\nOmar: You're young!", 40),
-        ("العائلة والأعمار", "Lina: How many brothers and sisters do you have, Ali?\nAli: Let me count. I have two brothers and three sisters.\nLina: Wow! How old is your brother Sami?\nAli: He's twelve. And my sister Mona is twenty.\nLina: When is your birthday?\nAli: It's in March. I'm eighteen in March.\nLina: Happy birthday, then!\nAli: Thank you! How old are you?\nLina: I'm eighteen too.\nAli: Me too? Wow!", 42),
+        ("العائلة والأعمار", "Lina: How many brothers and sisters do you have, Ali?\nAli: Let me count. I have two brothers and three sisters.\nLina: Wow! How old is your brother Sami?\nAli: He's twelve. And my sister Mona is twenty.\nLina: When is your birthday?\nAli: It's in March. It's today! I'm eighteen.\nLina: Happy birthday!\nAli: Thank you! How old are you?\nLina: I'm eighteen too.\nAli: You too? Wow!", 42),
     ],
     "scenarios": [
         ("Sara, a receptionist at a language centre filling in a form", "تسجّل في مركز لغات، والموظفة تسألك عن عمرك ورقم هاتفك.", "قل عمرك ورقم هاتفك ببطء، وتأكد أنها كتبته صحيحاً.", [1, 2, 6, 7, 9, 10], 6),

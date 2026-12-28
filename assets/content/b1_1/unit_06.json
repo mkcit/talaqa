@@ -418,7 +418,7 @@
       "title_ar": "نقاش حول الحمية",
       "audio": "audio/b1_1/u06/t2.opus",
       "durationSec": 78,
-      "transcript": "Ali: My cousin says the healthiest diet is no bread at all.\nNour: Hmm, I'm not so sure about that. Studies show that whole bread is actually good for you.\nAli: So what's a healthy lifestyle, in your opinion?\nNour: Eating everything in moderation, getting enough sleep, and moving every day.\nAli: I couldn't agree more about sleep. But exercise every day? It's not that simple with three kids.\nNour: It's easier said than done, I know. Try playing football with the kids. That's exercise too!\nAli: Good idea. You ought to be a doctor.",
+      "transcript": "Ali: My cousin says the healthiest diet is no bread at all.\nNour: Hmm, I'm not so sure about that. Studies show that wholemeal bread is actually good for you.\nAli: So what's a healthy lifestyle, in your opinion?\nNour: Eating everything in moderation, getting enough sleep, and moving every day.\nAli: I couldn't agree more about sleep. But exercise every day? It's not that simple with three kids.\nNour: It's easier said than done, I know. Try playing football with the kids. That's exercise too!\nAli: Good idea. You ought to be a doctor.",
       "targetChunkIds": [
         "b1_1.u06.c07",
         "b1_1.u06.c12",
@@ -435,7 +435,7 @@
           "q": "Does Nour agree with Ali's cousin?",
           "options": [
             "She isn't sure.",
-            "No; whole bread is good for you",
+            "No; wholemeal bread is good for you",
             "Yes, completely"
           ],
           "answer": 1

@@ -366,7 +366,7 @@
       "title_ar": "وصفة المقلوبة",
       "audio": "audio/a2_1/u05/t1.opus",
       "durationSec": 80,
-      "transcript": "Sara: This maqluba tastes delicious! Who taught you to cook?\nMona: My mother. It's a traditional dish. It's made with rice, chicken and vegetables.\nSara: Is it difficult?\nMona: Not really. You need two cups of rice, a few potatoes and some eggplant. First, fry the vegetables. Then put the chicken, the vegetables and the rice in a big pot.\nSara: How much water do you add?\nMona: About four cups, and a little salt. Cook it for forty minutes. Finally, turn the pot upside down!\nSara: That's the best part. Can I have some more?\nMona: Of course, help yourself.",
+      "transcript": "Sara: This maqluba tastes delicious! Who taught you to cook?\nMona: My mother. It's a traditional dish. It's made with rice, chicken and vegetables.\nSara: Is it difficult?\nMona: Not really. You need two cups of rice, a few potatoes and some aubergine. First, fry the vegetables. Then put the chicken, the vegetables and the rice in a big pot.\nSara: How much water do you add?\nMona: About four cups, and a little salt. Cook it for forty minutes. Finally, turn the pot upside down!\nSara: That's the best part. Can I have some more?\nMona: Of course, help yourself.",
       "targetChunkIds": [
         "a2_1.u05.c03",
         "a2_1.u05.c04",
@@ -479,7 +479,7 @@
       "title_ar": "فيديو وصفة: سلطة فتوش",
       "audio": "audio/a2_1/u05/t3.opus",
       "durationSec": 40,
-      "transcript": "Huda: Hello, and welcome back to my kitchen! Today, we're making fattoush. It's quick, healthy, and it tastes delicious.\nHuda: You need two tomatoes, one cucumber, a few onions, some mint, and a little bread.\nHuda: First, cut the vegetables into small pieces. Then toast the bread for five minutes, and break it into small pieces.\nHuda: After that, add a little salt, some lemon juice and olive oil.\nHuda: How much oil do we need? Not a lot: about two spoons.\nHuda: Finally, mix everything and add the bread at the end, so it stays crunchy.\nHuda: I prefer fattoush to other salads because it's so fresh. Help yourself!",
+      "transcript": "Huda: Hello, and welcome back to my kitchen! Today, we're making fattoush. It's quick, healthy, and it tastes delicious.\nHuda: You need two tomatoes, one cucumber, a few onions, some mint, and a little bread.\nHuda: First, cut the vegetables into small pieces. Then toast the bread for five minutes, and break it into small pieces.\nHuda: After that, add a little salt, some lemon juice and olive oil.\nHuda: How much oil do we need? Not a lot: about two tablespoons.\nHuda: Finally, mix everything and add the bread at the end, so it stays crunchy.\nHuda: I prefer fattoush to other salads because it's so fresh. Help yourself!",
       "targetChunkIds": [
         "a2_1.u05.c01",
         "a2_1.u05.c04",
@@ -504,7 +504,7 @@
           "q": "How much oil does Huda add?",
           "options": [
             "A cup",
-            "About two spoons",
+            "About two tablespoons",
             "No oil"
           ],
           "answer": 1

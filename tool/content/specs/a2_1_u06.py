@@ -12,7 +12,7 @@ UNIT = {
         ("What size are you?", "ما مقاسك؟", "asking", "A2", 2, "What size are you? Medium?"),
         ("Can I try it on?", "هل يمكنني قياسه؟", "request", "A2", 1, "Can I try it on, please?"),
         ("Where are the changing rooms?", "أين غرف القياس؟", "asking", "A2", 2, "Excuse me, where are the changing rooms?"),
-        ("It's too big.", "إنه كبير جداً.", "describing", "A2", 1, "It's too big. Have you got a smaller one?"),
+        ("It's too big.", "إنه أكبر من اللازم.", "describing", "A2", 1, "It's too big. Have you got a smaller one?"),
         ("It doesn't fit.", "ليس على مقاسي.", "describing", "A2", 2, "I like it, but it doesn't fit."),
         ("It suits you.", "يليق بك.", "opinion", "A2", 2, "That colour really suits you."),
         ("It isn't big enough.", "ليس كبيراً بما يكفي.", "describing", "A2", 2, "The bag isn't big enough for my laptop."),

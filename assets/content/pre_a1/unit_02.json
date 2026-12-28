@@ -426,7 +426,7 @@
       "title_ar": "العائلة والأعمار",
       "audio": "audio/pre_a1/u02/t2.opus",
       "durationSec": 42,
-      "transcript": "Lina: How many brothers and sisters do you have, Ali?\nAli: Let me count. I have two brothers and three sisters.\nLina: Wow! How old is your brother Sami?\nAli: He's twelve. And my sister Mona is twenty.\nLina: When is your birthday?\nAli: It's in March. I'm eighteen in March.\nLina: Happy birthday, then!\nAli: Thank you! How old are you?\nLina: I'm eighteen too.\nAli: Me too? Wow!",
+      "transcript": "Lina: How many brothers and sisters do you have, Ali?\nAli: Let me count. I have two brothers and three sisters.\nLina: Wow! How old is your brother Sami?\nAli: He's twelve. And my sister Mona is twenty.\nLina: When is your birthday?\nAli: It's in March. It's today! I'm eighteen.\nLina: Happy birthday!\nAli: Thank you! How old are you?\nLina: I'm eighteen too.\nAli: You too? Wow!",
       "targetChunkIds": [
         "pre_a1.u02.c01",
         "pre_a1.u02.c02",
@@ -438,7 +438,6 @@
         "pre_a1.u02.c20",
         "pre_a1.u02.c21",
         "pre_a1.u02.c22",
-        "pre_a1.u02.c24",
         "pre_a1.u02.c25",
         "pre_a1.u02.c26"
       ],
@@ -788,10 +787,10 @@
           "minutes": 5,
           "refs": [
             "pre_a1.u02.c22",
-            "pre_a1.u02.c24",
             "pre_a1.u02.c25",
             "pre_a1.u02.c26",
-            "pre_a1.u02.c03"
+            "pre_a1.u02.c03",
+            "pre_a1.u02.c05"
           ]
         },
         {
@@ -878,11 +877,11 @@
           "type": "noticing",
           "minutes": 5,
           "refs": [
-            "pre_a1.u02.c05",
             "pre_a1.u02.c08",
             "pre_a1.u02.c12",
             "pre_a1.u02.c13",
-            "pre_a1.u02.c15"
+            "pre_a1.u02.c15",
+            "pre_a1.u02.c19"
           ]
         },
         {

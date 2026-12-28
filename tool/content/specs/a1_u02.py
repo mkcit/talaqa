@@ -23,7 +23,7 @@ UNIT = {
         ("together", "معاً", "describing", "A1", 1, "We study together."),
         ("He lives near me.", "يسكن قربي.", "describing", "A1", 1, "My friend lives near me."),
         ("We talk every day.", "نتحدث كل يوم.", "describing", "A1", 1, "We talk every day on the phone."),
-        ("for ten years", "منذ عشر سنوات", "describing", "A1", 2, "We are friends for ten years."),
+        ("for ten years", "لمدة عشر سنوات", "describing", "A1", 2, "We've been friends for ten years."),
         ("I trust him.", "أثق به.", "opinion", "A1", 2, "He's my best friend. I trust him."),
         ("She always helps me.", "هي تساعدني دائماً.", "describing", "A1", 1, "My mother always helps me."),
         ("Is he married?", "هل هو متزوج؟", "asking", "A1", 1, "Your friend? Is he married?"),

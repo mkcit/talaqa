@@ -16,7 +16,7 @@ UNIT = {
         ("I'd love some.", "يسعدني بعضه.", "reacting", "B1", 1, "Mint tea? I'd love some."),
         ("I'm fine, thanks.", "شكراً، لا أريد.", "reacting", "B1", 1, "More rice? I'm fine, thanks."),
         ("I'm really full.", "أنا شبعان جداً.", "describing", "B1", 1, "It was delicious, but I'm really full."),
-        ("This is delicious!", "هذا لذيذ جداً!", "reacting", "B1", 1, "Mmm, this is delicious! What's in it?"),
+        ("This is delicious!", "هذا لذيذ جداً!", "reacting", "B1", 1, "Wow, this is delicious! What's in it?"),
         ("What's in it?", "ما مكوناته؟", "asking", "B1", 1, "This soup is amazing. What's in it?"),
         ("It's made with ...", "يُصنع من ...", "describing", "B1", 2, "It's made with lentils and cumin."),
         ("Could you give me the recipe?", "هل تعطيني الوصفة؟", "request", "B1", 2, "I love it. Could you give me the recipe?"),
@@ -37,7 +37,7 @@ UNIT = {
         ("Let me see ...", "دعني أرى ...", "time_gaining", "B1", 1, "The recipe? Let me see... I never measure!"),
     ],
     "texts": [
-        ("ضيف على العشاء", "Mona: Welcome! Come in. Make yourself at home.\nAdam: Thank you. These are for you.\nMona: Flowers! You shouldn't have! Would you like something to drink?\nAdam: Some tea would be nice.\nMona: Here you are. Dinner is ready. It's maqluba. I hope you like it. Is there anything you don't eat?\nAdam: No, I eat everything. I'm just not keen on very spicy food.\nMona: Don't worry. Please, help yourself.\nAdam: This is delicious! What's in it?\nMona: It's made with rice, aubergine, chicken and lots of spices. More?\nAdam: I'd love some... Thank you, but now I'm fine, thanks. I'm really full.\nMona: There's dessert, too!\nAdam: Thank you for having me. It was a wonderful evening.", 80),
+        ("ضيف على العشاء", "Mona: Welcome! Come in. Make yourself at home.\nAdam: Thank you. These are for you.\nMona: Flowers! You shouldn't have! Would you like something to drink?\nAdam: Some tea would be nice.\nMona: Here you are. Dinner is ready. It's maqluba. I hope you like it. Is there anything you don't eat?\nAdam: No, I eat everything. I'm just not keen on very spicy food.\nMona: Don't worry. Please, help yourself.\nAdam: This is delicious! What's in it?\nMona: It's made with rice, aubergine, chicken and lots of spices. More?\nAdam: I'd love some, thank you.\nMona: And a little more salad?\nAdam: I'm fine, thanks. I'm really full.\nMona: There's dessert, too!\nAdam: Thank you for having me. It was a wonderful evening.", 80),
         ("وصفة الشوربة", "Karim: Your lentil soup is the best. Could you give me the recipe?\nHuda: It's easy. Let me see... First, chop two onions and fry them in a little oil. Once it's all golden, add two cups of red lentils and six cups of water.\nKarim: Sorry, how much did you say? Six cups?\nHuda: Six. Then add cumin, a pinch of salt and some pepper. Leave it for about thirty minutes on a low heat, until it's soft. Stir it sometimes. Don't let it burn.\nKarim: How long does it take to make, then?\nHuda: About forty minutes. The secret is fresh lemon juice at the end, and good bread.\nKarim: I'm going to try it tonight!", 80),
     ],
     "scenarios": [

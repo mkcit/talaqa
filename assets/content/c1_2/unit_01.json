@@ -366,7 +366,7 @@
       "title_ar": "رد المدير على المقترح",
       "audio": "audio/c1_2/u01/t1.opus",
       "durationSec": 120,
-      "transcript": "Sami: So, I showed the director my proposal for the new reading club.\nNour: And?\nSami: He said, That's an interesting idea. I'll bear it in mind.\nNour: Oh dear.\nSami: What? He said it was interesting!\nNour: Correct me if I'm wrong, but in my experience, I'll bear it in mind' usually means I'm not going to do it'. Reading between the lines, he wasn't convinced.\nSami: Are you saying that he rejected it?\nNour: Not exactly. But he didn't ask a single question, did he? If he were really interested, he'd have asked about the cost or the timetable.\nSami: Now that you mention it, he looked at his watch twice.\nNour: Well, there you go. To put it mildly, he wasn't excited.\nSami: Oh, brilliant. Three weeks of work.\nNour: Don't give up. It's not what you proposed, it's how you proposed it. Next time, start with what he cares about: exam results. Drop a hint that the club could improve them.\nSami: So I need to read the room better.\nNour: You can say that again!",
+      "transcript": "Sami: So, I showed the director my proposal for the new reading club.\nNour: And?\nSami: He said, \"That's an interesting idea. I'll bear it in mind.\"\nNour: Oh dear.\nSami: What? He said it was interesting!\nNour: Correct me if I'm wrong, but in my experience, \"I'll bear it in mind\" usually means \"I'm not going to do it.\" Reading between the lines, he wasn't convinced.\nSami: Are you saying that he rejected it?\nNour: Not exactly. But he didn't ask a single question, did he? If he were really interested, he'd have asked about the cost or the timetable.\nSami: Now that you mention it, he looked at his watch twice.\nNour: Well, there you go. To put it mildly, he wasn't excited.\nSami: Oh, brilliant. Three weeks of work.\nNour: Don't give up. It's not what you proposed, it's how you proposed it. Next time, start with what he cares about: exam results. Drop a hint that the club could improve them.\nSami: So I need to read the room better.\nNour: You can say that again!",
       "targetChunkIds": [
         "c1_2.u01.c01",
         "c1_2.u01.c02",
@@ -413,7 +413,7 @@
       "title_ar": "السخرية في الاجتماع",
       "audio": "audio/c1_2/u01/t2.opus",
       "durationSec": 125,
-      "transcript": "Mona: Can I ask you something, between you and me? In the meeting, when Karim said, Some of us managed to finish our reports on time, was that a dig at me?\nRami: Honestly? Yes, I think it was. But I wouldn't take it too seriously.\nMona: I didn't catch the irony at first. I thought he was just giving information.\nRami: With Karim, you have to take everything with a pinch of salt. Half of what he says is tongue in cheek.\nMona: Well, I'm not going to beat about the bush. I'll talk to him.\nRami: How can I put this delicately? Karim doesn't take criticism well, if you know what I mean.\nMona: What are you getting at?\nRami: Just that if you go in angry, it'll get worse. Start with a joke. Something like, I hear some of us finish our reports on time. Could you teach me your secret?\nMona: Ha! That's one way of putting it. So I use his irony against him.\nRami: Exactly. And then you can talk seriously. Calling his comment 'unhelpful' would be an understatement, but you'll get further with a smile.",
+      "transcript": "Mona: Can I ask you something, between you and me? In the meeting, when Karim said, \"Some of us managed to finish our reports on time,\" was that a dig at me?\nRami: Honestly? Yes, I think it was. But I wouldn't take it too seriously.\nMona: I didn't catch the irony at first. I thought he was just giving information.\nRami: With Karim, you have to take everything with a pinch of salt. Half of what he says is tongue in cheek.\nMona: Well, I'm not going to beat about the bush. I'll talk to him.\nRami: How can I put this delicately? Karim doesn't take criticism well, if you know what I mean.\nMona: What are you getting at?\nRami: Just that if you go in angry, it'll get worse. Start with a joke. Something like, \"I hear some of us finish our reports on time. Could you teach me your secret?\"\nMona: Ha! That's one way of putting it. So I use his irony against him.\nRami: Exactly. And then you can talk seriously. Calling his comment 'unhelpful' would be an understatement, but you'll get further with a smile.",
       "targetChunkIds": [
         "c1_2.u01.c07",
         "c1_2.u01.c08",
@@ -495,7 +495,7 @@
           "options": [
             "He never understands British people.",
             "He is British.",
-            "He also misses people's irony sometimes."
+            "The lecturer sometimes misses people's irony, too."
           ],
           "answer": 2
         }

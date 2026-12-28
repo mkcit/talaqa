@@ -76,7 +76,7 @@
     {
       "id": "a2_2.u04.c04",
       "text_en": "It's very windy.",
-      "meaning_ar": "الجو عاصف جداً.",
+      "meaning_ar": "الرياح قوية جداً.",
       "function": "describing",
       "cefr": "A2",
       "freqBand": 1,
@@ -180,7 +180,7 @@
     {
       "id": "a2_2.u04.c12",
       "text_en": "You should wear ...",
-      "meaning_ar": "يجب أن تلبس ...",
+      "meaning_ar": "ينبغي أن تلبس ...",
       "function": "advice",
       "cefr": "A2",
       "freqBand": 1,
@@ -466,8 +466,8 @@
       "id": "a2_2.u04.t3",
       "title_ar": "النشرة الجوية في الإذاعة",
       "audio": "audio/a2_2/u04/t3.opus",
-      "durationSec": 43,
-      "transcript": "Reporter: And now, the weather for the weekend. Tomorrow, Friday, it's going to be sunny in the morning, with temperatures of about twenty degrees. In the afternoon, it's going to be cloudy and very windy by the sea, so be careful if you go fishing. On Saturday, it's going to rain in the north and in the centre. Take an umbrella if you go out. At night, it gets colder, about eight degrees, so you should wear a warm jacket. In the south, it's going to be drier and a little hotter than in the north. On Sunday, the sun is back! It's going to be a lovely day, perfect for a picnic. That's all from us. Have a good weekend!",
+      "durationSec": 44,
+      "transcript": "Reporter: And now, the weather for the weekend. Tomorrow, Friday, it's going to be sunny in the morning, with temperatures of about twenty degrees. In the afternoon, it's going to be cloudy and very windy by the sea, so be careful if you go fishing. On Saturday, it's going to rain in the north and in the centre. Take an umbrella if you go out. At night, it's going to be colder, about eight degrees, so you should wear a warm jacket. In the south, it's going to be drier and a little hotter than in the north. On Sunday, the sun is back! It's going to be a lovely day, perfect for a picnic. That's all from us. Have a good weekend!",
       "targetChunkIds": [
         "a2_2.u04.c06",
         "a2_2.u04.c07",

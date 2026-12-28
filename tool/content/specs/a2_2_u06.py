@@ -4,7 +4,7 @@ UNIT = {
     "patterns": [
         ("السؤال عن الوقت والمدة", "What time does ... leave / arrive?  ·  How long does it take?",
          "للمواعيد الثابتة نستعمل المضارع البسيط حتى لو كانت في المستقبل: The bus leaves at six.",
-         ["What time does the bus leave?", "The train arrives at ten.", "How long does it take to Ramallah?"]),
+         ["What time does the bus leave?", "The train arrives at ten.", "How long does it take to get to Ramallah?"]),
         ("ذهاب فقط أو ذهاب وعودة", "a single (ticket) · a return (ticket) to ...",
          "single تذكرة ذهاب فقط، و return تذكرة ذهاب وعودة.",
          ["A single to Khan Younis, please.", "Two return tickets, please.", "How much is a return?"]),
@@ -27,7 +27,7 @@ UNIT = {
         ("How much is it to ...?", "كم الأجرة إلى ...؟", "asking", "A2", 2, "How much is it to the university?"),
         ("Keep the change.", "احتفظ بالباقي.", "closing", "A2", 2, "Here's twenty shekels. Keep the change."),
         ("Where can I buy a ticket?", "من أين أشتري تذكرة؟", "asking", "A2", 1, "Excuse me, where can I buy a ticket?"),
-        ("Do I need to change?", "هل أحتاج أن أبدّل؟", "asking", "A2", 2, "To the airport? Do I need to change?"),
+        ("Do I need to change?", "هل أحتاج إلى تغيير الحافلة؟", "asking", "A2", 2, "To the airport? Do I need to change?"),
         ("Could you tell me when to get off?", "هل تخبرني متى أنزل؟", "request", "A2", 2, "I don't know this area. Could you tell me when to get off?"),
         ("by bus", "بالحافلة", "describing", "A2", 1, "I go to work by bus."),
         ("on time", "في الموعد", "describing", "A2", 2, "The train was on time today."),

@@ -62,7 +62,7 @@
       }
     },
     "a1.u05": {
-      "note_ar": "فعل الأمر في الإنجليزية بلا ضمير: Turn left، Go straight on (لا You turn left في الإرشادات). وopposite تعني «مقابل»، وnext to «بجانب»، وbetween «بين».",
+      "note_ar": "فعل الأمر في الإنجليزية بلا ضمير: Turn left، Go straight on (ولا حاجة إلى You). وopposite تعني «مقابل»، وnext to «بجانب»، وbetween «بين».",
       "questions": {
         "a1.u05.t1": [
           {"q": "أين يتجه كريم عند الإشارة الضوئية؟", "options": ["Right", "Left", "Straight on"], "answer": 1},
@@ -86,7 +86,7 @@
         ],
         "a1.u06.t2": [
           {"q": "في أي شهر تمطر كثيراً في غزة؟", "options": ["January", "June", "March"], "answer": 0},
-          {"q": "ما خطة سارة للأيام الممطرة؟", "options": ["Go to the beach", "Stay at home, drink tea and read", "Visit friends"], "answer": 1},
+          {"q": "ما خطة سارة للشتاء؟", "options": ["Go to the beach", "Stay at home, drink tea and read", "Visit friends"], "answer": 1},
           {"q": "لماذا يحب عمر الشتاء؟", "options": ["He loves the rain.", "It's warm.", "He doesn't work."], "answer": 0}
         ]
       }

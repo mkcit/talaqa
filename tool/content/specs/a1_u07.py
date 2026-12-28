@@ -13,7 +13,7 @@ UNIT = {
         ("I'm not very good at ...", "لست جيداً جداً في ...", "describing", "A1", 2, "I'm not very good at cooking."),
         ("I play football twice a week.", "ألعب كرة القدم مرتين أسبوعياً.", "describing", "A1", 2, "I play football twice a week with my friends."),
         ("How often do you ...?", "كم مرة ...؟", "asking", "A1", 2, "How often do you go swimming?"),
-        ("since I was a child", "منذ كنت طفلاً", "describing", "A1", 2, "I love drawing since I was a child."),
+        ("since I was a child", "منذ كنت طفلاً", "describing", "A1", 2, "I've loved drawing since I was a child."),
         ("It helps me relax.", "يساعدني على الاسترخاء.", "opinion", "A1", 2, "I read every night. It helps me relax."),
         ("That sounds fun!", "يبدو ذلك ممتعاً!", "reacting", "A1", 2, "You go fishing? That sounds fun!"),
         ("How about you?", "وماذا عنك؟", "asking", "A1", 1, "I like reading. How about you?"),
@@ -34,7 +34,7 @@ UNIT = {
     ],
     "texts": [
         ("الهوايات", "Ali: What do you do in your free time, Nour?\nNour: I enjoy reading, and I love drawing. I'm good at drawing faces.\nAli: That sounds fun! How often do you draw?\nNour: Almost every day. It helps me relax. I started when I was a child. How about you?\nAli: I play football twice a week. I'm not very good at it, but I love it.\nNour: I'd like to try football!\nAli: Really? We play on Friday. Do you want to join us?\nNour: I'd love to! But I don't have much free time.", 68),
-        ("العطلة", "Mona: Where did you go on holiday last summer?\nAdam: I went to the north with my family. We stayed with my uncle for a week.\nMona: What did you do there?\nAdam: We visited the old city and the market. We swam in the sea every morning.\nMona: How was the food?\nAdam: Wonderful! My aunt cooks very well. We had a great time.\nMona: Was anything boring?\nAdam: The road. It was six hours! And you? Where did you go?\nMona: I stayed at home. It was boring, but I read three books!", 70),
+        ("العطلة", "Mona: Where did you go on holiday last summer?\nAdam: I went to the north with my family. We stayed with my uncle for a week.\nMona: What did you do there?\nAdam: We visited the old city and the market. We swam in the sea every morning.\nMona: How was the food?\nAdam: Wonderful! My aunt cooks very well. We had a great time.\nMona: Was anything boring?\nAdam: The journey. It took six hours! And you? Where did you go?\nMona: I stayed at home. It was boring, but I read three books!", 70),
     ],
     "scenarios": [
         ("Nour, a new friend who wants to find a shared hobby", "صديقة جديدة تسألك عن هواياتك.", "قل هوايتين لك وكم مرة تمارسهما ولماذا تحبهما، واسألها عن هواياتها.", [1, 2, 4, 7, 9, 11], 10),

@@ -124,7 +124,7 @@
     {
       "stage": "Pre-A1",
       "source": "pre_a1.u08.t2",
-      "transcript": "Shopkeeper: Hello! Can I help you?\nOmar: I'm looking for a bag for my son.\nShopkeeper: What about this one? It's blue.\nOmar: Can I see it? ... It's small. Do you have a bigger one?\nShopkeeper: Sorry, we don't have a bigger blue one. There's this black one.\nOmar: How much is it?\nShopkeeper: It's sixty shekels.\nOmar: That's expensive. Hmm ... OK, I'll take it. Can I pay by card?\nShopkeeper: Sorry, cash, please.\nOmar: OK. Here you are.\nShopkeeper: Thank you. Your change.",
+      "transcript": "Shopkeeper: Hello! Can I help you?\nOmar: I'm looking for a bag for my son.\nShopkeeper: What about this one? It's blue.\nOmar: Can I see it? ... It's small. Do you have a bigger one?\nShopkeeper: Sorry, we don't have a bigger blue one. There's this black one.\nOmar: How much is it?\nShopkeeper: It's sixty shekels.\nOmar: That's expensive. Hmm ... OK, I'll take it. Can I pay by card?\nShopkeeper: Sorry, cash, please.\nOmar: OK. Here you are.\nShopkeeper: Thank you. Here's your change.",
       "questions": [
         {
           "q": "لمن الحقيبة التي يبحث عنها عمر؟",
@@ -158,7 +158,7 @@
     {
       "stage": "A1",
       "source": "a1.u08.t2",
-      "transcript": "Rana: You look tired, Hassan. What's the matter?\nHassan: My back hurts. I carried boxes all day yesterday.\nRana: Oh no! You should see a doctor.\nHassan: I'd like to see a doctor, but I don't have an appointment.\nRana: Call the clinic now. Ask for an appointment today.\nHassan: Good idea. ... OK, at four o'clock.\nRana: Great. You shouldn't carry heavy things this week. I hope you feel better.\nHassan: Thanks, Rana.\nRana: Hassan! It's Thursday now. How's your back?\nHassan: I feel much better now, thank you!",
+      "transcript": "Rana: You look tired, Hassan. What's the matter?\nHassan: My back hurts. I carried boxes all day yesterday.\nRana: Oh no! You should see a doctor.\nHassan: I'd like to see a doctor, but I don't have an appointment.\nRana: Call the clinic now. Ask for an appointment today.\nHassan: Good idea. ... OK, at four o'clock.\nRana: Great. You shouldn't carry heavy things this week. I hope you feel better.\nHassan: Thanks, Rana.\n(On Thursday)\nRana: Good morning, Hassan. It's Thursday already! How's your back?\nHassan: I feel much better now, thank you!",
       "questions": [
         {
           "q": "لماذا يؤلم ظهر حسن؟",

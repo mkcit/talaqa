@@ -102,7 +102,7 @@
     {
       "id": "a1.u06.c06",
       "text_en": "It's windy.",
-      "meaning_ar": "الجو عاصف.",
+      "meaning_ar": "الجو كثير الرياح.",
       "function": "describing",
       "cefr": "A2",
       "freqBand": 2,
@@ -413,7 +413,7 @@
       "title_ar": "الشتاء",
       "audio": "audio/a1/u06/t2.opus",
       "durationSec": 70,
-      "transcript": "Omar: What's the weather like in Gaza in winter?\nSara: It's cold, and it rains a lot, especially in January. It's often windy near the sea.\nOmar: How cold does it get?\nSara: About eight degrees at night. I feel cold all the time!\nOmar: And what do you do on rainy days?\nSara: I'm going to stay at home, drink tea and read. That's my winter plan!\nOmar: I like winter because I love the rain.\nSara: Really? For me, it's terrible weather. Wear a jacket if you visit in winter!\nOmar: Maybe I'm going to visit in spring, then.",
+      "transcript": "Omar: What's the weather like in Gaza in winter?\nSara: It's cold, and it rains a lot, especially in January. It's often windy near the sea.\nOmar: How cold does it get?\nSara: About eight degrees at night. I feel cold all the time!\nOmar: And what are you going to do this winter?\nSara: I'm going to stay at home, drink tea and read. That's my winter plan!\nOmar: I like winter because I love the rain.\nSara: Really? For me, it's terrible weather. Wear a jacket if you visit in winter!\nOmar: Maybe I'll visit in spring, then.",
       "targetChunkIds": [
         "a1.u06.c01",
         "a1.u06.c04",
@@ -436,7 +436,7 @@
           "answer": 0
         },
         {
-          "q": "ما خطة سارة للأيام الممطرة؟",
+          "q": "ما خطة سارة للشتاء؟",
           "options": [
             "Go to the beach",
             "Visit friends",
@@ -531,7 +531,7 @@
         },
         {
           "text_en": "Something for dessert?",
-          "meaning_ar": "شيء للحلوى؟"
+          "meaning_ar": "هل تريد حلوى؟"
         }
       ]
     },

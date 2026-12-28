@@ -1,7 +1,8 @@
-"""فاحص الصوت: يستمع إلى الجملة المولَّدة بنموذج تعرّف (Whisper base.en) ويقارنها بالنص.
+"""فاحص الصوت: يستمع إلى الجملة المولَّدة بنموذج تعرّف (Parakeet TDT 0.6B) ويقارنها بالنص صوتاً صوتاً.
 
-يكشف أمرين: كلمة زائدة قبل الكلام (a run بدل run)، ونطقاً لا يُفهم. المقارنة بالأصوات لا بالحروف،
-فتتساوى sun وson. النموذج يخطئ أحياناً مع الكلمة المنفردة، فتُسمع مرة ثانية بعد جملة تمهيد.
+يكشف ثلاثة أمور: صوتاً زائداً في أول الكلام (a run بدل run)، وصوتاً زائداً في آخره (ins بدل in)،
+ونطقاً لا يُفهم. المقارنة بالأصوات لا بالحروف، فتتساوى sun وson. النموذج يخطئ أحياناً مع الكلمة
+المنفردة، فتُسمع مرة ثانية بعد جملة تمهيد؛ لكن ما سُمع فيه صوت زائد لا يُقبل حتى إن صحّ في الثانية.
 """
 import difflib
 import os
@@ -11,52 +12,79 @@ import numpy as np
 import sherpa_onnx
 import soxr
 
+from pronounce import UnknownWord
+
 NUMBERS = {str(i): w for i, w in enumerate(
     "zero one two three four five six seven eight nine ten eleven twelve".split())}
-EXTRA = set("a an and the i uh ah oh er um it it's its as or eh hey at he her to of are ha huh i'm in is be so".split())
-MIN_MATCH = {"word": 0.7, "line": 0.8}
+MIN_MATCH = {"word": 0.75, "line": 0.86}
+# رموز misaki ورموز espeak إلى أبجدية واحدة، للمقارنة فقط.
+SAME = [("A", "eɪ"), ("I", "aɪ"), ("O", "oʊ"), ("W", "aʊ"), ("Y", "ɔɪ"), ("ʤ", "dʒ"), ("ʧ", "tʃ"), ("ɾ", "t"),
+        ("ᵻ", "ɪ"), ("ᵊ", "ə"), ("ɐ", "ə"), ("ʌ", "ə"), ("ɚ", "əɹ"), ("ɝ", "ɜɹ"), ("ɡ", "g"), ("r", "ɹ"), ("ɔ", "ɑ"), ("ɜ", "ə")]
+
+# إملاء النموذج لأسماء المحتوى: يُعدّ مطابقاً إن كان الاسم في الجملة المطلوبة.
+SPELLED = {"lena": "lina", "leena": "lina", "kareem": "karim", "sarah": "sara", "zara": "sara", "hoda": "huda", "houda": "huda",
+           "hooda": "huda", "noor": "nour", "nur": "nour", "newer": "nour", "hasan": "hassan", "romy": "rami", "ramy": "rami",
+           "ronna": "rana", "rauna": "rana", "ahmed": "ahmad", "yusuf": "yousef", "yusef": "yousef", "mom": "mum",
+           "konafa": "kunafa", "kanafa": "kunafa", "knafa": "kunafa", "kunafe": "kunafa", "makluba": "maqluba",
+           "maklouba": "maqluba", "maqlouba": "maqluba", "musahan": "musakhan", "musaken": "musakhan"}
 
 
 def norm(t):
     return [NUMBERS.get(w, w) for w in re.findall(r"[a-z0-9']+", t.lower().replace("’", "'").replace("-", " "))]
 
 
-def collapse(w):
-    """النموذج يكرر الكلمة القصيرة أحياناً: cat cat cat ← cat."""
-    for n in range(1, len(w) // 2 + 1):
-        if all(w[i] == w[i % n] for i in range(len(w))):
-            return w[:n]
-    return w
+def sounds(ph):
+    for a, b in SAME:
+        ph = ph.replace(a, b)
+    return re.sub(r"[^a-zæðŋəɛɪʃʊʒθɹɑ]", "", ph)
 
 
-def lead_extra(text, heard):
-    a, b = norm(text), heard
-    return bool(a) and len(b) > 1 and b[0] != a[0] and b[0] in EXTRA and b[1][:3] == a[0][:3]
+def extra_sound(want, got):
+    """صوت زائد في أحد الطرفين: ما سُمع هو المطلوب كاملاً ومعه حرف أو أكثر."""
+    if len(got) <= len(want) or not want:
+        return ""
+    if got.startswith(want):
+        return "end"
+    return "start" if got.endswith(want) else ""
 
 
 class Checker:
     def __init__(self, model_dir, engine, threads=1):
-        p = os.path.join(model_dir, "base.en")
-        self.rec = sherpa_onnx.OfflineRecognizer.from_whisper(
-            encoder=p + "-encoder.int8.onnx", decoder=p + "-decoder.int8.onnx", tokens=p + "-tokens.txt",
-            num_threads=threads)
+        p = lambda n: os.path.join(model_dir, n)
+        self.rec = sherpa_onnx.OfflineRecognizer.from_transducer(
+            encoder=p("encoder.int8.onnx"), decoder=p("decoder.int8.onnx"), joiner=p("joiner.int8.onnx"),
+            tokens=p("tokens.txt"), num_threads=threads, model_type="nemo_transducer")
         self.engine = engine
-        self._intro, self._ph = {}, {}
+        self._intro, self._word = {}, {}
 
-    def hear(self, x16, pad=0.3):
+    def hear(self, x16, pad=0.5):
         s, z = self.rec.create_stream(), np.zeros(int(pad * 16000), np.float32)
         s.accept_waveform(16000, np.concatenate([z, x16, z]))
         self.rec.decode_stream(s)
-        return norm(s.result.text)
+        return s.result.text.strip()
 
-    def _sounds(self, words):
-        k = " ".join(words)
-        if k not in self._ph:
-            self._ph[k] = re.sub("[ˈˌː ]", "", self.engine.phonemes(k)) if k else ""
-        return self._ph[k]
+    def _heard_sounds(self, words):
+        """ما سُمع قد يكون كلمة ليست في القاموس: يُؤخذ نطقها التقريبي من espeak."""
+        out = []
+        for w in words:
+            if w not in self._word:
+                try:
+                    self._word[w] = sounds(self.engine.pronounce(w))
+                except UnknownWord:
+                    self._word[w] = sounds(self.engine.kokoro.tokenizer.phonemize(w, self.engine.lang))
+            out.append(self._word[w])
+        return "".join(out)
 
-    def match(self, text, heard):
-        return difflib.SequenceMatcher(None, self._sounds(norm(text)), self._sounds(heard), autojunk=False).ratio()
+    def compare(self, text, heard):
+        """(درجة التطابق، موضع الصوت الزائد إن وُجد)"""
+        asked = norm(text)
+        w = [SPELLED[h] if SPELLED.get(h) in asked else h for h in norm(heard)]
+        if w == asked:
+            return 1.0, ""
+        want, got = sounds(self.engine.pronounce(text)), self._heard_sounds(w)
+        if want == got:
+            return 1.0, ""
+        return difflib.SequenceMatcher(None, want, got, autojunk=False).ratio(), extra_sound(want, got)
 
     def intro(self, voice):
         k = (voice["kokoro"], voice.get("shift", 1.0))
@@ -69,14 +97,13 @@ class Checker:
         """(مقبول، النتيجة، ما سُمع)"""
         x = soxr.resample(samples, 24000, 16000).astype(np.float32)
         short = len(norm(text)) <= 3
-        heard = [collapse(self.hear(x))]
-        if short and (self.match(text, heard[0]) < 0.85 or lead_extra(text, heard[0])):
-            w = self.hear(np.concatenate([self.intro(voice), x]))
+        heard = self.hear(x)
+        score, extra = self.compare(text, heard)
+        if short and score < 1 and not extra:
+            w = norm(self.hear(np.concatenate([self.intro(voice), x])))
             if "word" in w:
-                w = collapse(w[w.index("word") + 1:])
-                if w:
-                    heard.append(w)
-        best = max(heard, key=lambda h: self.match(text, h))
-        score = self.match(text, best)
-        extra = all(lead_extra(text, h) for h in heard)
-        return (not extra and score >= MIN_MATCH["word" if short else "line"], score - (0.5 if extra else 0), " ".join(best))
+                again = " ".join(w[w.index("word") + 1:])
+                score2, extra2 = self.compare(text, again)
+                if score2 > score:
+                    heard, score, extra = again, score2, extra2
+        return (not extra and score >= MIN_MATCH["word" if short else "line"], score - (0.5 if extra else 0), heard)

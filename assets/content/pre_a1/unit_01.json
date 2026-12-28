@@ -71,7 +71,7 @@
       "audio": "audio/pre_a1/u01/c03.opus",
       "image": null,
       "examples": [
-        "Good morning, teacher."
+        "Good morning, Mr Adam."
       ]
     },
     {
@@ -253,7 +253,7 @@
       "audio": "audio/pre_a1/u01/c17.opus",
       "image": null,
       "examples": [
-        "Here you are. Thank you."
+        "Thank you, Omar."
       ]
     },
     {
@@ -266,7 +266,7 @@
       "audio": "audio/pre_a1/u01/c18.opus",
       "image": null,
       "examples": [
-        "Thank you! You're welcome."
+        "You're welcome, Lina."
       ]
     },
     {
@@ -344,7 +344,7 @@
       "audio": "audio/pre_a1/u01/c24.opus",
       "image": null,
       "examples": [
-        "Goodbye, teacher!"
+        "Goodbye, Mr Adam!"
       ]
     },
     {
@@ -443,7 +443,7 @@
       "title_ar": "في الشارع",
       "audio": "audio/pre_a1/u01/t2.opus",
       "durationSec": 40,
-      "transcript": "Lina: Hi! How are you?\nSara: I'm fine, thank you. And you?\nLina: I'm fine. This is my brother. His name is Ali.\nSara: Hello, Ali. Nice to meet you.\nAli: Sorry? I don't understand.\nSara: Nice to meet you. Again, please?\nAli: Oh, yes! Nice to meet you too.\nLina: Goodbye, Sara. See you tomorrow.\nSara: Goodbye!",
+      "transcript": "Lina: Hi! How are you?\nSara: I'm fine, thank you. And you?\nLina: I'm fine. This is my brother. His name is Ali.\nSara: Hello, Ali. Nice to meet you.\nAli: Sorry? I don't understand. Again, please.\nSara: Nice to meet you.\nAli: Oh, yes! Nice to meet you too.\nLina: Goodbye, Sara. See you tomorrow.\nSara: Goodbye!",
       "targetChunkIds": [
         "pre_a1.u01.c01",
         "pre_a1.u01.c02",

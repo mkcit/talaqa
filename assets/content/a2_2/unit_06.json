@@ -18,7 +18,7 @@
       "examples": [
         "What time does the bus leave?",
         "The train arrives at ten.",
-        "How long does it take to Ramallah?"
+        "How long does it take to get to Ramallah?"
       ]
     },
     {
@@ -258,7 +258,7 @@
     {
       "id": "a2_2.u06.c18",
       "text_en": "Do I need to change?",
-      "meaning_ar": "هل أحتاج أن أبدّل؟",
+      "meaning_ar": "هل أحتاج إلى تغيير الحافلة؟",
       "function": "asking",
       "cefr": "A2",
       "freqBand": 2,
@@ -525,7 +525,7 @@
         },
         {
           "text_en": "How often should I take it?",
-          "meaning_ar": "كم مرة يجب أن آخذه؟"
+          "meaning_ar": "كم مرة آخذه؟"
         }
       ]
     },

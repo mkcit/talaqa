@@ -39,10 +39,10 @@
     },
     "a2_1.u05": {
       "title_ar": "فيديو وصفة: سلطة فتوش",
-      "transcript": "Huda: Hello, and welcome back to my kitchen! Today, we're making fattoush. It's quick, healthy, and it tastes delicious.\nHuda: You need two tomatoes, one cucumber, a few onions, some mint, and a little bread.\nHuda: First, cut the vegetables into small pieces. Then toast the bread for five minutes, and break it into small pieces.\nHuda: After that, add a little salt, some lemon juice and olive oil.\nHuda: How much oil do we need? Not a lot: about two spoons.\nHuda: Finally, mix everything and add the bread at the end, so it stays crunchy.\nHuda: I prefer fattoush to other salads because it's so fresh. Help yourself!",
+      "transcript": "Huda: Hello, and welcome back to my kitchen! Today, we're making fattoush. It's quick, healthy, and it tastes delicious.\nHuda: You need two tomatoes, one cucumber, a few onions, some mint, and a little bread.\nHuda: First, cut the vegetables into small pieces. Then toast the bread for five minutes, and break it into small pieces.\nHuda: After that, add a little salt, some lemon juice and olive oil.\nHuda: How much oil do we need? Not a lot: about two tablespoons.\nHuda: Finally, mix everything and add the bread at the end, so it stays crunchy.\nHuda: I prefer fattoush to other salads because it's so fresh. Help yourself!",
       "questions": [
         {"q": "How long do you toast the bread?", "options": ["Five minutes", "Fifteen minutes", "One minute"], "answer": 0},
-        {"q": "How much oil does Huda add?", "options": ["About two spoons", "A cup", "No oil"], "answer": 0},
+        {"q": "How much oil does Huda add?", "options": ["About two tablespoons", "A cup", "No oil"], "answer": 0},
         {"q": "Why do you add the bread at the end?", "options": ["So it stays crunchy", "So it gets soft", "Because it's hot"], "answer": 0}
       ]
     },

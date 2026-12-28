@@ -47,7 +47,7 @@ UNIT = {
         ["What have you always wanted to do?", "What's stopping you?", "Have you got a plan B?"],
         ["Make three predictions about your life, with definitely, probably and might.", "Which one do you doubt most?", "Why?"],
         ["What would you tell a friend who is afraid to start something new?", "Is it better to plan or just start?", "Tell me about a plan that didn't go to plan."],
-        ["What are your long-run goals for your family?", "What does it depend on?", "What will you do this week to get closer?"],
+        ["What are your long-term goals for your family?", "What does it depend on?", "What will you do this week to get closer?"],
     ],
     "fluency_prompt": "Talk about your plans and dreams for the next few years: what you want to do, why, the steps you will take, and how sure you are.",
     "task": {

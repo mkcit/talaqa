@@ -22,7 +22,7 @@ UNIT = {
         ("What time does ... leave?", "متى يغادر ...؟", "asking", "B1", 1, "What time does the last bus leave?"),
         ("off the beaten track", "بعيداً عن الأماكن السياحية المعتادة", "describing", "B1", 3, "We found a village off the beaten track."),
         ("It's worth visiting.", "يستحق الزيارة.", "opinion", "B1", 2, "The castle is worth visiting."),
-        ("You should definitely ...", "يجب عليك حتماً أن ...", "advice", "B1", 2, "You should definitely try the local food."),
+        ("You should definitely ...", "أنصحك بشدة أن ...", "advice", "B1", 2, "You should definitely try the local food."),
         ("If I were you, I'd ...", "لو كنت مكانك لـ ...", "advice", "B1", 2, "If I were you, I'd go in spring."),
         ("Make sure you ...", "تأكد أن ...", "advice", "B1", 2, "Make sure you book early."),
         ("The locals were very friendly.", "كان السكان المحليون ودودين جداً.", "describing", "B1", 2, "The locals were very friendly and helpful."),

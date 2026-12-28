@@ -45,7 +45,7 @@ UNIT = {
         ["What are you doing this weekend?", "Who are you meeting?", "Are you free on Friday?"],
         ["What are you going to do next week?", "Do you have any appointments?", "What are you going to do the day after tomorrow?"],
         ["Suggest a time to meet for coffee.", "What do you say if the time doesn't suit you?", "Where shall we meet?"],
-        ["Are you usually on time?", "What do you say when you're running late?", "When were you late last?"],
+        ["Are you usually on time?", "What do you say when you're running late?", "When were you last late?"],
         ["Have you ever cancelled an appointment?", "What did you say?", "How do you put off a meeting politely?"],
         ["How do you remember your appointments?", "Do you prefer mornings or afternoons for meetings?", "Make a plan with me for next week."],
     ],

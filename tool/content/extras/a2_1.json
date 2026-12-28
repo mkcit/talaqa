@@ -11,7 +11,7 @@
         ],
         "a2_1.u01.t2": [
           {"q": "Why is Ahmad learning English?", "options": ["For travel", "He wants a better job.", "His children asked him to."], "answer": 1},
-          {"q": "What is Huda?", "options": ["A teacher", "A university student", "A nurse"], "answer": 1},
+          {"q": "Who is Huda?", "options": ["A teacher", "A university student", "A nurse"], "answer": 1},
           {"q": "Where does Huda's father use English?", "options": ["At home", "At the university", "At work in a hotel"], "answer": 2}
         ]
       }

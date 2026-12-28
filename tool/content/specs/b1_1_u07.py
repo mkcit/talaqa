@@ -15,7 +15,7 @@ UNIT = {
         ("Just tap here.", "فقط اضغط هنا.", "describing", "B1", 1, "To send a photo, just tap here."),
         ("sign up / log in", "إنشاء حساب / تسجيل الدخول", "describing", "B1", 2, "You need to sign up before you log in."),
         ("It's designed for ...", "مصمم لـ ...", "describing", "B1", 2, "It's designed for people who learn alone."),
-        ("It was invented in ...", "اختُرع عام ...", "describing", "B1", 2, "The internet was invented in the 1960s."),
+        ("It was invented in ...", "اختُرع عام ...", "describing", "B1", 2, "The World Wide Web was invented in 1989."),
         ("One advantage is that ...", "من المزايا أن ...", "opinion", "B1", 2, "One advantage is that it's free."),
         ("The main drawback is ...", "العيب الرئيسي هو ...", "opinion", "B1", 3, "The main drawback is the battery life."),
         ("Although ..., ...", "رغم أن ...، ...", "linking", "B1", 2, "Although it's expensive, it's worth it."),

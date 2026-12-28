@@ -37,7 +37,7 @@
         "c1_1.u03.t1": [
           {"q": "When did sales peak?", "options": ["During Ramadan", "In the summer", "In the autumn"], "answer": 0},
           {"q": "Why is Sara careful about saying people eat more healthily?", "options": ["The price of wholemeal bread was also cut.", "The figures are wrong.", "Only children bought it."], "answer": 0},
-          {"q": "What proves that price matters?", "options": ["Sales dropped by a quarter when the price went up again.", "Customers said so in a survey.", "Other bakeries closed."], "answer": 0}
+          {"q": "What suggests that price really matters?", "options": ["Sales dropped by a quarter when the price went up again.", "Customers said so in a survey.", "Other bakeries closed."], "answer": 0}
         ],
         "c1_1.u03.t2": [
           {"q": "Why does Dr Huda say 'Not so fast'?", "options": ["The study shows correlation, not causation.", "The study is fake.", "She disagrees with sleeping more."], "answer": 0},

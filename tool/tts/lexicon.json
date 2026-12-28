@@ -1,0 +1,158 @@
+{
+  "_doc": "نطق ما ليس في القاموس أو يخطئ فيه التحليل النحوي. words: لكل ظهور للكلمة. spelling: الإملاء البريطاني يُنطق من مدخله الأمريكي في القاموس. lines: للجملة بنصها الكامل. asText: مكتوب يُقرأ على هيئة أخرى (رقم طلب يُقرأ رقماً رقماً). الرموز رموز misaki: A=ei I=ai O=ou W=au Y=oi.",
+  "words": {
+    "Ahmad": "ˈɑhmɑd",
+    "Al-Mawasi": "ˌælmɑwˈɑsi",
+    "Al-Nour": "ˌælnˈʊɹ",
+    "Al-Shifa": "ˌælʃˈifə",
+    "al-Adha": "ælˈɑdə",
+    "al-Balah": "ælbˈælə",
+    "al-Din": "ælˈdin",
+    "Deir": "dˈɛɹ",
+    "Gaza": "ɡˈɑzə",
+    "Gaza's": "ɡˈɑzəz",
+    "Hassan": "hˈɑsən",
+    "Heba": "hˈɛbə",
+    "Hiba": "hˈibə",
+    "Huda": "hˈudə",
+    "Karim": "kəɹˈim",
+    "Khaled": "kˈɑlɪd",
+    "Khan": "kˈɑn",
+    "Lina": "lˈinə",
+    "Lina's": "lˈinəz",
+    "Mohammed": "mOhˈɑməd",
+    "Mubarak": "mubˈɑɹək",
+    "Nour": "nˈʊɹ",
+    "Nuseirat": "nusˈAɹɑt",
+    "Omar": "ˈOmɑɹ",
+    "Rafah": "ɹˈɑfə",
+    "Ramallah": "ɹəmˈɑlə",
+    "Rami": "ɹˈɑmi",
+    "Rami's": "ɹˈɑmiz",
+    "Rana": "ɹˈɑnə",
+    "Salah": "səlˈɑ",
+    "Saleh": "sˈɑlə",
+    "Sara": "sˈɑɹə",
+    "Younis": "jˈunɪs",
+    "Yousef": "jˈusɛf",
+    "kunafa": "kʊnˈɑfə",
+    "maqluba": "mɑklˈubə",
+    "musakhan": "musˈɑkɑn",
+    "ma'amoul": "mɑmˈul",
+    "ka'ak": "kəˈɑk",
+    "eidiyya": "idˈijə",
+    "insha'Allah": "ɪnʃˈɑlə",
+    "Ms": "mˈɪz",
+    "IT": "ˌItˈi",
+    "PhD": "pˌiˌAʧdˈi",
+    "café": "kæfˈA",
+    "copied": "kˈɑpid",
+    "denied": "dənˈId",
+    "gentlemen": "ʤˈɛntᵊlmən",
+    "intercultural": "ˌɪntəɹkˈʌlʧəɹəl",
+    "poorest": "pˈʊɹəst",
+    "surest": "ʃˈʊɹəst",
+    "smartest": "smˈɑɹtəst",
+    "spilt": "spˈɪlt",
+    "reskill": "ɹiskˈɪl",
+    "pre-mortem": "pɹˌimˈɔɹɾəm",
+    "al-Fitr": "ælfˈɪtəɹ",
+    "drawing": "dɹˈɔɪŋ",
+    "ninety": "nˈInti",
+    "imagines": "ɪmˈæʤənz",
+    "delegate": "dˈɛləɡˌAt",
+    "ninety-nine": "nˈIntinˌIn"
+  },
+  "spelling": {
+    "apologise": "apologize",
+    "behaviour": "behavior",
+    "colour": "color",
+    "colours": "colors",
+    "cosy": "cozy",
+    "favour": "favor",
+    "favourite": "favorite",
+    "generalisation": "generalization",
+    "grey": "gray",
+    "honour": "honor",
+    "humour": "humor",
+    "kilometres": "kilometers",
+    "memorising": "memorizing",
+    "metres": "meters",
+    "millilitres": "milliliters",
+    "mould": "mold",
+    "organisation": "organization",
+    "organisations": "organizations",
+    "organised": "organized",
+    "practise": "practice",
+    "practised": "practiced",
+    "prioritise": "prioritize",
+    "programme": "program",
+    "realise": "realize",
+    "realised": "realized",
+    "recognise": "recognize",
+    "reorganise": "reorganize",
+    "sceptical": "skeptical"
+  },
+  "lines": {
+    "I usually read, and I sometimes go to the market on foot.": {
+      "read": "ɹˈid"
+    },
+    "I usually read.": {
+      "read": "ɹˈid"
+    },
+    "I read every day.": {
+      "read": "ɹˈid"
+    },
+    "I read every night. It helps me relax.": {
+      "read": "ɹˈid"
+    },
+    "In my free time, I read and play with my kids.": {
+      "read": "ɹˈid"
+    },
+    "Finally, I read a little before going to bed.": {
+      "read": "ɹˈid"
+    },
+    "I read a little before going to bed.": {
+      "read": "ɹˈid"
+    },
+    "I read stories to children, and I help them choose books.": {
+      "read": "ɹˈid"
+    },
+    "I help with art activities, I read stories, and sometimes I just listen.": {
+      "read": "ɹˈid"
+    },
+    "read between the lines": {
+      "read": "ɹˈid"
+    },
+    "This assumes that people read the terms.": {
+      "read": "ɹˈid"
+    },
+    "First, read the room.": {
+      "read": "ɹˈid"
+    },
+    "I read in the evening.": {
+      "read": "ɹˈid"
+    },
+    "The more prices rise, the less people buy, and then shops close.": {
+      "close": "klˈOz"
+    },
+    "Live within your means and add more later.": {
+      "live": "lˈɪv"
+    },
+    "It said people who drink coffee live longer.": {
+      "live": "lˈɪv"
+    },
+    "Our school wants to install smart cameras that recognise students' faces and record attendance automatically.": {
+      "record": "ɹəkˈɔɹd"
+    },
+    "Second, separate fact from opinion.": {
+      "separate": "sˈɛpəɹˌAt"
+    },
+    "Use rhetoric, but don't overdo it.": {
+      "use": "jˈuz"
+    }
+  },
+  "asText": {
+    "4572": "4-5-7-2"
+  }
+}

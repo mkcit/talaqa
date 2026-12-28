@@ -17,7 +17,7 @@
       "explanation_ar": "would لعادات متكررة في الماضي، مثل used to.",
       "examples": [
         "It's traditional to visit relatives on the first day of Eid.",
-        "Ramadan is celebrated by fasting and praying.",
+        "Eid is celebrated by praying and visiting relatives.",
         "My grandmother would make ka'ak every Eid."
       ]
     },
@@ -174,7 +174,7 @@
       "audio": "audio/b1_1/u08/c11.opus",
       "image": null,
       "examples": [
-        "We fast in Ramadan, whereas they fast in Lent."
+        "We fast in Ramadan, whereas many Christians fast in Lent."
       ]
     },
     {
@@ -258,7 +258,7 @@
     {
       "id": "b1_1.u08.c18",
       "text_en": "That's fascinating.",
-      "meaning_ar": "هذا رائع جداً.",
+      "meaning_ar": "هذا مثير للاهتمام حقاً.",
       "function": "reacting",
       "cefr": "B1",
       "freqBand": 2,
@@ -349,7 +349,7 @@
     {
       "id": "b1_1.u08.c25",
       "text_en": "We should keep our traditions alive.",
-      "meaning_ar": "يجب أن نحافظ على تقاليدنا حيّة.",
+      "meaning_ar": "ينبغي أن نحافظ على تقاليدنا حيّة.",
       "function": "opinion",
       "cefr": "B1",
       "freqBand": 2,
@@ -366,7 +366,7 @@
       "title_ar": "العيد في غزة",
       "audio": "audio/b1_1/u08/t1.opus",
       "durationSec": 88,
-      "transcript": "Maya: What's Eid like in Gaza, Sami?\nSami: It means a lot to us. It lasts for three days. On the first morning, people usually pray, and then the whole family gets together.\nMaya: Is it traditional to give presents?\nSami: Children get money, we call it eidiyya. And it's traditional to visit every relative. It's celebrated by sharing sweets, like ka'ak and ma'amoul.\nMaya: That's fascinating.\nSami: I remember when my grandmother would make ka'ak for days before Eid. The smell still brings back memories.\nMaya: Do people still make it at home?\nSami: Not as much as before. More and more people buy it. I think it's a shame.",
+      "transcript": "Maya: What's Eid like in Gaza, Sami?\nSami: It means a lot to us. After Ramadan, we have Eid al-Fitr. It lasts for three days. On the first morning, people usually pray, and then the whole family gets together.\nMaya: Is it traditional to give presents?\nSami: Children get money, we call it eidiyya. And it's traditional to visit every relative. It's celebrated by sharing sweets, like ka'ak and ma'amoul.\nMaya: That's fascinating.\nSami: I remember when my grandmother would make ka'ak for days before Eid. The smell still brings back memories.\nMaya: Do people still make it at home?\nSami: Not as much as before. More and more people buy it. I think it's a shame.",
       "targetChunkIds": [
         "b1_1.u08.c01",
         "b1_1.u08.c02",

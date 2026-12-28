@@ -404,7 +404,7 @@
           "options": [
             "Worried about his job",
             "Bored",
-            "Positive; he thinks they'll get on well."
+            "Positive; they already get on really well."
           ],
           "answer": 2
         }
@@ -415,7 +415,7 @@
       "title_ar": "الجدة",
       "audio": "audio/b1_2/u03/t2.opus",
       "durationSec": 90,
-      "transcript": "Rana: Who was a big influence on you when you were young?\nAdam: My grandmother. She was a big influence on me in every way. How can I describe her? She was very easy-going, and she was so reliable. If she promised something, she did it.\nRana: What does she look like now?\nAdam: She's small, with white hair and a big smile. She taught me to read before school. She's very easy-going, even at ninety! I really look up to her.\nRana: Do you take after her?\nAdam: My mother says I do. We have a lot in common: we both love stories and old songs.\nRana: That's lovely. My grandfather was different. He lost his temper easily, but he had a kind heart.\nAdam: How do you mean?\nRana: He shouted, but then he always brought us sweets!\nAdam: In what way was he a big influence on you?\nRana: He taught me to say what I think.",
+      "transcript": "Rana: Who was a big influence on you when you were young?\nAdam: My grandmother. She was a big influence on me in every way. How can I describe her? She was very patient with me, and she was so reliable. If she promised something, she did it.\nRana: What does she look like now?\nAdam: She's small, with white hair and a big smile. She taught me to read before school. She's very easy-going, even at ninety! I really look up to her.\nRana: Do you take after her?\nAdam: My mother says I do. We have a lot in common: we both love stories and old songs.\nRana: That's lovely. My grandfather was different. He lost his temper easily, but he had a kind heart.\nAdam: How do you mean?\nRana: He shouted, but then he always brought us sweets!\nAdam: Was he a big influence on you, too? In what way?\nRana: He taught me to say what I think.",
       "targetChunkIds": [
         "b1_2.u03.c02",
         "b1_2.u03.c04",

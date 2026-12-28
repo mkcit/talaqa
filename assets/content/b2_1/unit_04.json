@@ -366,13 +366,12 @@
       "title_ar": "مشكلات المدينة",
       "audio": "audio/b2_1/u04/t1.opus",
       "durationSec": 96,
-      "transcript": "Omar: What do you think is the biggest problem in the city?\nMona: It's hard to pick one. Overcrowding leads to so many others: water shortage, traffic, and waste everywhere.\nOmar: And the air?\nMona: Air pollution is mostly caused by generators, due to the power cuts. Burning rubbish contributes to it too.\nOmar: So what's the solution?\nMona: In my view, the top priority should be waste management. What needs to happen first is collecting rubbish regularly. In the long term, renewable energy, mainly solar, would solve two problems at once.\nOmar: It's easy to say, but who's going to pay?\nMona: Granted, solar panels are expensive, but they pay for themselves in a few years.",
+      "transcript": "Omar: What do you think is the biggest problem in the city?\nMona: It's hard to pick one. Overcrowding leads to so many others: water shortages, traffic, and waste everywhere.\nOmar: And the air?\nMona: Air pollution is mostly caused by generators, due to the power cuts. Burning rubbish contributes to it too.\nOmar: So what's the solution?\nMona: In my view, the top priority should be waste management. What needs to happen first is collecting rubbish regularly. In the long term, renewable energy, mainly solar, would solve two problems at once.\nOmar: It's easy to say, but who's going to pay?\nMona: Granted, solar panels are expensive, but they pay for themselves in a few years.",
       "targetChunkIds": [
         "b2_1.u04.c01",
         "b2_1.u04.c04",
         "b2_1.u04.c05",
         "b2_1.u04.c06",
-        "b2_1.u04.c07",
         "b2_1.u04.c08",
         "b2_1.u04.c10",
         "b2_1.u04.c11",
@@ -631,7 +630,7 @@
             "b2_1.u04.c04",
             "b2_1.u04.c05",
             "b2_1.u04.c06",
-            "b2_1.u04.c07"
+            "b2_1.u04.c08"
           ]
         },
         {
@@ -683,11 +682,11 @@
           "type": "noticing",
           "minutes": 5,
           "refs": [
-            "b2_1.u04.c08",
             "b2_1.u04.c10",
             "b2_1.u04.c11",
             "b2_1.u04.c12",
-            "b2_1.u04.c14"
+            "b2_1.u04.c14",
+            "b2_1.u04.c21"
           ]
         },
         {
@@ -734,11 +733,11 @@
           "type": "noticing",
           "minutes": 5,
           "refs": [
-            "b2_1.u04.c21",
             "b2_1.u04.c23",
             "b2_1.u04.c09",
             "b2_1.u04.c13",
-            "b2_1.u04.c16"
+            "b2_1.u04.c16",
+            "b2_1.u04.c17"
           ]
         },
         {
@@ -790,11 +789,11 @@
           "type": "noticing",
           "minutes": 5,
           "refs": [
-            "b2_1.u04.c17",
             "b2_1.u04.c18",
             "b2_1.u04.c19",
             "b2_1.u04.c24",
-            "b2_1.u04.c25"
+            "b2_1.u04.c25",
+            "b2_1.u04.c02"
           ]
         },
         {
@@ -881,8 +880,8 @@
           "type": "noticing",
           "minutes": 5,
           "refs": [
-            "b2_1.u04.c02",
             "b2_1.u04.c03",
+            "b2_1.u04.c07",
             "b2_1.u04.c15",
             "b2_1.u04.c20",
             "b2_1.u04.c22"

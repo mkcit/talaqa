@@ -187,7 +187,7 @@
       "audio": "audio/a2_1/u07/c12.opus",
       "image": null,
       "examples": [
-        "My favourite room is the balcony."
+        "My favourite room is the kitchen."
       ]
     },
     {
@@ -415,7 +415,7 @@
       "title_ar": "أعمال البيت",
       "audio": "audio/a2_1/u07/t2.opus",
       "durationSec": 72,
-      "transcript": "Maya: Who does the housework in your family, Ali?\nAli: We all help. My wife does the cooking, and I do the dishes. I don't mind washing the dishes.\nMaya: And the children?\nAli: They make their beds every morning and tidy up their room. And they take out the rubbish, but they always argue: \"It's your turn!\" \"No, it's YOUR turn!\"\nMaya: Ha! And the laundry?\nAli: We do the laundry twice a week. The worst job is ironing. I can't stand ironing!\nMaya: Me too. I iron only on Thursday.",
+      "transcript": "Maya: Who does the housework in your family, Ali?\nAli: We all help. My wife does the cooking, and I do the dishes. I don't mind washing the dishes.\nMaya: And the children?\nAli: They make their beds every morning and tidy up their room. And they take out the rubbish, but they always argue: \"It's your turn!\" \"No, it's YOUR turn!\"\nMaya: Ha! And the laundry?\nAli: We do the laundry twice a week. The worst job is ironing. I can't stand ironing!\nMaya: Me neither. I only iron on Thursdays.",
       "targetChunkIds": [
         "a2_1.u07.c14",
         "a2_1.u07.c15",

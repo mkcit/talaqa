@@ -884,7 +884,7 @@
      "img": "transport_car",
      "q": "Where is the car?",
      "short": "This is a car.",
-     "long": "Our car is old but it is good."
+     "long": "Our car is old, but it is good."
     },
     {
      "id": "transport.bus",
@@ -1001,7 +1001,7 @@
      "img": "nature_rain",
      "q": "Where is the rain?",
      "short": "I like the rain.",
-     "long": "Take your coat, it is going to rain."
+     "long": "Take your coat. It is going to rain."
     },
     {
      "id": "nature.sea",
@@ -1068,7 +1068,7 @@
      "ar": "خائف",
      "img": "feelings_scared",
      "short": "I am scared.",
-     "long": "Don't be scared, I am here."
+     "long": "Don't be scared. I am here."
     },
     {
      "id": "feelings.sick",

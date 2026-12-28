@@ -7,11 +7,11 @@
 
 مجلد النموذج فيه kokoro-v1.0.onnx و voices-v1.0.bin من:
   https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
-والفحص (TTS_CHECK=مجلد النموذج) يستعمل sherpa-onnx-whisper-base.en من:
+والفحص (TTS_CHECK=مجلد النموذج) يستعمل sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8 من:
   https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models
 
-كل جملة تُولَّد بسرعة المرحلة، ثم يستمع إليها الفاحص (check.py). إن سمع كلمة زائدة أو نطقاً غير مفهوم
-تُعاد بسرعة أعلى قليلاً ثم بصوت آخر من النوع نفسه، ويُختار الأفضل. ما لم يُقبل يُكتب في TTS_REPORT.
+كل جملة تُولَّد بسرعة المرحلة، ثم يستمع إليها الفاحص (check.py). إن لم يسمعها مطابقة تماماً تُجرَّب نهاية
+أقصر أو أطول وسرعة أعلى قليلاً، ثم صوت آخر من النوع نفسه إن رُفضت، ويُختار الأفضل. المرفوض يُكتب في TTS_REPORT.
 التوليد الكامل يعمل على خوادم GitHub بالتوازي: .github/workflows/audio.yml.
 الملف الموجود لا يُعاد توليده، واليتيم يُحذف.
 """
@@ -30,13 +30,15 @@ import soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
-from engine import SR, Engine  # noqa: E402
+from engine import ENDINGS, SR, Engine  # noqa: E402
 
 CALIBRATION_TEXT = (
     "My name is Sami, and I live in a small flat near the market. Every morning I walk to work "
     "with my neighbour. We talk about the weather, our families and the news. In the evening I "
     "cook dinner, read a little and call my brother. On Fridays we visit our parents together."
 )
+OTHER_ENDINGS = [(3.0, 1.6, 1.4), (1.5, 1.0, 1.0)]  # أقصر ثم أطول من نهاية المحرك المعتادة
+ALONE_MAX_WORDS = 2  # كلمة أو كلمتان وحدهما: النموذج أضعف فيهما، فتُجرَّب طرائق أكثر
 MEASURE_MIN_WORDS = 8  # الجمل الأقصر لا تُقاس سرعتها بثقة
 
 
@@ -60,9 +62,9 @@ def pick_voice(cfg, item, line):
 
 # عند رفض الفاحص: أصوات من النوع نفسه، وصوت الطفل يخلفه الطفل الآخر ثم المرأة.
 FALLBACK = {
-    "girl": ["boy", "woman"], "boy": ["girl", "woman"], "grandma": ["woman"], "grandpa": ["man"],
+    "girl": ["boy", "woman"], "boy": ["girl", "woman"], "grandma": ["woman2"], "grandpa": ["man"],
     **{f"woman{n}": ["woman"] for n in ("2", "3", "4", "5", "6")}, "woman": ["woman2"],
-    **{f"man{n}": ["man"] for n in ("2", "3", "4", "5")}, "man": ["man3"],
+    "man": ["man3"], "man2": ["man4"], "man3": ["man"], "man4": ["man3"], "man5": ["man"],
 }
 
 
@@ -103,13 +105,13 @@ def main(catalog_path, model_dir, out_dir):
         clamp = lambda v: min(high, max(low, v))
         n = words(text)
 
-        def make(voice, speed):
-            s = engine().say(text, cfg["voices"][voice], speed)
+        def make(voice, speed, endings=ENDINGS, manner="plain"):
+            s = engine().say(text, cfg["voices"][voice], speed, endings, manner)
             if n >= MEASURE_MIN_WORDS and speed == first:
                 # الجملة الطويلة تُقاس وتُصحَّح سرعتها مرة.
                 got = n * 60 / (len(s) / SR)
                 if abs(got - target_wpm) > target_wpm * 0.04 and abs(clamp(speed * target_wpm / got) - speed) >= 0.02:
-                    s = engine().say(text, cfg["voices"][voice], clamp(speed * target_wpm / got))
+                    s = engine().say(text, cfg["voices"][voice], clamp(speed * target_wpm / got), endings, manner)
             return s
 
         first = clamp(target_wpm / base_wpm(name))
@@ -117,15 +119,21 @@ def main(catalog_path, model_dir, out_dir):
         check = tools.get("check")
         if check:
             ok, score, heard = check.judge(text, best, cfg["voices"][name])
-            tries = [(name, s) for s in (0.85, 0.95, 1.0) if s > first + 0.03]
+            # محاولات تحسين بالصوت نفسه وإن قُبل الأول، ثم محاولات إنقاذ للمرفوض وحده.
+            better = [(name, first, e, "plain") for e in OTHER_ENDINGS]
+            if n <= ALONE_MAX_WORDS:
+                better = [(name, s, ENDINGS, m) for s in (first, first + 0.12) for m in ("again", "calm", "plain")
+                          if (s, m) != (first, "plain")] + better
+            rescue = [(name, s, ENDINGS, "plain") for s in (0.85, 0.95, 1.0) if s > first + 0.03]
             if not same_voice:
-                tries += [(v, s) for v in FALLBACK[name] for s in (max(first, 0.85), 1.0)]
-            for v, s in tries:
-                if ok:
+                rescue += [(v, max(first, s), ENDINGS, m) for v in FALLBACK[name]
+                           for s, m in ((0.85, "plain"), (1.0, "plain"), (0.85, "again"))[: 3 if n <= ALONE_MAX_WORDS else 2]]
+            for i, (v, s, e, m) in enumerate(better + rescue):
+                if score == 1 or (ok and i >= len(better)):
                     break
-                other = make(v, s)
+                other = make(v, s, e, m)
                 ok2, score2, heard2 = check.judge(text, other, cfg["voices"][v])
-                if ok2 or score2 > score:
+                if score2 > score:
                     best, ok, score, heard = other, ok2, score2, heard2
             if not ok:
                 report.append({"text": text, "voice": name, "variant": variant, "score": round(score, 2), "heard": heard})

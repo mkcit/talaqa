@@ -14,7 +14,7 @@
       "id": "pre_a1.u04.p1",
       "name_ar": "ما هذا؟",
       "formula": "What's this?  ·  It's a/an + شيء",
-      "explanation_ar": "نستعمل a قبل الكلمة التي تبدأ بحرف ساكن، و an قبل حرف علة.",
+      "explanation_ar": "نستعمل a قبل الكلمة التي تبدأ بصوت ساكن، و an قبل صوت علة (غالباً a, e, i, o, u). العبرة بالصوت لا بالكتابة.",
       "examples": [
         "What's this? It's a pen.",
         "It's an apple.",
@@ -63,7 +63,7 @@
     {
       "id": "pre_a1.u04.c03",
       "text_en": "It's an ...",
-      "meaning_ar": "إنها ... (قبل حرف علة)",
+      "meaning_ar": "إنها ... (قبل صوت علة)",
       "function": "describing",
       "cefr": "A1",
       "freqBand": 1,
@@ -416,7 +416,7 @@
       "title_ar": "حقيبة جديدة",
       "audio": "audio/pre_a1/u04/t2.opus",
       "durationSec": 40,
-      "transcript": "Lina: Is that a new bag?\nNour: Yes, it's new. Do you like it?\nLina: Yes, I like it. What colour is it? Black?\nNour: No, it's green. A dark green.\nLina: It's a big bag!\nNour: Yes. My old bag is small. Look: my phone, my keys and a book!\nLina: What's that in English?\nNour: It's an umbrella. It's under the book.",
+      "transcript": "Lina: Is that a new bag?\nNour: Yes, it's new. Do you like it?\nLina: Yes, I like it. What colour is it? Black?\nNour: No, it's green. Dark green.\nLina: It's a big bag!\nNour: Yes. My old bag is small. Look: my phone, my keys and a book!\nLina: What's that in English?\nNour: It's an umbrella. It's under the book.",
       "targetChunkIds": [
         "pre_a1.u04.c02",
         "pre_a1.u04.c03",

@@ -486,7 +486,7 @@
       "title_ar": "أول يوم في دورة الإنجليزية",
       "audio": "audio/a2_1/u01/t2.opus",
       "durationSec": 95,
-      "transcript": "Teacher: Good evening, everyone. Today we're going to talk about ourselves. Ahmad, can you start?\nAhmad: OK. Let me think... My name is Ahmad. I'm married with three children. I work as a driver.\nTeacher: Thank you, Ahmad. What do you like doing?\nAhmad: In my free time, I play football with my friends. I really like cooking too, but I'm not very good at it!\nTeacher: Ha! Me too. And why are you here?\nAhmad: I'm learning English because I want a better job.\nTeacher: Great. Now, this is my friend Huda. She's new in our class.\nHuda: Hello, everyone. I'm a student at the university. I have two brothers and one sister.\nAhmad: Sorry, I didn't catch your name.\nHuda: It's Huda.\nAhmad: How do you spell that?\nHuda: H-U-D-A.\nTeacher: What about your family, Huda? Does your family speak English at home?\nHuda: Could you say that again, please?\nTeacher: Of course. Does your family speak English at home?\nHuda: Not really. But my father speaks it at work. He works in a hotel.\nAhmad: Really? That's interesting.",
+      "transcript": "Teacher: Good evening, everyone. Today we're going to talk about ourselves. Ahmad, can you start?\nAhmad: OK. Let me think... My name is Ahmad. I'm married with three children. I work as a driver.\nTeacher: Thank you, Ahmad. What do you like doing?\nAhmad: In my free time, I play football with my friends. I really like cooking too, but I'm not very good at it!\nTeacher: Ha! Me neither. And why are you here?\nAhmad: I'm learning English because I want a better job.\nTeacher: Great. Now, this is my friend Huda. She's new in our class.\nHuda: Hello, everyone. I'm a student at the university. I have two brothers and one sister.\nAhmad: Sorry, I didn't catch your name.\nHuda: It's Huda.\nAhmad: How do you spell that?\nHuda: H-U-D-A.\nTeacher: What about your family, Huda? Does your family speak English at home?\nHuda: Could you say that again, please?\nTeacher: Of course. Does your family speak English at home?\nHuda: Not really. But my father speaks it at work. He works in a hotel.\nAhmad: Really? That's interesting.",
       "targetChunkIds": [
         "a2_1.u01.c03",
         "a2_1.u01.c08",
@@ -502,7 +502,6 @@
         "a2_1.u01.c20",
         "a2_1.u01.c22",
         "a2_1.u01.c23",
-        "a2_1.u01.c24",
         "a2_1.u01.c25",
         "a2_1.u01.c30"
       ],
@@ -517,7 +516,7 @@
           "answer": 1
         },
         {
-          "q": "What is Huda?",
+          "q": "Who is Huda?",
           "options": [
             "A nurse",
             "A teacher",
@@ -617,7 +616,7 @@
       "recycled": [
         {
           "text_en": "You should rest.",
-          "meaning_ar": "يجب أن ترتاح."
+          "meaning_ar": "ينبغي أن ترتاح."
         },
         {
           "text_en": "What's the weather like?",

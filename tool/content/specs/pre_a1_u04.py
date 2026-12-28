@@ -2,13 +2,13 @@ UNIT = {
     "topic_ar": "الألوان والأشياء",
     "goals_ar": ["أسمّي أشياء حولي", "أصف لون الشيء وحجمه", "أسأل: ما هذا؟ وأين هو؟"],
     "patterns": [
-        ("ما هذا؟", "What's this?  ·  It's a/an + شيء", "نستعمل a قبل الكلمة التي تبدأ بحرف ساكن، و an قبل حرف علة.", ["What's this? It's a pen.", "It's an apple.", "What's that? It's a bag."]),
+        ("ما هذا؟", "What's this?  ·  It's a/an + شيء", "نستعمل a قبل الكلمة التي تبدأ بصوت ساكن، و an قبل صوت علة (غالباً a, e, i, o, u). العبرة بالصوت لا بالكتابة.", ["What's this? It's a pen.", "It's an apple.", "What's that? It's a bag."]),
         ("الصفة قبل الاسم", "a + لون + شيء  ·  The + شيء + is + لون", "في الإنجليزية الصفة (مثل اللون) قبل الاسم، عكس العربية.", ["a red car", "The door is blue.", "I have a black phone."]),
     ],
     "chunks": [
         ("What's this?", "ما هذا؟", "asking", "A1", 1, "What's this? Is it a pen?"),
         ("It's a ...", "إنه ...", "describing", "A1", 1, "It's a book."),
-        ("It's an ...", "إنها ... (قبل حرف علة)", "describing", "A1", 1, "It's an orange."),
+        ("It's an ...", "إنها ... (قبل صوت علة)", "describing", "A1", 1, "It's an orange."),
         ("What colour is it?", "ما لونه؟", "asking", "A1", 1, "Nice bag! What colour is it?"),
         ("It's red.", "إنه أحمر.", "describing", "A1", 1, "My car? It's red."),
         ("blue", "أزرق", "describing", "A1", 1, "The sky is blue."),
@@ -34,7 +34,7 @@ UNIT = {
     ],
     "texts": [
         ("أين مفاتيحي؟", "Omar: Where is my phone?\nSara: Your phone? It's on the table.\nOmar: Thank you. And where are my keys?\nSara: Let me see ... They're in the bag. Here you are.\nOmar: Thanks! What's this?\nSara: It's a pen. Is this yours?\nOmar: No. My pen is blue. This pen is red.\nSara: Oh, it's mine!", 38),
-        ("حقيبة جديدة", "Lina: Is that a new bag?\nNour: Yes, it's new. Do you like it?\nLina: Yes, I like it. What colour is it? Black?\nNour: No, it's green. A dark green.\nLina: It's a big bag!\nNour: Yes. My old bag is small. Look: my phone, my keys and a book!\nLina: What's that in English?\nNour: It's an umbrella. It's under the book.", 40),
+        ("حقيبة جديدة", "Lina: Is that a new bag?\nNour: Yes, it's new. Do you like it?\nLina: Yes, I like it. What colour is it? Black?\nNour: No, it's green. Dark green.\nLina: It's a big bag!\nNour: Yes. My old bag is small. Look: my phone, my keys and a book!\nLina: What's that in English?\nNour: It's an umbrella. It's under the book.", 40),
     ],
     "scenarios": [
         ("Omar, a forgetful friend who always loses his things", "صديقك يبحث عن أشيائه في الغرفة.", "ساعده: قل له أين هاتفه ومفاتيحه وقلمه.", [13, 14, 15, 16, 9, 10, 19], 6),

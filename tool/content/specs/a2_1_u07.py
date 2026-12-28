@@ -17,7 +17,7 @@ UNIT = {
         ("upstairs", "في الطابق العلوي", "describing", "A2", 2, "The bedrooms are upstairs."),
         ("It's quite small, but cosy.", "صغير نوعاً ما لكنه دافئ ومريح.", "opinion", "A2", 3, "Our flat is quite small, but cosy."),
         ("It gets a lot of light.", "تدخله إضاءة كثيرة.", "describing", "A2", 3, "I love this room. It gets a lot of light."),
-        ("My favourite room is ...", "غرفتي المفضلة ...", "opinion", "A2", 1, "My favourite room is the balcony."),
+        ("My favourite room is ...", "غرفتي المفضلة ...", "opinion", "A2", 1, "My favourite room is the kitchen."),
         ("We share a room.", "نتشارك غرفة.", "describing", "A2", 2, "My two sons share a room."),
         ("do the dishes", "يغسل الصحون", "describing", "A2", 2, "I do the dishes after dinner."),
         ("do the laundry", "يغسل الملابس", "describing", "A2", 2, "We do the laundry twice a week."),
@@ -34,7 +34,7 @@ UNIT = {
     ],
     "texts": [
         ("جولة في البيت", "Rami: Come in! Make yourself at home.\nNour: Thanks. What a nice flat!\nRami: It's quite small, but cosy. This is the living room. The sofa is opposite the TV, and there's a lamp in the corner.\nNour: It gets a lot of light.\nRami: Yes, it's my favourite room. The kitchen is next to it. There are two bedrooms: my room and the kids' room. My two sons share a room.\nNour: Is there a balcony?\nRami: Yes, between the two bedrooms. But the door is old. It needs fixing.\nNour: What would you like to change?\nRami: I'd like to paint the kitchen white. It's too dark.", 78),
-        ("أعمال البيت", "Maya: Who does the housework in your family, Ali?\nAli: We all help. My wife does the cooking, and I do the dishes. I don't mind washing the dishes.\nMaya: And the children?\nAli: They make their beds every morning and tidy up their room. And they take out the rubbish, but they always argue: \"It's your turn!\" \"No, it's YOUR turn!\"\nMaya: Ha! And the laundry?\nAli: We do the laundry twice a week. The worst job is ironing. I can't stand ironing!\nMaya: Me too. I iron only on Thursday.", 72),
+        ("أعمال البيت", "Maya: Who does the housework in your family, Ali?\nAli: We all help. My wife does the cooking, and I do the dishes. I don't mind washing the dishes.\nMaya: And the children?\nAli: They make their beds every morning and tidy up their room. And they take out the rubbish, but they always argue: \"It's your turn!\" \"No, it's YOUR turn!\"\nMaya: Ha! And the laundry?\nAli: We do the laundry twice a week. The worst job is ironing. I can't stand ironing!\nMaya: Me neither. I only iron on Thursdays.", 72),
     ],
     "scenarios": [
         ("Nour, a new friend visiting your home for the first time", "صديق جديد يزورك أول مرة.", "رحّب به، وصف له البيت وغرفه وأين تقع الأشياء، وقل ما غرفتك المفضلة ولماذا.", [25, 3, 4, 5, 6, 8, 12], 12),

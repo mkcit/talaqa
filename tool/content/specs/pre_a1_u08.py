@@ -34,7 +34,7 @@ UNIT = {
     ],
     "texts": [
         ("في السوق", "Shopkeeper: Good morning. Can I help you?\nRana: Yes, please. Do you have tomatoes?\nShopkeeper: Yes, they're over there.\nRana: How much are they?\nShopkeeper: Five shekels a kilo.\nRana: That's cheap! A kilo of tomatoes, please, and a bottle of water.\nShopkeeper: Here you are. Anything else?\nRana: No, that's all. How much is it?\nShopkeeper: Seven shekels.\nRana: Here you are. Thank you very much.\nShopkeeper: Have a nice day!", 45),
-        ("حقيبة جديدة", "Shopkeeper: Hello! Can I help you?\nOmar: I'm looking for a bag for my son.\nShopkeeper: What about this one? It's blue.\nOmar: Can I see it? ... It's small. Do you have a bigger one?\nShopkeeper: Sorry, we don't have a bigger blue one. There's this black one.\nOmar: How much is it?\nShopkeeper: It's sixty shekels.\nOmar: That's expensive. Hmm ... OK, I'll take it. Can I pay by card?\nShopkeeper: Sorry, cash, please.\nOmar: OK. Here you are.\nShopkeeper: Thank you. Your change.", 50),
+        ("حقيبة جديدة", "Shopkeeper: Hello! Can I help you?\nOmar: I'm looking for a bag for my son.\nShopkeeper: What about this one? It's blue.\nOmar: Can I see it? ... It's small. Do you have a bigger one?\nShopkeeper: Sorry, we don't have a bigger blue one. There's this black one.\nOmar: How much is it?\nShopkeeper: It's sixty shekels.\nOmar: That's expensive. Hmm ... OK, I'll take it. Can I pay by card?\nShopkeeper: Sorry, cash, please.\nOmar: OK. Here you are.\nShopkeeper: Thank you. Here's your change.", 50),
     ],
     "scenarios": [
         ("A friendly shopkeeper at a vegetable stall in the market", "أنت في السوق تشتري خضاراً.", "اسأل عن ثلاثة أشياء وأسعارها، واشترِ بعضها، وادفع وودّع.", [3, 5, 10, 18, 19, 21], 6),

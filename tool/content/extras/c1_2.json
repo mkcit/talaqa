@@ -57,7 +57,7 @@
         "c1_2.u04.t2": [
           {"q": "What made Gaza's port important in ancient times?", "options": ["It linked caravan routes from Arabia to Mediterranean trade.", "It built ships for Rome.", "It was a fishing harbour."], "answer": 0},
           {"q": "Why does the lecturer doubt the official version?", "options": ["It was written by the empires, not by Gaza's people.", "It was written in Arabic.", "It's too recent."], "answer": 0},
-          {"q": "What caused the port to lose importance?", "options": ["New sea routes around Africa moved trade away.", "A great earthquake", "The Romans closed it."], "answer": 0}
+          {"q": "What caused the port to lose importance?", "options": ["Other ports and trade routes took the trade away.", "A great earthquake", "The Romans closed it."], "answer": 0}
         ]
       }
     },

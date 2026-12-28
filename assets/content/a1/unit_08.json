@@ -135,7 +135,7 @@
       "audio": "audio/a1/u08/c08.opus",
       "image": null,
       "examples": [
-        "I've got a headache since yesterday."
+        "I've had a headache since yesterday."
       ]
     },
     {
@@ -219,7 +219,7 @@
     {
       "id": "a1.u08.c15",
       "text_en": "You should rest.",
-      "meaning_ar": "يجب أن ترتاح.",
+      "meaning_ar": "ينبغي أن ترتاح.",
       "function": "advice",
       "cefr": "B1",
       "freqBand": 2,
@@ -232,7 +232,7 @@
     {
       "id": "a1.u08.c16",
       "text_en": "You should drink a lot of water.",
-      "meaning_ar": "يجب أن تشرب كثيراً من الماء.",
+      "meaning_ar": "ينبغي أن تشرب كثيراً من الماء.",
       "function": "advice",
       "cefr": "A1",
       "freqBand": 2,
@@ -245,7 +245,7 @@
     {
       "id": "a1.u08.c17",
       "text_en": "You shouldn't ...",
-      "meaning_ar": "لا يجب أن ...",
+      "meaning_ar": "لا ينبغي أن ...",
       "function": "advice",
       "cefr": "A1",
       "freqBand": 2,
@@ -297,7 +297,7 @@
     {
       "id": "a1.u08.c21",
       "text_en": "How often should I take it?",
-      "meaning_ar": "كم مرة يجب أن آخذه؟",
+      "meaning_ar": "كم مرة آخذه؟",
       "function": "asking",
       "cefr": "A1",
       "freqBand": 2,
@@ -366,7 +366,7 @@
       "title_ar": "عند الطبيب",
       "audio": "audio/a1/u08/t1.opus",
       "durationSec": 75,
-      "transcript": "Doctor: Hello. Please sit down. What's the matter?\nKarim: I don't feel well. I've got a headache and a sore throat since yesterday.\nDoctor: Have you got a fever?\nKarim: Yes, a little. And I feel tired all the time.\nDoctor: Let me check. Open your mouth ... OK. Don't worry, it's nothing serious. You've got a cold.\nKarim: Is it serious?\nDoctor: No. You should rest, and you should drink a lot of water. You shouldn't go to work for two days.\nKarim: Do I need medicine?\nDoctor: Take this medicine three times a day, after meals.\nKarim: Thank you, doctor.",
+      "transcript": "Doctor: Hello. Please sit down. What's the matter?\nKarim: I don't feel well. I've got a headache and a sore throat. I've had them since yesterday.\nDoctor: Have you got a fever?\nKarim: Yes, a little. And I feel tired all the time.\nDoctor: Let me check. Open your mouth ... OK. You've got a cold.\nKarim: Is it serious?\nDoctor: No, don't worry. It's nothing serious. You should rest, and you should drink a lot of water. You shouldn't go to work for two days.\nKarim: Do I need medicine?\nDoctor: Take this medicine three times a day, after meals.\nKarim: Thank you, doctor.",
       "targetChunkIds": [
         "a1.u08.c01",
         "a1.u08.c02",
@@ -419,7 +419,7 @@
       "title_ar": "زميل مريض",
       "audio": "audio/a1/u08/t2.opus",
       "durationSec": 70,
-      "transcript": "Rana: You look tired, Hassan. What's the matter?\nHassan: My back hurts. I carried boxes all day yesterday.\nRana: Oh no! You should see a doctor.\nHassan: I'd like to see a doctor, but I don't have an appointment.\nRana: Call the clinic now. Ask for an appointment today.\nHassan: Good idea. ... OK, at four o'clock.\nRana: Great. You shouldn't carry heavy things this week. I hope you feel better.\nHassan: Thanks, Rana.\nRana: Hassan! It's Thursday now. How's your back?\nHassan: I feel much better now, thank you!",
+      "transcript": "Rana: You look tired, Hassan. What's the matter?\nHassan: My back hurts. I carried boxes all day yesterday.\nRana: Oh no! You should see a doctor.\nHassan: I'd like to see a doctor, but I don't have an appointment.\nRana: Call the clinic now. Ask for an appointment today.\nHassan: Good idea. ... OK, at four o'clock.\nRana: Great. You shouldn't carry heavy things this week. I hope you feel better.\nHassan: Thanks, Rana.\n(On Thursday)\nRana: Good morning, Hassan. It's Thursday already! How's your back?\nHassan: I feel much better now, thank you!",
       "targetChunkIds": [
         "a1.u08.c01",
         "a1.u08.c07",
@@ -468,8 +468,8 @@
       "id": "a1.u08.t3",
       "title_ar": "رسالة صوتية إلى المدير",
       "audio": "audio/a1/u08/t3.opus",
-      "durationSec": 33,
-      "transcript": "Nour: Good morning, Mr Hassan. It's Nour.\nNour: I'm sorry, I can't come to work today. I don't feel well. I've got a fever and a sore throat since yesterday.\nNour: I saw the doctor this morning. She said it's nothing serious, but I should rest for two days. I shouldn't go to work.\nNour: I'm taking the medicine three times a day, after meals.\nNour: I hope I feel better on Thursday. I can send you my work by email.\nNour: Thank you, and sorry again.",
+      "durationSec": 34,
+      "transcript": "Nour: Good morning, Mr Hassan. It's Nour.\nNour: I'm sorry, I can't come to work today. I don't feel well. I've got a fever and a sore throat. I've had them since yesterday.\nNour: I saw the doctor this morning. She said it's nothing serious, but I should rest for two days. I shouldn't go to work.\nNour: I'm taking the medicine three times a day, after meals.\nNour: I hope I'll feel better by Thursday. I can send you my work by email.\nNour: Thank you, and sorry again.",
       "targetChunkIds": [
         "a1.u08.c02",
         "a1.u08.c06",
@@ -500,7 +500,7 @@
         {
           "q": "متى تأمل أن تتحسن؟",
           "options": [
-            "On Thursday",
+            "By Thursday",
             "Tomorrow",
             "Next week"
           ],
@@ -646,7 +646,7 @@
           "minutes": 5,
           "prompts": [
             "What's the matter? You look tired.",
-            "Since when?",
+            "How long have you had it?",
             "Do you have a fever?"
           ]
         },
@@ -915,7 +915,7 @@
     "id": "a1.u08.task",
     "type": "final",
     "prompt_ar": "مثّل زيارة للطبيب: صف ما تشعر به بثلاثة أعراض ومنذ متى، واسأل عن خطورة المرض والدواء، ثم كرر نصيحة الطبيب لتتأكد أنك فهمتها.",
-    "prompt_en": "Role-play a visit to the doctor: describe three symptoms and since when, ask how serious it is and about the medicine, then repeat the doctor's advice to check you understood.",
+    "prompt_en": "Role-play a visit to the doctor: describe three symptoms and say how long you have had them, ask how serious it is and about the medicine, then repeat the doctor's advice to check you understood.",
     "timeLimitSec": 180,
     "rubric": {
       "id": "a1.u08.rubric",

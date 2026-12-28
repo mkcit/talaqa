@@ -18,7 +18,7 @@
       "examples": [
         "It would appear that people decide faster when they're hungry.",
         "There is some evidence to suggest that habits take two months to form.",
-        "People are more likely to help when others are watching."
+        "People are more likely to help when nobody else is there to do it."
       ]
     },
     {
@@ -413,7 +413,7 @@
       "title_ar": "أثر الآخرين",
       "audio": "audio/c1_2/u06/t2.opus",
       "durationSec": 125,
-      "transcript": "Lecturer: In a famous experiment, participants were asked to fill in a questionnaire in a room. Slowly, smoke started coming in under the door. When people were alone, most of them left the room or raised the alarm within two minutes.\nStudent: That makes sense.\nLecturer: But when they were with two strangers who, secretly, were actors instructed to do nothing, only one in ten reacted. The others kept writing, while the room filled with smoke.\nStudent: That's counterintuitive. You'd think more people means more safety.\nLecturer: In everyday terms, we look at others to decide what's normal. If nobody else panics, we assume there's no danger. Peer pressure isn't only for teenagers.\nStudent: Does that hold true across cultures?\nLecturer: Good question. The original studies were done in America, so I'd take the exact numbers with a grain of salt. But similar results have been found in many countries.\nStudent: Are you suggesting that we shouldn't trust our gut feeling?\nLecturer: Quite the opposite. If you have a gut feeling that something's wrong, act on it, even if nobody else does. Someone has to be first.",
+      "transcript": "Lecturer: In a famous experiment, participants were asked to fill in a questionnaire in a room. Slowly, smoke started coming in under the door. When people were alone, three out of four went out to report it.\nStudent: That makes sense.\nLecturer: But when they were with two strangers who, secretly, were actors instructed to do nothing, only one in ten reacted. The others kept writing, while the room filled with smoke.\nStudent: That's counterintuitive. You'd think more people means more safety.\nLecturer: In everyday terms, we look at others to decide what's normal. If nobody else panics, we assume there's no danger. Peer pressure isn't only for teenagers.\nStudent: Does that hold true across cultures?\nLecturer: Good question. The original studies were done in America, so I'd take the exact numbers with a grain of salt. But similar results have been found in many countries.\nStudent: Are you suggesting that we shouldn't trust our gut feeling?\nLecturer: Quite the opposite. If you have a gut feeling that something's wrong, act on it, even if nobody else does. Someone has to be first.",
       "targetChunkIds": [
         "c1_2.u06.c06",
         "c1_2.u06.c08",

@@ -28,13 +28,13 @@ UNIT = {
         ("Keep the change.", "احتفظ بالباقي.", "closing", "A1", 2, "Here you are. Keep the change."),
         ("It was delicious.", "كان لذيذاً.", "reacting", "A1", 1, "Thank you. It was delicious."),
         ("I'm full.", "شبعت.", "describing", "A1", 2, "No dessert, thanks. I'm full."),
-        ("Something for dessert?", "شيء للحلوى؟", "asking", "A1", 2, "Something for dessert? We have kunafa."),
+        ("Something for dessert?", "هل تريد حلوى؟", "asking", "A1", 2, "Something for dessert? We have kunafa."),
         ("I'll have the same.", "سآخذ مثله.", "request", "A1", 2, "Chicken for her? I'll have the same."),
         ("We don't have any ... today.", "ليس عندنا ... اليوم.", "reacting", "A1", 2, "Sorry, we don't have any fish today."),
     ],
     "texts": [
         ("في المطعم", "Waiter: Good evening. A table for two?\nNour: Yes, a table for two, please.\nWaiter: Here you are. Are you ready to order?\nNour: Not yet. Can I see the menu? ... What do you recommend?\nWaiter: The soup of the day is very good, and the grilled chicken.\nNour: Is the soup spicy?\nWaiter: A little.\nNour: OK, I'd like the soup and the chicken, without onions, please.\nAdam: I'll have the same. And could I have some water?\nWaiter: Of course. Anything to drink for you?\nNour: A glass of orange juice, please.\nWaiter: Enjoy your meal!", 70),
-        ("الحساب", "Adam: Mmm, it smells good! And it was delicious.\nWaiter: Something for dessert? We have kunafa today.\nNour: No, thank you. I'm full.\nAdam: Kunafa? Yes, please! For me, one kunafa.\nWaiter: Sorry, we don't have any kunafa now. We have fruit salad.\nAdam: OK, fruit salad. What's in it?\nWaiter: Apples, oranges and bananas.\nAdam: Great.\nNour: Excuse me! Could we have the bill, please?\nWaiter: Here you are. Ninety shekels.\nAdam: Is service included?\nWaiter: Yes, it is.\nAdam: Here's a hundred. Keep the change.", 72),
+        ("الحساب", "Adam: Thank you. It was delicious. Oh, what's that? It smells good!\nWaiter: That's our kunafa. Something for dessert?\nNour: No, thank you. I'm full.\nAdam: Yes, please! For me, one kunafa.\nWaiter: Oh, I'm sorry. That was the last one. We don't have any kunafa now. We have fruit salad.\nAdam: OK, fruit salad. What's in it?\nWaiter: Apples, oranges and bananas.\nAdam: Great.\nNour: Excuse me! Could we have the bill, please?\nWaiter: Here you are. Ninety shekels.\nAdam: Is service included?\nWaiter: Yes, it is.\nAdam: Here's a hundred. Keep the change.", 72),
     ],
     "scenarios": [
         ("A polite waiter at a busy family restaurant", "تدخل مطعماً مع صديق في المساء.", "اطلب طاولة، واسأل عن النصيحة، واطلب طبقاً رئيسياً ومشروباً مع تعديل واحد.", [1, 2, 3, 4, 7, 10, 12], 10),

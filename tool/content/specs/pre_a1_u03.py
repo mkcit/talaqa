@@ -2,7 +2,7 @@ UNIT = {
     "topic_ar": "العائلة",
     "goals_ar": ["أسمّي أفراد عائلتي", "أعرّف بفرد من عائلتي", "أسأل عن عائلة غيري"],
     "patterns": [
-        ("هذا / هؤلاء", "This is my + فرد العائلة  ·  These are my + جمع", "نستعمل This is لشخص واحد، و These are لأكثر من شخص.", ["This is my mother.", "These are my sons.", "This is my wife, Heba."]),
+        ("هذا / هؤلاء", "This is my + فرد العائلة  ·  These are my + جمع", "نستعمل This is لشخص واحد، و These are لأكثر من شخص.", ["This is my mother.", "These are my sons.", "This is my wife, Rana."]),
         ("ملكية his و her", "his + اسم (له)  ·  her + اسم (لها)", "his للمذكر و her للمؤنث، وتأتي قبل الاسم.", ["His name is Karim.", "Her name is Rana.", "This is her son."]),
     ],
     "chunks": [

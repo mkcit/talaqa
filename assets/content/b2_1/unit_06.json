@@ -366,7 +366,7 @@
       "title_ar": "الأسعار والدخل",
       "audio": "audio/b2_1/u06/t1.opus",
       "durationSec": 94,
-      "transcript": "Karim: How are you getting by with these prices?\nNour: It's hard. The cost of living has risen sharply. Roughly speaking, food is now half of our budget.\nKarim: What does that mean in practice?\nNour: Let me give you an example. A sack of flour costs twice as much as it did last year, and cooking gas has doubled. But salaries have stayed the same.\nKarim: So how do you make ends meet?\nNour: We've cut back on meat and we're on a tight budget. I still try to put a little money aside, even fifty shekels. It all adds up.\nKarim: The more prices rise, the less people buy, and then shops close. It's a vicious circle.",
+      "transcript": "Karim: How are you getting by with these prices?\nNour: It's hard. The cost of living has risen sharply. Roughly speaking, food is now half of our budget.\nKarim: What does that mean in practice?\nNour: Let me give you an example. A sack of flour costs twice as much as it did last year, and the price of cooking gas has doubled. But salaries have stayed the same.\nKarim: So how do you make ends meet?\nNour: We've cut back on meat and we're on a tight budget. I still try to put a little money aside, even fifty shekels. It all adds up.\nKarim: The more prices rise, the less people buy, and then shops close. It's a vicious circle.",
       "targetChunkIds": [
         "b2_1.u06.c01",
         "b2_1.u06.c02",
@@ -417,7 +417,7 @@
       "title_ar": "قرار مالي",
       "audio": "audio/b2_1/u06/t2.opus",
       "durationSec": 86,
-      "transcript": "Ahmad: I'm thinking of borrowing money to buy solar panels for the shop.\nMona: If you ask me, it's a sound investment. You pay about five hundred shekels a month for generator power, right?\nAhmad: Sorry, I meant per month for the house. For the shop it's more.\nMona: Even better. But weigh up the pros and cons. Can you pay back the loan if sales fall?\nAhmad: My cash flow isn't great in winter.\nMona: Then don't borrow the whole amount. Start with two panels. Live within your means and add more later.\nAhmad: That makes sense. I don't want to end up in debt.",
+      "transcript": "Ahmad: I'm thinking of borrowing money to buy solar panels for the shop.\nMona: If you ask me, it's a sound investment. You said you pay about five hundred shekels a month for generator power, right?\nAhmad: Sorry, I meant per month for the house. For the shop it's more.\nMona: Even better. But weigh up the pros and cons. Can you pay back the loan if sales fall?\nAhmad: My cash flow isn't great in winter.\nMona: Then don't borrow the whole amount. Start with two panels. Live within your means and add more later.\nAhmad: That makes sense. I don't want to end up in debt.",
       "targetChunkIds": [
         "b2_1.u06.c07",
         "b2_1.u06.c11",
@@ -466,8 +466,8 @@
       "id": "b2_1.u06.t3",
       "title_ar": "تقرير اقتصادي: الأسعار في السوق",
       "audio": "audio/b2_1/u06/t3.opus",
-      "durationSec": 69,
-      "transcript": "Reporter: Walking through the central market this week, the same complaint is heard everywhere: the cost of living has risen sharply.\nReporter: The price of flour has doubled since last year, and cooking gas now costs twice as much as it did in the summer. Vegetables have fallen slightly in price, thanks to the local harvest, but not enough to help most families.\nReporter: At the same time, salaries have stayed the same. As a result, many families are struggling to make ends meet. A mother of four told us she now spends roughly half of her budget on food alone.\nReporter: Shop owners are suffering too. \"The more prices rise, the less people buy,\" said one grocer. \"Some customers are in debt to me, and my cash flow is terrible. It's a vicious circle.\"\nReporter: Economists say the main cause is simple supply and demand: fewer goods are entering the market, while demand stays high.\nReporter: In the short term, there's little families can do except cut back and live within their means. Some are buying together in groups to get better prices.\nReporter: Whether prices will fall in the coming months depends largely on how much can enter the market.",
+      "durationSec": 70,
+      "transcript": "Reporter: If you walk through the central market this week, you'll hear the same complaint everywhere: the cost of living has risen sharply.\nReporter: The price of flour has doubled since last year, and cooking gas now costs twice as much as it did in the summer. Vegetables have fallen slightly in price, thanks to the local harvest, but not enough to help most families.\nReporter: At the same time, salaries have stayed the same. As a result, many families are struggling to make ends meet. A mother of four told us she now spends roughly half of her budget on food alone.\nReporter: Shop owners are suffering too. \"The more prices rise, the less people buy,\" said one grocer. \"Some customers are in debt to me, and my cash flow is terrible. It's a vicious circle.\"\nReporter: Economists say the main cause is simple supply and demand: fewer goods are entering the market, while demand stays high.\nReporter: In the short term, there's little families can do except cut back and live within their means. Some are buying together in groups to get better prices.\nReporter: Whether prices will fall in the coming months depends largely on how much can enter the market.",
       "targetChunkIds": [
         "b2_1.u06.c01",
         "b2_1.u06.c02",

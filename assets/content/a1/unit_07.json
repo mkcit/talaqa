@@ -135,7 +135,7 @@
       "audio": "audio/a1/u07/c08.opus",
       "image": null,
       "examples": [
-        "I love drawing since I was a child."
+        "I've loved drawing since I was a child."
       ]
     },
     {
@@ -418,7 +418,7 @@
       "title_ar": "العطلة",
       "audio": "audio/a1/u07/t2.opus",
       "durationSec": 70,
-      "transcript": "Mona: Where did you go on holiday last summer?\nAdam: I went to the north with my family. We stayed with my uncle for a week.\nMona: What did you do there?\nAdam: We visited the old city and the market. We swam in the sea every morning.\nMona: How was the food?\nAdam: Wonderful! My aunt cooks very well. We had a great time.\nMona: Was anything boring?\nAdam: The road. It was six hours! And you? Where did you go?\nMona: I stayed at home. It was boring, but I read three books!",
+      "transcript": "Mona: Where did you go on holiday last summer?\nAdam: I went to the north with my family. We stayed with my uncle for a week.\nMona: What did you do there?\nAdam: We visited the old city and the market. We swam in the sea every morning.\nMona: How was the food?\nAdam: Wonderful! My aunt cooks very well. We had a great time.\nMona: Was anything boring?\nAdam: The journey. It took six hours! And you? Where did you go?\nMona: I stayed at home. It was boring, but I read three books!",
       "targetChunkIds": [
         "a1.u07.c12",
         "a1.u07.c13",

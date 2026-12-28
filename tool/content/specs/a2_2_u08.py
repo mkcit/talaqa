@@ -34,7 +34,7 @@ UNIT = {
         ("Why not?", "لِمَ لا؟", "reacting", "A2", 1, "Come with us! Why not?"),
         ("Let me think about it.", "دعني أفكر في الأمر.", "time_gaining", "A2", 1, "A trip to Jericho? Let me think about it."),
         ("Do you mean ...?", "هل تقصد ...؟", "repair", "A2", 1, "Do you mean this Friday or next Friday?"),
-        ("I've decided to ...", "قررت أن ...", "describing", "A2", 2, "I've decided to start a diet."),
+        ("I've decided to ...", "قررت أن ...", "describing", "A2", 2, "I've decided to change jobs."),
     ],
     "texts": [
         ("خطط نهاية الأسبوع", "Rami: What are you going to do this weekend, Nour?\nNour: Nothing special. First I'm going to clean the house, then I'm going to visit my grandmother.\nRami: Are you going to go to the beach?\nNour: Maybe I'll go on Saturday. I'm not sure yet. It depends on the weather. What are your plans for the weekend?\nRami: I'm going to watch the match with my brothers. And next week, I'm going to start a cooking course!\nNour: A cooking course? Sounds great!\nRami: Yes, I'm looking forward to it.\nNour: Have fun!", 55),

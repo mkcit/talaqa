@@ -55,7 +55,7 @@
     },
     {
      "id": "pre_a1.u02.t2",
-     "tokens": 55,
+     "tokens": 56,
      "coverage": 0.982,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -84,7 +84,7 @@
     },
     {
      "id": "pre_a1.u03.t2",
-     "tokens": 66,
+     "tokens": 65,
      "coverage": 0.985,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -113,7 +113,7 @@
     },
     {
      "id": "pre_a1.u04.t2",
-     "tokens": 60,
+     "tokens": 59,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -131,7 +131,7 @@
     },
     {
      "id": "pre_a1.u05.t1",
-     "tokens": 44,
+     "tokens": 45,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -203,7 +203,7 @@
     },
     {
      "id": "pre_a1.u07.t2",
-     "tokens": 53,
+     "tokens": 51,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -496,17 +496,19 @@
     },
     {
      "id": "a1.u03.t2",
-     "tokens": 71,
-     "coverage": 0.93,
-     "coverage_taught": 0.986,
+     "tokens": 82,
+     "coverage": 0.927,
+     "coverage_taught": 0.976,
      "untaught": [
-      "hundred"
+      "hundred",
+      "last"
      ],
      "above": [
       "bill",
       "dessert",
       "hundred",
       "included",
+      "last",
       "service"
      ],
      "unknown": []
@@ -578,7 +580,7 @@
     {
      "id": "a1.u04.t3",
      "tokens": 88,
-     "coverage": 0.909,
+     "coverage": 0.898,
      "coverage_taught": 0.977,
      "untaught": [
       "centre",
@@ -592,7 +594,8 @@
       "market",
       "medium",
       "quality",
-      "receipt"
+      "receipt",
+      "within"
      ],
      "unknown": []
     },
@@ -660,7 +663,7 @@
     },
     {
      "id": "a1.u06.t2",
-     "tokens": 97,
+     "tokens": 96,
      "coverage": 0.969,
      "coverage_taught": 0.99,
      "untaught": [
@@ -704,23 +707,23 @@
      "coverage": 0.953,
      "coverage_taught": 0.965,
      "untaught": [
+      "journey",
       "market",
-      "north",
-      "road"
+      "north"
      ],
      "above": [
+      "journey",
       "last",
       "market",
-      "north",
-      "road"
+      "north"
      ],
      "unknown": []
     },
     {
      "id": "a1.u07.t3",
-     "tokens": 87,
-     "coverage": 0.931,
-     "coverage_taught": 0.954,
+     "tokens": 84,
+     "coverage": 0.929,
+     "coverage_taught": 0.952,
      "untaught": [
       "next",
       "north",
@@ -737,8 +740,8 @@
     },
     {
      "id": "a1.u08.t1",
-     "tokens": 96,
-     "coverage": 0.938,
+     "tokens": 100,
+     "coverage": 0.94,
      "coverage_taught": 1.0,
      "untaught": [],
      "above": [
@@ -752,8 +755,8 @@
     },
     {
      "id": "a1.u08.t2",
-     "tokens": 76,
-     "coverage": 0.961,
+     "tokens": 78,
+     "coverage": 0.962,
      "coverage_taught": 0.987,
      "untaught": [
       "clinic"
@@ -766,9 +769,9 @@
     },
     {
      "id": "a1.u08.t3",
-     "tokens": 84,
-     "coverage": 0.929,
-     "coverage_taught": 0.988,
+     "tokens": 89,
+     "coverage": 0.933,
+     "coverage_taught": 0.989,
      "untaught": [
       "send"
      ],
@@ -1162,15 +1165,15 @@
      5
     ],
     [
+     "last",
+     5
+    ],
+    [
      "sometimes",
      4
     ],
     [
      "foot",
-     4
-    ],
-    [
-     "last",
      4
     ],
     [
@@ -1270,6 +1273,10 @@
      2
     ],
     [
+     "within",
+     2
+    ],
+    [
      "receipt",
      2
     ],
@@ -1358,10 +1365,6 @@
      1
     ],
     [
-     "within",
-     1
-    ],
-    [
      "centre",
      1
     ],
@@ -1382,7 +1385,7 @@
      1
     ],
     [
-     "road",
+     "journey",
      1
     ],
     [
@@ -1411,11 +1414,15 @@
     },
     {
      "id": "a2_1.u01.t2",
-     "tokens": 160,
-     "coverage": 1.0,
-     "coverage_taught": 1.0,
-     "untaught": [],
-     "above": [],
+     "tokens": 159,
+     "coverage": 0.994,
+     "coverage_taught": 0.994,
+     "untaught": [
+      "neither"
+     ],
+     "above": [
+      "neither"
+     ],
      "unknown": []
     },
     {
@@ -1547,7 +1554,7 @@
     },
     {
      "id": "a2_1.u04.t3",
-     "tokens": 113,
+     "tokens": 112,
      "coverage": 0.973,
      "coverage_taught": 0.982,
      "untaught": [
@@ -1567,16 +1574,16 @@
      "coverage": 0.947,
      "coverage_taught": 0.958,
      "untaught": [
-      "eggplant",
+      "aubergine",
       "pot",
       "upside"
      ],
      "above": [
+      "aubergine",
       "pot",
       "tastes"
      ],
      "unknown": [
-      "eggplant",
       "upside"
      ]
     },
@@ -1669,17 +1676,19 @@
     {
      "id": "a2_1.u07.t2",
      "tokens": 82,
-     "coverage": 0.915,
-     "coverage_taught": 0.976,
+     "coverage": 0.902,
+     "coverage_taught": 0.963,
      "untaught": [
       "housework",
-      "iron"
+      "iron",
+      "neither"
      ],
      "above": [
       "housework",
       "iron",
       "ironing",
       "laundry",
+      "neither",
       "rubbish"
      ],
      "unknown": []
@@ -1893,6 +1902,10 @@
      3
     ],
     [
+     "neither",
+     2
+    ],
+    [
      "responsible",
      2
     ],
@@ -1969,6 +1982,10 @@
      1
     ],
     [
+     "aubergine",
+     1
+    ],
+    [
      "recommend",
      1
     ],
@@ -2012,10 +2029,6 @@
     ],
     [
      "podcast",
-     1
-    ],
-    [
-     "eggplant",
      1
     ],
     [
@@ -2080,7 +2093,7 @@
     },
     {
      "id": "a2_2.u02.t2",
-     "tokens": 93,
+     "tokens": 92,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -2120,9 +2133,9 @@
     },
     {
      "id": "a2_2.u03.t2",
-     "tokens": 81,
-     "coverage": 0.926,
-     "coverage_taught": 0.963,
+     "tokens": 87,
+     "coverage": 0.943,
+     "coverage_taught": 0.977,
      "untaught": [
       "millilitres",
       "syrup"
@@ -2138,7 +2151,7 @@
     },
     {
      "id": "a2_2.u03.t3",
-     "tokens": 122,
+     "tokens": 121,
      "coverage": 0.959,
      "coverage_taught": 0.992,
      "untaught": [
@@ -2175,7 +2188,7 @@
     },
     {
      "id": "a2_2.u04.t3",
-     "tokens": 123,
+     "tokens": 126,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -2193,7 +2206,7 @@
     },
     {
      "id": "a2_2.u05.t2",
-     "tokens": 80,
+     "tokens": 79,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -2268,9 +2281,9 @@
     },
     {
      "id": "a2_2.u07.t3",
-     "tokens": 98,
-     "coverage": 0.98,
-     "coverage_taught": 0.98,
+     "tokens": 97,
+     "coverage": 0.979,
+     "coverage_taught": 0.979,
      "untaught": [
       "clinic",
       "goodbye"
@@ -2284,7 +2297,7 @@
     },
     {
      "id": "a2_2.u08.t1",
-     "tokens": 91,
+     "tokens": 90,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -2445,11 +2458,11 @@
      2
     ],
     [
-     "millilitres",
-     2
+     "syrup",
+     1
     ],
     [
-     "syrup",
+     "millilitres",
      1
     ],
     [
@@ -2482,7 +2495,7 @@
     },
     {
      "id": "b1_1.u01.t3",
-     "tokens": 181,
+     "tokens": 180,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -2491,7 +2504,7 @@
     },
     {
      "id": "b1_1.u02.t1",
-     "tokens": 112,
+     "tokens": 114,
      "coverage": 0.991,
      "coverage_taught": 0.991,
      "untaught": [
@@ -2642,13 +2655,16 @@
     {
      "id": "b1_1.u06.t2",
      "tokens": 92,
-     "coverage": 0.978,
-     "coverage_taught": 1.0,
-     "untaught": [],
+     "coverage": 0.967,
+     "coverage_taught": 0.989,
+     "untaught": [
+      "wholemeal"
+     ],
      "above": [],
      "unknown": [
       "moderation",
-      "ought"
+      "ought",
+      "wholemeal"
      ]
     },
     {
@@ -2713,12 +2729,14 @@
     },
     {
      "id": "b1_1.u08.t1",
-     "tokens": 103,
-     "coverage": 1.0,
+     "tokens": 106,
+     "coverage": 0.991,
      "coverage_taught": 1.0,
      "untaught": [],
      "above": [],
-     "unknown": []
+     "unknown": [
+      "al"
+     ]
     },
     {
      "id": "b1_1.u08.t2",
@@ -2733,8 +2751,8 @@
     },
     {
      "id": "b1_1.u08.t3",
-     "tokens": 159,
-     "coverage": 0.975,
+     "tokens": 155,
+     "coverage": 0.974,
      "coverage_taught": 0.987,
      "untaught": [
       "iftar",
@@ -2873,6 +2891,10 @@
      2
     ],
     [
+     "al",
+     2
+    ],
+    [
      "generator",
      1
     ],
@@ -2881,15 +2903,15 @@
      1
     ],
     [
+     "wholemeal",
+     1
+    ],
+    [
      "addictive",
      1
     ],
     [
      "login",
-     1
-    ],
-    [
-     "al",
      1
     ],
     [
@@ -3000,7 +3022,7 @@
     },
     {
      "id": "b1_2.u03.t2",
-     "tokens": 152,
+     "tokens": 153,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -3062,9 +3084,9 @@
     },
     {
      "id": "b1_2.u05.t1",
-     "tokens": 117,
+     "tokens": 120,
      "coverage": 0.983,
-     "coverage_taught": 0.991,
+     "coverage_taught": 0.992,
      "untaught": [
       "aubergine"
      ],
@@ -3096,9 +3118,9 @@
     },
     {
      "id": "b1_2.u05.t3",
-     "tokens": 170,
-     "coverage": 0.965,
-     "coverage_taught": 0.971,
+     "tokens": 168,
+     "coverage": 0.964,
+     "coverage_taught": 0.97,
      "untaught": [
       "cardamom",
       "olive",
@@ -3115,7 +3137,7 @@
     },
     {
      "id": "b1_2.u06.t1",
-     "tokens": 111,
+     "tokens": 112,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -3157,7 +3179,7 @@
     },
     {
      "id": "b1_2.u07.t2",
-     "tokens": 125,
+     "tokens": 124,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -3450,7 +3472,7 @@
     },
     {
      "id": "b2_1.u02.t2",
-     "tokens": 102,
+     "tokens": 101,
      "coverage": 0.98,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -3494,7 +3516,7 @@
     },
     {
      "id": "b2_1.u03.t2",
-     "tokens": 120,
+     "tokens": 119,
      "coverage": 0.983,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -3506,7 +3528,7 @@
     },
     {
      "id": "b2_1.u03.t3",
-     "tokens": 183,
+     "tokens": 184,
      "coverage": 0.989,
      "coverage_taught": 0.995,
      "untaught": [
@@ -3600,8 +3622,8 @@
     },
     {
      "id": "b2_1.u06.t1",
-     "tokens": 115,
-     "coverage": 0.991,
+     "tokens": 118,
+     "coverage": 0.992,
      "coverage_taught": 1.0,
      "untaught": [],
      "above": [
@@ -3611,9 +3633,9 @@
     },
     {
      "id": "b2_1.u06.t2",
-     "tokens": 104,
+     "tokens": 106,
      "coverage": 0.981,
-     "coverage_taught": 0.99,
+     "coverage_taught": 0.991,
      "untaught": [
       "generator"
      ],
@@ -3626,7 +3648,7 @@
     },
     {
      "id": "b2_1.u06.t3",
-     "tokens": 197,
+     "tokens": 200,
      "coverage": 0.99,
      "coverage_taught": 0.995,
      "untaught": [
@@ -3929,7 +3951,7 @@
     },
     {
      "id": "b2_2.u01.t2",
-     "tokens": 171,
+     "tokens": 172,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -3938,7 +3960,7 @@
     },
     {
      "id": "b2_2.u01.t3",
-     "tokens": 224,
+     "tokens": 222,
      "coverage": 0.991,
      "coverage_taught": 0.991,
      "untaught": [
@@ -3953,7 +3975,7 @@
     },
     {
      "id": "b2_2.u02.t1",
-     "tokens": 166,
+     "tokens": 165,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -3978,7 +4000,7 @@
     },
     {
      "id": "b2_2.u02.t3",
-     "tokens": 225,
+     "tokens": 226,
      "coverage": 0.987,
      "coverage_taught": 0.991,
      "untaught": [
@@ -4063,19 +4085,14 @@
     },
     {
      "id": "b2_2.u04.t3",
-     "tokens": 222,
-     "coverage": 0.982,
-     "coverage_taught": 0.991,
+     "tokens": 232,
+     "coverage": 0.996,
+     "coverage_taught": 0.996,
      "untaught": [
-      "pollinate",
       "sugary"
      ],
-     "above": [
-      "correlation"
-     ],
+     "above": [],
      "unknown": [
-      "causation",
-      "pollinate",
       "sugary"
      ]
     },
@@ -4090,7 +4107,7 @@
     },
     {
      "id": "b2_2.u05.t2",
-     "tokens": 164,
+     "tokens": 161,
      "coverage": 0.988,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -4101,9 +4118,9 @@
     },
     {
      "id": "b2_2.u05.t3",
-     "tokens": 236,
-     "coverage": 0.992,
-     "coverage_taught": 0.992,
+     "tokens": 233,
+     "coverage": 0.991,
+     "coverage_taught": 0.991,
      "untaught": [
       "burgers",
       "vine"
@@ -4167,7 +4184,7 @@
     },
     {
      "id": "b2_2.u07.t2",
-     "tokens": 156,
+     "tokens": 154,
      "coverage": 0.994,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -4178,7 +4195,7 @@
     },
     {
      "id": "b2_2.u07.t3",
-     "tokens": 229,
+     "tokens": 228,
      "coverage": 0.987,
      "coverage_taught": 0.987,
      "untaught": [
@@ -4196,11 +4213,15 @@
     {
      "id": "b2_2.u08.t1",
      "tokens": 164,
-     "coverage": 1.0,
-     "coverage_taught": 1.0,
-     "untaught": [],
+     "coverage": 0.994,
+     "coverage_taught": 0.994,
+     "untaught": [
+      "dutch"
+     ],
      "above": [],
-     "unknown": []
+     "unknown": [
+      "dutch"
+     ]
     },
     {
      "id": "b2_2.u08.t2",
@@ -4260,10 +4281,6 @@
    ],
    "words_above": [
     [
-     "correlation",
-     2
-    ],
-    [
      "hindsight",
      2
     ],
@@ -4273,6 +4290,10 @@
     ],
     [
      "swap",
+     1
+    ],
+    [
+     "correlation",
      1
     ]
    ],
@@ -4291,10 +4312,6 @@
     ],
     [
      "bacteria",
-     2
-    ],
-    [
-     "causation",
      2
     ],
     [
@@ -4342,15 +4359,15 @@
      1
     ],
     [
+     "causation",
+     1
+    ],
+    [
      "drinkers",
      1
     ],
     [
      "sugary",
-     1
-    ],
-    [
-     "pollinate",
      1
     ],
     [
@@ -4375,6 +4392,10 @@
     ],
     [
      "cheaply",
+     1
+    ],
+    [
+     "dutch",
      1
     ],
     [
@@ -4551,7 +4572,7 @@
     },
     {
      "id": "c1_1.u04.t3",
-     "tokens": 293,
+     "tokens": 291,
      "coverage": 0.99,
      "coverage_taught": 0.993,
      "untaught": [
@@ -4664,7 +4685,7 @@
     },
     {
      "id": "c1_1.u07.t1",
-     "tokens": 174,
+     "tokens": 172,
      "coverage": 0.994,
      "coverage_taught": 0.994,
      "untaught": [
@@ -4688,7 +4709,7 @@
     },
     {
      "id": "c1_1.u07.t3",
-     "tokens": 290,
+     "tokens": 288,
      "coverage": 0.979,
      "coverage_taught": 0.979,
      "untaught": [
@@ -4992,7 +5013,7 @@
    "texts": [
     {
      "id": "c1_2.u01.t1",
-     "tokens": 174,
+     "tokens": 173,
      "coverage": 0.994,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -5098,9 +5119,9 @@
     },
     {
      "id": "c1_2.u03.t3",
-     "tokens": 276,
-     "coverage": 0.986,
-     "coverage_taught": 0.986,
+     "tokens": 274,
+     "coverage": 0.985,
+     "coverage_taught": 0.985,
      "untaught": [
       "esteemed",
       "humbly",
@@ -5128,7 +5149,7 @@
     },
     {
      "id": "c1_2.u04.t2",
-     "tokens": 178,
+     "tokens": 179,
      "coverage": 0.983,
      "coverage_taught": 0.983,
      "untaught": [
@@ -5143,7 +5164,7 @@
     },
     {
      "id": "c1_2.u04.t3",
-     "tokens": 292,
+     "tokens": 291,
      "coverage": 0.983,
      "coverage_taught": 0.983,
      "untaught": [
@@ -5175,7 +5196,7 @@
     },
     {
      "id": "c1_2.u05.t2",
-     "tokens": 169,
+     "tokens": 170,
      "coverage": 0.994,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -5221,8 +5242,8 @@
     },
     {
      "id": "c1_2.u06.t2",
-     "tokens": 185,
-     "coverage": 0.984,
+     "tokens": 181,
+     "coverage": 0.983,
      "coverage_taught": 1.0,
      "untaught": [],
      "above": [],
@@ -5294,7 +5315,7 @@
     },
     {
      "id": "c1_2.u08.t1",
-     "tokens": 190,
+     "tokens": 184,
      "coverage": 0.989,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -5306,7 +5327,7 @@
     },
     {
      "id": "c1_2.u08.t2",
-     "tokens": 194,
+     "tokens": 195,
      "coverage": 0.995,
      "coverage_taught": 1.0,
      "untaught": [],

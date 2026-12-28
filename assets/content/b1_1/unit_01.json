@@ -323,7 +323,7 @@
     },
     {
       "id": "b1_1.u01.c23",
-      "text_en": "Did that ever happen to you?",
+      "text_en": "Has that ever happened to you?",
       "meaning_ar": "هل حدث معك ذلك من قبل؟",
       "function": "asking",
       "cefr": "B1",
@@ -331,7 +331,7 @@
       "audio": "audio/b1_1/u01/c23.opus",
       "image": null,
       "examples": [
-        "I got lost in the city. Did that ever happen to you?"
+        "I got lost in the city. Has that ever happened to you?"
       ]
     },
     {
@@ -396,7 +396,7 @@
       "audio": "audio/b1_1/u01/c28.opus",
       "image": null,
       "examples": [
-        "The road was long, but it was worth it."
+        "The journey was long, but it was worth it."
       ]
     }
   ],
@@ -406,7 +406,7 @@
       "title_ar": "المقابلة الأولى",
       "audio": "audio/b1_1/u01/t1.opus",
       "durationSec": 95,
-      "transcript": "Nour: Tell me about your first job interview. Do you remember it?\nAdam: Oh, I'll never forget it. It happened when I was twenty-two. At first, I was really nervous. I was waiting outside the office when, suddenly, the power went off.\nNour: Oh no! That's terrible. What happened next?\nAdam: Let me think ... We waited in the dark for a while. Then the manager came out with a phone light and said, 'Let's do the interview in the garden.'\nNour: In the garden? I couldn't believe it! How did you feel?\nAdam: To be honest, I felt better outside. It was the first time I'd talked to a manager like a normal person. In the end, it turned out that they liked me, and I got the job.\nNour: That sounds amazing! You must have been so happy.\nAdam: I was so relieved. It was a strange day, but it was worth it.",
+      "transcript": "Nour: Tell me about your first job interview. Do you remember it?\nAdam: Oh, I'll never forget it. It happened when I was twenty-two. At first, I was really nervous. I was waiting outside the office when, suddenly, the power went off.\nNour: Oh no! That's terrible. What happened next?\nAdam: Let me think ... We waited in the dark for a while. Then the manager came out with a phone light and said, 'Let's do the interview in the garden.'\nNour: In the garden? I can't believe it! How did you feel?\nAdam: To be honest, I felt better outside. It was the first time I'd talked to a manager like a normal person. In the end, it turned out that they liked me, and I got the job.\nNour: That sounds amazing! You must have been so happy.\nAdam: I was so relieved. It was a strange day, but it was worth it.",
       "targetChunkIds": [
         "b1_1.u01.c01",
         "b1_1.u01.c02",
@@ -414,7 +414,6 @@
         "b1_1.u01.c04",
         "b1_1.u01.c06",
         "b1_1.u01.c07",
-        "b1_1.u01.c08",
         "b1_1.u01.c09",
         "b1_1.u01.c10",
         "b1_1.u01.c11",
@@ -461,7 +460,7 @@
       "title_ar": "ضائع في المدينة",
       "audio": "audio/b1_1/u01/t2.opus",
       "durationSec": 85,
-      "transcript": "Rami: Did that ever happen to you? Getting lost in a new city?\nHuda: Yes! Something similar happened to me in Amman. I was about to take a taxi to the hotel when my phone died.\nRami: Unfortunately, that always happens at the worst time.\nHuda: Exactly. At first, I walked in the wrong direction for an hour. After a while, I asked a woman for help. How can I put it? She didn't just give me directions. She walked with me all the way.\nRami: Luckily, there are always kind people.\nHuda: Anyway, I arrived at midnight, tired but happy. What I mean is, it was a bad night, but I learned a lot from it. Now I always carry a small map.",
+      "transcript": "Rami: Has that ever happened to you? Getting lost in a new city?\nHuda: Yes! Something similar happened to me in Amman. I was about to take a taxi to the hotel when my phone died.\nRami: Unfortunately, that always happens at the worst time.\nHuda: Exactly. At first, I walked in the wrong direction for an hour. After a while, I asked a woman for help. How can I put it? She didn't just give me directions. She walked with me all the way.\nRami: Luckily, there are always kind people.\nHuda: Anyway, I arrived at midnight, tired but happy. What I mean is, it was a bad night, but I learned a lot from it. Now I always carry a small map.",
       "targetChunkIds": [
         "b1_1.u01.c03",
         "b1_1.u01.c05",
@@ -720,10 +719,10 @@
           "minutes": 5,
           "refs": [
             "b1_1.u01.c07",
-            "b1_1.u01.c08",
             "b1_1.u01.c09",
             "b1_1.u01.c10",
-            "b1_1.u01.c11"
+            "b1_1.u01.c11",
+            "b1_1.u01.c12"
           ]
         },
         {
@@ -770,11 +769,11 @@
           "type": "noticing",
           "minutes": 5,
           "refs": [
-            "b1_1.u01.c12",
             "b1_1.u01.c13",
             "b1_1.u01.c14",
             "b1_1.u01.c17",
-            "b1_1.u01.c24"
+            "b1_1.u01.c24",
+            "b1_1.u01.c27"
           ]
         },
         {
@@ -826,11 +825,11 @@
           "type": "noticing",
           "minutes": 5,
           "refs": [
-            "b1_1.u01.c27",
             "b1_1.u01.c28",
             "b1_1.u01.c05",
             "b1_1.u01.c15",
-            "b1_1.u01.c16"
+            "b1_1.u01.c16",
+            "b1_1.u01.c19"
           ]
         },
         {
@@ -884,7 +883,7 @@
           "prompts": [
             "Describe your first day at work or university.",
             "Were you nervous?",
-            "Did that ever happen to you before?"
+            "Has that ever happened to you before?"
           ]
         },
         {
@@ -917,11 +916,11 @@
           "type": "noticing",
           "minutes": 5,
           "refs": [
-            "b1_1.u01.c19",
             "b1_1.u01.c20",
             "b1_1.u01.c21",
             "b1_1.u01.c22",
-            "b1_1.u01.c23"
+            "b1_1.u01.c23",
+            "b1_1.u01.c25"
           ]
         },
         {

@@ -11,7 +11,7 @@ UNIT = {
         ("It's raining.", "إنها تمطر.", "describing", "A1", 1, "Take an umbrella. It's raining."),
         ("It's cold.", "الجو بارد.", "describing", "A1", 1, "It's cold in the morning."),
         ("It's hot.", "الجو حار.", "describing", "A1", 1, "It's very hot in August."),
-        ("It's windy.", "الجو عاصف.", "describing", "A1", 2, "It's windy near the sea."),
+        ("It's windy.", "الجو كثير الرياح.", "describing", "A1", 2, "It's windy near the sea."),
         ("It's cloudy.", "الجو غائم.", "describing", "A1", 2, "It's cloudy, but it's not raining."),
         ("It's going to rain.", "ستمطر.", "describing", "A1", 2, "Look at the sky. It's going to rain."),
         ("in winter", "في الشتاء", "describing", "A1", 1, "It rains a lot in winter."),
@@ -34,7 +34,7 @@ UNIT = {
     ],
     "texts": [
         ("الشاطئ", "Huda: What a beautiful day! It's sunny and it's not windy.\nRami: Yes. Let's go to the beach.\nHuda: Good idea! How hot is it today?\nRami: About twenty-eight degrees.\nHuda: Great. In summer it's too hot for me. I can't stand the heat.\nRami: What's your favourite season?\nHuda: My favourite season is spring, because it's warm but not hot, and the flowers are beautiful.\nRami: Look at those clouds over the sea. Is it going to rain?\nHuda: Maybe. Take an umbrella, just in case.", 68),
-        ("الشتاء", "Omar: What's the weather like in Gaza in winter?\nSara: It's cold, and it rains a lot, especially in January. It's often windy near the sea.\nOmar: How cold does it get?\nSara: About eight degrees at night. I feel cold all the time!\nOmar: And what do you do on rainy days?\nSara: I'm going to stay at home, drink tea and read. That's my winter plan!\nOmar: I like winter because I love the rain.\nSara: Really? For me, it's terrible weather. Wear a jacket if you visit in winter!\nOmar: Maybe I'm going to visit in spring, then.", 70),
+        ("الشتاء", "Omar: What's the weather like in Gaza in winter?\nSara: It's cold, and it rains a lot, especially in January. It's often windy near the sea.\nOmar: How cold does it get?\nSara: About eight degrees at night. I feel cold all the time!\nOmar: And what are you going to do this winter?\nSara: I'm going to stay at home, drink tea and read. That's my winter plan!\nOmar: I like winter because I love the rain.\nSara: Really? For me, it's terrible weather. Wear a jacket if you visit in winter!\nOmar: Maybe I'll visit in spring, then.", 70),
     ],
     "scenarios": [
         ("Huda, a friend calling to make plans for the weekend", "صديقتك تتصل لتخطط للعطلة وتسأل عن الطقس.", "صف الطقس اليوم، واقترح نشاطاً يناسبه، واتفقا على خطة.", [1, 2, 8, 22, 23, 24], 10),

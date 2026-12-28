@@ -30,10 +30,10 @@ UNIT = {
         ("for breakfast", "للفطور", "describing", "A1", 1, "I eat bread and eggs for breakfast."),
         ("My favourite food is ...", "طعامي المفضل هو ...", "opinion", "A1", 1, "My favourite food is maqluba."),
         ("Let's eat!", "لنأكل!", "request", "A1", 1, "The food is ready. Let's eat!"),
-        ("Thank you, that was nice.", "شكراً، كان لطيفاً.", "closing", "A1", 2, "Thank you, that was nice."),
+        ("Thank you, that was nice.", "شكراً، كان ذلك طيباً.", "closing", "A1", 2, "Thank you, that was nice."),
     ],
     "texts": [
-        ("في المقهى", "Waiter: Hello. Anything for you?\nSara: Can I have a cup of tea, please?\nWaiter: With sugar?\nSara: No sugar, thanks.\nWaiter: Anything else?\nSara: Yes, I'd like a sandwich. I'm hungry!\nWaiter: Here you are.\nSara: Thank you. How much is it?\nWaiter: Fifteen shekels.\nSara: Here you are. It's delicious!", 40),
+        ("في المقهى", "Waiter: Hello. What would you like?\nSara: Can I have a cup of tea, please?\nWaiter: With sugar?\nSara: No sugar, thanks.\nWaiter: Anything else?\nSara: Yes, I'd like a sandwich. I'm hungry!\nWaiter: Here you are.\nSara: Thank you. How much is it?\nWaiter: Fifteen shekels.\nSara: Here you are. It's delicious!", 40),
         ("ماذا تحب؟", "Ali: I'm hungry. Do you like falafel?\nLina: Yes, I like falafel. It's my favourite food for breakfast.\nAli: Do you like coffee?\nLina: No, I don't like coffee. I like tea.\nAli: Me too! And rice and chicken?\nLina: Oh yes. My favourite food is rice and chicken. And you?\nAli: My favourite food is fish. I'm thirsty too. Water, please!\nLina: Here you are. Let's eat!", 42),
     ],
     "scenarios": [
@@ -45,7 +45,7 @@ UNIT = {
         ["What do you eat for breakfast?", "Do you like coffee?", "What's your favourite food?"],
         ["Are you hungry?", "What do you drink in the morning?", "Do you like tea with sugar?"],
         ["Order a drink from me. I'm the waiter.", "Anything else?", "Do you like fish?"],
-        ["What don't you like to eat?", "Is falafel delicious?", "What do you eat for lunch?"],
+        ["What don't you like to eat?", "Do you like falafel?", "What do you eat for lunch?"],
         ["Tell me about the food you like and don't like.", "What do you drink when you're thirsty?", "How much is a sandwich?"],
         ["What's your favourite drink?", "Order your breakfast in a café.", "Do you cook?"],
     ],

@@ -89,7 +89,7 @@
     {
       "id": "a1.u04.c05",
       "text_en": "It's too small.",
-      "meaning_ar": "إنه صغير جداً.",
+      "meaning_ar": "إنه أصغر من اللازم.",
       "function": "describing",
       "cefr": "A1",
       "freqBand": 1,
@@ -102,7 +102,7 @@
     {
       "id": "a1.u04.c06",
       "text_en": "It's too big.",
-      "meaning_ar": "إنه كبير جداً.",
+      "meaning_ar": "إنه أكبر من اللازم.",
       "function": "describing",
       "cefr": "A1",
       "freqBand": 1,
@@ -474,7 +474,7 @@
       "title_ar": "إعلان إذاعي: تخفيضات في المتجر",
       "audio": "audio/a1/u04/t3.opus",
       "durationSec": 36,
-      "transcript": "Rami: Are you looking for new clothes for the winter? Come to Rami's Shop in the city centre!\nRami: This week, there is a big discount on jackets and shoes. A good quality jacket is only ninety shekels. It's cheaper than in the market!\nRami: We have all sizes: small, medium and large. You can try it on in the shop.\nRami: You can pay by card or cash. Do you want to change it? No problem. You can change it in one week, with the receipt.\nRami: Rami's Shop. Open every day from nine to nine!",
+      "transcript": "Rami: Are you looking for new clothes for the winter? Come to Rami's Shop in the city centre!\nRami: This week, there is a big discount on jackets and shoes. A good-quality jacket is only ninety shekels. It's cheaper than in the market!\nRami: We have all sizes: small, medium and large. You can try it on in the shop.\nRami: You can pay by card or cash. Do you want to change it? No problem. You can change it within one week, with the receipt.\nRami: Rami's Shop. Open every day from nine to nine!",
       "targetChunkIds": [
         "a1.u04.c03",
         "a1.u04.c10",
@@ -495,7 +495,7 @@
           "q": "متى يمكنك تبديل ما اشتريت؟",
           "options": [
             "You can't change it.",
-            "In one week, with the receipt",
+            "Within one week, with the receipt",
             "Any time"
           ],
           "answer": 1

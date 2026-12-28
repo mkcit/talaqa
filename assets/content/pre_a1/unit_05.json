@@ -349,7 +349,7 @@
     {
       "id": "pre_a1.u05.c25",
       "text_en": "Thank you, that was nice.",
-      "meaning_ar": "شكراً، كان لطيفاً.",
+      "meaning_ar": "شكراً، كان ذلك طيباً.",
       "function": "closing",
       "cefr": "A1",
       "freqBand": 2,
@@ -366,7 +366,7 @@
       "title_ar": "في المقهى",
       "audio": "audio/pre_a1/u05/t1.opus",
       "durationSec": 40,
-      "transcript": "Waiter: Hello. Anything for you?\nSara: Can I have a cup of tea, please?\nWaiter: With sugar?\nSara: No sugar, thanks.\nWaiter: Anything else?\nSara: Yes, I'd like a sandwich. I'm hungry!\nWaiter: Here you are.\nSara: Thank you. How much is it?\nWaiter: Fifteen shekels.\nSara: Here you are. It's delicious!",
+      "transcript": "Waiter: Hello. What would you like?\nSara: Can I have a cup of tea, please?\nWaiter: With sugar?\nSara: No sugar, thanks.\nWaiter: Anything else?\nSara: Yes, I'd like a sandwich. I'm hungry!\nWaiter: Here you are.\nSara: Thank you. How much is it?\nWaiter: Fifteen shekels.\nSara: Here you are. It's delicious!",
       "targetChunkIds": [
         "pre_a1.u05.c01",
         "pre_a1.u05.c02",
@@ -801,7 +801,7 @@
           "minutes": 5,
           "prompts": [
             "What don't you like to eat?",
-            "Is falafel delicious?",
+            "Do you like falafel?",
             "What do you eat for lunch?"
           ]
         },

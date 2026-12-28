@@ -13,7 +13,7 @@ UNIT = {
         ("I'm looking for a flat with ...", "أبحث عن شقة فيها ...", "describing", "B1", 1, "I'm looking for a flat with two bedrooms."),
         ("How much is the rent?", "كم الإيجار؟", "asking", "B1", 1, "It looks nice. How much is the rent?"),
         ("Are bills included?", "هل الفواتير مشمولة؟", "asking", "B1", 2, "Five hundred a month. Are bills included?"),
-        ("It's too small.", "إنها صغيرة جداً.", "opinion", "B1", 1, "I like the area, but it's too small."),
+        ("It's too small.", "إنها أصغر من اللازم.", "opinion", "B1", 1, "I like the area, but it's too small."),
         ("It isn't big enough.", "ليست كبيرة بما يكفي.", "opinion", "B1", 1, "The kitchen isn't big enough for us."),
         ("in a quiet area", "في منطقة هادئة", "describing", "B1", 1, "We want a flat in a quiet area."),
         ("close to ...", "قريب من ...", "describing", "B1", 1, "It's close to the school and the market."),
