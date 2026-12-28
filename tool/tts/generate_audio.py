@@ -101,6 +101,10 @@ def main(catalog_path, model_dir, out_dir):
         k = (text, name, target_wpm, variant)
         if k in cache:
             return cache[k]
+        if f"{name}|{text}" in cfg["recipes"]:
+            v, s, e, m = cfg["recipes"][f"{name}|{text}"]
+            cache[k] = engine().say(text, cfg["voices"][v], s, tuple(e), m)
+            return cache[k]
         low, high = cfg["minSpeed"][variant], cfg["maxSpeed"]
         clamp = lambda v: min(high, max(low, v))
         n = words(text)
@@ -159,6 +163,7 @@ def main(catalog_path, model_dir, out_dir):
             sig = "\n".join([cfg["engine"], item["stageCode"], variant, str(cfg["minSpeed"][variant]),
                              json.dumps(prof, sort_keys=True)]
                             + [f'{json.dumps(cfg["voices"][v], sort_keys=True)}|{l["text"]}' + (f'|{cfg["retakes"][l["text"]]}' if l["text"] in cfg["retakes"] else "")
+                               + (f'|{json.dumps(cfg["recipes"][v + "|" + l["text"]])}' if v + "|" + l["text"] in cfg["recipes"] else "")
                                for v, l in zip(names, lines)])
             rel = f'{item["unitId"]}/{hashlib.sha1(sig.encode()).hexdigest()[:16]}.mp3'
             path = os.path.join(out_dir, rel)

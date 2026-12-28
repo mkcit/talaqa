@@ -84,7 +84,7 @@
     },
     {
      "id": "pre_a1.u03.t2",
-     "tokens": 65,
+     "tokens": 66,
      "coverage": 0.985,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -233,8 +233,8 @@
     },
     {
      "id": "pre_a1.u08.t2",
-     "tokens": 77,
-     "coverage": 0.987,
+     "tokens": 82,
+     "coverage": 0.988,
      "coverage_taught": 1.0,
      "untaught": [],
      "above": [
@@ -556,9 +556,9 @@
     },
     {
      "id": "a1.u04.t2",
-     "tokens": 72,
-     "coverage": 0.847,
-     "coverage_taught": 0.972,
+     "tokens": 75,
+     "coverage": 0.853,
+     "coverage_taught": 0.973,
      "untaught": [
       "low",
       "sandals"
@@ -2625,7 +2625,7 @@
     },
     {
      "id": "b1_1.u05.t2",
-     "tokens": 99,
+     "tokens": 101,
      "coverage": 1.0,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -2654,8 +2654,8 @@
     },
     {
      "id": "b1_1.u06.t2",
-     "tokens": 92,
-     "coverage": 0.967,
+     "tokens": 93,
+     "coverage": 0.968,
      "coverage_taught": 0.989,
      "untaught": [
       "wholemeal"
@@ -3582,7 +3582,7 @@
     },
     {
      "id": "b2_1.u05.t1",
-     "tokens": 112,
+     "tokens": 113,
      "coverage": 0.973,
      "coverage_taught": 1.0,
      "untaught": [],
@@ -4225,7 +4225,7 @@
     },
     {
      "id": "b2_2.u08.t2",
-     "tokens": 155,
+     "tokens": 156,
      "coverage": 0.987,
      "coverage_taught": 0.994,
      "untaught": [
@@ -4463,7 +4463,7 @@
     },
     {
      "id": "c1_1.u02.t1",
-     "tokens": 168,
+     "tokens": 170,
      "coverage": 0.982,
      "coverage_taught": 0.982,
      "untaught": [
@@ -5315,7 +5315,7 @@
     },
     {
      "id": "c1_2.u08.t1",
-     "tokens": 184,
+     "tokens": 190,
      "coverage": 0.989,
      "coverage_taught": 1.0,
      "untaught": [],

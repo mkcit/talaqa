@@ -366,7 +366,7 @@
       "title_ar": "سترة الشتاء",
       "audio": "audio/a1/u04/t1.opus",
       "durationSec": 75,
-      "transcript": "Seller: Hello. Can I help you?\nHassan: Yes, I'm looking for a winter jacket.\nSeller: What size are you?\nHassan: Medium, I think. Can I try this one on?\nSeller: Of course.\nHassan: Hmm, it's too big. Do you have it in medium? And do you have it in blue?\nSeller: Here's a medium in blue.\nHassan: Yes, it fits well. How much is it?\nSeller: It's a hundred and twenty shekels.\nHassan: That's more expensive than the black one.\nSeller: Yes, but it's good quality.\nHassan: OK, I'll take it. Where can I pay?\nSeller: Over there. You can pay by card or cash.",
+      "transcript": "Seller: Hello. Can I help you?\nHassan: Yes, I'm looking for a winter jacket.\nSeller: What size are you?\nHassan: Medium, I think. Can I try this one on?\nSeller: Of course.\nHassan: Oh, it's too big. Do you have it in medium? And do you have it in blue?\nSeller: Here's a medium in blue.\nHassan: Yes, it fits well. How much is it?\nSeller: It's a hundred and twenty shekels.\nHassan: That's more expensive than the black one.\nSeller: Yes, but it's good quality.\nHassan: OK, I'll take it. Where can I pay?\nSeller: Over there. You can pay by card or cash.",
       "targetChunkIds": [
         "a1.u04.c01",
         "a1.u04.c02",
@@ -420,7 +420,7 @@
       "title_ar": "في السوق",
       "audio": "audio/a1/u04/t2.opus",
       "durationSec": 70,
-      "transcript": "Rana: How much are these sandals?\nSeller: Eighty shekels.\nRana: Eighty? That's a lot. Is there a discount?\nSeller: They're very good quality.\nRana: Can you make it cheaper? What about sixty?\nSeller: Sixty is too low. Seventy-five. That's my last price.\nRana: Hmm. These ones are cheaper than those, but I prefer these.\nSeller: Seventy, for you.\nRana: OK, deal. Can I change them if they're too small?\nSeller: Yes, within a week, with the receipt.\nRana: Great. Thank you!",
+      "transcript": "Rana: How much are these sandals?\nSeller: Eighty shekels.\nRana: Eighty? That's a lot. Is there a discount?\nSeller: They're very good quality.\nRana: Can you make it cheaper? What about sixty?\nSeller: Sixty is too low. Seventy-five. That's my last price.\nRana: Let me think. These ones are cheaper than those, but I prefer these.\nSeller: Seventy, for you.\nRana: OK, deal. Can I change them if they're too small?\nSeller: Yes, within a week, with the receipt.\nRana: Great. Thank you!",
       "targetChunkIds": [
         "a1.u04.c09",
         "a1.u04.c13",

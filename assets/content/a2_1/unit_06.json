@@ -366,7 +366,7 @@
       "title_ar": "في محل الملابس",
       "audio": "audio/a2_1/u06/t1.opus",
       "durationSec": 80,
-      "transcript": "Shopkeeper: Hello. Can I help you?\nHuda: Yes, I'm looking for a winter jacket for my son.\nShopkeeper: What size is he?\nHuda: He's ten. Do you have this one in blue?\nShopkeeper: Yes, here you are. It's sixty shekels.\nHuda: Can he try it on? ... Hmm, it's too big. Have you got a smaller one?\nShopkeeper: Here. This one is smaller, and it's cheaper than the other one: fifty shekels.\nHuda: It fits! It really suits you, Rami. Is there a discount if I take two?\nShopkeeper: Two for ninety. That's a good deal.\nHuda: OK, I'll take them. Can I pay by card?",
+      "transcript": "Shopkeeper: Hello. Can I help you?\nHuda: Yes, I'm looking for a winter jacket for my son.\nShopkeeper: What size is he?\nHuda: He's ten. Do you have this one in blue?\nShopkeeper: Yes, here you are. It's sixty shekels.\nHuda: Can he try it on? ... Oh, it's too big. Have you got a smaller one?\nShopkeeper: Here. This one is smaller, and it's cheaper than the other one: fifty shekels.\nHuda: It fits! It really suits you, Rami. Is there a discount if I take two?\nShopkeeper: Two for ninety. That's a good deal.\nHuda: OK, I'll take them. Can I pay by card?",
       "targetChunkIds": [
         "a2_1.u06.c02",
         "a2_1.u06.c07",

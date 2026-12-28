@@ -34,7 +34,7 @@ UNIT = {
     ],
     "texts": [
         ("صورة العائلة", "Rana: What a nice photo! Who is this?\nHassan: This is my father. His name is Ahmad. He is a driver.\nRana: And who is this?\nHassan: This is my mother. Her name is Huda. She is a teacher.\nRana: Do you have brothers and sisters?\nHassan: Yes. This is my brother, Karim, and this is my sister, Nour.\nRana: You have a big family!\nHassan: Yes, and I love my family.", 45),
-        ("هل أنت متزوج؟", "Mona: Are you married, Sami?\nSami: Yes, I am. This is my wife. Her name is Lina.\nMona: Do you have children?\nSami: Yes. These are my children. This is my son, Ali, and this is my daughter, Sara.\nMona: How old is your son?\nSami: He's six. And my daughter is four.\nMona: Where do your parents live?\nSami: They live in Gaza, with my grandmother.\nMona: That's nice. I have a small family: my husband and me.", 48),
+        ("هل أنت متزوج؟", "Mona: Are you married, Sami?\nSami: Yes, I am. This is my wife. Her name is Lina.\nMona: Do you have children?\nSami: Yes. These are my children. This is my son, Ali, and this is my daughter, Sara.\nMona: How old is your son?\nSami: He's six years old. And my daughter is four.\nMona: Where do your parents live?\nSami: They live in Gaza, with my grandmother.\nMona: That's nice. I have a small family: my husband and me.", 48),
     ],
     "scenarios": [
         ("Rana, a friendly colleague looking at a family photo on your phone", "زميلتك ترى صورة عائلتك على هاتفك.", "عرّفها بثلاثة أفراد من عائلتك: الاسم والعمل.", [1, 12, 13, 14, 21, 22], 6),

@@ -417,7 +417,7 @@
       "title_ar": "هل أنت متزوج؟",
       "audio": "audio/pre_a1/u03/t2.opus",
       "durationSec": 48,
-      "transcript": "Mona: Are you married, Sami?\nSami: Yes, I am. This is my wife. Her name is Lina.\nMona: Do you have children?\nSami: Yes. These are my children. This is my son, Ali, and this is my daughter, Sara.\nMona: How old is your son?\nSami: He's six. And my daughter is four.\nMona: Where do your parents live?\nSami: They live in Gaza, with my grandmother.\nMona: That's nice. I have a small family: my husband and me.",
+      "transcript": "Mona: Are you married, Sami?\nSami: Yes, I am. This is my wife. Her name is Lina.\nMona: Do you have children?\nSami: Yes. These are my children. This is my son, Ali, and this is my daughter, Sara.\nMona: How old is your son?\nSami: He's six years old. And my daughter is four.\nMona: Where do your parents live?\nSami: They live in Gaza, with my grandmother.\nMona: That's nice. I have a small family: my husband and me.",
       "targetChunkIds": [
         "pre_a1.u03.c01",
         "pre_a1.u03.c02",

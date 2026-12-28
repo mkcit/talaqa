@@ -417,7 +417,7 @@
       "title_ar": "حقيبة جديدة",
       "audio": "audio/pre_a1/u08/t2.opus",
       "durationSec": 50,
-      "transcript": "Shopkeeper: Hello! Can I help you?\nOmar: I'm looking for a bag for my son.\nShopkeeper: What about this one? It's blue.\nOmar: Can I see it? ... It's small. Do you have a bigger one?\nShopkeeper: Sorry, we don't have a bigger blue one. There's this black one.\nOmar: How much is it?\nShopkeeper: It's sixty shekels.\nOmar: That's expensive. Hmm ... OK, I'll take it. Can I pay by card?\nShopkeeper: Sorry, cash, please.\nOmar: OK. Here you are.\nShopkeeper: Thank you. Here's your change.",
+      "transcript": "Shopkeeper: Hello! Can I help you?\nOmar: I'm looking for a bag for my son.\nShopkeeper: What about this one? It's blue.\nOmar: Can I see it? ... It's small. Do you have a bigger one?\nShopkeeper: Sorry, we don't have a bigger blue one. There's this black one.\nOmar: How much is it?\nShopkeeper: It's sixty shekels.\nOmar: That's expensive. Let me think ... OK, I'll take it. Can I pay by card?\nShopkeeper: Sorry, cash, please.\nOmar: OK. Here you are.\nShopkeeper: Thank you. Here's your change.",
       "targetChunkIds": [
         "pre_a1.u08.c01",
         "pre_a1.u08.c02",
