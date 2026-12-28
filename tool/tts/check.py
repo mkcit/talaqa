@@ -26,7 +26,8 @@ SPELLED = {"lena": "lina", "leena": "lina", "kareem": "karim", "sarah": "sara", 
            "hooda": "huda", "noor": "nour", "nur": "nour", "newer": "nour", "hasan": "hassan", "romy": "rami", "ramy": "rami",
            "ronna": "rana", "rauna": "rana", "ahmed": "ahmad", "yusuf": "yousef", "yusef": "yousef", "mom": "mum",
            "konafa": "kunafa", "kanafa": "kunafa", "knafa": "kunafa", "kunafe": "kunafa", "makluba": "maqluba",
-           "maklouba": "maqluba", "maqlouba": "maqluba", "musahan": "musakhan", "musaken": "musakhan"}
+           "maklouba": "maqluba", "maqlouba": "maqluba", "musahan": "musakhan", "musaken": "musakhan",
+           "hum": "hmm", "hm": "hmm", "hem": "hmm", "huh": "ha", "hah": "ha"}
 
 
 def norm(t):
@@ -104,6 +105,7 @@ class Checker:
             if "word" in w:
                 again = " ".join(w[w.index("word") + 1:])
                 score2, extra2 = self.compare(text, again)
+                score2 = min(score2, 0.97)  # وُضح بالتمهيد لا وحده: مقبول، ويُبحث عن أوضح منه
                 if score2 > score:
                     heard, score, extra = again, score2, extra2
         return (not extra and score >= MIN_MATCH["word" if short else "line"], score - (0.5 if extra else 0), heard)

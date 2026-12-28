@@ -1,7 +1,7 @@
 {
   "_doc": "نطق ما ليس في القاموس أو يخطئ فيه التحليل النحوي. words: لكل ظهور للكلمة. spelling: الإملاء البريطاني يُنطق من مدخله الأمريكي في القاموس. lines: للجملة بنصها الكامل. asText: مكتوب يُقرأ على هيئة أخرى (رقم طلب يُقرأ رقماً رقماً). الرموز رموز misaki: A=ei I=ai O=ou W=au Y=oi.",
   "words": {
-    "Ahmad": "ˈɑhmɑd",
+    "Ahmad": "ˈɑmɑd",
     "Al-Mawasi": "ˌælmɑwˈɑsi",
     "Al-Nour": "ˌælnˈʊɹ",
     "Al-Shifa": "ˌælʃˈifə",
@@ -61,7 +61,8 @@
     "ninety": "nˈInti",
     "imagines": "ɪmˈæʤənz",
     "delegate": "dˈɛləɡˌAt",
-    "ninety-nine": "nˈIntinˌIn"
+    "ninety-nine": "nˈIntinˌIn",
+    "Hmm": "hˈm"
   },
   "spelling": {
     "apologise": "apologize",

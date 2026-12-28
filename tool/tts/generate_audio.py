@@ -125,11 +125,15 @@ def main(catalog_path, model_dir, out_dir):
                 better = [(name, s, ENDINGS, m) for s in (first, first + 0.12) for m in ("again", "calm", "plain")
                           if (s, m) != (first, "plain")] + better
             rescue = [(name, s, ENDINGS, "plain") for s in (0.85, 0.95, 1.0) if s > first + 0.03]
+            if n <= ALONE_MAX_WORDS:
+                rescue += [(name, 1.0, ENDINGS, m) for m in ("again", "calm")]
+                rescue += [(name, s, e, "plain") for s in (0.9, 1.1) for e in OTHER_ENDINGS]
             if not same_voice:
                 rescue += [(v, max(first, s), ENDINGS, m) for v in FALLBACK[name]
                            for s, m in ((0.85, "plain"), (1.0, "plain"), (0.85, "again"))[: 3 if n <= ALONE_MAX_WORDS else 2]]
             for i, (v, s, e, m) in enumerate(better + rescue):
-                if score == 1 or (ok and i >= len(better)):
+                # الكلمة المنفردة يستمر البحث لها حتى تُسمع وحدها مطابقة تماماً.
+                if score == 1 or (ok and i >= len(better) and n > ALONE_MAX_WORDS):
                     break
                 other = make(v, s, e, m)
                 ok2, score2, heard2 = check.judge(text, other, cfg["voices"][v])
@@ -154,7 +158,8 @@ def main(catalog_path, model_dir, out_dir):
         for variant, target in (("normal", prof["wpm"]), ("slow", prof["slowWpm"])):
             sig = "\n".join([cfg["engine"], item["stageCode"], variant, str(cfg["minSpeed"][variant]),
                              json.dumps(prof, sort_keys=True)]
-                            + [f'{json.dumps(cfg["voices"][v], sort_keys=True)}|{l["text"]}' for v, l in zip(names, lines)])
+                            + [f'{json.dumps(cfg["voices"][v], sort_keys=True)}|{l["text"]}' + (f'|{cfg["retakes"][l["text"]]}' if l["text"] in cfg["retakes"] else "")
+                               for v, l in zip(names, lines)])
             rel = f'{item["unitId"]}/{hashlib.sha1(sig.encode()).hexdigest()[:16]}.mp3'
             path = os.path.join(out_dir, rel)
             kept.add(os.path.normpath(path))
