@@ -39,6 +39,9 @@ class ActiveSession {
 abstract interface class SessionStore {
   Future<ActiveSession?> loadActive();
   Future<ActiveSession> start(SessionPlan plan);
+
+  /// يفتح درساً منجزاً للمراجعة من خطوة يختارها المتعلم. الجلسة الجارية تبقى كما هي.
+  Future<ActiveSession> startReview(SessionPlan plan, int stepIndex);
   Future<void> checkpoint(String sessionId, SessionCursor cursor);
 
   /// يُنهي الخطوة الحالية ويعيد الموضع الجديد؛ بعد آخر خطوة تنتهي الجلسة.
@@ -66,6 +69,9 @@ class DriftSessionStore implements SessionStore {
 
   static const _active = 'active';
   static const _done = 'completed';
+
+  /// مراجعة درس قديم: ليست جلسة جارية، فلا تظهر في «أكمل جلستك».
+  static const _review = 'review';
 
   DateTime get _now => DateTime.now().toUtc();
 
@@ -96,18 +102,26 @@ class DriftSessionStore implements SessionStore {
         await (_db.update(_db.sessionProgress)
               ..where((s) => s.status.equals(_active) & s.learnerId.equals(_learnerId)))
             .write(const SessionProgressCompanion(status: Value('abandoned')));
+        return _open(plan, SessionCursor.start(), _active);
+      });
+
+  @override
+  Future<ActiveSession> startReview(SessionPlan plan, int stepIndex) => _db.transaction(
+        () => _open(plan, SessionCursor(stepIndex: stepIndex, stepElapsedSec: 0, totalElapsedSec: 0), _review),
+      );
+
+  Future<ActiveSession> _open(SessionPlan plan, SessionCursor cursor, String status) async {
         final id = _uuid.v4();
-        final cursor = SessionCursor.start();
         await _db.into(_db.sessionProgress).insert(SessionProgressCompanion.insert(
               sessionId: id,
               learnerId: _learnerId,
               unitId: plan.unitId,
               lessonId: plan.lessonId,
               mode: plan.mode.key,
-              stepIndex: 0,
+              stepIndex: cursor.stepIndex,
               stepElapsedSec: 0,
               totalElapsedSec: 0,
-              status: _active,
+              status: status,
               startedAt: _now,
               updatedAt: _now,
             ));
@@ -120,7 +134,7 @@ class DriftSessionStore implements SessionStore {
         });
         return ActiveSession(
             sessionId: id, unitId: plan.unitId, lessonId: plan.lessonId, mode: plan.mode, cursor: cursor);
-      });
+      }
 
   @override
   Future<void> checkpoint(String sessionId, SessionCursor cursor) =>

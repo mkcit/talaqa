@@ -6,6 +6,7 @@ import '../../core/audio/audio_providers.dart';
 import '../../core/audio/audio_services.dart';
 import '../../core/ui/en_text.dart';
 import '../../core/ui/strings.dart';
+import '../guide/guide.dart';
 import '../audio/take_button.dart';
 import '../evaluation/evaluation_providers.dart';
 import '../evaluation/evaluation_store.dart';
@@ -244,7 +245,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
       spacing: 16,
       children: [
         Text(S.vocabTitle, style: theme.textTheme.titleMedium),
-        Text(S.vocabHint, style: theme.textTheme.bodySmall),
+        const GuideCard(id: 'placement', guide: placementVocabGuide),
         Text(S.itemOf(_item + 1, c.items.length), textAlign: TextAlign.center),
         Card(
           child: Padding(
@@ -286,7 +287,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
       spacing: 12,
       children: [
         Text(S.listeningTitle, style: theme.textTheme.titleMedium),
-        Text(S.listeningHint, style: theme.textTheme.bodySmall),
+        const GuideCard(id: 'placement', guide: placementListeningGuide),
         Text(S.itemOf(_li + 1, c.listening.length), textAlign: TextAlign.center),
         FilledButton.tonalIcon(
           style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(56)),
@@ -336,7 +337,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
       spacing: 12,
       children: [
         Text(S.speakingTitle, style: theme.textTheme.titleMedium),
-        const Text(S.speakingHint),
+        const GuideCard(id: 'placement', guide: placementSpeakingGuide),
         Text(S.taskOf(_task + 1, c.speakingTasks.length), style: theme.textTheme.labelLarge),
         Card(
           child: Padding(

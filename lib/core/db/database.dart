@@ -118,13 +118,13 @@ class SessionProgress extends Table {
   TextColumn get unitId => text()();
   TextColumn get lessonId => text()();
 
-  /// full, minimum
+  /// full, minimum, review
   TextColumn get mode => text()();
   IntColumn get stepIndex => integer()();
   IntColumn get stepElapsedSec => integer()();
   IntColumn get totalElapsedSec => integer()();
 
-  /// active, completed
+  /// active, review, completed
   TextColumn get status => text()();
   DateTimeColumn get startedAt => dateTime()();
   DateTimeColumn get updatedAt => dateTime()();

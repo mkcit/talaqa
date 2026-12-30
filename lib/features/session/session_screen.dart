@@ -11,6 +11,7 @@ import '../evaluation/evaluation_providers.dart';
 import '../evaluation/evaluation_store.dart';
 import '../evaluation/pending_screen.dart' show openClaudeApp;
 import '../../core/ui/strings.dart';
+import '../guide/guide.dart';
 import '../memory/memory_providers.dart';
 import '../memory/review_view.dart';
 import 'session_store.dart';
@@ -35,6 +36,8 @@ class SessionScreen extends StatefulWidget {
     this.audio,
     this.evaluation,
     this.openClaude = openClaudeApp,
+    this.guides,
+    this.previousLesson,
   });
 
   final SessionStore store;
@@ -54,6 +57,12 @@ class SessionScreen extends StatefulWidget {
   /// يفتح Claude بعد نسخ التعليمات. يُستبدل في الاختبارات.
   final Future<void> Function() openClaude;
 
+  /// الشروح التي أخفاها المتعلم؛ فارغ: كلها ظاهرة.
+  final GuidePrefs? guides;
+
+  /// يفتح الدرس المنجز السابق ثم يعود إلى هذه الجلسة؛ فارغ إن لم يوجد درس قبله.
+  final Future<void> Function(BuildContext)? previousLesson;
+
   @override
   State<SessionScreen> createState() => _SessionScreenState();
 }
@@ -64,6 +73,11 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
   Timer? _timer;
   int _sinceCheckpoint = 0;
   bool _busy = false;
+
+  /// المتعلم في درس سابق فوق هذه الجلسة: وقته هناك لا يُحسب هنا.
+  bool _away = false;
+
+  bool get _isReview => widget.plan.mode == SessionMode.review;
 
   String get _id => widget.session.sessionId;
   LessonStep get _step => widget.plan.steps[_cursor.stepIndex];
@@ -78,7 +92,7 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
   }
 
   void _tick() {
-    if (_cursor.isComplete) return;
+    if (_cursor.isComplete || _away) return;
     setState(() => _cursor = _cursor.tick(1));
     if (++_sinceCheckpoint >= widget.config.checkpointSeconds) _checkpoint();
   }
@@ -177,6 +191,19 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
     if (mounted) setState(() => _cursor = prev);
   }
 
+  Future<void> _openPreviousLesson() async {
+    if (_busy) return;
+    _checkpoint();
+    await widget.audio?.speaker.stop();
+    if (!mounted) return;
+    _away = true;
+    try {
+      await widget.previousLesson!(context);
+    } finally {
+      _away = false;
+    }
+  }
+
   String _rubricText(Rubric r) =>
       [for (final c in r.criteria) '${c.nameAr}: ${c.levels.entries.map((e) => '${e.key}=${e.value}').join('، ')}']
           .join('\n');
@@ -252,7 +279,7 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
     final theme = Theme.of(context);
     final steps = widget.plan.steps;
     final nextLabel = _cursor.isLastStep(widget.plan)
-        ? S.finishSession
+        ? (_isReview ? S.finishReview : S.finishSession)
         : '${S.next}: ${steps[_cursor.stepIndex + 1].type.labelAr}';
 
     return PopScope(
@@ -271,7 +298,11 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                '${widget.plan.mode == SessionMode.minimum ? SessionMode.minimum.labelAr : widget.lesson.titleAr} · ${_step.type.labelAr}',
+                '${switch (widget.plan.mode) {
+                  SessionMode.full => widget.lesson.titleAr,
+                  SessionMode.minimum => SessionMode.minimum.labelAr,
+                  SessionMode.review => '${SessionMode.review.labelAr}: ${widget.lesson.titleAr}',
+                }} · ${_step.type.labelAr}',
                 style: theme.textTheme.titleMedium,
               ),
               Text(S.stepOf(_cursor.stepIndex + 1, steps.length), style: theme.textTheme.bodySmall),
@@ -332,6 +363,12 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
                     child: ListView(
                       padding: const EdgeInsets.all(16),
                       children: [
+                        GuideCard(
+                          key: ValueKey('guide-${_cursor.stepIndex}'),
+                          id: _step.type.key,
+                          guide: guideFor(_step, widget.unit),
+                          prefs: widget.guides,
+                        ),
                         StepView(
                           key: ValueKey(_cursor.stepIndex),
                           step: _step,
@@ -372,6 +409,14 @@ class _SessionScreenState extends State<SessionScreen> with WidgetsBindingObserv
                           // arrow_back تنقلب تلقائياً في الواجهة العربية فتشير إلى اليمين.
                           icon: const Icon(Icons.arrow_back_rounded),
                           label: const Text(S.previous, style: TextStyle(fontSize: 17)),
+                        ),
+                        const SizedBox(width: 12),
+                      ] else if (widget.previousLesson != null) ...[
+                        OutlinedButton.icon(
+                          style: OutlinedButton.styleFrom(minimumSize: const Size(0, 56)),
+                          onPressed: _busy ? null : _openPreviousLesson,
+                          icon: const Icon(Icons.history_edu_rounded),
+                          label: const Text(S.previousLesson, style: TextStyle(fontSize: 17)),
                         ),
                         const SizedBox(width: 12),
                       ],
@@ -416,7 +461,11 @@ class _DoneView extends StatelessWidget {
                 Icon(Icons.check_circle_rounded, size: 72, color: theme.colorScheme.primary),
                 Text(S.sessionDone, style: theme.textTheme.headlineMedium),
                 Text(
-                  plan.mode == SessionMode.minimum ? S.sessionDoneMinimum : S.sessionDoneLesson(lesson.titleAr),
+                  switch (plan.mode) {
+                    SessionMode.minimum => S.sessionDoneMinimum,
+                    SessionMode.review => S.reviewDone(lesson.titleAr),
+                    SessionMode.full => S.sessionDoneLesson(lesson.titleAr),
+                  },
                   textAlign: TextAlign.center,
                   style: theme.textTheme.titleMedium,
                 ),
@@ -425,7 +474,7 @@ class _DoneView extends StatelessWidget {
                 FilledButton(
                   style: FilledButton.styleFrom(minimumSize: const Size(240, 52)),
                   onPressed: () => Navigator.of(context).pop(),
-                  child: const Text(S.backHome),
+                  child: Text(plan.mode == SessionMode.review ? S.backToLesson : S.backHome),
                 ),
               ],
             ),

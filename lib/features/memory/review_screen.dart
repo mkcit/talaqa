@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/audio/audio_providers.dart';
 import '../../core/ui/strings.dart';
+import '../guide/guide.dart';
 import '../session/session_providers.dart';
 import 'review_view.dart';
 
@@ -23,6 +24,7 @@ class ReviewScreen extends ConsumerWidget {
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 720),
           child: ListView(padding: const EdgeInsets.all(16), children: [
+            GuideCard(id: 'review', guide: reviewGuide, prefs: ref.watch(guidePrefsProvider).value),
             switch (state) {
               AsyncData(:final value) =>
                 ReviewSessionView(deps: value.memory, stageCode: value.stageCode, limit: _noLimit, audio: audio),

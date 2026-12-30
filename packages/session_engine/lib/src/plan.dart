@@ -7,7 +7,10 @@ enum SessionMode {
   full('full', 'جلسة اليوم'),
 
   /// جلسة الحد الأدنى: تُحسب يوماً نشطاً، ولا تنقل إلى الدرس التالي.
-  minimum('minimum', 'جلسة قصيرة');
+  minimum('minimum', 'جلسة قصيرة'),
+
+  /// العودة إلى درس أنجزه المتعلم: لا تغيّر درسه الحالي ولا ما أنجزه.
+  review('review', 'مراجعة درس');
 
   const SessionMode(this.key, this.labelAr);
   final String key;
@@ -39,6 +42,9 @@ class SessionPlan {
   int get totalMinutes => steps.fold(0, (sum, s) => sum + s.minutes);
 }
 
+/// خطوات تخص اليوم لا الدرس (البطاقات المستحقة، وكيف كان درسك): لا معنى لإعادتها عند مراجعة درس قديم.
+const _dailyOnly = {StepType.srsWarmup, StepType.reflection};
+
 SessionPlan planSession({
   required Unit unit,
   required Lesson lesson,
@@ -47,6 +53,10 @@ SessionPlan planSession({
 }) {
   final steps = switch (mode) {
     SessionMode.full => lesson.steps,
+    SessionMode.review => [
+        for (final s in lesson.steps)
+          if (!_dailyOnly.contains(s.type)) s,
+      ],
     SessionMode.minimum => [
         for (final m in config.minimumSteps)
           LessonStep(type: m.type, minutes: m.minutes, ref: _refFor(m.type, unit, lesson)),

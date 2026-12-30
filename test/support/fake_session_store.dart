@@ -30,6 +30,15 @@ class FakeSessionStore implements SessionStore {
   }
 
   @override
+  Future<ActiveSession> startReview(SessionPlan plan, int stepIndex) async => ActiveSession(
+        sessionId: 's${++_ids}',
+        unitId: plan.unitId,
+        lessonId: plan.lessonId,
+        mode: plan.mode,
+        cursor: SessionCursor(stepIndex: stepIndex, stepElapsedSec: 0, totalElapsedSec: 0),
+      );
+
+  @override
   Future<void> checkpoint(String sessionId, SessionCursor cursor) async => checkpoints.add(cursor);
 
   @override

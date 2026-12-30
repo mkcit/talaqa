@@ -4,6 +4,7 @@ import 'package:assessment_engine/assessment_engine.dart';
 import 'package:curriculum/curriculum.dart' show StepType;
 import 'package:drift/drift.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:session_engine/session_engine.dart' show SessionMode;
 
 import '../../core/db/database.dart' show AppDatabase;
 import '../../core/providers.dart';
@@ -112,7 +113,8 @@ LearnerStats computeLearnerStats(
       case SessionEvents.completed:
         if (p['lessonId'] case final String id) {
           lessons.add(id);
-          lastLesson = id;
+          // مراجعة درس قديم لا تجعله «آخر درس».
+          if (p['mode'] != SessionMode.review.key) lastLesson = id;
         }
       case SessionEvents.comprehension:
         answered++;

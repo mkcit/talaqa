@@ -105,7 +105,7 @@ class StepView extends StatelessWidget {
       audio: audio!,
       contextId: '$contextPrefix/guided',
     ),
-    StepType.guidedProduction => _PromptsStep(hint: S.guidedHint, prompts: step.prompts),
+    StepType.guidedProduction => _PromptsStep(prompts: step.prompts),
     StepType.freeConversation => _ConversationStep(
       onPasted: onConversationPasted,
       scenario: unit.scenarios.firstWhere((s) => s.id == step.ref),
@@ -233,7 +233,6 @@ class _InputStepState extends State<_InputStep> {
         _Panel(
           children: [
             Text(widget.text.titleAr, style: Theme.of(context).textTheme.titleLarge),
-            const Text(S.listenTwice),
             if (widget.audio case final a?)
               _ListenButtons(audio: a, text: transcriptSegments(widget.text.transcript).join(' '), label: S.listenAll)
             else
@@ -700,7 +699,6 @@ class _ShadowingStep extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(S.shadowingHint)),
         const Padding(
           padding: EdgeInsets.only(bottom: 12),
           child: _Note(icon: Icons.mic_none, text: S.audioUnavailable),
@@ -729,15 +727,13 @@ class _ShadowingStep extends StatelessWidget {
 }
 
 class _PromptsStep extends StatelessWidget {
-  const _PromptsStep({required this.hint, required this.prompts});
-  final String hint;
+  const _PromptsStep({required this.prompts});
   final List<String> prompts;
 
   @override
   Widget build(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
-      Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(hint)),
       const Padding(
         padding: EdgeInsets.only(bottom: 12),
         child: _Note(icon: Icons.mic_none, text: S.audioUnavailable),
@@ -763,7 +759,6 @@ class _FluencyStep extends StatelessWidget {
       _Panel(
         children: [
           EnText(prompt, style: _en(context, size: 18, weight: FontWeight.w500)),
-          const Text(S.fluencyHint),
         ],
       ),
       for (final (i, m) in _rounds.indexed)

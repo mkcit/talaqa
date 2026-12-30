@@ -69,7 +69,6 @@ class _ShadowingPracticeState extends State<_ShadowingPractice> {
 
   @override
   Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        const Padding(padding: EdgeInsets.only(bottom: 8), child: Text(S.shadowingHint)),
         const Padding(padding: EdgeInsets.only(bottom: 12), child: MatchLegend()),
         for (final (i, s) in _segments.indexed)
           _Panel(children: [
@@ -132,7 +131,6 @@ class _PromptsPracticeState extends State<_PromptsPractice> {
 
   @override
   Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        const Padding(padding: EdgeInsets.only(bottom: 12), child: Text(S.guidedHint)),
         for (final (i, p) in widget.prompts.indexed)
           _Panel(children: [
             EnText(p, style: _en(context, size: 19, weight: FontWeight.w500)),
@@ -188,7 +186,6 @@ class _FluencyPracticeState extends State<_FluencyPractice> {
   Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         _Panel(children: [
           EnText(widget.prompt, style: _en(context, size: 18, weight: FontWeight.w500)),
-          const Text(S.fluencyHint),
         ]),
         for (final (i, m) in _FluencyPractice.rounds.indexed)
           _Panel(children: [

@@ -60,6 +60,17 @@ class HomeState {
   final Set<String> completed;
 
   String get stageCode => content.stage?.code ?? '';
+
+  /// أقرب درس منجز قبل [lessonId]، أو آخر درس منجز إن انتهت دروس المستوى.
+  NextLesson? lessonBefore(String? lessonId) => switch (content.stage) {
+    final stage? => previousLesson(
+      stage: stage,
+      units: {for (final u in content.units) u.id: u},
+      completedLessonIds: completed,
+      lessonId: lessonId ?? '',
+    ),
+    _ => null,
+  };
 }
 
 final homeStateProvider = FutureProvider<HomeState>((ref) async {

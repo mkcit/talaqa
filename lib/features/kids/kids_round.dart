@@ -185,6 +185,16 @@ class _KidsRoundScreenState extends ConsumerState<KidsRoundScreen> {
                           ],
                         ),
                         const SizedBox(height: 12),
+                        // الصغير لا يقرأ: صوته وصورته يكفيان. ومن يقرأ يعرف ماذا يفعل ولماذا.
+                        if (!widget.little && !_finished && _words.isNotEmpty) ...[
+                          Text(
+                            S.kidsHow(_current.name),
+                            textAlign: TextAlign.center,
+                            style: Theme.of(context).textTheme.titleMedium,
+                          ),
+                          Text(S.kidsWhy(_current.name), textAlign: TextAlign.center),
+                          const SizedBox(height: 8),
+                        ],
                         Expanded(child: _words.isEmpty ? const SizedBox.shrink() : _body()),
                       ],
                     ),

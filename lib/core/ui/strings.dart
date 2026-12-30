@@ -59,17 +59,13 @@ abstract final class S {
   static const timeUp = 'انتهى الوقت المقترح لهذه الخطوة. أكمل براحتك أو انتقل للتالية.';
   static const showTranscript = 'إظهار النص';
   static const hideTranscript = 'إخفاء النص';
-  static const listenTwice = 'استمع مرتين: الأولى بلا نص، والثانية مع النص والعبارات المبرزة.';
   static const chunksInText = 'عبارات هذا النص · اضغط لترى المعنى';
   static const noticingHint = 'تعلّم عبارات الدرس واحدة واحدة.';
   static const example = 'مثال';
   static const personalSentence = 'جملتك الشخصية';
-  static const shadowingHint = 'كرر كل جملة بصوت عالٍ مع الصوت في الوقت نفسه.';
-  static const guidedHint = 'أجب عن كل سؤال بصوت عالٍ مستخدماً عبارات اليوم.';
   static const conversationGoal = 'هدفك في هذا الموقف';
   static const copyPartner = 'انسخ التعليمات وافتح Claude';
   static const copied = 'نُسخ النص. افتح تطبيق Claude والصقه، ثم تحدث بالصوت أو بالكتابة.';
-  static const fluencyHint = 'قل القصة نفسها ثلاث مرات: في 4 دقائق، ثم 3، ثم 2. ستلاحظ أنك تسرع في كل مرة.';
   static String fluencyRound(int n, int m) => 'المحاولة $n: $m دقائق';
   static const finalTaskTitle = 'المهمة الختامية';
   static const rubricTitle = 'ستُقيَّم في';
@@ -237,12 +233,10 @@ abstract final class S {
   static const placementDaily = 'كم دقيقة تستطيع يومياً؟';
   static const placementStart = 'ابدأ';
   static const vocabTitle = 'هل تعرف معنى هذه الكلمة؟';
-  static const vocabHint = 'أجب بصدق: بعض الكلمات مخترعة لا معنى لها، والتخمين يُخصم من النتيجة.';
   static const iKnow = 'أعرفها';
   static const iDontKnow = 'لا أعرفها';
   static String itemOf(int i, int n) => '$i من $n';
   static const speakingTitle = 'مهام الكلام';
-  static const speakingHint = 'تكلّم بحرية دقيقة أو أكثر لكل مهمة. لا بأس بالأخطاء: هذا تسجيل البداية.';
   static String taskOf(int i, int n) => 'المهمة $i من $n';
   static const recorded = 'سُجّلت ✓';
   static const skip = 'تخطَّ';
@@ -293,8 +287,6 @@ abstract final class S {
   static const statBest = 'أطول سلسلة';
   static const statCards = 'عبارات في المراجعة';
   static const listeningTitle = 'الاستماع';
-  static const listeningHint =
-      'استمع للحوار (مرتين إن شئت) ثم أجب. لا تُعرض الإجابة الصحيحة: الاختبار يقيس فقط. يتوقف هذا الجزء حين يصعب عليك النص.';
   static String vocabLevel(String code) => 'المفردات: ${level(code)}';
   static String listeningLevel(String code) => 'الاستماع: ${level(code)}';
   static const listeningLowered = 'بدأنا من مستوى استماعك لأنه أدنى من مفرداتك: الفهم بالسمع هو أساس المحادثة.';
@@ -563,4 +555,35 @@ abstract final class S {
   static const passwordShow = 'إظهار كلمة المرور';
   static const passwordHide = 'إخفاء كلمة المرور';
   static const pinByParentOnly = 'رمز الوالدين يضعه أحد الوالدين من حسابه أولاً.';
+
+  // العودة إلى درس سابق
+  static const previousLesson = 'الدرس السابق';
+  static String reviewPrevious(String title) => 'راجع الدرس السابق: $title';
+  static const lessonsHint = 'اضغط أي درس مكتمل لتعود إليه. درسك الحالي يبقى مكانه.';
+  static const lessonLocked = 'يُفتح بعد إكمال الدرس الذي قبله';
+  static const reviewFromStart = 'راجع الدرس من أوله';
+  static const reviewPickStep = 'أو اختر تدريباً منه';
+  static const finishReview = 'أنهِ المراجعة';
+  static String reviewDone(String title) => 'راجعت درس «$title». درسك الحالي ينتظرك حيث توقفت.';
+  static const backToLesson = 'عودة';
+
+  // شرح كل تدريب
+  static const guideGoal = 'الهدف';
+  static const guideSteps = 'المطلوب منك';
+  static const guideHide = 'إخفاء الشرح';
+  static const guideShow = 'كيف أتدرّب؟';
+  static String kidsHow(String a) => switch (a) {
+    'look' => 'أنظر إلى الصورة، وأسمع الكلمة، ثم أقولها.',
+    'listen' => 'أسمع الكلمة، ثم ألمس صورتها.',
+    'read' => 'أقرأ الكلمة، ثم ألمس صورتها.',
+    'spell' => 'أسمع الكلمة، ثم ألمس حروفها بالترتيب.',
+    _ => 'أسمع الكلمة، وأقولها، ثم أسمع صوتي.',
+  };
+  static String kidsWhy(String a) => switch (a) {
+    'look' => 'لأتعلم كلمات جديدة',
+    'listen' => 'لأفهم الكلمة حين أسمعها',
+    'read' => 'لأقرأ الكلمة وحدي',
+    'spell' => 'لأكتب الكلمة صحيحة',
+    _ => 'لأنطق الكلمة بوضوح',
+  };
 }

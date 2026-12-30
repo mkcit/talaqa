@@ -29,3 +29,22 @@ NextLesson? nextLesson({
   }
   return null;
 }
+
+/// أقرب درس منجز قبل [lessonId] بترتيب المرحلة، ليعود إليه المتعلم. null إن لم يوجد.
+NextLesson? previousLesson({
+  required Stage stage,
+  required Map<String, Unit> units,
+  required Set<String> completedLessonIds,
+  required String lessonId,
+}) {
+  NextLesson? last;
+  for (final ref in stage.units) {
+    final unit = units[ref.id];
+    if (unit == null) continue;
+    for (final lesson in unit.lessons) {
+      if (lesson.id == lessonId) return last;
+      if (completedLessonIds.contains(lesson.id)) last = NextLesson(unit: unit, lesson: lesson);
+    }
+  }
+  return last;
+}
